@@ -1,0 +1,376 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-82771269/work/build",
+ "params": {
+  "width": 132.0,
+  "depth": 132.0,
+  "height": 21.0,
+  "apron": 24.0,
+  "overhang": 3.0,
+  "corner": 13.0,
+  "base_R": 8.0,
+  "front_rise": 22.3,
+  "flat": 0.7,
+  "lens_center": 11.32,
+  "angle": 25.0,
+  "deck": 15.6,
+  "floor": 2.4,
+  "wall": 2.0,
+  "gutter_z": 12.25,
+  "lens_w": 110.0,
+  "lens_h": 22.0,
+  "lens_R": 4.0,
+  "lens_t": 1.2,
+  "inset": 0.85,
+  "tape": 0.2,
+  "lens_play": 0.22,
+  "engraving": 0.16,
+  "icon_stroke": 0.7,
+  "dial": 7.8,
+  "edge": 0.7,
+  "lip_edge": 0.4,
+  "rib_edge": 0.32,
+  "rim_edge": 0.4,
+  "web": 1.35,
+  "base_chamfer": 0.6,
+  "tool_border": 9.0,
+  "tool_floor": 4.0,
+  "tool_pin": 4.2,
+  "vent": 2.4,
+  "oled_w": 26.7,
+  "oled_h": 19.26,
+  "oled_t": 1.55,
+  "oled_play": 0.28,
+  "pad_x": 40.0,
+  "pad_d": 14.0,
+  "flex_w": 19.0,
+  "flex_h": 3.2,
+  "flex_z": 3.0,
+  "lead_w": 4.0,
+  "rail": 2.0,
+  "skirt": 1.8,
+  "drop_z": 13.5,
+  "skin": 1.2,
+  "relief": 0.5,
+  "al": 1.8,
+  "ridge_count": 19,
+  "pitch": 4.72,
+  "swell": 2.85,
+  "run": 56.0,
+  "crest": 2.25,
+  "rim": 1.8,
+  "beam_L": 80.0,
+  "beam_W": 12.7,
+  "beam_H": 12.7,
+  "beam_y": 7.5,
+  "foot_gap": 1.2,
+  "end": 5.0,
+  "pair": 10.0,
+  "seat_w": 11.0,
+  "seat_l": 19.0,
+  "hole": 4.4,
+  "csk": 8.6,
+  "seat_R": 2.4,
+  "pcb_w": 70.0,
+  "pcb_d": 45.0,
+  "pcb_right": 55.7,
+  "pcb_front": 15.1,
+  "pcb_z": 5.0,
+  "pcb_t": 1.6,
+  "pcb_pitch_edge": 3.5,
+  "post_d": 6.0,
+  "pilot": 1.6,
+  "blind": 1.2,
+  "pack_w": 48.0,
+  "pack_d": 30.0,
+  "pack_h": 6.0,
+  "pack_x": -6.0,
+  "pack_y": -18.0,
+  "pack_play": 1.0,
+  "fence": 1.5,
+  "fence_h": 4.3,
+  "clip": 8.0,
+  "port_y": 36.0,
+  "port_h": 3.3,
+  "port_w": 9.0,
+  "port_face": 1.35,
+  "usb_w": 10.4,
+  "usb_h": 4.6,
+  "usb_r": 1.95,
+  "recess_w": 17.0,
+  "recess_h": 8.2,
+  "recess_r": 3.2,
+  "rebate": 0.65,
+  "plug_gap": 0.22,
+  "plug_depth": 1.15,
+  "plug_raise": 0.95,
+  "tab_r": 1.55
+ },
+ "parts": {
+  "chassis": {
+   "stl": "parts/chassis.stl",
+   "step": "parts/chassis.step",
+   "color": "#998677"
+  },
+  "bridge": {
+   "stl": "parts/bridge.stl",
+   "step": "parts/bridge.step",
+   "color": "#575458"
+  },
+  "ripple": {
+   "stl": "parts/ripple.stl",
+   "step": "parts/ripple.step",
+   "color": "#393836"
+  },
+  "lens": {
+   "stl": "parts/lens.stl",
+   "step": "parts/lens.step",
+   "color": "#171a1c"
+  },
+  "stopper": {
+   "stl": "parts/stopper.stl",
+   "step": "parts/stopper.step",
+   "color": "#443e39"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 1,
+  "parts": [
+   {
+    "name": "chassis",
+    "size_mm": [
+     126.0,
+     129.0,
+     15.6
+    ],
+    "watertight": true,
+    "triangles": 20936,
+    "volume_cm3": 70.543,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.7,
+     "p5": 2.0,
+     "median": 33.37,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 349.5,
+    "bed_contact_mm2": 15786.2,
+    "issues": []
+   },
+   {
+    "name": "bridge",
+    "size_mm": [
+     128.0,
+     104.0,
+     3.0
+    ],
+    "watertight": true,
+    "triangles": 3328,
+    "volume_cm3": 23.848,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.33,
+     "p5": 22.04,
+     "median": 58.77,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 17.7,
+    "bed_contact_mm2": 13091.9,
+    "issues": []
+   },
+   {
+    "name": "ripple",
+    "size_mm": [
+     132.0,
+     108.0,
+     7.5
+    ],
+    "watertight": true,
+    "triangles": 301524,
+    "volume_cm3": 24.33,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.7,
+     "p5": 1.8,
+     "median": 52.35,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 8888.8,
+    "bed_contact_mm2": 4157.6,
+    "overhang_z_mm": [
+     0.0,
+     0.5
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "8888.8 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "lens",
+    "size_mm": [
+     110.0,
+     22.0,
+     1.2
+    ],
+    "watertight": true,
+    "triangles": 13604,
+    "volume_cm3": 2.877,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.2,
+     "p5": 7.16,
+     "median": 21.73,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 2406.2,
+    "issues": []
+   },
+   {
+    "name": "stopper",
+    "size_mm": [
+     7.76,
+     16.56,
+     2.1
+    ],
+    "watertight": true,
+    "triangles": 9500,
+    "volume_cm3": 0.214,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.23,
+     "p5": 2.42,
+     "median": 6.91,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 6.5,
+    "bed_contact_mm2": 104.6,
+    "issues": []
+   }
+  ],
+  "fit": [
+   {
+    "a": "chassis",
+    "b": "bridge",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.9,
+    "closest_at": [
+     61.4,
+     0.9,
+     15.6
+    ]
+   },
+   {
+    "a": "chassis",
+    "b": "ripple",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     12.9,
+     -43.0,
+     14.9
+    ]
+   },
+   {
+    "a": "chassis",
+    "b": "lens",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.2,
+    "closest_at": [
+     14.4,
+     -64.0,
+     5.0
+    ]
+   },
+   {
+    "a": "chassis",
+    "b": "stopper",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     62.4,
+     32.9,
+     5.9
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "bridge",
+    "b": "ripple",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -34.6,
+     33.8,
+     19.3
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "bridge",
+    "b": "lens",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.293,
+    "closest_at": [
+     31.5,
+     -40.0,
+     17.5
+    ]
+   },
+   {
+    "a": "bridge",
+    "b": "stopper",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.372,
+    "closest_at": [
+     63.6,
+     31.1,
+     17.5
+    ]
+   },
+   {
+    "a": "ripple",
+    "b": "lens",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.352,
+    "closest_at": [
+     -40.3,
+     -42.0,
+     14.3
+    ]
+   },
+   {
+    "a": "ripple",
+    "b": "stopper",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.628,
+    "closest_at": [
+     64.4,
+     36.6,
+     13.6
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

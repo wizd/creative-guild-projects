@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "erc_errors": 0,
+  "drc_errors": 0,
+  "mechanical_errors": 0,
+  "total_errors": 0,
+  "component_count": 69,
+  "net_count": 50,
+  "track_segments": 311,
+  "checks_passed": [
+    "brewflow_main.kicad_pro: valid JSON",
+    "brewflow_main.kicad_sch: balanced S-expression (1063 lines)",
+    "brewflow_main.kicad_pcb: balanced S-expression (1160 lines)",
+    "PCB outline exact match: 70.0 x 45.0 x 1.6 mm",
+    "All 4 mounting holes \u00d82.3mm match MECHANICAL_INTERFACE.json to 0.001mm",
+    "J_USB center aligned to +X USB-C wall opening (local_y=20.9mm, kicad_y=24.1mm)",
+    "Height budget OK: top=4.50mm <= 8mm, bottom=0.00mm <= 1.5mm",
+    "DRC geometry OK: 69 components, 311 track segments, min track=0.25mm, 0 courtyard collisions, 0 boss keepout violations",
+    "ERC electrical rules OK: 50 nets connected, 0 floating nets, ESP32-C3 straps OK, AGND/DGND star tie OK, 80Hz JP1 OK",
+    "Production package OK: 8 Gerber/Drill files + ZIP + JLCPCB BOM (39 lines) & CPL (68 placements)"
+  ],
+  "errors": [],
+  "note": "Verified by Python KiCad S-expr/ERC/DRC/Mechanical script (kicad-cli not installed in sandbox). Run kicad-cli sch erc & pcb drc before fab."
+}

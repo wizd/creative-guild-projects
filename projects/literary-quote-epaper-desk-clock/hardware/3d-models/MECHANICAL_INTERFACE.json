@@ -1,0 +1,480 @@
+{
+  "project": "QuoteClock",
+  "slug": "literary-quote-epaper-desk-clock",
+  "category": "hybrid",
+  "batch": 2,
+  "number": 56,
+  "revision": "P1.0",
+  "license": "MIT",
+  "units": "mm",
+  "angle_units": "degree",
+  "datum": {
+    "system": "Right handed. Front view from -Y. X right toward crown, Y back, Z up. Origin on table at body centerline and front tangent.",
+    "world_to_blender_m": "[X,Y,Z] * 0.001",
+    "world_to_gltf_m": "[X,Z,-Y] * 0.001",
+    "case_x": [
+      -62,
+      62
+    ],
+    "assembled_bounds": [
+      [
+        -62,
+        0,
+        0
+      ],
+      [
+        70,
+        56,
+        104
+      ]
+    ],
+    "width_height_base_depth": [
+      132,
+      104,
+      56
+    ],
+    "includes_knob": true,
+    "case_width": 124
+  },
+  "page_frame": {
+    "tilt_back_from_vertical": 12,
+    "origin_xyz": [
+      0,
+      10.621183984419373,
+      52
+    ],
+    "basis_x": [
+      1,
+      0,
+      0
+    ],
+    "basis_q_up": [
+      0,
+      0.20791169081775934,
+      0.9781476007338057
+    ],
+    "basis_d_into_case": [
+      0,
+      0.9781476007338057,
+      -0.20791169081775934
+    ],
+    "screen_normal": [
+      0,
+      -0.9781476007338057,
+      0.20791169081775934
+    ],
+    "transform": "world = origin_xyz + x*basis_x + q*basis_q_up + d*basis_d_into_case. All page sizes given in this true plane."
+  },
+  "display": {
+    "nominal_inches": 4.2,
+    "pixels": [
+      400,
+      300
+    ],
+    "active_xq": [
+      84.8,
+      63.6
+    ],
+    "pixel_pitch": 0.212,
+    "center_xqd": [
+      0,
+      0,
+      3.65
+    ],
+    "center_xyz": [
+      0,
+      14.19142273,
+      51.24112233
+    ],
+    "active_corners_xyz_TL_TR_BR_BL": [
+      [
+        -42.4,
+        20.8030145,
+        82.34621603
+      ],
+      [
+        42.4,
+        20.8030145,
+        82.34621603
+      ],
+      [
+        42.4,
+        7.57983096,
+        20.13602863
+      ],
+      [
+        -42.4,
+        7.57983096,
+        20.13602863
+      ]
+    ],
+    "throat_xq": [
+      84.8,
+      63.6
+    ],
+    "throat_d": [
+      2.68,
+      3.45
+    ],
+    "corner_radius": 0.18,
+    "mat_xq": [
+      105.4,
+      84.4
+    ],
+    "mat_d": [
+      0.15,
+      3.45
+    ],
+    "mat_seat_xq": [
+      106,
+      85
+    ],
+    "seat_d": 3.6,
+    "case_bond_thickness": 0.15,
+    "epd_bond_thickness": 0.2,
+    "assumed_panel_xqd": [
+      91,
+      77,
+      1.3
+    ],
+    "glass_center_xq": [
+      0,
+      -3.3
+    ],
+    "active_offset_from_glass_top_left": [
+      3.1,
+      3.4
+    ],
+    "glass_seat_xq": [
+      94,
+      81.5
+    ],
+    "glass_seat_center_xq": [
+      0,
+      -1.5
+    ],
+    "glass_seat_floor_d": 6.3,
+    "pass_through_xq": [
+      96,
+      73
+    ],
+    "lower_flex_relief_xqd_bounds": [
+      [
+        -19,
+        -45.9,
+        4.65
+      ],
+      [
+        19,
+        -34.1,
+        15
+      ]
+    ],
+    "selection_gate": "Measure glass, adhesive edge and flex bend on actual module before tooling. Center display by pixels, not glass."
+  },
+  "pcb": {
+    "plane": "XZ, parallel to rear door",
+    "bay_xz": [
+      110,
+      78
+    ],
+    "bay_x": [
+      -55,
+      55
+    ],
+    "bay_z": [
+      13,
+      91
+    ],
+    "bay_corner_radius": 2,
+    "bay_front_limit_y": "-0.43175722242 + Z*tan(12 deg) + 7/cos(12 deg), excluding bosses and reliefs",
+    "post_face_y": 32,
+    "post_diameter": 6.7,
+    "post_hole_pitch_xz": [
+      102,
+      70
+    ],
+    "hole_centers_xyz": [
+      [
+        -51,
+        32,
+        17
+      ],
+      [
+        51,
+        32,
+        17
+      ],
+      [
+        -51,
+        32,
+        87
+      ],
+      [
+        51,
+        32,
+        87
+      ]
+    ],
+    "axial_drill_direction": [
+      0,
+      -1,
+      0
+    ],
+    "pilot_diameter": 2.1,
+    "pilot_depth": 7,
+    "fastener": "4 x M2.5 x 6, tap plastic after printing; unthreaded pilots, no inserts",
+    "suggested_board": {
+      "outline_dxf": "PCB_OUTLINE.dxf",
+      "drawing_view": "from display toward rear, X right, Z up. Mirror X only if defining a rear-view layout. DXF origin projected lower-left of bounding rectangle.",
+      "size_xzt": [
+        109,
+        77,
+        1.6
+      ],
+      "outer_corner_radius": 2,
+      "y": [
+        32,
+        33.6
+      ],
+      "origin_xyz": [
+        -54.5,
+        32,
+        13.5
+      ],
+      "uv_to_world": "[-54.5+u,32,13.5+v]",
+      "holes_uv": [
+        [
+          3.5,
+          3.5
+        ],
+        [
+          105.5,
+          3.5
+        ],
+        [
+          3.5,
+          73.5
+        ],
+        [
+          105.5,
+          73.5
+        ]
+      ],
+      "npth_diameter": 2.9,
+      "copper_keepout_radius": 3.25,
+      "right_notch_uv": [
+        93.5,
+        27.5,
+        109,
+        49.5
+      ],
+      "notch_inside_radius": 1.5,
+      "upper_bound_components_toward_front": 4.5,
+      "upper_bound_components_toward_lid": 8,
+      "notes": "Conservative global heights. Reserve flex, screw heads, cell service loop, USB and encoder clearances separately. DXF has outline and mechanical drills only."
+    }
+  },
+  "encoder": {
+    "axis_point_xyz": [
+      62,
+      31,
+      52
+    ],
+    "axis": [
+      1,
+      0,
+      0
+    ],
+    "bore_diameter": 7.4,
+    "bushing_seat_x": [
+      55,
+      57.8
+    ],
+    "nut_counterbore_diameter": 13,
+    "nut_recess_x": [
+      57.8,
+      62
+    ],
+    "interior_keepout_xyz": [
+      [
+        39,
+        21,
+        42
+      ],
+      [
+        55,
+        41,
+        62
+      ]
+    ],
+    "target_shaft_diameter": 6,
+    "target_flat_z_from_axis": 2.4,
+    "target_tip_x": 68.35,
+    "crown_x": [
+      62.85,
+      70
+    ],
+    "crown_major_diameter": 23,
+    "flutes": 56,
+    "d_socket_diameter": 6.2,
+    "socket_depth": 6,
+    "socket_flat_z_from_axis": 2.5,
+    "engagement": 5.5,
+    "axial_clearance_to_wall": 0.85,
+    "switch_max_travel_target": 0.5,
+    "intent": [
+      "rotate: select language",
+      "tap then rotate: font size",
+      "hold: manual refresh"
+    ]
+  },
+  "rear": {
+    "seat_xz": [
+      115.6,
+      95.6
+    ],
+    "seat_y": 51.9,
+    "cover_xz": [
+      115,
+      95
+    ],
+    "cover_skin_y": [
+      52,
+      56
+    ],
+    "cover_radius": 7,
+    "magnet_centers_xz": [
+      [
+        -49,
+        8.6
+      ],
+      [
+        -49,
+        95.4
+      ],
+      [
+        49,
+        8.6
+      ],
+      [
+        49,
+        95.4
+      ]
+    ],
+    "magnet_size_diameter_thickness": [
+      5,
+      2
+    ],
+    "quantity": 8,
+    "pocket_diameter": 5.3,
+    "body_pocket_y": [
+      49.8,
+      51.9
+    ],
+    "lid_pocket_y": [
+      52,
+      54.1
+    ],
+    "nominal_face_gap": 0.1,
+    "release_scallop_center_xz": [
+      54.6,
+      52
+    ],
+    "scallop_radius": 6.2
+  },
+  "battery": {
+    "mount": "bond to removable door with slack keyed lead",
+    "chemistry": "protected 1S LiPo",
+    "nominal_mAh": 2000,
+    "tray_center_xz": [
+      0,
+      46
+    ],
+    "tray_inside_xzy": [
+      70,
+      44,
+      8.5
+    ],
+    "inner_corner_radius": 2,
+    "wall": 2,
+    "outer_bounds_xyz": [
+      [
+        -37,
+        43.5,
+        22
+      ],
+      [
+        37,
+        52,
+        70
+      ]
+    ],
+    "cell_limit_including_protection_xzy": [
+      68,
+      42,
+      7
+    ],
+    "lead_exit_x": [
+      12,
+      24
+    ],
+    "lead_exit_y": [
+      43.5,
+      51
+    ],
+    "clearance_to_bare_pcb": 9.9
+  },
+  "usb_c": {
+    "mount": "separate wired receptacle breakout, no direct main PCB alignment",
+    "plug_axis_entry_xyz": [
+      -29,
+      40.5,
+      0
+    ],
+    "insertion": [
+      0,
+      0,
+      1
+    ],
+    "boot_well_xy": [
+      16,
+      9
+    ],
+    "boot_well_radius": 3,
+    "boot_well_z": [
+      0,
+      11
+    ],
+    "slot_xy": [
+      11,
+      5
+    ],
+    "slot_radius": 2.45,
+    "slot_z": [
+      11,
+      13
+    ],
+    "target_mouth_z": 11.05,
+    "breakout_pad_z": 13,
+    "keepout_xyz": [
+      [
+        -39,
+        34.5,
+        13
+      ],
+      [
+        -19,
+        47,
+        22
+      ]
+    ],
+    "cable": "Use a slim overmould <=14 x 7, tilt or lay down while charging."
+  },
+  "tolerances": {
+    "mat_and_lid_per_edge": 0.3,
+    "board_per_edge": 0.5,
+    "nominal_only": true,
+    "validation": "CAD and mesh checks only. Verify fit, tap depth, switch travel, flex bend, retention, charger and pack on a prototype."
+  }
+}

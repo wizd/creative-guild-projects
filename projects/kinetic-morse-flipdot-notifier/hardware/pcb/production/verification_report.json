@@ -1,0 +1,229 @@
+{
+  "project": "MorseDot Phase 2 (P2-A)",
+  "verifier": "independent_python_erc_drc_v1",
+  "note": "kicad-cli not installed in sandbox; verified via independent KiCad S-expression, RS-274X Gerber, Excellon & MECHANICAL_INTERFACE.json parser.",
+  "summary": {
+    "erc_errors": 0,
+    "drc_errors": 0,
+    "status": "PASS",
+    "max_mechanical_alignment_error_mm": 0.0,
+    "alignment_target_mm": 0.2,
+    "footprint_count": 63,
+    "electrical_components": 59,
+    "smt_cpl_rows": 47,
+    "bom_line_items": 32,
+    "net_count": 39,
+    "copper_segments": 215,
+    "vias": 46
+  },
+  "erc_error_list": [],
+  "drc_error_list": [],
+  "mechanical_alignment_checks": [
+    {
+      "feature": "H1",
+      "expected_kx_ky": [
+        170.5,
+        32.0
+      ],
+      "actual_kx_ky": [
+        170.5,
+        32.0
+      ],
+      "error_mm": 0.0
+    },
+    {
+      "feature": "H2",
+      "expected_kx_ky": [
+        170.5,
+        4.0
+      ],
+      "actual_kx_ky": [
+        170.5,
+        4.0
+      ],
+      "error_mm": 0.0
+    },
+    {
+      "feature": "H3",
+      "expected_kx_ky": [
+        4.5,
+        32.0
+      ],
+      "actual_kx_ky": [
+        4.5,
+        32.0
+      ],
+      "error_mm": 0.0
+    },
+    {
+      "feature": "H4",
+      "expected_kx_ky": [
+        4.5,
+        4.0
+      ],
+      "actual_kx_ky": [
+        4.5,
+        4.0
+      ],
+      "error_mm": 0.0
+    },
+    {
+      "feature": "USB-C (J_USBC)",
+      "expected_kx_ky": [
+        139.5,
+        18.0
+      ],
+      "actual_kx_ky": [
+        139.5,
+        18.0
+      ],
+      "error_mm": 0.0
+    },
+    {
+      "feature": "MUTE (SW_MUTE)",
+      "expected_kx_ky": [
+        47.5,
+        18.0
+      ],
+      "actual_kx_ky": [
+        47.5,
+        18.0
+      ],
+      "error_mm": 0.0
+    },
+    {
+      "feature": "TEST (SW_TEST)",
+      "expected_kx_ky": [
+        29.5,
+        18.0
+      ],
+      "actual_kx_ky": [
+        29.5,
+        18.0
+      ],
+      "error_mm": 0.0
+    },
+    {
+      "feature": "Servo CH1 (J1)",
+      "expected_kx_ky": [
+        162.5,
+        26.0
+      ],
+      "actual_kx_ky": [
+        162.5,
+        26.0
+      ],
+      "error_mm": 0.0
+    },
+    {
+      "feature": "Servo CH2 (J2)",
+      "expected_kx_ky": [
+        137.5,
+        26.0
+      ],
+      "actual_kx_ky": [
+        137.5,
+        26.0
+      ],
+      "error_mm": 0.0
+    },
+    {
+      "feature": "Servo CH3 (J3)",
+      "expected_kx_ky": [
+        112.5,
+        26.0
+      ],
+      "actual_kx_ky": [
+        112.5,
+        26.0
+      ],
+      "error_mm": 0.0
+    },
+    {
+      "feature": "Servo CH4 (J4)",
+      "expected_kx_ky": [
+        87.5,
+        26.0
+      ],
+      "actual_kx_ky": [
+        87.5,
+        26.0
+      ],
+      "error_mm": 0.0
+    },
+    {
+      "feature": "Servo CH5 (J5)",
+      "expected_kx_ky": [
+        62.5,
+        26.0
+      ],
+      "actual_kx_ky": [
+        62.5,
+        26.0
+      ],
+      "error_mm": 0.0
+    },
+    {
+      "feature": "Servo CH6 (J6)",
+      "expected_kx_ky": [
+        37.5,
+        26.0
+      ],
+      "actual_kx_ky": [
+        37.5,
+        26.0
+      ],
+      "error_mm": 0.0
+    },
+    {
+      "feature": "Servo CH7 (J7)",
+      "expected_kx_ky": [
+        12.5,
+        26.0
+      ],
+      "actual_kx_ky": [
+        12.5,
+        26.0
+      ],
+      "error_mm": 0.0
+    }
+  ],
+  "gerber_files": [
+    {
+      "file": "morsedot-F_Cu.gtl",
+      "bytes": 14699
+    },
+    {
+      "file": "morsedot-B_Cu.gbl",
+      "bytes": 6354
+    },
+    {
+      "file": "morsedot-F_Mask.gts",
+      "bytes": 5860
+    },
+    {
+      "file": "morsedot-B_Mask.gbs",
+      "bytes": 1291
+    },
+    {
+      "file": "morsedot-F_Silkscreen.gto",
+      "bytes": 5864
+    },
+    {
+      "file": "morsedot-B_Silkscreen.gbo",
+      "bytes": 1292
+    },
+    {
+      "file": "morsedot-Edge_Cuts.gm1",
+      "bytes": 903
+    },
+    {
+      "file": "morsedot-PTH.drl",
+      "bytes": 1357
+    },
+    {
+      "file": "morsedot-NPTH.drl",
+      "bytes": 101
+    }
+  ]
+}

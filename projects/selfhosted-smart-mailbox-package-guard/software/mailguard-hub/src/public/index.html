@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MailGuard Hub · 自托管智能信箱与快递传感看板</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" width="32" height="32">
+              <rect x="3" y="8" width="24" height="20" rx="5" fill="#144A44" />
+              <rect x="7" y="13" width="16" height="3.2" rx="1.6" fill="#F59E0B" />
+              <path d="M9 21 L15 24 L21 21" fill="none" stroke="#FBF7EE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              <rect x="27" y="5" width="3.5" height="19" rx="1.75" fill="#D8432E" />
+              <rect x="27" y="5" width="8" height="6.5" rx="1.4" fill="#D8432E" />
+            </svg>
+          </div>
+          <div>
+            <h1>MailGuard Hub</h1>
+            <p class="subtitle" data-i18n="subtitle">自托管智能信箱与快递传感枢纽 · Zero-Subscription Local Alert Hub</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <span class="live-pill" id="sseStatus"><span class="live-dot"></span><span data-i18n="live">实时同步</span></span>
+          <button type="button" class="btn btn-accent" id="quickSimBtn" data-i18n="quickSim">⚡ 一键模拟投递</button>
+          <button type="button" class="btn btn-ghost" id="addMailboxOpenBtn" data-i18n="addMailbox">+ 新增信箱点</button>
+          <button type="button" class="btn btn-outline" id="langToggleBtn">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Low Battery Alert Banner -->
+      <section id="lowBatBanner" class="alert-banner hidden" role="alert" aria-live="polite"></section>
+
+      <!-- KPI Row + Physical Dock Twin -->
+      <section class="hero-grid">
+        <div class="kpi-grid">
+          <article class="kpi-card">
+            <span class="kpi-label" data-i18n="kpiMailboxes">监控信箱点</span>
+            <strong class="kpi-value" id="kpiMailboxes">0</strong>
+            <span class="kpi-sub" data-i18n="kpiMailboxesSub">ESP-NOW / MQTT / HTTP</span>
+          </article>
+          <article class="kpi-card kpi-flag">
+            <span class="kpi-label" data-i18n="kpiRaised">升旗待取件</span>
+            <strong class="kpi-value" id="kpiRaised">0</strong>
+            <span class="kpi-sub" id="kpiParcelsSub">0 件包裹待取</span>
+          </article>
+          <article class="kpi-card kpi-warn">
+            <span class="kpi-label" data-i18n="kpiLowBat">电池低电告警</span>
+            <strong class="kpi-value" id="kpiLowBat">0</strong>
+            <span class="kpi-sub" data-i18n="kpiLowBatSub">阈值 ≤ 2400 mV (2×AA)</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label" data-i18n="kpiChannels">已启用推送通道</span>
+            <strong class="kpi-value" id="kpiChannels">0</strong>
+            <span class="kpi-sub">Webhook · TG · 飞书 · Discord</span>
+          </article>
+        </div>
+
+        <!-- Physical Indoor Dock Live Digital Twin -->
+        <aside class="dock-twin-card" aria-label="Indoor Dock Live Status">
+          <div class="dock-twin-head">
+            <div>
+              <h2 data-i18n="dockTitle">室内指示坞实时同步</h2>
+              <p class="muted" id="dockSubText">mg-desk-dock-01 · 3.7g 微舵机</p>
+            </div>
+            <span class="status-badge" id="dockFlagBadge">LOWERED</span>
+          </div>
+          <div class="dock-twin-body">
+            <svg class="dock-svg" viewBox="0 0 200 130" width="180" height="117" aria-hidden="true">
+              <!-- Table surface -->
+              <line x1="16" y1="114" x2="184" y2="114" stroke="#D6CEBE" stroke-width="2" />
+              <!-- Dock hood + front door -->
+              <rect x="44" y="48" width="90" height="62" rx="14" fill="#F4EDE0" stroke="#144A44" stroke-width="2" />
+              <rect x="44" y="98" width="90" height="14" rx="4" fill="#144A44" />
+              <rect x="52" y="56" width="74" height="44" rx="8" fill="#144A44" />
+              <!-- Warm-white / amber mail-slot diffuser -->
+              <rect id="dockSlotGlow" x="64" y="67" width="50" height="7" rx="3.5" fill="#F59E0B" opacity="0.25" />
+              <!-- Envelope motif -->
+              <rect x="76" y="80" width="26" height="14" rx="2" fill="none" stroke="#F4EDE0" stroke-width="1.4" opacity="0.85" />
+              <path d="M77 81 L89 89 L101 81" fill="none" stroke="#F4EDE0" stroke-width="1.4" opacity="0.85" />
+              <!-- Top orange mechanical reset button -->
+              <rect x="77" y="43" width="18" height="5" rx="2.5" fill="#F59E0B" />
+              <!-- Animated red flag pivoting around (140, 82) -->
+              <g id="dockFlagGroup" class="dock-flag-arm" transform="translate(140, 82) rotate(90)">
+                <rect x="-4" y="-56" width="8" height="56" rx="4" fill="#D8432E" />
+                <rect x="-4" y="-58" width="26" height="18" rx="3" fill="#D8432E" />
+                <circle cx="0" cy="0" r="8" fill="#D8432E" stroke="#FBF7EE" stroke-width="2" />
+                <circle cx="0" cy="0" r="2.5" fill="#FBF7EE" />
+              </g>
+            </svg>
+            <div class="dock-twin-meta">
+              <div class="meta-row"><span data-i18n="flagAngle">旗帜角度</span><strong id="dockAngleVal">-90°</strong></div>
+              <div class="meta-row"><span data-i18n="ledState">灯窗状态</span><strong id="dockLedVal">待机微绿</strong></div>
+              <button type="button" class="btn btn-primary btn-sm" id="dockResetAllBtn" data-i18n="dockResetBtn">模拟顶键清零降旗</button>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Multi-Mailbox Grid -->
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <h2 data-i18n="mailboxesHeading">信箱与快递点管理</h2>
+            <p class="muted" data-i18n="mailboxesSub">实时追踪干簧管门磁、VL53L0X 激光测距与双节 AA 电池健康</p>
+          </div>
+        </div>
+        <div id="mailboxGrid" class="mailbox-grid"></div>
+      </section>
+
+      <!-- Two-Column Workspace: Timeline + Battery Chart & Push Tester -->
+      <section class="main-split">
+        <!-- Left: Delivery & Pickup Timeline -->
+        <section class="panel">
+          <div class="panel-head wrap">
+            <div>
+              <h2 data-i18n="timelineHeading">投递与取件时间轴</h2>
+              <p class="muted" data-i18n="timelineSub">记录每一次开门、激光验证、降旗清零与低电心跳</p>
+            </div>
+            <div class="filter-row">
+              <select id="filterMailbox" aria-label="Filter by mailbox"></select>
+              <select id="filterEventType" aria-label="Filter by event type">
+                <option value="ALL" data-i18n="allEvents">全部事件</option>
+                <option value="DELIVERY">DELIVERY</option>
+                <option value="PICKUP">PICKUP</option>
+                <option value="RESET">RESET</option>
+                <option value="LOW_BATTERY">LOW_BATTERY</option>
+                <option value="DOOR_OPEN">DOOR_OPEN</option>
+                <option value="HEARTBEAT">HEARTBEAT</option>
+              </select>
+            </div>
+          </div>
+          <ul id="timelineList" class="timeline"></ul>
+        </section>
+
+        <!-- Right: Battery Telemetry Chart + Multi-Channel Push Tester -->
+        <div class="right-stack">
+          <section class="panel">
+            <div class="panel-head wrap">
+              <div>
+                <h2 data-i18n="batteryHeading">2×AA 电池电压走势 (mV)</h2>
+                <p class="muted" data-i18n="batterySub">单纵轴 2000–3300 mV · 虚线为 2400 mV 低电告警线</p>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm" id="toggleChartTableBtn" data-i18n="tableView">数据表视图</button>
+            </div>
+            <div id="batteryLegend" class="chart-legend"></div>
+            <div id="batteryChartWrap" class="chart-wrap">
+              <svg id="batteryChart" class="chart-svg" viewBox="0 0 560 210" role="img" aria-label="Battery voltage history chart"></svg>
+              <div id="chartTooltip" class="chart-tooltip hidden"></div>
+            </div>
+            <div id="batteryTableWrap" class="table-wrap hidden"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <h2 data-i18n="pushHeading">多渠道推送测试器</h2>
+                <p class="muted" data-i18n="pushSub">支持通用 Webhook · Telegram · 飞书 (Feishu) · Discord 实时模板预览与触发</p>
+              </div>
+            </div>
+
+            <div class="provider-tabs" role="tablist" aria-label="Notification providers">
+              <button type="button" class="tab-btn active" data-provider="webhook" role="tab">Webhook</button>
+              <button type="button" class="tab-btn" data-provider="telegram" role="tab">Telegram</button>
+              <button type="button" class="tab-btn" data-provider="feishu" role="tab">飞书 Feishu</button>
+              <button type="button" class="tab-btn" data-provider="discord" role="tab">Discord</button>
+            </div>
+
+            <form id="pushTesterForm" class="stack-form">
+              <div class="form-row">
+                <label>
+                  <span data-i18n="chanName">通道名称</span>
+                  <input type="text" id="chanName" value="Home Alert Channel" required />
+                </label>
+                <label>
+                  <span data-i18n="eventSample">测试事件</span>
+                  <select id="chanEventType">
+                    <option value="DELIVERY">DELIVERY (新包裹投递)</option>
+                    <option value="LOW_BATTERY">LOW_BATTERY (低电告警)</option>
+                    <option value="PICKUP">PICKUP (取件清零)</option>
+                  </select>
+                </label>
+              </div>
+              <label>
+                <span data-i18n="targetUrl">推送目标 URL</span>
+                <input type="url" id="chanUrl" value="http://127.0.0.1:8787/api/v1/test-sink" required />
+              </label>
+              <div class="form-row">
+                <label id="chatIdField" class="hidden">
+                  <span>Telegram Chat ID</span>
+                  <input type="text" id="chanChatId" placeholder="-1001234567890" />
+                </label>
+                <label>
+                  <span data-i18n="secretOpt">签名密钥 (可选，接口返回脱敏)</span>
+                  <input type="password" id="chanSecret" placeholder="Optional HMAC / Feishu Secret" />
+                </label>
+              </div>
+              <div class="btn-row">
+                <button type="button" class="btn btn-outline" id="previewPushBtn" data-i18n="previewPayload">预览 JSON 报文</button>
+                <button type="button" class="btn btn-accent" id="sendTestPushBtn" data-i18n="sendLiveTest">发送实测推送</button>
+                <button type="submit" class="btn btn-primary" id="saveChannelBtn" data-i18n="saveChannel">保存为订阅通道</button>
+              </div>
+            </form>
+
+            <div id="pushResultBox" class="code-box hidden"></div>
+
+            <div class="sub-block">
+              <h3 data-i18n="savedChannels">已配置推送通道</h3>
+              <ul id="channelList" class="compact-list"></ul>
+            </div>
+
+            <div class="sub-block">
+              <h3 data-i18n="recentLogs">最近推送回执</h3>
+              <ul id="pushLogList" class="compact-list"></ul>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <!-- Add Mailbox Modal -->
+    <dialog id="mailboxModal" class="modal">
+      <form id="mailboxForm" method="dialog" class="stack-form">
+        <div class="modal-head">
+          <h3 data-i18n="addMailboxTitle">新增信箱 / 快递监控点</h3>
+          <button type="button" class="icon-close" id="closeModalBtn" aria-label="Close">×</button>
+        </div>
+        <label>
+          <span data-i18n="mbName">名称</span>
+          <input type="text" id="mbName" placeholder="如：花园侧门快递箱 / Garden Dropbox" required />
+        </label>
+        <div class="form-row">
+          <label>
+            <span data-i18n="mbDeviceId">设备 ID (对应固件配置)</span>
+            <input type="text" id="mbDeviceId" placeholder="mg-garden-04" required />
+          </label>
+          <label>
+            <span data-i18n="mbMode">传感模式</span>
+            <select id="mbMode">
+              <option value="vl53l0x_reed">VL53L0X + 干簧管</option>
+              <option value="reed_only">仅干簧管门磁</option>
+            </select>
+          </label>
+        </div>
+        <label>
+          <span data-i18n="mbLoc">安装位置</span>
+          <input type="text" id="mbLoc" placeholder="南门立柱 / South Gate Post" />
+        </label>
+        <div class="form-row">
+          <label>
+            <span data-i18n="mbEmptyDist">空箱基准深度 (mm)</span>
+            <input type="number" id="mbEmptyDist" value="220" min="60" max="1000" />
+          </label>
+          <label>
+            <span data-i18n="mbLowBat">低电阈值 (mV)</span>
+            <input type="number" id="mbLowBat" value="2400" min="2000" max="3000" />
+          </label>
+        </div>
+        <div class="btn-row end">
+          <button type="button" class="btn btn-outline" id="cancelModalBtn" data-i18n="cancel">取消</button>
+          <button type="submit" class="btn btn-primary" id="submitMailboxBtn" data-i18n="create">创建监控点</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <footer class="footer">
+      <span>MailGuard Self-Hosted Hub · Creative Guild #64 · MIT License · Copyright © 2026 Creative Guild Contributors</span>
+    </footer>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

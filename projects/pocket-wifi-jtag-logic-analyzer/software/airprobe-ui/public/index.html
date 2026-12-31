@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AirProbe · WiFi JTAG/SWD &amp; Browser Logic Analyzer</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Instrument Bar -->
+    <header class="topbar">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 36 24" width="30" height="20" aria-hidden="true">
+          <polyline points="2,18 9,18 9,6 17,6 17,18 24,18 24,10 34,10" fill="none" stroke="#f97316" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">AirProbe</span>
+          <span class="brand-sub">WiFi JTAG/SWD + 8-CH Logic Analyzer</span>
+        </div>
+      </div>
+
+      <div class="telemetry-strip">
+        <div class="led-pill" id="pill-conn">
+          <span class="led-dot led-green"></span>
+          <span id="conn-label">CONNECTING</span>
+        </div>
+        <div class="led-pill" id="pill-mode">
+          <span class="led-dot led-blue"></span>
+          <span id="mode-label">SIMULATOR</span>
+        </div>
+        <div class="led-pill" id="pill-vref" title="TXS0108E Auto-Level Target VREF ADC (1.8V-5.0V)">
+          <span class="led-dot led-amber"></span>
+          <span>VREF <strong id="vref-val">3.31V</strong></span>
+        </div>
+      </div>
+
+      <div class="toolbar-actions">
+        <button id="btn-capture" class="btn btn-primary" type="button">
+          <span class="dot-trig"></span> Capture
+        </button>
+        <a id="btn-export-vcd" class="btn btn-ghost" href="/api/export/vcd" download>Export .VCD</a>
+        <a id="btn-export-sr" class="btn btn-ghost" href="/api/export/sr" download>Export .SR</a>
+      </div>
+    </header>
+
+    <!-- Acquisition Control Ribbon -->
+    <section class="control-ribbon" aria-label="Acquisition Controls">
+      <div class="ctrl-group">
+        <label for="sel-scenario">Signal Preset</label>
+        <select id="sel-scenario">
+          <option value="mixed" selected>Mixed Bench (I2C + UART + SPI)</option>
+          <option value="i2c_bme280">I2C Sensor Bus (BME280 + OLED)</option>
+          <option value="spi_flash">SPI NOR Flash (W25Q64 JEDEC)</option>
+          <option value="uart_console">UART Debug Console (115200 8N1)</option>
+          <option value="swd_jtag">SWD/JTAG Handshake (0xE79E)</option>
+        </select>
+      </div>
+      <div class="ctrl-group">
+        <label for="sel-rate">Sample Rate</label>
+        <select id="sel-rate">
+          <option value="1000000">1 MHz</option>
+          <option value="4000000" selected>4 MHz</option>
+          <option value="10000000">10 MHz</option>
+          <option value="20000000">20 MHz</option>
+        </select>
+      </div>
+      <div class="ctrl-group">
+        <label for="sel-trig-ch">Trigger</label>
+        <select id="sel-trig-ch">
+          <option value="0" selected>CH0 (SDA/SWDIO)</option>
+          <option value="1">CH1 (SCL/SWCLK)</option>
+          <option value="2">CH2 (UART TX)</option>
+          <option value="3">CH3 (UART RX)</option>
+          <option value="4">CH4 (SPI CS#)</option>
+          <option value="5">CH5 (SPI SCLK)</option>
+          <option value="6">CH6 (MOSI/nRST)</option>
+          <option value="7">CH7 (MISO/AUX)</option>
+        </select>
+        <select id="sel-trig-edge" aria-label="Trigger Edge">
+          <option value="falling" selected>Falling</option>
+          <option value="rising">Rising</option>
+          <option value="any">Any Edge</option>
+          <option value="none">Free Run</option>
+        </select>
+      </div>
+      <div class="ctrl-group">
+        <label for="sel-vref">Target VREF</label>
+        <select id="sel-vref">
+          <option value="1800">1.80 V</option>
+          <option value="3310" selected>3.31 V</option>
+          <option value="5000">5.00 V</option>
+        </select>
+      </div>
+
+      <div class="ctrl-spacer"></div>
+
+      <div class="zoom-bar">
+        <button id="btn-zoom-in" class="btn btn-mini" type="button" title="Zoom In (+)">+</button>
+        <button id="btn-zoom-out" class="btn btn-mini" type="button" title="Zoom Out (-)">&minus;</button>
+        <button id="btn-zoom-fit" class="btn btn-mini" type="button" title="Fit Full Capture">Fit</button>
+      </div>
+
+      <div class="cursor-hud" id="cursor-hud">
+        <span>T1: <strong id="hud-t1">--</strong></span>
+        <span>T2: <strong id="hud-t2">--</strong></span>
+        <span class="hud-delta">&Delta;t: <strong id="hud-dt">--</strong> (<span id="hud-freq">--</span>)</span>
+      </div>
+    </section>
+
+    <!-- Main Interactive Logic Waveform Canvas -->
+    <main class="waveform-stage">
+      <div class="canvas-wrap" id="canvas-wrap">
+        <canvas id="wave-canvas" aria-label="8-Channel Logic Analyzer Waveform Canvas"></canvas>
+      </div>
+      <div class="canvas-footer">
+        <span id="capture-stats">Ready · Waiting for binary APWF stream...</span>
+        <span class="hint">Wheel: Zoom · Drag: Pan · Click: Set T1 · Shift+Click: Set T2</span>
+      </div>
+    </main>
+
+    <!-- Docked Bottom Workbench Panel -->
+    <section class="bottom-dock">
+      <div class="dock-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="decoders" role="tab" aria-selected="true">
+          Protocol Decoders
+          <span class="badge badge-cyan" id="badge-i2c">I2C: 0</span>
+          <span class="badge badge-violet" id="badge-uart">UART: 0</span>
+          <span class="badge badge-orange" id="badge-spi">SPI: 0</span>
+        </button>
+        <button class="tab-btn" data-tab="serial" role="tab" aria-selected="false">
+          Remote Serial Terminal (CH2/CH3)
+        </button>
+        <button class="tab-btn" data-tab="debug" role="tab" aria-selected="false">
+          Wireless JTAG / SWD &amp; Pinout
+        </button>
+      </div>
+
+      <!-- Tab 1: Protocol Decoders Table -->
+      <div class="tab-pane active" id="pane-decoders">
+        <div class="decoder-filters">
+          <button class="filter-chip active" data-proto="ALL" type="button">All Events</button>
+          <button class="filter-chip" data-proto="I2C" type="button">I2C (CH0/CH1)</button>
+          <button class="filter-chip" data-proto="UART" type="button">UART (CH2/CH3)</button>
+          <button class="filter-chip" data-proto="SPI" type="button">SPI (CH4–CH7)</button>
+          <span class="decoder-summary" id="decoder-summary"></span>
+        </div>
+        <div class="table-scroll">
+          <table class="decoder-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Time (&micro;s)</th>
+                <th>Protocol</th>
+                <th>Channel</th>
+                <th>Token</th>
+                <th>Decoded Detail</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="decoder-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Tab 2: Remote Serial Terminal -->
+      <div class="tab-pane" id="pane-serial">
+        <div class="serial-toolbar">
+          <span class="serial-port-tag">UART0 · TCP :4001 · 115200 8N1</span>
+          <div class="quick-cmds">
+            <button class="cmd-chip" data-cmd="status" type="button">status</button>
+            <button class="cmd-chip" data-cmd="vref" type="button">vref</button>
+            <button class="cmd-chip" data-cmd="i2c scan" type="button">i2c scan</button>
+            <button class="cmd-chip" data-cmd="spi id" type="button">spi id</button>
+            <button class="cmd-chip" data-cmd="swd id" type="button">swd id</button>
+            <button class="cmd-chip" data-cmd="help" type="button">help</button>
+          </div>
+          <button id="btn-serial-clear" class="btn btn-mini" type="button">Clear</button>
+        </div>
+        <pre class="serial-log" id="serial-log"></pre>
+        <form class="serial-form" id="serial-form">
+          <input id="serial-input" type="text" placeholder="Type command to send over wireless UART TX (CH2)..." autocomplete="off" />
+          <button class="btn btn-primary" type="submit">Send TX</button>
+        </form>
+      </div>
+
+      <!-- Tab 3: Wireless JTAG/SWD + Physical 2x5 Pinout -->
+      <div class="tab-pane" id="pane-debug">
+        <div class="debug-grid">
+          <div class="debug-card">
+            <h3>Hardware Mode Guard (Mutual Exclusion)</h3>
+            <p class="muted">Per Phase 1 MECHANICAL_INTERFACE.json, Logic Analyzer passive inputs and active SWD/JTAG driving are mutually exclusive. Switching passes through TXS0108E OE=LOW.</p>
+            <div class="mode-switch">
+              <button id="btn-mode-la" class="btn btn-primary" type="button">Logic Analyzer (High-Z)</button>
+              <button id="btn-mode-swd" class="btn btn-ghost" type="button">SWD / JTAG Active Debug</button>
+            </div>
+            <div class="port-list">
+              <div><strong>OpenOCD remote_bitbang:</strong> <code>tcp://airprobe.local:3333</code></div>
+              <div><strong>CMSIS-DAP v2 over WiFi:</strong> <code>tcp://airprobe.local:3334</code></div>
+              <div><strong>Dual UART Bridges:</strong> <code>:4001 (UART0) / :4002 (UART1)</code></div>
+            </div>
+          </div>
+
+          <div class="debug-card">
+            <h3>OpenOCD Quick Config (<code>openocd.cfg</code>)</h3>
+            <pre class="code-snippet">adapter driver remote_bitbang
+remote_bitbang host airprobe.local
+remote_bitbang port 3333
+transport select swd
+adapter speed 1000
+source [find target/stm32f4x.cfg]</pre>
+          </div>
+
+          <div class="debug-card">
+            <h3>Front 2&times;5 Header Pinout (Key Up)</h3>
+            <div class="pinout-grid">
+              <div class="pin-cell pin-1"><span>1</span><strong>CH0</strong><small>SWDIO/TMS</small></div>
+              <div class="pin-cell"><span>3</span><strong>CH2</strong><small>UART TX</small></div>
+              <div class="pin-cell"><span>5</span><strong>CH4</strong><small>TDI / CS#</small></div>
+              <div class="pin-cell"><span>7</span><strong>CH6</strong><small>nRST/MOSI</small></div>
+              <div class="pin-cell pin-gnd"><span>9</span><strong>GND</strong><small>Ground</small></div>
+              <div class="pin-cell"><span>2</span><strong>CH1</strong><small>SWCLK/TCK</small></div>
+              <div class="pin-cell"><span>4</span><strong>CH3</strong><small>UART RX</small></div>
+              <div class="pin-cell"><span>6</span><strong>CH5</strong><small>TDO/SCLK</small></div>
+              <div class="pin-cell"><span>8</span><strong>CH7</strong><small>AUX/MISO</small></div>
+              <div class="pin-cell pin-gnd"><span>10</span><strong>GND</strong><small>Ground</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

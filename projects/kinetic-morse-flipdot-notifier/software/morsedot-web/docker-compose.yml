@@ -1,0 +1,9 @@
+services:
+  morsedot-web:
+    build: .
+    ports:
+      - "127.0.0.1:3757:3757"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=3757
+    restart: unless-stopped

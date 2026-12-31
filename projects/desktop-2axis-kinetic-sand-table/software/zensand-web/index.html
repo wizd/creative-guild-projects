@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZenSand Mini Studio — Desktop 2-Axis Polar Kinetic Sand Table</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">◎</div>
+          <div>
+            <h1 id="app-title">ZenSand Mini Studio</h1>
+            <p id="app-subtitle">桌面双轴磁力沙画茶几 · 极坐标 .thr 图案工作室</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <span id="device-badge" class="badge" data-testid="device-badge">ESP32-C3 Ready</span>
+          <button id="lang-toggle" class="btn btn-ghost" data-testid="lang-toggle">EN / 中文</button>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <!-- Left Stage: High-fidelity warm-lit sand canvas & playback controls -->
+        <section class="stage-card">
+          <div class="stage-header">
+            <div>
+              <h2 id="active-pattern-name" data-testid="active-pattern-name">十二瓣莲花纹</h2>
+              <p id="active-pattern-desc" class="muted"></p>
+            </div>
+            <div class="stage-toggles">
+              <label class="chip-toggle">
+                <input type="checkbox" id="toggle-arm" data-testid="toggle-arm" />
+                <span data-i18n="showArm">显示极坐标臂</span>
+              </label>
+              <label class="chip-toggle">
+                <input type="checkbox" id="toggle-path" data-testid="toggle-path" />
+                <span data-i18n="showPath">显示轨迹线</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="canvas-wrap">
+            <canvas id="sand-canvas" data-testid="sand-canvas"></canvas>
+          </div>
+
+          <div class="transport">
+            <div class="transport-row">
+              <button id="btn-play-pause" class="btn btn-primary" data-testid="btn-play-pause">暂停</button>
+              <button id="btn-reset" class="btn btn-secondary" data-testid="btn-reset">重新绘制</button>
+              <button id="btn-instant" class="btn btn-secondary" data-testid="btn-instant">一键成图</button>
+              <label class="speed-select">
+                <span data-i18n="speed">预览倍速</span>
+                <select id="select-speed" data-testid="select-speed">
+                  <option value="1">1×</option>
+                  <option value="4">4×</option>
+                  <option value="12" selected>12×</option>
+                  <option value="32">32×</option>
+                </select>
+              </label>
+            </div>
+            <div class="scrub-row">
+              <input id="progress-slider" data-testid="progress-slider" type="range" min="0" max="1000" value="0" />
+              <span id="progress-pct" class="mono" data-testid="progress-pct">0%</span>
+            </div>
+          </div>
+
+          <div class="telemetry-grid">
+            <div class="telemetry-item">
+              <span class="t-label" data-i18n="statPoints">轨迹点数</span>
+              <strong id="stat-points" class="mono" data-testid="stat-points">0</strong>
+            </div>
+            <div class="telemetry-item">
+              <span class="t-label" data-i18n="statLength">实机总行程</span>
+              <strong id="stat-length" class="mono" data-testid="stat-length">0 mm</strong>
+            </div>
+            <div class="telemetry-item">
+              <span class="t-label" data-i18n="statTime">预计实机耗时</span>
+              <strong id="stat-time" class="mono" data-testid="stat-time">0m 00s</strong>
+            </div>
+            <div class="telemetry-item">
+              <span class="t-label" data-i18n="statPose">当前极坐标</span>
+              <strong id="stat-pose" class="mono" data-testid="stat-pose">θ 0° · ρ 0.0 mm</strong>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right Control Panel -->
+        <aside class="panel-card">
+          <nav class="tabs" role="tablist">
+            <button class="tab active" data-tab="library" data-testid="tab-library" data-i18n="tabLibrary">12 款经典图案</button>
+            <button class="tab" data-tab="creator" data-testid="tab-creator" data-i18n="tabCreator">参数化编辑器</button>
+            <button class="tab" data-tab="device" data-testid="tab-device" data-i18n="tabDevice">灯光与播放队列</button>
+          </nav>
+
+          <!-- Tab 1: Built-in 12 Pattern Library & .thr Import -->
+          <div id="panel-library" class="tab-pane active" data-testid="panel-library">
+            <div id="pattern-grid" class="pattern-grid" data-testid="pattern-grid"></div>
+
+            <div class="subcard">
+              <div class="subcard-head">
+                <strong data-i18n="importThr">导入 .thr 文件</strong>
+                <input id="file-thr" type="file" accept=".thr,.txt" class="file-input" />
+              </div>
+              <textarea
+                id="thr-paste"
+                data-testid="thr-paste"
+                rows="3"
+                placeholder="# Paste standard .thr lines:&#10;0.0 0.1&#10;6.283185 0.9"
+              ></textarea>
+              <div class="row-actions">
+                <button id="btn-parse-thr" class="btn btn-secondary" data-testid="btn-parse-thr" data-i18n="parseBtn">解析并预览</button>
+                <span id="thr-import-msg" class="muted mono small" data-testid="thr-import-msg"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Parametric Custom Pattern Creator & .thr Exporter -->
+          <div id="panel-creator" class="tab-pane" data-testid="panel-creator">
+            <div class="form-group">
+              <label for="creator-name" data-i18n="patternName">自定义图案名称</label>
+              <input id="creator-name" data-testid="creator-name" type="text" value="My Zen Mandala" />
+            </div>
+            <div class="form-group">
+              <label for="creator-family" data-i18n="baseFamily">基础曲线族群</label>
+              <select id="creator-family" data-testid="creator-family"></select>
+            </div>
+
+            <div class="sliders-stack">
+              <div class="slider-field">
+                <div class="slider-meta"><span data-i18n="turns">圈数 (Turns)</span><span id="val-turns" class="mono">14</span></div>
+                <input id="param-turns" data-testid="param-turns" type="range" min="1" max="32" step="1" value="14" />
+              </div>
+              <div class="slider-field">
+                <div class="slider-meta"><span data-i18n="lobes">瓣数 / 频率 (Lobes)</span><span id="val-lobes" class="mono">12</span></div>
+                <input id="param-lobes" data-testid="param-lobes" type="range" min="1" max="30" step="1" value="12" />
+              </div>
+              <div class="slider-field">
+                <div class="slider-meta"><span data-i18n="amplitude">波幅 (Amplitude)</span><span id="val-amplitude" class="mono">0.14</span></div>
+                <input id="param-amplitude" data-testid="param-amplitude" type="range" min="0" max="0.45" step="0.01" value="0.14" />
+              </div>
+              <div class="slider-field">
+                <div class="slider-meta"><span data-i18n="innerRho">内半径 (Inner ρ)</span><span id="val-inner" class="mono">0.08</span></div>
+                <input id="param-inner" data-testid="param-inner" type="range" min="0" max="0.60" step="0.02" value="0.08" />
+              </div>
+              <div class="slider-field">
+                <div class="slider-meta"><span data-i18n="outerRho">外半径 (Outer ρ)</span><span id="val-outer" class="mono">0.95</span></div>
+                <input id="param-outer" data-testid="param-outer" type="range" min="0.25" max="1.00" step="0.01" value="0.95" />
+              </div>
+              <div class="slider-field">
+                <div class="slider-meta"><span data-i18n="twist">旋扭相移 (Twist)</span><span id="val-twist" class="mono">0.35</span></div>
+                <input id="param-twist" data-testid="param-twist" type="range" min="-2.0" max="2.0" step="0.05" value="0.35" />
+              </div>
+              <div class="slider-field">
+                <div class="slider-meta"><span data-i18n="samples">采样密度 (Points)</span><span id="val-samples" class="mono">1800</span></div>
+                <input id="param-samples" data-testid="param-samples" type="range" min="300" max="4000" step="100" value="1800" />
+              </div>
+            </div>
+
+            <div class="row-actions creator-actions">
+              <button id="btn-export-thr" class="btn btn-primary" data-testid="btn-export-thr" data-i18n="exportThr">导出 .thr 文件</button>
+              <button id="btn-save-queue" class="btn btn-secondary" data-testid="btn-save-queue" data-i18n="saveToQueue">保存并加入队列</button>
+            </div>
+            <p id="creator-feedback" class="muted mono small" data-testid="creator-feedback"></p>
+          </div>
+
+          <!-- Tab 3: Warm COB Lighting, Playlist Queue & Homing/E-Stop -->
+          <div id="panel-device" class="tab-pane" data-testid="panel-device">
+            <div class="subcard">
+              <div class="subcard-head">
+                <strong data-i18n="lightTitle">暖白 5V COB 侧光调光</strong>
+                <label class="chip-toggle">
+                  <input type="checkbox" id="led-enabled" data-testid="led-enabled" checked />
+                  <span data-i18n="lightOn">开启灯光</span>
+                </label>
+              </div>
+              <div class="slider-field">
+                <div class="slider-meta">
+                  <span data-i18n="lightBrightness">PWM 亮度</span>
+                  <span id="led-pct" class="mono" data-testid="led-pct">82%</span>
+                </div>
+                <input id="led-brightness" data-testid="led-brightness" type="range" min="0" max="100" value="82" />
+              </div>
+              <div class="mode-pills">
+                <button id="led-mode-steady" class="pill active" data-testid="led-mode-steady" data-i18n="lightSteady">常亮</button>
+                <button id="led-mode-breathe" class="pill" data-testid="led-mode-breathe" data-i18n="lightBreathe">呼吸灯</button>
+              </div>
+            </div>
+
+            <div class="subcard">
+              <div class="subcard-head">
+                <strong data-i18n="playlistTitle">自动播放队列</strong>
+                <div class="queue-flags">
+                  <label class="chip-toggle">
+                    <input type="checkbox" id="queue-loop" data-testid="queue-loop" checked />
+                    <span data-i18n="loopQueue">循环队列</span>
+                  </label>
+                  <label class="chip-toggle">
+                    <input type="checkbox" id="queue-autoclear" data-testid="queue-autoclear" checked />
+                    <span data-i18n="autoClear">自动清沙</span>
+                  </label>
+                </div>
+              </div>
+              <ul id="playlist-list" class="playlist-list" data-testid="playlist-list"></ul>
+            </div>
+
+            <div class="subcard">
+              <div class="subcard-head">
+                <strong data-i18n="deviceTitle">机芯运动控制</strong>
+                <span id="motion-status" class="mono small" data-testid="motion-status">已就绪</span>
+              </div>
+              <div class="row-actions">
+                <button id="btn-home" class="btn btn-secondary" data-testid="btn-home" data-i18n="homeBtn">双霍尔归零</button>
+                <button id="btn-estop" class="btn btn-danger" data-testid="btn-estop" data-i18n="estopBtn">紧急停机 (E-Stop)</button>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

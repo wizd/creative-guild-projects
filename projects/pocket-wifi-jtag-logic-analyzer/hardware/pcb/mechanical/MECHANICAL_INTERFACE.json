@@ -1,0 +1,55 @@
+{
+  "project": "AirProbe",
+  "sample": 62,
+  "batch": 2,
+  "slug": "pocket-wifi-jtag-logic-analyzer",
+  "category": "online-service",
+  "revision": "P1.0",
+  "license": "MIT",
+  "scope": "Mechanical prototype. Nominal interfaces and a proposed multiplex map only. No electrical pinout standard or hardware qualification implied.",
+  "units": "mm",
+  "datum": {"origin": "centre of bottom exterior plane", "x": "right", "y": "rear", "z": "up", "front": "-Y", "pcb_local_origin_world": [-34,-17.5,4.35], "pcb_local_axes": "+X,+Y,+Z"},
+  "enclosure": {
+    "size_mm": [76,42,17], "min_xyz": [-38,-21,0], "max_xyz": [38,21,17], "includes": "body, seated key, LED pipes and hood, excluding plug, removable strain relief and visualization inks",
+    "corner_radius": 5, "split_z": 5.65, "side_wall": 2, "floor": 1.6, "roof": 1.8, "roof_inner_z": 15.2, "engraving_depth": 0.16,
+    "assembled_with_reference_plug_and_clip_size": [76,54.95,17], "frontmost_y_with_clip": -33.95
+  },
+  "pcb": {
+    "size_mm": [68,35,1.6], "corner_radius": 1, "bottom_z": 4.35, "top_z": 5.95, "mount_pitch_mm": [60,27], "mount_hole_diameter": 3,
+    "mount_centers_xy": [[-30,-13.5],[30,-13.5],[-30,13.5],[30,13.5]], "mount_centers_pcb_local_xy": [[4,4],[64,4],[4,31],[64,31]],
+    "mount_keepout_diameter": 7, "pad_diameter": 6.4, "upper_boss_diameter": 6.2, "front_locators": {"diameter": 2.5, "tip_z": 5.85, "top_stop_gap": 0.15},
+    "bare_space_above": 9.25, "bare_space_below": 2.75, "below_over_magnet_rings": 0.9,
+    "keepouts": "Reserve both sides of all four mounts, underside magnet zones and their adhesive. Reserve hood, lights, key flange, port, latches and component volumes in assembly.step. Keep antenna away from magnets, metal substrate and connectors. Dimensions are nominal, allow manufacturing tolerances."
+  },
+  "fastening": {
+    "screws": {"qty": 2, "nominal": "M2.5 x 12, 90 degree flat head thread-forming for plastic, length includes head", "from": "-Z", "axis": "+Z", "centers_xy": [[-30,13.5],[30,13.5]], "target_head_diameter": 5, "countersink_diameter": 5.5, "angle_deg": 90, "clearance_diameter": 2.9, "pilot_diameter": 2, "pilot_start_z": 5.95, "pilot_depth": 7.4, "nominal_engagement": 6.3, "nominal_tip_clearance": 1.1, "reference_screw_note": "Core model starts 0.22 above base to leave 0.03 meshing relief at the cone, threads omitted."},
+    "snaps": {"qty": 2, "faces": ["-X","+X"], "center_y": -11, "beam_width": 5.4, "beam_thickness": 2, "root_z": 2.1, "catch_z": 10.9, "tip_z": 13.85, "hook_engagement": 0.6, "beam_slide_gap": 0.25, "window_y_interval": [-14.15,-7.85], "window_z_interval": [10.65,14.25], "release": "Remove screws, press side tabs toward PCB just enough to clear hook, lift lid vertically."}
+  },
+  "magnets": {"qty": 2, "type": "NdFeB disk", "diameter": 10, "thickness": 2, "centers_xy": [[-18,2],[18,2]], "pocket_diameter": 10.4, "pocket_depth": 2.25, "ring_outer_diameter": 13.3, "floor_z": 1.2, "rim_z": 3.45, "retention": "bond inside tray before installing PCB; verify shear on actual steel"},
+  "front": {
+    "type": "2x5 right-angle male square pin header plus separate keyed hood", "pitch": 2.54, "pin_square": 0.64, "pin_tip_y": -20.35,
+    "hood_center_xz": [-10,10.4], "hood_size_xyz": [20.32,8.8,8.9], "hood_face_y": -21, "hood_back_y": -12.2, "hood_bottom_z": 5.95, "rear_plate_thickness": 1.45, "pin_hole_square": 1.14,
+    "opening_x_interval": [-20.51,0.51], "opening_z_interval": [5.65,15.21], "throat_xz": [17.6,6.5], "throat_depth": 7.35, "keyway_width": 4.6, "key_side": "+Z", "key_center_x": -10,
+    "mate": {"entry_direction": "+Y", "reference_tongue_xz": [16.95,5.96], "reference_key_width": 4, "reference_key_top_z": 14.58, "inserted_nose_y": -14.35, "reversed_key_overlap_mm3": 24.738},
+    "orientation": "Look from -Y to +Y with key up. Upper row 1,3,5,7,9 left to right. Lower row 2,4,6,8,10. TX and RX are named from probe side.",
+    "assignment_status": "proposal only, LA and active debug modes mutually exclusive; verify levels and target adapter before power. No Vref pin or power output.",
+    "reference_pcb_drill_diameter": 1.12,
+    "pins": [
+      {"n":1, "xz":[-15.08,11.67], "pcb_xy":[-15.08,-7.56], "la":"CH0", "alternate":["SWDIO","TMS"]},
+      {"n":2, "xz":[-15.08,9.13], "pcb_xy":[-15.08,-10.1], "la":"CH1", "alternate":["SWCLK","TCK"]},
+      {"n":3, "xz":[-12.54,11.67], "pcb_xy":[-12.54,-7.56], "la":"CH2", "alternate":["TX"]},
+      {"n":4, "xz":[-12.54,9.13], "pcb_xy":[-12.54,-10.1], "la":"CH3", "alternate":["RX"]},
+      {"n":5, "xz":[-10,11.67], "pcb_xy":[-10,-7.56], "la":"CH4", "alternate":["TDI"]},
+      {"n":6, "xz":[-10,9.13], "pcb_xy":[-10,-10.1], "la":"CH5", "alternate":["TDO"]},
+      {"n":7, "xz":[-7.46,11.67], "pcb_xy":[-7.46,-7.56], "la":"CH6", "alternate":["nRST"]},
+      {"n":8, "xz":[-7.46,9.13], "pcb_xy":[-7.46,-10.1], "la":"CH7", "alternate":["AUX"]},
+      {"n":9, "xz":[-4.92,11.67], "pcb_xy":[-4.92,-7.56], "la":"GND", "alternate":["GND"]},
+      {"n":10, "xz":[-4.92,9.13], "pcb_xy":[-4.92,-10.1], "la":"GND", "alternate":["GND"]}
+    ]
+  },
+  "strain_relief": {"part":"cable_clip", "mount":"detachable, across folded ribbon on IDC10 plug shoulders", "plug_body_width":20.4, "plug_body_depth_including_shoulder_setback":8.6, "shoulder_setback":1.35, "plug_body_y_interval":[-31.3,-24.05], "bar_height":6.2, "arm_thickness":1.65, "inner_span":20.84, "hook_engagement_per_side":0.43, "ribbon_pitch":1.27, "ribbon_nominal_thickness":1, "pressure_rib_projection":0.16, "rib_width":12, "gap_at_rib":0.84, "clip_closed_y_play":0.0, "note":"Verify shoulder and ribbon compression with selected plug. Only pitch is assumed standardized."},
+  "usb_c": {"side":"+X", "opening_center_xyz":[38,0,7.65], "opening_yz":[12.4,5.8], "opening_corner_radius":2.35, "reference_port_front_x":37.82, "reference_shell_xyz":[10,9.1,3.4], "overhang_beyond_board":3.82, "note":"Specify overhanging right-angle connector or supported adapter. Check plug overmold at recess."},
+  "indicators": {"names":["Power","WiFi","Trigger"], "centers_xy":[[5.6,11],[15,11],[24.4,11]], "aperture_diameter":3.6, "clear_rod_diameter":3.2, "collar_diameter":5.8, "collar_height":1.35, "pipe_z_interval":[7.2,16.92], "led_height_above_pcb":0.85, "led_to_pipe_gap":0.4},
+  "button": {"function":["trigger","pair"], "center_xy":[21,-6.7], "actuation":"-Z", "cap_diameter":9.6, "bore_diameter":10.1, "flange_diameter":12.4, "cap_z_interval":[13.1,17], "reference_switch_xyz":[6,6,7], "switch_top_z":12.95, "free_play_at_upper_stop":0.15, "note":"Loose captive cap; switch supplies return. Select stroke and verify force before build."},
+  "manufacturing": {"nominal_process":"FDM 0.4 mm with plain lid and separate marking, or fine process for engraved lid", "artboard_mm":[76,42], "cad":"assembly.step", "parameters":"src/params.json", "reference_only_prefix":"REF_", "validation":"checks/assembly.json", "path_samples":"checks/paths.json"}
+}

@@ -1,0 +1,21 @@
+{
+  "name": "mailguard-hub",
+  "version": "1.0.0",
+  "description": "MailGuard self-hosted smart mailbox sensor & parcel alert hub",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "build": "tsc && node -e \"import('node:fs').then(fs=>fs.cpSync('src/public','dist/public',{recursive:true}))\"",
+    "start": "node dist/server.js",
+    "dev": "pnpm run build && node dist/server.js",
+    "test": "pnpm run build && node --test tests/api.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,249 @@
+[
+  {
+    "ok": true,
+    "checked": 118,
+    "issues": []
+  },
+  [
+    {
+      "ok": true,
+      "overlap": 0.196,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "A02_Fascia",
+      "b": "A01_Sleeve"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0544,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "A03_Service_lid",
+      "b": "A01_Sleeve"
+    },
+    {
+      "ok": true,
+      "overlap": 0.175,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "PCB_175x36_gauge",
+      "b": "A03_Service_lid"
+    },
+    {
+      "ok": true,
+      "overlap": 0.176,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "A01_Sleeve",
+      "b": "A04_Light_trap"
+    },
+    {
+      "ok": true,
+      "overlap": 0.174,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "A01_Sleeve",
+      "b": "A05_Servo_comb"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Pad",
+      "b": "A01_Sleeve"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Pad.001",
+      "b": "A01_Sleeve"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Pad.002",
+      "b": "A01_Sleeve"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Pad.003",
+      "b": "A01_Sleeve"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0196,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Shim_01",
+      "b": "GH_S37D_gauge_01"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "GH_S37D_gauge_01",
+      "b": "Trimmed_horn_01"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Trimmed_horn_01",
+      "b": "B01_Rotor_DIT"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0196,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Shim_02",
+      "b": "GH_S37D_gauge_02"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "GH_S37D_gauge_02",
+      "b": "Trimmed_horn_02"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Trimmed_horn_02",
+      "b": "B02_Rotor_DIT"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0196,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Shim_03",
+      "b": "GH_S37D_gauge_03"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "GH_S37D_gauge_03",
+      "b": "Trimmed_horn_03"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Trimmed_horn_03",
+      "b": "B03_Rotor_DAH"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0196,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Shim_04",
+      "b": "GH_S37D_gauge_04"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "GH_S37D_gauge_04",
+      "b": "Trimmed_horn_04"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Trimmed_horn_04",
+      "b": "B04_Rotor_DIT"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0196,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Shim_05",
+      "b": "GH_S37D_gauge_05"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "GH_S37D_gauge_05",
+      "b": "Trimmed_horn_05"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Trimmed_horn_05",
+      "b": "B05_Rotor_DAH"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0196,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Shim_06",
+      "b": "GH_S37D_gauge_06"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "GH_S37D_gauge_06",
+      "b": "Trimmed_horn_06"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Trimmed_horn_06",
+      "b": "B06_Rotor_DAH"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0196,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Shim_07",
+      "b": "GH_S37D_gauge_07"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "GH_S37D_gauge_07",
+      "b": "Trimmed_horn_07"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Trimmed_horn_07",
+      "b": "B07_Rotor_DIT"
+    }
+  ]
+]

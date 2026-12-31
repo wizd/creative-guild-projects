@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "phase1_contract": "MECHANICAL_INTERFACE.json",
+  "kicad_cli_executed": false,
+  "kicad_cli_note": "kicad-cli is not installed in the opus-dev sandbox; run hardware/scripts/run_kicad_ci.sh with KiCad 8/9 before fab ordering.",
+  "summary": {
+    "total_checks": 10,
+    "passed": 10,
+    "failed": 0,
+    "smt_components": 62
+  },
+  "checks": [
+    {
+      "check": "sexpr:voicecanvas_main.kicad_sch",
+      "passed": true,
+      "detail": "Balanced"
+    },
+    {
+      "check": "sexpr:voicecanvas_main.kicad_pcb",
+      "passed": true,
+      "detail": "Balanced"
+    },
+    {
+      "check": "sexpr:voicecanvas_mic_subboard.kicad_sch",
+      "passed": true,
+      "detail": "Balanced"
+    },
+    {
+      "check": "sexpr:voicecanvas_mic_subboard.kicad_pcb",
+      "passed": true,
+      "detail": "Balanced"
+    },
+    {
+      "check": "board_outline_mm",
+      "passed": true,
+      "detail": "PCB Edge.Cuts 85.0x60.0mm vs Phase 1 85x60mm"
+    },
+    {
+      "check": "mounting_holes_alignment",
+      "passed": true,
+      "detail": "Found [(4.0, 56.0, 2.9), (4.0, 4.0, 2.9), (81.0, 56.0, 2.9), (81.0, 4.0, 2.9)] vs expected coords [(4.0, 4.0), (4.0, 56.0), (81.0, 4.0), (81.0, 56.0)] dia 2.9mm"
+    },
+    {
+      "check": "usbc_overhang_alignment",
+      "passed": true,
+      "detail": "J1 center=(83.325, 30.0), mating_X=87.0mm (target 87.0mm, Y=30.0mm)"
+    },
+    {
+      "check": "mounting_hole_keepout",
+      "passed": true,
+      "detail": "All SMT components clear of 4x R=3.5mm keepout zones"
+    },
+    {
+      "check": "bom_cpl_pcb_parity",
+      "passed": true,
+      "detail": "BOM=62, CPL=62, PCB_SMT=62 (diff BOM^PCB=set(), CPL^PCB=set())"
+    },
+    {
+      "check": "gerber_zip_layers",
+      "passed": true,
+      "detail": "10 files in zip; missing=[]"
+    }
+  ]
+}

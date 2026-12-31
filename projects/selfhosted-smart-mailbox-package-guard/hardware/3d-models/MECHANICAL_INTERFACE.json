@@ -1,0 +1,42 @@
+{
+  "project": "MailGuard: Self-Hosted Smart Mailbox Sensor & Parcel Alert Hub",
+  "slug": "selfhosted-smart-mailbox-package-guard",
+  "category": "online-service",
+  "guild": {"batch": 2, "sample": 64, "phase": 1, "revision": "1.0", "license": "MIT"},
+  "scope": "Mechanical prototype. Nominal dimensions and checked fixture limits, no electrical implementation or IP certification.",
+  "units": {"length": "mm", "angle": "deg"},
+  "frame": {
+    "datum": "local bottom centre of each enclosure, X right, Y rear, Z up. Front = -Y. Ranges are [min,max]. Cartesian points are [x,y,z] or [x,y].",
+    "assembly_step_origin_offsets_xyz": {"outdoor": [-43,0,0], "indoor": [43,0,0]},
+    "glb": "After assembly offsets, [x,z,-y] with numeric millimetre coordinates. Scale 0.001 for metre-based viewers.",
+    "stl": "Independent centred print frames. Use STEP, not STL, for assembly alignment."
+  },
+  "outdoor": {
+    "parts": ["field_tray","field_cap","window_pattern"],
+    "size_xyz": [72,48,24], "corner_r": 6.5, "mounting_plane_z": 0,
+    "floor_z": 4.4, "inside_xy": [63,39], "inside_r": 2, "lip_contact_z": 21.4,
+    "magnet_pockets": {"centres_xy": [[-22,-12],[-22,12],[22,-12],[22,12]],"open_from_z":0,"direction":"+Z","bore_d":10.4,"depth":3.2,"magnet_d":10,"magnet_t":3,"back_web":1.2,"retention":"Corrosion-resistant coating, epoxy bond and edge seal. Flush or recessed only."},
+    "sealing": {
+      "target":"IP54, untested. Test complete assembly including screw heads, lens and print porosity.",
+      "labyrinth":{"cap_skirt_t":1.2,"cap_drop":1.6,"upstand_inset":1.45,"ledge_z":19.55,"skirt_bottom_z":19.8,"lateral_clearance":0.25,"axial_clearance":0.25},
+      "gland":{"part":"field_cap","open_from_z":21.4,"direction":"+Z","centreline_wh":[66,42],"centreline_r":3.5,"centreline_length":209.991,"width":1.55,"depth":0.95,"silicone_cord_d":1.2,"nominal_squeeze_percent":20.83,"nominal_fill_percent":76.81},
+      "bypasses":"Seal four screw head seats independently with removable neutral RTV. Bond entire optical perimeter. No joint in the cord preferred."
+    },
+    "pcb": {"wh_t":[60,38,1],"z":[20.4,21.4],"centres_xy":[[-27.6,-16.6],[-27.6,16.6],[27.6,-16.6],[27.6,16.6]],"npth_d":2.4,"post_od":5.2,"pilot_d":1.6,"pilot_depth":9,"fastener":"4 M2x10 plastic thread forming, low head. Shared with lid.","head_recess_d":4.8,"head_recess_depth":1.3,"component_face":"-Z only. Top flush to cap. No top components or protruding pins.","clearance_above_max_cell":1.15,"tested_central_component_xyz_ranges":[[-8,8],[-2.5,2.5],[18.5,20.4]],"dxf":"patterns/field.dxf"},
+    "battery": {"selected":"2x AA series, opposite orientation, bare cells and adhesive contacts, no boxed holder","max_d":14.5,"max_length":50.5,"axes":"X","centres_xyz":[[0,-7.9,12],[0,7.9,12]],"saddle_bore_d":15.1,"saddle_x":[-16,16],"end_stop_inner_x":[-27,27],"compressed_contacts_total_per_cell":3.5,"contact_max_wh":[9,11],"alternative_18650":"Not compatible with this revision. Requires separate housing and charging safety design."},
+    "sensing": {"axis":"-Y","centre_xyz":[0,-24,12],"aperture_wh":[16,6],"aperture_r":2.8,"rebate_wh_depth":[23.5,11.5,1.8],"rebate_r":5.05,"lens_wh_t":[23,11,1.5],"lens_r":4.8,"bond_gap":0.3,"edge_gap":0.25,"material":"940 nm transmitting optical window, qualify crosstalk and install opaque Tx/Rx baffle","fixture_xyz_ranges":[[-7,7],[-19.3,-16.3],[8,16]],"alternative":"reed switch behind sealed nonmagnetic pane; verify bias from mounting magnets and steel","dxf":"patterns/window.dxf"}
+  },
+  "indoor": {
+    "parts":["dock_base","dock_hood","mail_door","slot_diffuser","reset_key","key_keeper","signal_flag"],
+    "body_xyz":[64,64,38],"raised_with_flag_xyz":[69,64,59],"exclusions":"Purchased fastener heads, cable and any added feet excluded. Reserve at least 2 extra mm to right of flag for hardware.",
+    "base_top_z":5.2,"arch_r":14,"wall":2.4,
+    "case_screws":{"centres_xy":[[-27.5,-25.8],[-27.5,25.8],[27.5,-25.8],[27.5,25.8]],"through_d":2.4,"counterbore_d":4.8,"counterbore_depth":2.1,"post_od":6.4,"pilot_d":1.6,"pilot_depth":9,"fastener":"4 M2x10 from bottom"},
+    "pcb":{"wh_t":[48,48,1.6],"z":[7.5,9.1],"centres_xy":[[-21,-21],[-21,21],[21,-21],[21,21]],"npth_d":2.4,"post_od":5.6,"pilot_d":1.6,"pilot_depth":5,"fastener":"4 M2x6 from above","dxf":"patterns/dock.dxf"},
+    "usb_c":{"axis":"+Y","centre_xyz":[0,32,10.8],"opening_wh":[15,8],"corner_r":2.2,"wall":2.4,"receptacle_fixture_xyz_ranges":[[-4.75,4.75],[22,31],[9.1,12.5]],"interface":"5 V power only, extended nose or supported pigtail required; PCB rear edge at Y24, connector mouth at Y31"},
+    "reset":{"axis":"-Z","centre_xy":[-7,1],"cap_d":10,"top_z":37.8,"shank_d":5.4,"guide_id":6,"radial_play":0.3,"key_end_z":16.1,"switch_wh_h":[6,6,7],"keeper_id_od_t":[5.8,10,1.8],"keeper_z":[24.35,26.15],"keeper_to_guide":0.25,"checked_stroke":0.8,"geometric_stop_travel":1.0,"return":"Use momentary switch spring. Bond keeper to stem only."},
+    "servo":{"shaft_direction":"+X","case_exit_xyz":[32,-11,21],"exit_d":8.8,"neck_max_tested_d":7.8,"body_fixture_xyz_ranges":[[10.25,29.25],[-16,4],[16.5,25.5]],"rail_z_gap":[16.1,25.9],"mount":"Shim fit and bond to rails. Body 19x20x9 XYZ without tabs, shaft centre 5 from front end. Verify actual horn stand-off before buying."},
+    "flag":{"axis_point_xyz":[34,-11,21],"x":[34,37],"thickness":3,"hub_d":12,"shaft_screw_clear_d":2.5,"horn_screw_clear_d":1.7,"horn_radii":[8,12],"arm_length_to_top":38,"blade_height":13,"raised_angle_x":0,"lowered_angle_x":-90,"case_clearance_x":2,"sweep_sample_step_deg":1,"minimum_table_clearance":3,"max_swept_y":30.62,"keepout_xyz_ranges_including_margin":[[32,41],[-19,33],[1,61]],"logic":"On new delivery, raise and latch light. On reset, lower toward +Y and clear. Motion requires external control."},
+    "front":{"door_front_y":-32,"door_back_y":-30.2,"bond_gap":0.2,"base_gap":0.4,"lens_centre_xyz":[0,-32,26.2],"diffuser_wh_t":[37,4.6,2.2],"opening_wh":[37.5,5.1],"led_fixture_xyz_ranges":[[-15,15],[-29.7,-26.7],[22.2,30.2]]}
+  },
+  "validation":{"cad":"validation/cad.json","fixture_and_motion":"validation/verification.json","reference_assembly":"validation/fit_reference.step","physical_tests_done":false}
+}

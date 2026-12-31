@@ -1,0 +1,12 @@
+idf_component_register(
+    SRCS
+        "src/pca9685_driver.cpp"
+        "src/http_server.cpp"
+        "src/hardware_io.cpp"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        morsedot_core
+        driver
+        esp_http_server
+)

@@ -1,0 +1,1159 @@
+{
+  "D01_Eclipse": {
+    "size_mm": [
+      9.7604,
+      2.9047,
+      10.4691
+    ],
+    "min_mm": [
+      -6.4654,
+      -65.918,
+      24.6516
+    ],
+    "max_mm": [
+      3.295,
+      -63.0133,
+      35.1207
+    ],
+    "volume_cm3": 0.00188,
+    "faces": 122,
+    "triangles": 412,
+    "materials": [
+      "Carob / dielectric ink"
+    ]
+  },
+  "D02_Polaris": {
+    "size_mm": [
+      3.6787,
+      1.2854,
+      4.6
+    ],
+    "min_mm": [
+      1.949,
+      -64.2757,
+      30.4
+    ],
+    "max_mm": [
+      5.6276,
+      -62.9903,
+      35.0
+    ],
+    "volume_cm3": 0.00018,
+    "faces": 22,
+    "triangles": 52,
+    "materials": [
+      "Carob / dielectric ink"
+    ]
+  },
+  "D03_Dusk": {
+    "size_mm": [
+      1.2583,
+      0.4202,
+      1.28
+    ],
+    "min_mm": [
+      6.2307,
+      -64.432,
+      28.91
+    ],
+    "max_mm": [
+      7.489,
+      -64.0118,
+      30.19
+    ],
+    "volume_cm3": 6e-05,
+    "faces": 26,
+    "triangles": 84,
+    "materials": [
+      "Carob / dielectric ink"
+    ]
+  },
+  "H01_Silicone": {
+    "size_mm": [
+      110.0,
+      110.0,
+      1.0
+    ],
+    "min_mm": [
+      -55.0,
+      -55.0,
+      0.0
+    ],
+    "max_mm": [
+      55.0,
+      55.0,
+      1.0
+    ],
+    "volume_cm3": 2.56273,
+    "faces": 576,
+    "triangles": 1152,
+    "materials": [
+      "Silicone / sole"
+    ]
+  },
+  "H02_Ballast": {
+    "size_mm": [
+      82.0,
+      82.0,
+      4.0
+    ],
+    "min_mm": [
+      -41.0,
+      -41.0,
+      3.0
+    ],
+    "max_mm": [
+      41.0,
+      41.0,
+      7.0
+    ],
+    "volume_cm3": 21.11737,
+    "faces": 432,
+    "triangles": 576,
+    "materials": [
+      "Satin aluminium"
+    ]
+  },
+  "H03_Main_115": {
+    "size_mm": [
+      115.0,
+      115.0,
+      1.6
+    ],
+    "min_mm": [
+      -57.5,
+      -57.5,
+      9.0
+    ],
+    "max_mm": [
+      57.5,
+      57.5,
+      10.6
+    ],
+    "volume_cm3": 16.61606,
+    "faces": 576,
+    "triangles": 768,
+    "materials": [
+      "PCB / pine"
+    ]
+  },
+  "H04_USB_pedestal": {
+    "size_mm": [
+      14.0,
+      10.0,
+      7.4
+    ],
+    "min_mm": [
+      -7.0,
+      47.0,
+      10.6
+    ],
+    "max_mm": [
+      7.0,
+      57.0,
+      18.0
+    ],
+    "volume_cm3": 1.02254,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Carbon / connector"
+    ]
+  },
+  "H05_USB_power_board": {
+    "size_mm": [
+      15.0,
+      14.0,
+      0.4
+    ],
+    "min_mm": [
+      -7.5,
+      46.0,
+      18.0
+    ],
+    "max_mm": [
+      7.5,
+      60.0,
+      18.4
+    ],
+    "volume_cm3": 0.084,
+    "faces": 6,
+    "triangles": 12,
+    "materials": [
+      "PCB / pine"
+    ]
+  },
+  "H06_Type_C": {
+    "size_mm": [
+      9.3,
+      17.55,
+      3.2
+    ],
+    "min_mm": [
+      -4.65,
+      50.0,
+      18.4
+    ],
+    "max_mm": [
+      4.65,
+      67.55,
+      21.6
+    ],
+    "volume_cm3": 0.32708,
+    "faces": 84,
+    "triangles": 316,
+    "materials": [
+      "Satin aluminium"
+    ]
+  },
+  "H07_USB_tab": {
+    "size_mm": [
+      6.4,
+      6.4,
+      0.68
+    ],
+    "min_mm": [
+      -3.2,
+      60.0,
+      19.66
+    ],
+    "max_mm": [
+      3.2,
+      66.4,
+      20.34
+    ],
+    "volume_cm3": 0.02737,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Carbon / connector"
+    ]
+  },
+  "H08_LD2410B_proxy": {
+    "size_mm": [
+      35.0,
+      3.3572,
+      7.1756
+    ],
+    "min_mm": [
+      -17.5,
+      -52.4513,
+      26.4193
+    ],
+    "max_mm": [
+      17.5,
+      -49.0941,
+      33.5949
+    ],
+    "volume_cm3": 0.392,
+    "faces": 6,
+    "triangles": 12,
+    "materials": [
+      "PCB / pine"
+    ]
+  },
+  "H09_Patch_00": {
+    "size_mm": [
+      3.55,
+      0.9961,
+      3.4497
+    ],
+    "min_mm": [
+      -12.775,
+      -52.0822,
+      28.4996
+    ],
+    "max_mm": [
+      -9.225,
+      -51.0861,
+      31.9493
+    ],
+    "volume_cm3": 0.00101,
+    "faces": 6,
+    "triangles": 12,
+    "materials": [
+      "Copper / ENIG"
+    ]
+  },
+  "H09_Patch_01": {
+    "size_mm": [
+      3.55,
+      0.9961,
+      3.4497
+    ],
+    "min_mm": [
+      -7.575,
+      -52.0822,
+      28.4996
+    ],
+    "max_mm": [
+      -4.025,
+      -51.0861,
+      31.9493
+    ],
+    "volume_cm3": 0.00101,
+    "faces": 6,
+    "triangles": 12,
+    "materials": [
+      "Copper / ENIG"
+    ]
+  },
+  "H09_Patch_02": {
+    "size_mm": [
+      3.55,
+      0.9961,
+      3.4497
+    ],
+    "min_mm": [
+      -2.375,
+      -52.0822,
+      28.4996
+    ],
+    "max_mm": [
+      1.175,
+      -51.0861,
+      31.9493
+    ],
+    "volume_cm3": 0.00101,
+    "faces": 6,
+    "triangles": 12,
+    "materials": [
+      "Copper / ENIG"
+    ]
+  },
+  "H09_Patch_03": {
+    "size_mm": [
+      3.55,
+      0.9961,
+      3.4497
+    ],
+    "min_mm": [
+      2.825,
+      -52.0822,
+      28.4996
+    ],
+    "max_mm": [
+      6.375,
+      -51.0861,
+      31.9493
+    ],
+    "volume_cm3": 0.00101,
+    "faces": 6,
+    "triangles": 12,
+    "materials": [
+      "Copper / ENIG"
+    ]
+  },
+  "H10_RF_IC": {
+    "size_mm": [
+      4.7,
+      2.5687,
+      4.9022
+    ],
+    "min_mm": [
+      8.65,
+      -53.506,
+      27.9442
+    ],
+    "max_mm": [
+      13.35,
+      -50.9373,
+      32.8464
+    ],
+    "volume_cm3": 0.03093,
+    "faces": 6,
+    "triangles": 12,
+    "materials": [
+      "Carbon / connector"
+    ]
+  },
+  "H11_Spreader": {
+    "size_mm": [
+      98.0,
+      98.0,
+      3.0
+    ],
+    "min_mm": [
+      -49.0,
+      -49.0,
+      50.5
+    ],
+    "max_mm": [
+      49.0,
+      49.0,
+      53.5
+    ],
+    "volume_cm3": 11.73014,
+    "faces": 576,
+    "triangles": 1152,
+    "materials": [
+      "Satin aluminium"
+    ]
+  },
+  "H12_RGBWW_board": {
+    "size_mm": [
+      96.0,
+      96.0,
+      1.5
+    ],
+    "min_mm": [
+      -48.0,
+      -48.0,
+      53.5
+    ],
+    "max_mm": [
+      48.0,
+      48.0,
+      55.0
+    ],
+    "volume_cm3": 5.08305,
+    "faces": 576,
+    "triangles": 1152,
+    "materials": [
+      "Bone / touch"
+    ]
+  },
+  "H13_LED_01": {
+    "size_mm": [
+      5.0,
+      5.0,
+      1.5
+    ],
+    "min_mm": [
+      39.5,
+      -2.5,
+      55.0
+    ],
+    "max_mm": [
+      44.5,
+      2.5,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_02": {
+    "size_mm": [
+      6.0254,
+      6.0254,
+      1.5
+    ],
+    "min_mm": [
+      37.5562,
+      7.8577,
+      55.0
+    ],
+    "max_mm": [
+      43.5816,
+      13.8831,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_03": {
+    "size_mm": [
+      6.6401,
+      6.6401,
+      1.5
+    ],
+    "min_mm": [
+      33.053,
+      17.6799,
+      55.0
+    ],
+    "max_mm": [
+      39.6931,
+      24.3201,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_04": {
+    "size_mm": [
+      6.8024,
+      6.8024,
+      1.5
+    ],
+    "min_mm": [
+      26.2973,
+      26.2973,
+      55.0
+    ],
+    "max_mm": [
+      33.0997,
+      33.0997,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_05": {
+    "size_mm": [
+      6.6401,
+      6.6401,
+      1.5
+    ],
+    "min_mm": [
+      17.6799,
+      33.053,
+      55.0
+    ],
+    "max_mm": [
+      24.3201,
+      39.6931,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_06": {
+    "size_mm": [
+      6.0254,
+      6.0254,
+      1.5
+    ],
+    "min_mm": [
+      7.8577,
+      37.5562,
+      55.0
+    ],
+    "max_mm": [
+      13.8831,
+      43.5816,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_07": {
+    "size_mm": [
+      5.0,
+      5.0,
+      1.5
+    ],
+    "min_mm": [
+      -2.5,
+      39.5,
+      55.0
+    ],
+    "max_mm": [
+      2.5,
+      44.5,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_08": {
+    "size_mm": [
+      6.0254,
+      6.0254,
+      1.5
+    ],
+    "min_mm": [
+      -13.8831,
+      37.5562,
+      55.0
+    ],
+    "max_mm": [
+      -7.8577,
+      43.5816,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_09": {
+    "size_mm": [
+      6.6401,
+      6.6401,
+      1.5
+    ],
+    "min_mm": [
+      -24.3201,
+      33.053,
+      55.0
+    ],
+    "max_mm": [
+      -17.6799,
+      39.6931,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_10": {
+    "size_mm": [
+      6.8024,
+      6.8024,
+      1.5
+    ],
+    "min_mm": [
+      -33.0997,
+      26.2973,
+      55.0
+    ],
+    "max_mm": [
+      -26.2973,
+      33.0997,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_11": {
+    "size_mm": [
+      6.6401,
+      6.6401,
+      1.5
+    ],
+    "min_mm": [
+      -39.6931,
+      17.6799,
+      55.0
+    ],
+    "max_mm": [
+      -33.053,
+      24.3201,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_12": {
+    "size_mm": [
+      6.0254,
+      6.0254,
+      1.5
+    ],
+    "min_mm": [
+      -43.5816,
+      7.8577,
+      55.0
+    ],
+    "max_mm": [
+      -37.5562,
+      13.8831,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_13": {
+    "size_mm": [
+      5.0,
+      5.0,
+      1.5
+    ],
+    "min_mm": [
+      -44.5,
+      -2.5,
+      55.0
+    ],
+    "max_mm": [
+      -39.5,
+      2.5,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_14": {
+    "size_mm": [
+      6.0254,
+      6.0254,
+      1.5
+    ],
+    "min_mm": [
+      -43.5816,
+      -13.8831,
+      55.0
+    ],
+    "max_mm": [
+      -37.5562,
+      -7.8577,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_15": {
+    "size_mm": [
+      6.6401,
+      6.6401,
+      1.5
+    ],
+    "min_mm": [
+      -39.6931,
+      -24.3201,
+      55.0
+    ],
+    "max_mm": [
+      -33.053,
+      -17.6799,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_16": {
+    "size_mm": [
+      6.8024,
+      6.8024,
+      1.5
+    ],
+    "min_mm": [
+      -33.0997,
+      -33.0997,
+      55.0
+    ],
+    "max_mm": [
+      -26.2973,
+      -26.2973,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_17": {
+    "size_mm": [
+      6.6401,
+      6.6401,
+      1.5
+    ],
+    "min_mm": [
+      -24.3201,
+      -39.6931,
+      55.0
+    ],
+    "max_mm": [
+      -17.6799,
+      -33.053,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_18": {
+    "size_mm": [
+      6.0254,
+      6.0254,
+      1.5
+    ],
+    "min_mm": [
+      -13.8831,
+      -43.5816,
+      55.0
+    ],
+    "max_mm": [
+      -7.8577,
+      -37.5562,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_19": {
+    "size_mm": [
+      5.0,
+      5.0,
+      1.5
+    ],
+    "min_mm": [
+      -2.5,
+      -44.5,
+      55.0
+    ],
+    "max_mm": [
+      2.5,
+      -39.5,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_20": {
+    "size_mm": [
+      6.0254,
+      6.0254,
+      1.5
+    ],
+    "min_mm": [
+      7.8577,
+      -43.5816,
+      55.0
+    ],
+    "max_mm": [
+      13.8831,
+      -37.5562,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_21": {
+    "size_mm": [
+      6.6401,
+      6.6401,
+      1.5
+    ],
+    "min_mm": [
+      17.6799,
+      -39.6931,
+      55.0
+    ],
+    "max_mm": [
+      24.3201,
+      -33.053,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_22": {
+    "size_mm": [
+      6.8024,
+      6.8024,
+      1.5
+    ],
+    "min_mm": [
+      26.2973,
+      -33.0997,
+      55.0
+    ],
+    "max_mm": [
+      33.0997,
+      -26.2973,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_23": {
+    "size_mm": [
+      6.6401,
+      6.6401,
+      1.5
+    ],
+    "min_mm": [
+      33.053,
+      -24.3201,
+      55.0
+    ],
+    "max_mm": [
+      39.6931,
+      -17.6799,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H13_LED_24": {
+    "size_mm": [
+      6.0254,
+      6.0254,
+      1.5
+    ],
+    "min_mm": [
+      37.5562,
+      -13.8831,
+      55.0
+    ],
+    "max_mm": [
+      43.5816,
+      -7.8577,
+      56.5
+    ],
+    "volume_cm3": 0.03608,
+    "faces": 50,
+    "triangles": 92,
+    "materials": [
+      "Phosphor / warm"
+    ]
+  },
+  "H14_Touch": {
+    "size_mm": [
+      46.0,
+      46.0,
+      0.1
+    ],
+    "min_mm": [
+      -23.0,
+      -23.0,
+      159.9
+    ],
+    "max_mm": [
+      23.0,
+      23.0,
+      160.0
+    ],
+    "volume_cm3": 0.07539,
+    "faces": 576,
+    "triangles": 1152,
+    "materials": [
+      "Copper / ENIG"
+    ]
+  },
+  "P01_Keel": {
+    "size_mm": [
+      137.5,
+      137.5,
+      12.0
+    ],
+    "min_mm": [
+      -68.75,
+      -68.75,
+      1.0
+    ],
+    "max_mm": [
+      68.75,
+      68.75,
+      13.0
+    ],
+    "volume_cm3": 81.32089,
+    "faces": 6656,
+    "triangles": 12800,
+    "materials": [
+      "Oat / ceramic matte",
+      "Umber / reveal",
+      "Champagne / brushed"
+    ],
+    "self_intersections": 0
+  },
+  "P02_Veil": {
+    "size_mm": [
+      138.12,
+      138.12,
+      37.0
+    ],
+    "min_mm": [
+      -69.06,
+      -69.06,
+      11.0
+    ],
+    "max_mm": [
+      69.06,
+      69.06,
+      48.0
+    ],
+    "volume_cm3": 20.76052,
+    "faces": 2938,
+    "triangles": 6000,
+    "materials": [
+      "Oat / ceramic matte"
+    ],
+    "self_intersections": 0,
+    "ray_bundle_minmax_mm": [
+      [
+        9.4107,
+        1.2,
+        17.8541,
+        18.1786
+      ],
+      [
+        12.8044,
+        1.2692,
+        47.6029,
+        47.9135
+      ]
+    ]
+  },
+  "P03_Halo": {
+    "size_mm": [
+      120.0,
+      120.0,
+      10.0
+    ],
+    "min_mm": [
+      -60.0,
+      -60.0,
+      46.0
+    ],
+    "max_mm": [
+      60.0,
+      60.0,
+      56.0
+    ],
+    "volume_cm3": 24.47777,
+    "faces": 4608,
+    "triangles": 9216,
+    "materials": [
+      "Umber / reveal",
+      "Champagne / brushed"
+    ],
+    "self_intersections": 0
+  },
+  "P04_Cradle": {
+    "size_mm": [
+      29.0,
+      21.1446,
+      33.4
+    ],
+    "min_mm": [
+      -14.5,
+      -55.1446,
+      10.6
+    ],
+    "max_mm": [
+      14.5,
+      -34.0,
+      44.0
+    ],
+    "volume_cm3": 9.00123,
+    "faces": 10,
+    "triangles": 28,
+    "materials": [
+      "Oat / ceramic matte"
+    ],
+    "self_intersections": 0
+  },
+  "P05_Silk": {
+    "size_mm": [
+      148.0,
+      148.0,
+      109.5
+    ],
+    "min_mm": [
+      -74.0,
+      -74.0,
+      50.5
+    ],
+    "max_mm": [
+      74.0,
+      74.0,
+      160.0
+    ],
+    "volume_cm3": 67.22936,
+    "faces": 116480,
+    "triangles": 232960,
+    "materials": [
+      "Opal / warm diffusion"
+    ],
+    "self_intersections": 0,
+    "offset_ray_mm": [
+      56960,
+      1.19998,
+      1.20002
+    ]
+  },
+  "P06_Luna": {
+    "size_mm": [
+      58.0,
+      58.0,
+      7.0
+    ],
+    "min_mm": [
+      -29.0,
+      -29.0,
+      155.0
+    ],
+    "max_mm": [
+      29.0,
+      29.0,
+      162.0
+    ],
+    "volume_cm3": 6.32697,
+    "faces": 3072,
+    "triangles": 5760,
+    "materials": [
+      "Bone / touch",
+      "Champagne / brushed",
+      "Umber / reveal"
+    ],
+    "self_intersections": 0
+  }
+}

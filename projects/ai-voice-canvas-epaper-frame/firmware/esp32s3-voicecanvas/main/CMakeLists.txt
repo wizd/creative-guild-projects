@@ -1,0 +1,20 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "voicecanvas_protocol.c"
+        "epd_7in3_spectra6.c"
+        "i2s_recorder.c"
+        "pcf8563_rtc.c"
+        "http_client.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        driver
+        esp_adc
+        esp_http_client
+        esp_wifi
+        esp_event
+        esp_netif
+        nvs_flash
+        json
+        mbedtls
+)

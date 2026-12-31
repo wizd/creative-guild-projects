@@ -1,0 +1,23 @@
+menu "MailGuard Indoor Dock Configuration"
+
+config MAILGUARD_DOCK_ID
+    string "Indoor Dock Identifier"
+    default "mg-desk-dock-01"
+
+config MAILGUARD_PAIRED_DEVICE_ID
+    string "Default Paired Outdoor Device ID"
+    default "mg-front-mailbox-01"
+
+config MAILGUARD_WIFI_SSID
+    string "Home Wi-Fi SSID (for MailGuard Hub bridge)"
+    default ""
+
+config MAILGUARD_WIFI_PASS
+    string "Home Wi-Fi Password"
+    default ""
+
+config MAILGUARD_HUB_BASE_URL
+    string "MailGuard Hub Base URL"
+    default "http://192.168.1.50:8787"
+
+endmenu

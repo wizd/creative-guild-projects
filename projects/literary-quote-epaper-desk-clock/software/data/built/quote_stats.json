@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "format": "QCLK v1",
+  "size_bytes": 36284,
+  "crc32": "0x0b4f6568",
+  "total_quotes": 105,
+  "en_quotes": 55,
+  "zh_quotes": 50,
+  "minutes_covered_en": 1440,
+  "minutes_covered_zh": 1440,
+  "quality_breakdown": {
+    "en": {
+      "exact": 55,
+      "near_15m": 1385,
+      "hour_slot": 0
+    },
+    "zh": {
+      "exact": 50,
+      "near_15m": 1390,
+      "hour_slot": 0
+    }
+  },
+  "pd_verified_all": true
+}

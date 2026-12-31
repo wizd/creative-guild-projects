@@ -1,0 +1,20 @@
+{
+  "name": "morsedot-web",
+  "version": "2.0.0",
+  "description": "MorseDot Phase 2 Browser Control Console, 7-Dot Mechanical Flip-Dot Simulator & Local Webhook Engine",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.client.json && node scripts/copy-assets.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.client.json --noEmit",
+    "start": "node dist/server/index.js",
+    "test": "node --test dist/tests/unit.test.js dist/tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  }
+}

@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MorseDot · Kinetic 7-Dot Flip-Dot Console &amp; Webhook Studio</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-dots" aria-hidden="true">
+            <span class="b-dot"></span>
+            <span class="b-dash"></span>
+          </span>
+          <div>
+            <h1>MorseDot <span class="badge">MD / 07 · P2-A</span></h1>
+            <p class="subtitle">Kinetic Mechanical Flip-Dot &amp; Morse Code Desk Notifier · Live Simulator &amp; Webhook API</p>
+          </div>
+        </div>
+        <div class="telemetry-pills" aria-label="Hardware Telemetry">
+          <span class="pill" data-testid="pill-mode">MODE: <strong id="t-mode">WEBHOOK</strong></span>
+          <span class="pill" data-testid="pill-rail">5V RAIL: <strong id="t-rail">STANDBY</strong></span>
+          <span class="pill" data-testid="pill-current">LOAD: <strong id="t-current">45 mA</strong></span>
+          <span class="pill" data-testid="pill-time">CLOCK: <strong id="t-time">14:30</strong></span>
+        </div>
+      </header>
+
+      <!-- Authentic Phase 1 Matte-Charcoal 7-Dot Hardware Faceplate -->
+      <section class="hardware-stage" aria-label="7-Dot Flip-Dot Hardware Simulator">
+        <div class="chassis" data-testid="chassis-faceplate">
+          <div class="dots-row" id="dots-row" role="group" aria-label="7 mechanical flip-dot cells"></div>
+          <div class="faceplate-footer">
+            <div class="fp-logo">
+              <span class="fp-mark-dot"></span>
+              <span class="fp-mark-dash"></span>
+              <span class="fp-wordmark">MorseDot</span>
+            </div>
+            <div class="fp-readout">
+              <span class="fp-code-label">MD / 07</span>
+              <span class="fp-morse-tape" id="morse-tape" data-testid="morse-tape">..- .--.</span>
+            </div>
+            <div class="acoustic-grille" id="acoustic-grille" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="rear-controls">
+          <button class="hw-btn hw-btn-test" id="btn-test-up" data-testid="btn-test-up" type="button">
+            <span class="cap cap-orange"></span>
+            TEST (UP)
+          </button>
+          <button class="hw-btn hw-btn-mute" id="btn-mute" data-testid="btn-mute" type="button">
+            <span class="cap cap-grey"></span>
+            <span id="mute-label">MUTE: OFF</span>
+          </button>
+          <button class="hw-btn" id="btn-audio" data-testid="btn-audio" type="button">
+            AUDIO CLICK: <strong id="audio-label">OFF</strong>
+          </button>
+          <button class="hw-btn" id="btn-all-on" data-testid="btn-all-on" type="button">ALL BRIGHT</button>
+          <button class="hw-btn" id="btn-all-off" data-testid="btn-all-off" type="button">ALL DARK</button>
+          <span class="flip-counter">FLIPS: <strong id="t-flips" data-testid="total-flips">0</strong></span>
+        </div>
+      </section>
+
+      <!-- 4-Mode Navigation Tabs -->
+      <nav class="tabs" role="tablist" aria-label="Control Panels">
+        <button class="tab active" role="tab" aria-selected="true" data-tab="morse" data-testid="tab-morse" type="button">1 · Morse &amp; Clock</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="progress" data-testid="tab-progress" type="button">2 · 7-Dot Progress &amp; Pomodoro</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="webhooks" data-testid="tab-webhooks" type="button">3 · Webhook Rules &amp; Tester</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="dnd" data-testid="tab-dnd" type="button">4 · Night DND &amp; Servo Bus</button>
+      </nav>
+
+      <main class="panels">
+        <!-- Panel 1: Morse & Clock -->
+        <section class="panel active" id="panel-morse" data-testid="panel-morse">
+          <div class="grid-2">
+            <div class="card">
+              <h2>Send Morse Message</h2>
+              <p class="hint">Type ASCII text to encode and flip across the 7 physical cells (click any cell above to toggle manually).</p>
+              <form id="form-morse" class="stack">
+                <label class="field">
+                  <span>Text Message</span>
+                  <input id="input-morse-text" data-testid="input-morse-text" type="text" maxlength="64" value="UP" placeholder="e.g. UP, SOS, DEPLOY OK" required />
+                </label>
+                <div class="morse-preview-box">
+                  <span class="mono-label">LIVE MORSE PREVIEW</span>
+                  <code id="live-morse-preview" data-testid="live-morse-preview">..- .--.</code>
+                </div>
+                <div class="row-gap">
+                  <button class="btn-primary" type="submit" data-testid="btn-send-morse">Send to Flip-Dots</button>
+                  <button class="btn-ghost" type="button" data-preset="UP">UP</button>
+                  <button class="btn-ghost" type="button" data-preset="SOS">SOS</button>
+                  <button class="btn-ghost" type="button" data-preset="OK">OK</button>
+                  <button class="btn-ghost" type="button" data-preset="HELLO">HELLO</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="card">
+              <h2>Morse Clock &amp; Timing</h2>
+              <p class="hint">Broadcast current <code>HH:MM</code> in International Morse Code or tune WPM &amp; servo pacing.</p>
+              <div class="stack">
+                <div class="row-between">
+                  <span>Operating Mode</span>
+                  <div class="row-gap">
+                    <button class="btn-secondary" id="btn-mode-clock" data-testid="btn-mode-clock" type="button">Enable Morse Clock</button>
+                    <button class="btn-ghost" id="btn-mode-webhook" data-testid="btn-mode-webhook" type="button">Webhook Mode</button>
+                  </div>
+                </div>
+                <label class="field">
+                  <span>Speed: <strong id="wpm-val">12</strong> WPM (<span id="unit-ms-val">100</span> ms dit)</span>
+                  <input id="range-wpm" type="range" min="5" max="25" value="12" />
+                </label>
+                <div class="info-strip">
+                  <span>Active Text: <strong id="active-text-val" data-testid="active-text-val">UP</strong></span>
+                  <span>Queue: <strong id="queue-depth-val">0</strong></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Panel 2: 7-Dot Progress & Pomodoro -->
+        <section class="panel" id="panel-progress" data-testid="panel-progress">
+          <div class="grid-2">
+            <div class="card">
+              <h2>7-Dot Build / Task Progress Bar</h2>
+              <p class="hint">Maps 0–100% completion across the 7 physical discs (14.3% per flip-dot).</p>
+              <div class="stack">
+                <label class="field">
+                  <span>Progress: <strong id="progress-val" data-testid="progress-val">0%</strong> (<span id="progress-dots-val">0 / 7 dots</span>)</span>
+                  <input id="range-progress" data-testid="range-progress" type="range" min="0" max="100" value="0" />
+                </label>
+                <div class="row-gap">
+                  <button class="btn-ghost" type="button" data-pct="0">0%</button>
+                  <button class="btn-ghost" type="button" data-pct="29">29% (2/7)</button>
+                  <button class="btn-ghost" type="button" data-pct="57">57% (4/7)</button>
+                  <button class="btn-ghost" type="button" data-pct="72" data-testid="btn-pct-72">72% (5/7)</button>
+                  <button class="btn-ghost" type="button" data-pct="100">100% (7/7)</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <h2>Pomodoro Focus Timer</h2>
+              <p class="hint">Runs a 25-minute work / 5-minute break cycle on the 7 flip-dots (plus a 30s fast demo).</p>
+              <div class="stack">
+                <div class="info-strip">
+                  <span>Phase: <strong id="pom-phase" data-testid="pom-phase">IDLE</strong></span>
+                  <span>Elapsed: <strong id="pom-elapsed">00:00</strong></span>
+                  <span>Cycles: <strong id="pom-cycles">0</strong></span>
+                </div>
+                <div class="row-gap">
+                  <button class="btn-primary" id="btn-pom-25" data-testid="btn-pom-25" type="button">Start 25/5 min</button>
+                  <button class="btn-secondary" id="btn-pom-demo" data-testid="btn-pom-demo" type="button">Start 30s Demo</button>
+                  <button class="btn-ghost" id="btn-pom-stop" data-testid="btn-pom-stop" type="button">Stop</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Panel 3: Webhook Rules & Simulator -->
+        <section class="panel" id="panel-webhooks" data-testid="panel-webhooks">
+          <div class="grid-2">
+            <div class="card">
+              <h2>One-Click Webhook Triggers</h2>
+              <p class="hint">Fire real HTTP POST payloads to <code>/api/webhook/github</code> and <code>/api/webhook/generic</code>.</p>
+              <div class="trigger-grid">
+                <button class="trigger-btn trigger-pass" id="btn-wh-gh-pass" data-testid="btn-wh-gh-pass" type="button">GitHub CI Pass → OK</button>
+                <button class="trigger-btn trigger-fail" id="btn-wh-gh-fail" data-testid="btn-wh-gh-fail" type="button">GitHub CI Fail → SOS</button>
+                <button class="trigger-btn" id="btn-wh-mail" data-testid="btn-wh-mail" type="button">New Email → MAIL</button>
+                <button class="trigger-btn" id="btn-wh-stock-up" data-testid="btn-wh-stock-up" type="button">Stock Surge → UP</button>
+                <button class="trigger-btn" id="btn-wh-stock-dn" data-testid="btn-wh-stock-dn" type="button">Stock Drop → DN</button>
+              </div>
+              <pre class="code-box" id="curl-snippet">curl -X POST http://127.0.0.1:3757/api/webhook/generic \
+  -H "Content-Type: application/json" \
+  -d '{"event":"stock_up","priority":"high"}'</pre>
+            </div>
+
+            <div class="card">
+              <h2>Add Custom Webhook Rule</h2>
+              <form id="form-rule" class="stack">
+                <div class="row-2col">
+                  <label class="field">
+                    <span>Source</span>
+                    <select id="rule-source" data-testid="rule-source">
+                      <option value="generic">generic</option>
+                      <option value="github">github</option>
+                      <option value="*">any (*)</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>Event Key</span>
+                    <input id="rule-event" data-testid="rule-event" type="text" placeholder="e.g. deploy_done" required />
+                  </label>
+                </div>
+                <div class="row-2col">
+                  <label class="field">
+                    <span>Morse Text</span>
+                    <input id="rule-morse" data-testid="rule-morse" type="text" maxlength="16" placeholder="e.g. LIVE" required />
+                  </label>
+                  <label class="field">
+                    <span>Priority</span>
+                    <select id="rule-priority" data-testid="rule-priority">
+                      <option value="normal">normal</option>
+                      <option value="high">high</option>
+                      <option value="critical">critical</option>
+                      <option value="low">low</option>
+                    </select>
+                  </label>
+                </div>
+                <button class="btn-primary" type="submit" data-testid="btn-add-rule">Save Webhook Rule</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="grid-2 mt-16">
+            <div class="card">
+              <h2>Configured Rules</h2>
+              <div class="table-wrap">
+                <table class="data-table" data-testid="rules-table">
+                  <thead>
+                    <tr>
+                      <th>Source</th>
+                      <th>Event</th>
+                      <th>Morse</th>
+                      <th>Priority</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="rules-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="card">
+              <h2>Live Event Feed</h2>
+              <ul class="event-list" id="event-list" data-testid="event-list"></ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Panel 4: Night DND & Hardware Telemetry -->
+        <section class="panel" id="panel-dnd" data-testid="panel-dnd">
+          <div class="grid-2">
+            <div class="card">
+              <h2>Night Auto Do-Not-Disturb</h2>
+              <p class="hint">Parks all 7 dots to matte black (180°), cuts <code>+5V_SERVO</code> MOSFET rail, and silences piezo.</p>
+              <div class="stack">
+                <div class="row-2col">
+                  <label class="field">
+                    <span>DND Start Hour (0–23)</span>
+                    <input id="dnd-start-hour" type="number" min="0" max="23" value="22" />
+                  </label>
+                  <label class="field">
+                    <span>DND End Hour (0–23)</span>
+                    <input id="dnd-end-hour" type="number" min="0" max="23" value="8" />
+                  </label>
+                </div>
+                <div class="row-2col">
+                  <label class="field">
+                    <span>Simulated Clock (HH:MM)</span>
+                    <input id="sim-time" data-testid="input-sim-time" type="text" value="14:30" placeholder="23:30" />
+                  </label>
+                  <label class="field checkbox-field">
+                    <input id="dnd-enabled" type="checkbox" checked />
+                    <span>Auto Night DND Enabled</span>
+                  </label>
+                </div>
+                <div class="row-gap">
+                  <button class="btn-primary" id="btn-apply-dnd" data-testid="btn-apply-dnd" type="button">Apply DND Settings</button>
+                  <button class="btn-secondary" id="btn-force-dnd" data-testid="btn-force-dnd" type="button">Force Night DND Now</button>
+                  <button class="btn-ghost" id="btn-wake-day" data-testid="btn-wake-day" type="button">Simulate Daytime (14:30)</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <h2>PCA9685 7-Channel Servo Telemetry</h2>
+              <p class="hint">Live channel angle (0° bright / 180° matte black) &amp; 50 Hz PWM pulse width (550–2450 µs).</p>
+              <div class="servo-grid" id="servo-telemetry" data-testid="servo-telemetry"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297"><rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" fill="#122f33">
+<text x="12" y="16" text-anchor="start" font-size="6.2">ZENSAND MINI    /    ROTOR</text>
+<text x="12" y="24" text-anchor="start" font-size="3.6">TOP VIEW     •     1 : 1     •     mm     /     A4     /     100% actual size</text>
+<circle cx="105" cy="134" r="86" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<path d="M15,134 L195,134" stroke="#486165" stroke-width="0.16"/>
+<path d="M105,44 L105,224" stroke="#486165" stroke-width="0.16"/>
+<text x="105" y="40" text-anchor="middle" font-size="3.1">+Y    /    MOTOR SIDE</text>
+<text x="181" y="140" text-anchor="middle" font-size="3.1">+X</text>
+<circle cx="105" cy="134" r="4.075" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<rect x="82.5" y="84.0" width="45" height="35" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<circle cx="105" cy="103.8" r="14" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<circle cx="105" cy="111.8" r="4.5" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<text x="105" y="79" text-anchor="middle" font-size="3.1">P13    /    45 × 35 opening</text>
+<rect x="29.0" y="125.7" width="152" height="23.4" fill="none" stroke="#b14f20" stroke-width="0.34"/>
+<text x="105" y="157" text-anchor="middle" font-size="3.1">P15   |   cable outlet faces +Y</text>
+<text x="105" y="174" text-anchor="middle" font-size="3.1">P12   /   172T   /   pitch circle Ø172</text>
+<circle cx="35" cy="134" r="2.1" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<text x="42" y="121" text-anchor="middle" font-size="3.1">Index on underside</text>
+<path d="M33,134 L37,134" stroke="#486165" stroke-width="0.16"/>
+<path d="M35,132 L35,136" stroke="#486165" stroke-width="0.16"/>
+<rect x="74.8" y="93.5" width="7" height="23" fill="none" stroke="#b14f20" stroke-width="0.34"/>
+<path d="M76.3,105 L80.3,105" stroke="#486165" stroke-width="0.16"/>
+<path d="M78.3,103 L78.3,107" stroke="#486165" stroke-width="0.16"/>
+<rect x="128.2" y="93.5" width="7" height="23" fill="none" stroke="#b14f20" stroke-width="0.34"/>
+<path d="M129.7,105 L133.7,105" stroke="#486165" stroke-width="0.16"/>
+<path d="M131.7,103 L131.7,107" stroke="#486165" stroke-width="0.16"/>
+<circle cx="87.5" cy="103.8" r="1.7" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<path d="M85.5,103.8 L89.5,103.8" stroke="#486165" stroke-width="0.16"/>
+<path d="M87.5,101.8 L87.5,105.8" stroke="#486165" stroke-width="0.16"/>
+<circle cx="122.5" cy="103.8" r="1.7" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<path d="M120.5,103.8 L124.5,103.8" stroke="#486165" stroke-width="0.16"/>
+<path d="M122.5,101.8 L122.5,105.8" stroke="#486165" stroke-width="0.16"/>
+<text x="12" y="234" text-anchor="start" font-size="3.2">P12   Align centre bore and motor aperture. +X through centre of a tooth.</text>
+<text x="12" y="240" text-anchor="start" font-size="3.2">P13   Two lands 7 × 23 at X ±26.7, Y +29. Dry fit motor before bonding.</text>
+<text x="12" y="246" text-anchor="start" font-size="3.2">P15   152 × 23.4 at X 0, Y -3.4. Keep the wire chase and sensor free.</text>
+<text x="12" y="270" text-anchor="start" font-size="3.25">Copper outlines mark mounting footprints. Registration only. Do not drill through.</text>
+<path d="M12,282 L112,282" stroke="#486165" stroke-width="0.32"/>
+<path d="M12,282 L12,278" stroke="#486165" stroke-width="0.24"/>
+<path d="M22,282 L22,280" stroke="#486165" stroke-width="0.24"/>
+<path d="M32,282 L32,280" stroke="#486165" stroke-width="0.24"/>
+<path d="M42,282 L42,280" stroke="#486165" stroke-width="0.24"/>
+<path d="M52,282 L52,280" stroke="#486165" stroke-width="0.24"/>
+<path d="M62,282 L62,278" stroke="#486165" stroke-width="0.24"/>
+<path d="M72,282 L72,280" stroke="#486165" stroke-width="0.24"/>
+<path d="M82,282 L82,280" stroke="#486165" stroke-width="0.24"/>
+<path d="M92,282 L92,280" stroke="#486165" stroke-width="0.24"/>
+<path d="M102,282 L102,280" stroke="#486165" stroke-width="0.24"/>
+<path d="M112,282 L112,278" stroke="#486165" stroke-width="0.24"/>
+<text x="118" y="283" text-anchor="start" font-size="3.6">100 mm   /   check scale</text>
+</g></svg>

@@ -1,0 +1,50 @@
+menu "MailGuard Outdoor Sensor Configuration"
+
+config MAILGUARD_DEVICE_ID
+    string "Unique Mailbox Device ID"
+    default "mg-front-mailbox-01"
+
+config MAILGUARD_TRANSPORT_ESPNOW
+    bool "Enable ESP-NOW ultra-low-power transport (<80ms wake)"
+    default y
+
+config MAILGUARD_TRANSPORT_HTTP
+    bool "Enable direct Wi-Fi HTTP POST to MailGuard Hub"
+    default n
+
+config MAILGUARD_TRANSPORT_MQTT
+    bool "Enable MQTT publish to self-hosted broker"
+    default n
+
+config MAILGUARD_WIFI_SSID
+    string "Wi-Fi SSID (for HTTP/MQTT mode)"
+    default ""
+
+config MAILGUARD_WIFI_PASS
+    string "Wi-Fi Password (for HTTP/MQTT mode)"
+    default ""
+
+config MAILGUARD_HUB_URL
+    string "MailGuard Hub Ingest URL"
+    default "http://192.168.1.50:8787/api/v1/events/ingest"
+
+config MAILGUARD_MQTT_URI
+    string "MQTT Broker URI"
+    default "mqtt://192.168.1.50:1883"
+
+config MAILGUARD_EMPTY_DISTANCE_MM
+    int "Empty mailbox interior baseline depth (mm)"
+    default 200
+    range 50 1000
+
+config MAILGUARD_DELIVERY_DELTA_MM
+    int "Distance drop threshold to confirm delivery (mm)"
+    default 45
+    range 15 400
+
+config MAILGUARD_HEARTBEAT_SEC
+    int "Deep sleep periodic heartbeat interval (seconds)"
+    default 21600
+    range 300 86400
+
+endmenu

@@ -1,0 +1,47 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.1,
+        "copper_line_width": 0.25
+      },
+      "rules": {
+        "min_clearance": 0.15,
+        "min_copper_edge_clearance": 0.5,
+        "min_hole_clearance": 0.25,
+        "min_track_width": 0.2,
+        "min_via_annular_width": 0.125,
+        "min_via_diameter": 0.55,
+        "solder_mask_clearance": 0.05
+      }
+    }
+  },
+  "meta": {
+    "filename": "sleephalo_led_ring.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "clearance": 0.15,
+        "name": "Default",
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.2,
+        "name": "Power",
+        "track_width": 0.55,
+        "via_diameter": 0.65,
+        "via_drill": 0.3
+      }
+    ]
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "meta": {
+      "version": 1
+    }
+  }
+}

@@ -1,0 +1,30 @@
+services:
+  mailguard-hub:
+    build: .
+    container_name: mailguard-hub
+    restart: unless-stopped
+    ports:
+      - "${MAILGUARD_PORT:-8787}:8787"
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "8787"
+      MAILGUARD_DB_PATH: "/data/mailguard.db"
+      MAILGUARD_SEED_DEMO: "${MAILGUARD_SEED_DEMO:-1}"
+      MAILGUARD_ALLOW_LOCAL_WEBHOOKS: "${MAILGUARD_ALLOW_LOCAL_WEBHOOKS:-0}"
+    volumes:
+      - mailguard_data:/data
+
+  # Optional local MQTT broker for ESP32-C3 MQTT mode:
+  # docker compose --profile mqtt up -d
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: mailguard-mosquitto
+    profiles: ["mqtt"]
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+
+volumes:
+  mailguard_data:

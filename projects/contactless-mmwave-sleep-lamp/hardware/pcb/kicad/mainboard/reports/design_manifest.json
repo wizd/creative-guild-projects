@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "name": "sleephalo_main",
+    "title": "SleepHalo Main Controller PCB (\u00d8115mm)",
+    "outline_type": "circle",
+    "outer_diameter_mm": 115.0,
+    "inner_diameter_mm": 0.0,
+    "thickness_mm": 1.6,
+    "layers": 2,
+    "keepouts_mech": [
+      {
+        "name": "P04_Radar_Cradle",
+        "x_min": -14.5,
+        "x_max": 14.5,
+        "y_min": -55.145,
+        "y_max": -34
+      },
+      {
+        "name": "USB_C_Adapter_Seat",
+        "x_min": -7.5,
+        "x_max": 7.5,
+        "y_min": 46,
+        "y_max": 57.5
+      }
+    ]
+  },
+  "component_count": 55,
+  "populated_count": 54,
+  "track_count": 170,
+  "via_count": 110,
+  "net_count": 38
+}

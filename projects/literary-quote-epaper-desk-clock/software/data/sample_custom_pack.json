@@ -1,0 +1,32 @@
+{
+  "pack_id": "sample-family-cinema",
+  "pack_name": "家庭语录与经典光影示例包 / Family & Classic Moments",
+  "lang": "zh",
+  "description": "可通过 QuoteClock Captive Portal 上传的自定义 JSON 名句包示例",
+  "quotes": [
+    {
+      "hour": 7,
+      "minute": 30,
+      "time_phrase": "七点半",
+      "quote": "早上七点半，咖啡刚煮好，今天也要慢慢来，把喜欢的事做好。",
+      "title": "厨房黑板报",
+      "author": "林家小记"
+    },
+    {
+      "hour": 12,
+      "minute": 0,
+      "time_phrase": "十二点整",
+      "quote": "十二点整了，放下键盘去吃顿热腾腾的午饭，下午的灵感会自己找上门。",
+      "title": "书桌便签",
+      "author": "家人留言"
+    },
+    {
+      "hour": 21,
+      "minute": 0,
+      "time_phrase": "晚上九点",
+      "quote": "晚上九点，把手机放远一点，留半小时给一本纸质书和一杯热茶。",
+      "title": "晚安公约",
+      "author": "林家小记"
+    }
+  ]
+}

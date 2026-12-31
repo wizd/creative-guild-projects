@@ -1,0 +1,119 @@
+collection,object,width_x_mm,depth_y_mm,height_z_mm,vertices,faces,triangles,materials,print
+01 Housing,A01_Sleeve,196.0,43.0,54.4,2176,1271,4352,01 Carbon | powder coat,1
+01 Housing,A02_Fascia,196.0,2.5,54.4,9045,6519,18378,02 Slate | fine satin / 04 Black oxide,1
+01 Housing,A03_Service_lid,196.0,8.5,54.4,9744,8582,19512,01 Carbon | powder coat,1
+01 Housing,A04_Light_trap,176.0,1.6,29.6,152,150,300,03 Black flock,1
+01 Housing,A05_Servo_comb,174.0,10.8,3.5,768,770,1532,01 Carbon | powder coat,1
+02 Rotors,B01_Rotor_DIT,18.0,5.6,19.0,1318,1111,2632,05 Graphite | reverse / 06 Sunflower | dit / 04 Black oxide,1
+02 Rotors,B02_Rotor_DIT,18.0,5.6,19.0,1318,1111,2632,05 Graphite | reverse / 06 Sunflower | dit / 04 Black oxide,1
+02 Rotors,B03_Rotor_DAH,18.0,5.6,19.0,1318,1111,2632,05 Graphite | reverse / 07 Vermilion | dah / 04 Black oxide,1
+02 Rotors,B04_Rotor_DIT,18.0,5.6,19.0,1318,1111,2632,05 Graphite | reverse / 06 Sunflower | dit / 04 Black oxide,1
+02 Rotors,B05_Rotor_DAH,18.0,5.6,19.0,1318,1111,2632,05 Graphite | reverse / 07 Vermilion | dah / 04 Black oxide,1
+02 Rotors,B06_Rotor_DAH,18.0,5.6,19.0,1318,1111,2632,05 Graphite | reverse / 07 Vermilion | dah / 04 Black oxide,1
+02 Rotors,B07_Rotor_DIT,18.0,5.6,19.0,1318,1111,2632,05 Graphite | reverse / 06 Sunflower | dit / 04 Black oxide,1
+04 Board envelope,Contact,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.001,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.002,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.003,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.004,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.005,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.006,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.007,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.008,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.009,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.010,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.011,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.012,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.013,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.014,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.015,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.016,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.017,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.018,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.019,0.64,4.8,0.64,152,150,300,13 Pins,0
+04 Board envelope,Contact.020,0.64,4.8,0.64,152,150,300,13 Pins,0
+06 Pad printing,Emblem_dash,5.2,0.023,2.96,104,54,204,07 Vermilion | dah,0
+06 Pad printing,Emblem_dot,2.96,0.023,2.96,128,66,252,07 Vermilion | dah,0
+05 Fittings,Fastener_core,1.64,8.0,1.64,64,34,124,10 Stainless,0
+05 Fittings,Fastener_core.001,1.64,8.0,1.64,64,34,124,10 Stainless,0
+05 Fittings,Fastener_core.002,1.64,8.0,1.64,64,34,124,10 Stainless,0
+05 Fittings,Fastener_core.003,1.64,8.0,1.64,64,34,124,10 Stainless,0
+05 Fittings,Fastener_core.004,2.09,6.0,2.09,64,34,124,10 Stainless,0
+05 Fittings,Fastener_core.005,2.09,6.0,2.09,64,34,124,10 Stainless,0
+05 Fittings,Fastener_core.006,2.09,6.0,2.09,64,34,124,10 Stainless,0
+05 Fittings,Fastener_core.007,2.09,6.0,2.09,64,34,124,10 Stainless,0
+03 Actuators,GH_S37D_gauge_01,20.0,8.5,18.0,152,150,300,14 Servo | indigo,0
+03 Actuators,GH_S37D_gauge_02,20.0,8.5,18.0,152,150,300,14 Servo | indigo,0
+03 Actuators,GH_S37D_gauge_03,20.0,8.5,18.0,152,150,300,14 Servo | indigo,0
+03 Actuators,GH_S37D_gauge_04,20.0,8.5,18.0,152,150,300,14 Servo | indigo,0
+03 Actuators,GH_S37D_gauge_05,20.0,8.5,18.0,152,150,300,14 Servo | indigo,0
+03 Actuators,GH_S37D_gauge_06,20.0,8.5,18.0,152,150,300,14 Servo | indigo,0
+03 Actuators,GH_S37D_gauge_07,20.0,8.5,18.0,152,150,300,14 Servo | indigo,0
+06 Pad printing,Index_dash,3.45,0.023,1.13,104,54,204,09 Pewter ink,0
+06 Pad printing,Index_dash.001,3.45,0.023,1.13,104,54,204,09 Pewter ink,0
+06 Pad printing,Index_dash.002,3.45,0.023,1.13,104,54,204,09 Pewter ink,0
+06 Pad printing,Index_dot,1.18,0.023,1.18,72,38,140,09 Pewter ink,0
+06 Pad printing,Index_dot.001,1.18,0.023,1.18,72,38,140,09 Pewter ink,0
+06 Pad printing,Index_dot.002,1.18,0.023,1.18,72,38,140,09 Pewter ink,0
+06 Pad printing,Index_dot.003,1.18,0.023,1.18,72,38,140,09 Pewter ink,0
+05 Fittings,M2.5_PCB,4.9,1.45,4.9,412,370,820,10 Stainless,0
+05 Fittings,M2.5_PCB.001,4.9,1.45,4.9,412,370,820,10 Stainless,0
+05 Fittings,M2.5_PCB.002,4.9,1.45,4.9,412,370,820,10 Stainless,0
+05 Fittings,M2.5_PCB.003,4.9,1.45,4.9,412,370,820,10 Stainless,0
+05 Fittings,M2_Lid,4.0,1.09,4.0,412,370,820,04 Black oxide,0
+05 Fittings,M2_Lid.001,4.0,1.09,4.0,412,370,820,04 Black oxide,0
+05 Fittings,M2_Lid.002,4.0,1.09,4.0,412,370,820,04 Black oxide,0
+05 Fittings,M2_Lid.003,4.0,1.09,4.0,412,370,820,04 Black oxide,0
+03 Actuators,Output_boss_01,7.4,7.4,1.5,480,434,956,04 Black oxide,0
+03 Actuators,Output_boss_02,7.4,7.4,1.5,480,434,956,04 Black oxide,0
+03 Actuators,Output_boss_03,7.4,7.4,1.5,480,434,956,04 Black oxide,0
+03 Actuators,Output_boss_04,7.4,7.4,1.5,480,434,956,04 Black oxide,0
+03 Actuators,Output_boss_05,7.4,7.4,1.5,480,434,956,04 Black oxide,0
+03 Actuators,Output_boss_06,7.4,7.4,1.5,480,434,956,04 Black oxide,0
+03 Actuators,Output_boss_07,7.4,7.4,1.5,480,434,956,04 Black oxide,0
+04 Board envelope,PCB_175x36_gauge,175.0,1.6,36.0,427,222,866,12 PCB mask,0
+05 Fittings,Pad,10.0,10.0,1.6,640,578,1276,11 Elastomer,0
+05 Fittings,Pad.001,10.0,10.0,1.6,640,578,1276,11 Elastomer,0
+05 Fittings,Pad.002,10.0,10.0,1.6,640,578,1276,11 Elastomer,0
+05 Fittings,Pad.003,10.0,10.0,1.6,640,578,1276,11 Elastomer,0
+06 Pad printing,Print_KINETIC   /   07,22.0,0.0,1.4954,705,685,685,09 Pewter ink,0
+06 Pad printing,Print_MD  /  07,17.0,0.0,2.1853,624,616,616,09 Pewter ink,0
+06 Pad printing,Print_MUTE,9.0,0.0,2.4412,343,335,335,08 Warm porcelain,0
+06 Pad printing,Print_MorseDot,31.076,0.0,4.8763,1611,1603,1603,08 Warm porcelain,0
+06 Pad printing,Print_MorseDot.001,26.0,0.0,4.0028,1611,1603,1603,08 Warm porcelain,0
+06 Pad printing,Print_TEST,9.0,0.0,2.4495,382,374,374,08 Warm porcelain,0
+06 Pad printing,Print_USB-C,11.0,0.0,2.3978,919,913,913,08 Warm porcelain,0
+04 Board envelope,Servo_header,7.62,2.6,2.54,152,150,300,04 Black oxide,0
+04 Board envelope,Servo_header.001,7.62,2.6,2.54,152,150,300,04 Black oxide,0
+04 Board envelope,Servo_header.002,7.62,2.6,2.54,152,150,300,04 Black oxide,0
+04 Board envelope,Servo_header.003,7.62,2.6,2.54,152,150,300,04 Black oxide,0
+04 Board envelope,Servo_header.004,7.62,2.6,2.54,152,150,300,04 Black oxide,0
+04 Board envelope,Servo_header.005,7.62,2.6,2.54,152,150,300,04 Black oxide,0
+04 Board envelope,Servo_header.006,7.62,2.6,2.54,152,150,300,04 Black oxide,0
+03 Actuators,Shim_01,19.6,8.3,0.5,152,150,300,11 Elastomer,0
+03 Actuators,Shim_02,19.6,8.3,0.5,152,150,300,11 Elastomer,0
+03 Actuators,Shim_03,19.6,8.3,0.5,152,150,300,11 Elastomer,0
+03 Actuators,Shim_04,19.6,8.3,0.5,152,150,300,11 Elastomer,0
+03 Actuators,Shim_05,19.6,8.3,0.5,152,150,300,11 Elastomer,0
+03 Actuators,Shim_06,19.6,8.3,0.5,152,150,300,11 Elastomer,0
+03 Actuators,Shim_07,19.6,8.3,0.5,152,150,300,11 Elastomer,0
+03 Actuators,Spindle_01,3.6,3.6,1.3,400,362,796,10 Stainless,0
+03 Actuators,Spindle_02,3.6,3.6,1.3,400,362,796,10 Stainless,0
+03 Actuators,Spindle_03,3.6,3.6,1.3,400,362,796,10 Stainless,0
+03 Actuators,Spindle_04,3.6,3.6,1.3,400,362,796,10 Stainless,0
+03 Actuators,Spindle_05,3.6,3.6,1.3,400,362,796,10 Stainless,0
+03 Actuators,Spindle_06,3.6,3.6,1.3,400,362,796,10 Stainless,0
+03 Actuators,Spindle_07,3.6,3.6,1.3,400,362,796,10 Stainless,0
+04 Board envelope,Tactile_body,6.0,3.9,6.0,152,150,300,04 Black oxide,0
+04 Board envelope,Tactile_body.001,6.0,3.9,6.0,152,150,300,04 Black oxide,0
+04 Board envelope,Tactile_key,5.3,4.4,5.3,640,578,1276,09 Pewter ink,0
+04 Board envelope,Tactile_key.001,5.3,4.4,5.3,640,578,1276,07 Vermilion | dah,0
+03 Actuators,Trimmed_horn_01,6.0,6.0,1.2,640,578,1276,04 Black oxide,0
+03 Actuators,Trimmed_horn_02,6.0,6.0,1.2,640,578,1276,04 Black oxide,0
+03 Actuators,Trimmed_horn_03,6.0,6.0,1.2,640,578,1276,04 Black oxide,0
+03 Actuators,Trimmed_horn_04,6.0,6.0,1.2,640,578,1276,04 Black oxide,0
+03 Actuators,Trimmed_horn_05,6.0,6.0,1.2,640,578,1276,04 Black oxide,0
+03 Actuators,Trimmed_horn_06,6.0,6.0,1.2,640,578,1276,04 Black oxide,0
+03 Actuators,Trimmed_horn_07,6.0,6.0,1.2,640,578,1276,04 Black oxide,0
+04 Board envelope,USB_C_shield,9.1,8.1,3.5,624,524,1244,10 Stainless,0
+04 Board envelope,USB_C_tongue,6.6,6.0,0.72,520,470,1036,04 Black oxide,0

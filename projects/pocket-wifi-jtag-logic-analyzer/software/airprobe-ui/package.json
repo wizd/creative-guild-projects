@@ -1,0 +1,21 @@
+{
+  "name": "airprobe-ui",
+  "version": "2.0.0",
+  "description": "AirProbe Browser Logic Analyzer, Protocol Decoder (I2C/UART/SPI) & Remote Serial Workbench",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "test": "node --test tests/unit.test.mjs",
+    "test:e2e": "node tests/e2e.playwright.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "^5.8.0"
+  }
+}

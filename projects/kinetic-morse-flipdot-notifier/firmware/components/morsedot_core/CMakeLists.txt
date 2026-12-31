@@ -1,0 +1,9 @@
+idf_component_register(
+    SRCS
+        "src/morse_encoder.cpp"
+        "src/pca9685_math.cpp"
+        "src/webhook_parser.cpp"
+        "src/scheduler.cpp"
+    INCLUDE_DIRS
+        "include"
+)

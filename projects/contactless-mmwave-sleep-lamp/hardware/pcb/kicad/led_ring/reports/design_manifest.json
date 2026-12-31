@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "name": "sleephalo_led_ring",
+    "title": "SleepHalo 24x RGBWW LED Ring MCPCB (\u00d896/\u00d870mm)",
+    "outline_type": "annulus",
+    "outer_diameter_mm": 96.0,
+    "inner_diameter_mm": 70.0,
+    "thickness_mm": 1.5,
+    "layers": 1,
+    "keepouts_mech": []
+  },
+  "component_count": 33,
+  "populated_count": 25,
+  "track_count": 434,
+  "via_count": 0,
+  "net_count": 8
+}

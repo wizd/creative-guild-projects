@@ -1,0 +1,31 @@
+{
+  "board": "sleephalo_led_ring",
+  "reference": "mechanical/MECHANICAL_INTERFACE.json (Phase 1 Rev A)",
+  "checks": [
+    {
+      "check": "led_ring_od_mm",
+      "expected": 96.0,
+      "actual": 96.0,
+      "pass": true
+    },
+    {
+      "check": "led_ring_id_mm",
+      "expected": 70.0,
+      "actual": 70.0,
+      "pass": true
+    },
+    {
+      "check": "underside_zero_components",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    },
+    {
+      "check": "led_24x_pcd84_step15_max_error_mm",
+      "expected": "<= 0.005",
+      "actual": 3.3e-05,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

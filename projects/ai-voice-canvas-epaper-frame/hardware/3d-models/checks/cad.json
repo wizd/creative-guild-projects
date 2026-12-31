@@ -1,0 +1,529 @@
+{
+  "ok": true,
+  "out": ".",
+  "params": {
+    "width": 212.0,
+    "height": 154.0,
+    "depth": 18.0,
+    "cover": 3.0,
+    "inset": 0.9,
+    "rim": 10.8,
+    "wall": 2.8,
+    "lip": 2.0,
+    "glue": 0.2,
+    "mat_edge": 5.0,
+    "mat_t": 2.4,
+    "active_w": 160.0,
+    "active_h": 96.0,
+    "aperture_gap": 0.2,
+    "bevel": 2.2,
+    "screen_w": 170.2,
+    "screen_h": 111.2,
+    "screen_t": 2.2,
+    "corner": 4.5,
+    "lip_corner": 1.8,
+    "mat_corner": 2.5,
+    "arris": 0.8,
+    "land": 0.5,
+    "scoop_depth": 2.6,
+    "lid_bevel": 0.45,
+    "key_round": 0.4,
+    "leg_bevel": 0.35,
+    "post_x": 100.0,
+    "post_h": 68.5,
+    "post_inner": 62.0,
+    "post_top": 71.8,
+    "post_od": 7.2,
+    "post_gap": 0.4,
+    "pilot": 2.0,
+    "bore_depth": 8.5,
+    "through": 2.9,
+    "head": 5.7,
+    "sink": 1.55,
+    "pcb_w": 85.0,
+    "pcb_h": 60.0,
+    "pcb_x": 58.5,
+    "pcb_z": 0.0,
+    "pcb_offset": 4.0,
+    "pcb_t": 1.6,
+    "pcb_seat": 12.6,
+    "pcb_boss": 6.4,
+    "pcb_drill": 4.0,
+    "pcb_clear": 0.7,
+    "rib": 1.6,
+    "bat_w": 52.0,
+    "bat_h": 82.0,
+    "bat_t": 6.0,
+    "bat_x": -54.0,
+    "bat_z": 0.0,
+    "bat_clear": 1.0,
+    "tray_depth": 4.0,
+    "cable": 15.0,
+    "key_x": -87.0,
+    "key_z": 55.0,
+    "key_head": 8.4,
+    "key_neck": 4.4,
+    "key_run": 9.0,
+    "usb_z": 0.0,
+    "usb_d": 9.5,
+    "usb_w": 10.4,
+    "usb_h": 4.2,
+    "plug_w": 15.0,
+    "plug_h": 7.2,
+    "relief": 1.45,
+    "mic_x": -32.0,
+    "mic_n": 5,
+    "mic_pitch": 3.0,
+    "mic_dia": 1.6,
+    "btn_x": 32.0,
+    "io_d": 9.8,
+    "cap_w": 13.0,
+    "cap_h": 4.0,
+    "key_gap": 0.3,
+    "well": 0.95,
+    "flange_w": 16.0,
+    "flange_h": 6.0,
+    "flange_t": 1.6,
+    "cap_recess": 0.25,
+    "travel": 0.25,
+    "sw_face": 5.0,
+    "sw_body": 6.0,
+    "sw_nose": 1.5,
+    "sw_gap": 0.15,
+    "sw_pad": 0.2,
+    "sw_rib": 2.0,
+    "sw_fit": 0.2,
+    "leg_w": 20.0,
+    "pivot": 20.0,
+    "leg_l": 91.5,
+    "tang": 6.0,
+    "angle": 40.0,
+    "axial": 0.5,
+    "pin": 2.0,
+    "pin_fit": 0.25,
+    "pin_length": 26.0,
+    "groove_clear": 0.15,
+    "axle_inset": 2.6,
+    "spine_w": 29.0,
+    "spine_start": 9.2,
+    "spine_end": -73.5,
+    "spine_top": 33.0,
+    "magnet_d": 6.3,
+    "magnet_depth": 1.15,
+    "magnet_z": -61.0,
+    "scoop": 5.0,
+    "leg_corner": 1.8,
+    "bottom_gap": 0.65,
+    "top_gap": 0.6,
+    "stop_margin": 4.0,
+    "shield": 1.8,
+    "cutout_w": 15.0,
+    "cutout_h": 58.0,
+    "cutout_z": -21.0
+  },
+  "parts": {
+    "Gallery": {
+      "stl": "parts/Gallery.stl",
+      "step": "parts/Gallery.step",
+      "color": "#835336"
+    },
+    "Passepartout": {
+      "stl": "parts/Passepartout.stl",
+      "step": "parts/Passepartout.step",
+      "color": "#f4ecd8"
+    },
+    "Back": {
+      "stl": "parts/Back.stl",
+      "step": "parts/Back.step",
+      "color": "#39434a"
+    },
+    "Easel": {
+      "stl": "parts/Easel.stl",
+      "step": "parts/Easel.step",
+      "color": "#b08552"
+    },
+    "Bridge": {
+      "stl": "parts/Bridge.stl",
+      "step": "parts/Bridge.step",
+      "color": "#39434a"
+    },
+    "Talk": {
+      "stl": "parts/Talk.stl",
+      "step": "parts/Talk.step",
+      "color": "#c5985c"
+    },
+    "SwitchSeat": {
+      "stl": "parts/SwitchSeat.stl",
+      "step": "parts/SwitchSeat.step",
+      "color": "#515c62"
+    }
+  },
+  "check": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "parts": [
+      {
+        "name": "Gallery",
+        "size_mm": [
+          212.0,
+          154.0,
+          15.0
+        ],
+        "watertight": true,
+        "triangles": 14516,
+        "volume_cm3": 43.871,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.35,
+          "p5": 2.6,
+          "median": 2.8,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 704.1,
+        "bed_contact_mm2": 6547.1,
+        "issues": []
+      },
+      {
+        "name": "Passepartout",
+        "size_mm": [
+          202.0,
+          144.0,
+          2.4
+        ],
+        "watertight": true,
+        "triangles": 1128,
+        "volume_cm3": 30.827,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 2.4,
+          "p5": 18.65,
+          "median": 21.65,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 0.0,
+        "bed_contact_mm2": 13368.6,
+        "issues": []
+      },
+      {
+        "name": "Back",
+        "size_mm": [
+          210.2,
+          152.2,
+          7.0
+        ],
+        "watertight": true,
+        "triangles": 15808,
+        "volume_cm3": 90.939,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.6,
+          "p5": 2.99,
+          "median": 70.12,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 597.4,
+        "bed_contact_mm2": 29165.2,
+        "issues": []
+      },
+      {
+        "name": "Easel",
+        "size_mm": [
+          20.0,
+          97.5,
+          5.2
+        ],
+        "watertight": true,
+        "triangles": 2004,
+        "volume_cm3": 5.131,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.35,
+          "p5": 1.8,
+          "median": 19.4,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 65.2,
+        "bed_contact_mm2": 1867.8,
+        "issues": []
+      },
+      {
+        "name": "Bridge",
+        "size_mm": [
+          29.0,
+          106.5,
+          5.6
+        ],
+        "watertight": true,
+        "triangles": 2172,
+        "volume_cm3": 12.964,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.94,
+          "p5": 5.6,
+          "median": 7.0,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 0.0,
+        "bed_contact_mm2": 3085.7,
+        "issues": []
+      },
+      {
+        "name": "Talk",
+        "size_mm": [
+          16.0,
+          6.0,
+          4.4
+        ],
+        "watertight": true,
+        "triangles": 9500,
+        "volume_cm3": 0.288,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.6,
+          "p5": 2.82,
+          "median": 4.4,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 0.0,
+        "bed_contact_mm2": 95.4,
+        "issues": []
+      },
+      {
+        "name": "SwitchSeat",
+        "size_mm": [
+          10.4,
+          5.5,
+          8.0
+        ],
+        "watertight": true,
+        "triangles": 28,
+        "volume_cm3": 0.323,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 2.0,
+          "p5": 2.0,
+          "median": 5.5,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 0.0,
+        "bed_contact_mm2": 57.2,
+        "issues": []
+      }
+    ],
+    "fit": [
+      {
+        "a": "Gallery",
+        "b": "Passepartout",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.2,
+        "closest_at": [
+          -63.8,
+          2.0,
+          67.9
+        ]
+      },
+      {
+        "a": "Gallery",
+        "b": "Back",
+        "interference_mm3": -0.0,
+        "min_gap_mm": 0.0,
+        "closest_at": [
+          104.0,
+          15.0,
+          -66.4
+        ],
+        "issues": [
+          {
+            "level": "info",
+            "msg": "the parts touch (faces resting on each other); check that is where they should"
+          }
+        ]
+      },
+      {
+        "a": "Gallery",
+        "b": "Easel",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 2.767,
+        "closest_at": [
+          6.5,
+          14.8,
+          -74.2
+        ]
+      },
+      {
+        "a": "Gallery",
+        "b": "Bridge",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.7,
+        "closest_at": [
+          -7.5,
+          9.7,
+          -74.2
+        ]
+      },
+      {
+        "a": "Gallery",
+        "b": "Talk",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.25,
+        "closest_at": [
+          27.5,
+          12.4,
+          -74.2
+        ]
+      },
+      {
+        "a": "Gallery",
+        "b": "SwitchSeat",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 2.8,
+        "closest_at": [
+          27.3,
+          2.0,
+          -69.0
+        ]
+      },
+      {
+        "a": "Passepartout",
+        "b": "Back",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 6.4,
+        "closest_at": [
+          -81.7,
+          4.6,
+          -34.8
+        ]
+      },
+      {
+        "a": "Passepartout",
+        "b": "Easel",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 10.8,
+        "closest_at": [
+          7.2,
+          4.6,
+          -64.7
+        ]
+      },
+      {
+        "a": "Passepartout",
+        "b": "Bridge",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 4.6,
+        "closest_at": [
+          -3.0,
+          4.6,
+          -61.2
+        ]
+      },
+      {
+        "a": "Passepartout",
+        "b": "Talk",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 2.364,
+        "closest_at": [
+          36.1,
+          4.6,
+          -71.5
+        ]
+      },
+      {
+        "a": "Passepartout",
+        "b": "SwitchSeat",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.2,
+        "closest_at": [
+          28.5,
+          4.6,
+          -70.5
+        ]
+      },
+      {
+        "a": "Back",
+        "b": "Easel",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.5,
+        "closest_at": [
+          10.5,
+          15.8,
+          21.2
+        ]
+      },
+      {
+        "a": "Back",
+        "b": "Bridge",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.2,
+        "closest_at": [
+          -11.0,
+          15.0,
+          -54.5
+        ]
+      },
+      {
+        "a": "Back",
+        "b": "Talk",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 2.212,
+        "closest_at": [
+          30.4,
+          15.0,
+          -74.2
+        ]
+      },
+      {
+        "a": "Back",
+        "b": "SwitchSeat",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 2.362,
+        "closest_at": [
+          25.9,
+          15.0,
+          -66.4
+        ]
+      },
+      {
+        "a": "Easel",
+        "b": "Bridge",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.5,
+        "closest_at": [
+          10.0,
+          13.5,
+          19.6
+        ]
+      },
+      {
+        "a": "Bridge",
+        "b": "Talk",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 9.573,
+        "closest_at": [
+          14.4,
+          10.7,
+          -72.2
+        ]
+      },
+      {
+        "a": "Talk",
+        "b": "SwitchSeat",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 1.65,
+        "closest_at": [
+          36.6,
+          8.0,
+          -72.4
+        ]
+      }
+    ]
+  },
+  "sheet": "renders/sheet.png"
+}

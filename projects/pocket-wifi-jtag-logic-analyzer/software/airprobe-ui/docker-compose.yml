@@ -1,0 +1,14 @@
+services:
+  airprobe-ui:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: airprobe-workbench
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      - PORT=8080
+      - HOST=0.0.0.0
+      - AIRPROBE_MODE=${AIRPROBE_MODE:-simulator}
+      - AIRPROBE_DEVICE_HOST=${AIRPROBE_DEVICE_HOST:-airprobe.local}
+    restart: unless-stopped

@@ -1,0 +1,158 @@
+{
+  "A01_Sleeve": {
+    "plate_xyz": [
+      196.0,
+      54.4,
+      43.0
+    ],
+    "offset": [
+      10,
+      8
+    ],
+    "volume_mm3": 51209.106,
+    "triangles": 4346
+  },
+  "A02_Fascia": {
+    "plate_xyz": [
+      196.0,
+      54.4,
+      2.5
+    ],
+    "offset": [
+      10,
+      67
+    ],
+    "volume_mm3": 19303.807,
+    "triangles": 18378
+  },
+  "A03_Service_lid": {
+    "plate_xyz": [
+      196.0,
+      54.4,
+      8.5
+    ],
+    "offset": [
+      10,
+      126
+    ],
+    "volume_mm3": 26736.396,
+    "triangles": 19512
+  },
+  "A04_Light_trap": {
+    "plate_xyz": [
+      176.0,
+      29.6,
+      1.6
+    ],
+    "offset": [
+      20,
+      185
+    ],
+    "volume_mm3": 8330.39,
+    "triangles": 300
+  },
+  "A05_Servo_comb": {
+    "plate_xyz": [
+      174.0,
+      10.8,
+      3.5
+    ],
+    "offset": [
+      21,
+      219
+    ],
+    "volume_mm3": 2126.521,
+    "triangles": 1532
+  },
+  "B01_Rotor_DIT": {
+    "plate_xyz": [
+      18.0,
+      5.6,
+      19.0
+    ],
+    "offset": [
+      215,
+      17
+    ],
+    "volume_mm3": 539.417,
+    "triangles": 2632
+  },
+  "B02_Rotor_DIT": {
+    "plate_xyz": [
+      18.0,
+      5.6,
+      19.0
+    ],
+    "offset": [
+      215,
+      47
+    ],
+    "volume_mm3": 539.417,
+    "triangles": 2632
+  },
+  "B03_Rotor_DAH": {
+    "plate_xyz": [
+      18.0,
+      5.6,
+      19.0
+    ],
+    "offset": [
+      215,
+      77
+    ],
+    "volume_mm3": 539.417,
+    "triangles": 2632
+  },
+  "B04_Rotor_DIT": {
+    "plate_xyz": [
+      18.0,
+      5.6,
+      19.0
+    ],
+    "offset": [
+      215,
+      107
+    ],
+    "volume_mm3": 539.417,
+    "triangles": 2632
+  },
+  "B05_Rotor_DAH": {
+    "plate_xyz": [
+      18.0,
+      5.6,
+      19.0
+    ],
+    "offset": [
+      215,
+      137
+    ],
+    "volume_mm3": 539.417,
+    "triangles": 2632
+  },
+  "B06_Rotor_DAH": {
+    "plate_xyz": [
+      18.0,
+      5.6,
+      19.0
+    ],
+    "offset": [
+      215,
+      167
+    ],
+    "volume_mm3": 539.417,
+    "triangles": 2632
+  },
+  "B07_Rotor_DIT": {
+    "plate_xyz": [
+      18.0,
+      5.6,
+      19.0
+    ],
+    "offset": [
+      215,
+      197
+    ],
+    "volume_mm3": 539.417,
+    "triangles": 2632
+  }
+}

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QuoteClock · 文学名句水墨屏时钟配网与名句管理</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">QC</div>
+      <div>
+        <h1>QuoteClock</h1>
+        <p class="subtitle">文学名句水墨屏时钟 · Captive Portal</p>
+      </div>
+    </div>
+    <div class="status-pills">
+      <span class="pill" id="pill-battery">🔋 --%</span>
+      <span class="pill" id="pill-runtime">⏳ -- 天</span>
+      <span class="pill pill-accent" id="pill-wifi">AP 配网模式</span>
+    </div>
+  </header>
+
+  <main class="grid">
+    <!-- Left / Top: Live 400x300 E-Paper Preview -->
+    <section class="card card-epd">
+      <div class="card-head">
+        <div>
+          <h2>4.2″ 水墨屏实时预览</h2>
+          <p class="hint">400 × 300 单色 1-bit 排版模拟 · 自动高亮时间词</p>
+        </div>
+        <button class="btn btn-secondary" id="btn-refresh" type="button">手动全刷清残影</button>
+      </div>
+
+      <div class="walnut-frame">
+        <div class="ivory-mat">
+          <canvas id="epd-canvas" width="400" height="300" aria-label="QuoteClock 400x300 E-Paper Preview"></canvas>
+        </div>
+      </div>
+
+      <div class="preview-controls">
+        <label class="field inline-field">
+          <span>预览时刻</span>
+          <input id="input-time" type="time" value="12:00" />
+        </label>
+        <div class="quick-times">
+          <button class="chip" data-time="00:00" type="button">00:00</button>
+          <button class="chip" data-time="07:30" type="button">07:30</button>
+          <button class="chip" data-time="12:00" type="button">12:00</button>
+          <button class="chip" data-time="18:00" type="button">18:00</button>
+          <button class="chip" data-time="21:00" type="button">21:00</button>
+        </div>
+      </div>
+      <p class="meta-line" id="quote-source-meta">来源加载中…</p>
+    </section>
+
+    <!-- Right column: WiFi + Display Settings + Custom Quote Packs -->
+    <div class="stack">
+      <section class="card">
+        <div class="card-head">
+          <div>
+            <h2>Wi-Fi 与 NTP 自动校时</h2>
+            <p class="hint">每日 03:00 短时联网校准 DS3231 RTC，其余时间深度睡眠</p>
+          </div>
+          <button class="btn btn-ghost" id="btn-scan-wifi" type="button">扫描网络</button>
+        </div>
+
+        <div id="wifi-scan-list" class="scan-list" hidden></div>
+
+        <form id="wifi-form" class="form-grid">
+          <label class="field">
+            <span>Wi-Fi 名称 (SSID)</span>
+            <input id="wifi-ssid" name="ssid" type="text" placeholder="输入 2.4GHz Wi-Fi 名称" required />
+          </label>
+          <label class="field">
+            <span>Wi-Fi 密码</span>
+            <input id="wifi-pass" name="password" type="password" placeholder="输入密码（仅存本机 NVS）" />
+          </label>
+          <label class="field">
+            <span>NTP 服务器</span>
+            <input id="wifi-ntp" name="ntp_server" type="text" value="pool.ntp.org" />
+          </label>
+          <label class="field">
+            <span>时区 (POSIX TZ)</span>
+            <select id="wifi-tz" name="timezone">
+              <option value="CST-8">Asia/Shanghai (UTC+8)</option>
+              <option value="UTC0">UTC (UTC+0)</option>
+              <option value="EST5EDT,M3.2.0,M11.1.0">America/New_York (EST/EDT)</option>
+              <option value="JST-9">Asia/Tokyo (UTC+9)</option>
+            </select>
+          </label>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">保存 Wi-Fi 并校时</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <div>
+            <h2>显示与低功耗策略</h2>
+            <p class="hint">亦可通过右侧黄铜旋钮直接切换语种 / 字号</p>
+          </div>
+        </div>
+        <form id="settings-form" class="form-grid">
+          <label class="field">
+            <span>显示语言</span>
+            <select id="set-lang" name="lang">
+              <option value="en">English (Public Domain Classics)</option>
+              <option value="zh">中文（公版古诗词与经典文学）</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>字体大小</span>
+            <select id="set-font" name="font_size">
+              <option value="small">小号 Small (16pt)</option>
+              <option value="medium">中号 Medium (20pt)</option>
+              <option value="large" selected>大号 Large (24pt)</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>全刷周期（分钟）</span>
+            <input id="set-full-every" name="full_refresh_every" type="number" min="10" max="240" value="60" />
+          </label>
+          <label class="field checkbox-field">
+            <input id="set-quiet" name="quiet_hours_enabled" type="checkbox" checked />
+            <span>启用夜间静默深睡 (00:00–06:00，续航延长至约 44 天)</span>
+          </label>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">应用显示设置</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <div>
+            <h2>自定义名句包 (JSON)</h2>
+            <p class="hint">上传电影台词、家庭语录或读书摘抄，精准时刻优先展示</p>
+          </div>
+          <button class="btn btn-ghost" id="btn-load-sample" type="button">填入示例家庭语录</button>
+        </div>
+
+        <div id="packs-list" class="packs-list"></div>
+
+        <form id="upload-form" class="upload-box">
+          <label class="field">
+            <span>选择本地 JSON 文件或直接粘贴 JSON</span>
+            <input id="pack-file" type="file" accept=".json,application/json" />
+          </label>
+          <textarea id="pack-json" rows="6" placeholder='{"pack_id":"my-pack","pack_name":"我的语录","lang":"zh","quotes":[{"hour":12,"minute":0,"time_phrase":"十二点","quote":"十二点了，记得休息。","title":"便签","author":"家人"}]}'></textarea>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit" id="btn-upload-pack">校验并上传名句包</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <footer class="footer">
+    <span>QuoteClock · Creative Guild Batch 2 #56 · MIT Open Source · 100% 离线 Captive Portal（零外链 CDN）</span>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

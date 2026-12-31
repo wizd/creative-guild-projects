@@ -1,0 +1,1716 @@
+{
+  "slug": "lora-meshtastic-pocket-communicator",
+  "project": "MeshDeck",
+  "category": "hybrid",
+  "phase": 1,
+  "revision": "MD55-A",
+  "units": "mm",
+  "axes": {
+    "origin": "rear face centre",
+    "X": "right",
+    "Y": "antenna end",
+    "Z": "towards keypad",
+    "kicad": "component view. Origin at virtual upper left of blank. u=x+width/2, v=length/2-y. No mirroring.",
+    "glb": "numeric mm (x,z,-y). Use STEP for manufacture."
+  },
+  "enclosure": {
+    "length_width_height": [
+      118.0,
+      68.0,
+      23.0
+    ],
+    "aabb": [
+      [
+        -34.0,
+        -59.0,
+        0
+      ],
+      [
+        34.0,
+        59.0,
+        23.0
+      ]
+    ],
+    "corner_r": 7.0,
+    "split_z": 20.7,
+    "face_z": 22.7,
+    "excludes": "installed coax hardware and external accessories"
+  },
+  "pcb": {
+    "cavity_length_width": [
+      104.0,
+      58.0
+    ],
+    "cavity_corner_r": 2.0,
+    "cavity_bounds_xy": [
+      [
+        -29.0,
+        -52.0
+      ],
+      [
+        29.0,
+        52.0
+      ]
+    ],
+    "floor_z": 3.6,
+    "recommended_blank_length_width": [
+      103.4,
+      57.4
+    ],
+    "thickness": 0.8,
+    "corner_r": 2.0,
+    "z_bottom": 19.9,
+    "z_top": 20.7,
+    "edge_gap": 0.3,
+    "hole_pitch_length_width": [
+      96.0,
+      50.0
+    ],
+    "holes": [
+      {
+        "id": "H1",
+        "xy": [
+          -25.0,
+          48.0
+        ],
+        "kicad_xy": [
+          3.7,
+          3.7
+        ],
+        "npth_d": 2.9,
+        "insert_top_z": 19.9
+      },
+      {
+        "id": "H2",
+        "xy": [
+          25.0,
+          48.0
+        ],
+        "kicad_xy": [
+          53.7,
+          3.7
+        ],
+        "npth_d": 2.9,
+        "insert_top_z": 19.9
+      },
+      {
+        "id": "H3",
+        "xy": [
+          -25.0,
+          -48.0
+        ],
+        "kicad_xy": [
+          3.7,
+          99.7
+        ],
+        "npth_d": 2.9,
+        "insert_top_z": 19.9
+      },
+      {
+        "id": "H4",
+        "xy": [
+          25.0,
+          -48.0
+        ],
+        "kicad_xy": [
+          53.7,
+          99.7
+        ],
+        "npth_d": 2.9,
+        "insert_top_z": 19.9
+      }
+    ],
+    "provisional_reverse_LED_hole": {
+      "xy": [
+        -24.0,
+        6.0
+      ],
+      "d": 2.2
+    },
+    "provisional_epd_flex_slot": {
+      "xywh": [
+        13.0,
+        9.1,
+        14.0,
+        1.8
+      ],
+      "r": 0.75,
+      "kicad_xy": [
+        41.7,
+        42.6
+      ],
+      "underside_relief_xywh_depth": [
+        13.0,
+        9.85,
+        15.6,
+        4.0,
+        0.85
+      ]
+    },
+    "keepout_notes": [
+      "Front flush except EPD pocket, key domes and reverse LED opening. No ordinary top components.",
+      "Reserve full bottom rectangle x=-20..8, y=-46..46 for cell, catch, supports and insulation. Cross-check adjacent hardware and wiring with reference/with_keepouts.step.",
+      "Reserve diameter 8 around each mounting centre on both faces, plus support bridges to nearest X edge.",
+      "Plan panel-mount or separate boards with flexible leads for all side and north interfaces."
+    ],
+    "support_rectangles": [
+      {
+        "xy": [
+          -16.8,
+          -29.0
+        ],
+        "wh": [
+          2.2,
+          4.0
+        ],
+        "z_max": 19.85
+      },
+      {
+        "xy": [
+          -16.8,
+          -12.0
+        ],
+        "wh": [
+          2.2,
+          4.0
+        ],
+        "z_max": 19.85
+      },
+      {
+        "xy": [
+          -16.8,
+          6.0
+        ],
+        "wh": [
+          2.2,
+          4.0
+        ],
+        "z_max": 19.85
+      },
+      {
+        "xy": [
+          -16.8,
+          26.0
+        ],
+        "wh": [
+          2.2,
+          4.0
+        ],
+        "z_max": 19.85
+      },
+      {
+        "xy": [
+          4.8,
+          -29.0
+        ],
+        "wh": [
+          2.2,
+          4.0
+        ],
+        "z_max": 19.85
+      },
+      {
+        "xy": [
+          4.8,
+          -12.0
+        ],
+        "wh": [
+          2.2,
+          4.0
+        ],
+        "z_max": 19.85
+      },
+      {
+        "xy": [
+          4.8,
+          6.0
+        ],
+        "wh": [
+          2.2,
+          4.0
+        ],
+        "z_max": 19.85
+      },
+      {
+        "xy": [
+          4.8,
+          26.0
+        ],
+        "wh": [
+          2.2,
+          4.0
+        ],
+        "z_max": 19.85
+      }
+    ]
+  },
+  "fasteners": {
+    "qty": 4,
+    "insert": "M2.5 OD3.8 x 5 heat-set, flush",
+    "boss_d": 7.8,
+    "pilot_d": 3.7,
+    "pilot_depth": 5.8,
+    "screw": "M2.5 x 6, head diameter <=5.2, head height <=0.90",
+    "fascia_through_d": 2.9,
+    "counterbore_d": 5.7,
+    "depth": 0.65,
+    "seat_z": 22.05
+  },
+  "display": {
+    "xy": [
+      0,
+      26.0
+    ],
+    "kicad_xy": [
+      28.7,
+      25.7
+    ],
+    "aperture_wh": [
+      58.0,
+      29.0
+    ],
+    "r": 2.0,
+    "panel_pocket_wh": [
+      60.2,
+      31.2
+    ],
+    "panel_pocket_r": 3.1,
+    "panel_pocket_z": [
+      20.7,
+      21.8
+    ],
+    "lens_seat_wh": [
+      60.8,
+      31.8
+    ],
+    "lens_seat_r": 3.4,
+    "lens_seat_z": 22.4,
+    "lens_t": 0.5,
+    "type": "2.13 inch bare glass. Verify active area and tail before PCB release."
+  },
+  "keyboard": {
+    "count": 35,
+    "keys": [
+      {
+        "id": "K01",
+        "row": 1,
+        "col": 1,
+        "legend": "Q",
+        "xy": [
+          -25.875,
+          -4.0
+        ],
+        "kicad_xy": [
+          2.825,
+          55.7
+        ],
+        "cap_wh": [
+          4.05,
+          7.9
+        ],
+        "window_wh": [
+          4.55,
+          8.4
+        ]
+      },
+      {
+        "id": "K02",
+        "row": 1,
+        "col": 2,
+        "legend": "W",
+        "xy": [
+          -20.125,
+          -4.0
+        ],
+        "kicad_xy": [
+          8.575,
+          55.7
+        ],
+        "cap_wh": [
+          4.05,
+          7.9
+        ],
+        "window_wh": [
+          4.55,
+          8.4
+        ]
+      },
+      {
+        "id": "K03",
+        "row": 1,
+        "col": 3,
+        "legend": "E",
+        "xy": [
+          -14.375,
+          -4.0
+        ],
+        "kicad_xy": [
+          14.325,
+          55.7
+        ],
+        "cap_wh": [
+          4.05,
+          7.9
+        ],
+        "window_wh": [
+          4.55,
+          8.4
+        ]
+      },
+      {
+        "id": "K04",
+        "row": 1,
+        "col": 4,
+        "legend": "R",
+        "xy": [
+          -8.625,
+          -4.0
+        ],
+        "kicad_xy": [
+          20.075,
+          55.7
+        ],
+        "cap_wh": [
+          4.05,
+          7.9
+        ],
+        "window_wh": [
+          4.55,
+          8.4
+        ]
+      },
+      {
+        "id": "K05",
+        "row": 1,
+        "col": 5,
+        "legend": "T",
+        "xy": [
+          -2.875,
+          -4.0
+        ],
+        "kicad_xy": [
+          25.825,
+          55.7
+        ],
+        "cap_wh": [
+          4.05,
+          7.9
+        ],
+        "window_wh": [
+          4.55,
+          8.4
+        ]
+      },
+      {
+        "id": "K06",
+        "row": 1,
+        "col": 6,
+        "legend": "Y",
+        "xy": [
+          2.875,
+          -4.0
+        ],
+        "kicad_xy": [
+          31.575,
+          55.7
+        ],
+        "cap_wh": [
+          4.05,
+          7.9
+        ],
+        "window_wh": [
+          4.55,
+          8.4
+        ]
+      },
+      {
+        "id": "K07",
+        "row": 1,
+        "col": 7,
+        "legend": "U",
+        "xy": [
+          8.625,
+          -4.0
+        ],
+        "kicad_xy": [
+          37.325,
+          55.7
+        ],
+        "cap_wh": [
+          4.05,
+          7.9
+        ],
+        "window_wh": [
+          4.55,
+          8.4
+        ]
+      },
+      {
+        "id": "K08",
+        "row": 1,
+        "col": 8,
+        "legend": "I",
+        "xy": [
+          14.375,
+          -4.0
+        ],
+        "kicad_xy": [
+          43.075,
+          55.7
+        ],
+        "cap_wh": [
+          4.05,
+          7.9
+        ],
+        "window_wh": [
+          4.55,
+          8.4
+        ]
+      },
+      {
+        "id": "K09",
+        "row": 1,
+        "col": 9,
+        "legend": "O",
+        "xy": [
+          20.125,
+          -4.0
+        ],
+        "kicad_xy": [
+          48.825,
+          55.7
+        ],
+        "cap_wh": [
+          4.05,
+          7.9
+        ],
+        "window_wh": [
+          4.55,
+          8.4
+        ]
+      },
+      {
+        "id": "K10",
+        "row": 1,
+        "col": 10,
+        "legend": "P",
+        "xy": [
+          25.875,
+          -4.0
+        ],
+        "kicad_xy": [
+          54.575,
+          55.7
+        ],
+        "cap_wh": [
+          4.05,
+          7.9
+        ],
+        "window_wh": [
+          4.55,
+          8.4
+        ]
+      },
+      {
+        "id": "K11",
+        "row": 2,
+        "col": 1,
+        "legend": "A",
+        "xy": [
+          -25.555556,
+          -15.25
+        ],
+        "kicad_xy": [
+          3.14444,
+          66.95
+        ],
+        "cap_wh": [
+          4.688889,
+          7.9
+        ],
+        "window_wh": [
+          5.188889,
+          8.4
+        ]
+      },
+      {
+        "id": "K12",
+        "row": 2,
+        "col": 2,
+        "legend": "S",
+        "xy": [
+          -19.166667,
+          -15.25
+        ],
+        "kicad_xy": [
+          9.53333,
+          66.95
+        ],
+        "cap_wh": [
+          4.688889,
+          7.9
+        ],
+        "window_wh": [
+          5.188889,
+          8.4
+        ]
+      },
+      {
+        "id": "K13",
+        "row": 2,
+        "col": 3,
+        "legend": "D",
+        "xy": [
+          -12.777778,
+          -15.25
+        ],
+        "kicad_xy": [
+          15.92222,
+          66.95
+        ],
+        "cap_wh": [
+          4.688889,
+          7.9
+        ],
+        "window_wh": [
+          5.188889,
+          8.4
+        ]
+      },
+      {
+        "id": "K14",
+        "row": 2,
+        "col": 4,
+        "legend": "F",
+        "xy": [
+          -6.388889,
+          -15.25
+        ],
+        "kicad_xy": [
+          22.31111,
+          66.95
+        ],
+        "cap_wh": [
+          4.688889,
+          7.9
+        ],
+        "window_wh": [
+          5.188889,
+          8.4
+        ]
+      },
+      {
+        "id": "K15",
+        "row": 2,
+        "col": 5,
+        "legend": "G",
+        "xy": [
+          0.0,
+          -15.25
+        ],
+        "kicad_xy": [
+          28.7,
+          66.95
+        ],
+        "cap_wh": [
+          4.688889,
+          7.9
+        ],
+        "window_wh": [
+          5.188889,
+          8.4
+        ]
+      },
+      {
+        "id": "K16",
+        "row": 2,
+        "col": 6,
+        "legend": "H",
+        "xy": [
+          6.388889,
+          -15.25
+        ],
+        "kicad_xy": [
+          35.08889,
+          66.95
+        ],
+        "cap_wh": [
+          4.688889,
+          7.9
+        ],
+        "window_wh": [
+          5.188889,
+          8.4
+        ]
+      },
+      {
+        "id": "K17",
+        "row": 2,
+        "col": 7,
+        "legend": "J",
+        "xy": [
+          12.777778,
+          -15.25
+        ],
+        "kicad_xy": [
+          41.47778,
+          66.95
+        ],
+        "cap_wh": [
+          4.688889,
+          7.9
+        ],
+        "window_wh": [
+          5.188889,
+          8.4
+        ]
+      },
+      {
+        "id": "K18",
+        "row": 2,
+        "col": 8,
+        "legend": "K",
+        "xy": [
+          19.166667,
+          -15.25
+        ],
+        "kicad_xy": [
+          47.86667,
+          66.95
+        ],
+        "cap_wh": [
+          4.688889,
+          7.9
+        ],
+        "window_wh": [
+          5.188889,
+          8.4
+        ]
+      },
+      {
+        "id": "K19",
+        "row": 2,
+        "col": 9,
+        "legend": "L",
+        "xy": [
+          25.555556,
+          -15.25
+        ],
+        "kicad_xy": [
+          54.25556,
+          66.95
+        ],
+        "cap_wh": [
+          4.688889,
+          7.9
+        ],
+        "window_wh": [
+          5.188889,
+          8.4
+        ]
+      },
+      {
+        "id": "K20",
+        "row": 3,
+        "col": 1,
+        "legend": "SH",
+        "xy": [
+          -25.173093,
+          -26.5
+        ],
+        "kicad_xy": [
+          3.52691,
+          78.2
+        ],
+        "cap_wh": [
+          5.453814,
+          7.9
+        ],
+        "window_wh": [
+          5.953814,
+          8.4
+        ]
+      },
+      {
+        "id": "K21",
+        "row": 3,
+        "col": 2,
+        "legend": "Z",
+        "xy": [
+          -18.511017,
+          -26.5
+        ],
+        "kicad_xy": [
+          10.18898,
+          78.2
+        ],
+        "cap_wh": [
+          4.470339,
+          7.9
+        ],
+        "window_wh": [
+          4.970339,
+          8.4
+        ]
+      },
+      {
+        "id": "K22",
+        "row": 3,
+        "col": 3,
+        "legend": "X",
+        "xy": [
+          -12.340678,
+          -26.5
+        ],
+        "kicad_xy": [
+          16.35932,
+          78.2
+        ],
+        "cap_wh": [
+          4.470339,
+          7.9
+        ],
+        "window_wh": [
+          4.970339,
+          8.4
+        ]
+      },
+      {
+        "id": "K23",
+        "row": 3,
+        "col": 4,
+        "legend": "C",
+        "xy": [
+          -6.170339,
+          -26.5
+        ],
+        "kicad_xy": [
+          22.52966,
+          78.2
+        ],
+        "cap_wh": [
+          4.470339,
+          7.9
+        ],
+        "window_wh": [
+          4.970339,
+          8.4
+        ]
+      },
+      {
+        "id": "K24",
+        "row": 3,
+        "col": 5,
+        "legend": "V",
+        "xy": [
+          -0.0,
+          -26.5
+        ],
+        "kicad_xy": [
+          28.7,
+          78.2
+        ],
+        "cap_wh": [
+          4.470339,
+          7.9
+        ],
+        "window_wh": [
+          4.970339,
+          8.4
+        ]
+      },
+      {
+        "id": "K25",
+        "row": 3,
+        "col": 6,
+        "legend": "B",
+        "xy": [
+          6.170339,
+          -26.5
+        ],
+        "kicad_xy": [
+          34.87034,
+          78.2
+        ],
+        "cap_wh": [
+          4.470339,
+          7.9
+        ],
+        "window_wh": [
+          4.970339,
+          8.4
+        ]
+      },
+      {
+        "id": "K26",
+        "row": 3,
+        "col": 7,
+        "legend": "N",
+        "xy": [
+          12.340678,
+          -26.5
+        ],
+        "kicad_xy": [
+          41.04068,
+          78.2
+        ],
+        "cap_wh": [
+          4.470339,
+          7.9
+        ],
+        "window_wh": [
+          4.970339,
+          8.4
+        ]
+      },
+      {
+        "id": "K27",
+        "row": 3,
+        "col": 8,
+        "legend": "M",
+        "xy": [
+          18.511017,
+          -26.5
+        ],
+        "kicad_xy": [
+          47.21102,
+          78.2
+        ],
+        "cap_wh": [
+          4.470339,
+          7.9
+        ],
+        "window_wh": [
+          4.970339,
+          8.4
+        ]
+      },
+      {
+        "id": "K28",
+        "row": 3,
+        "col": 9,
+        "legend": "DEL",
+        "xy": [
+          25.173093,
+          -26.5
+        ],
+        "kicad_xy": [
+          53.87309,
+          78.2
+        ],
+        "cap_wh": [
+          5.453814,
+          7.9
+        ],
+        "window_wh": [
+          5.953814,
+          8.4
+        ]
+      },
+      {
+        "id": "K29",
+        "row": 4,
+        "col": 1,
+        "legend": "FN",
+        "xy": [
+          -25.021844,
+          -37.75
+        ],
+        "kicad_xy": [
+          3.67816,
+          89.45
+        ],
+        "cap_wh": [
+          5.756312,
+          7.9
+        ],
+        "window_wh": [
+          6.256312,
+          8.4
+        ]
+      },
+      {
+        "id": "K30",
+        "row": 4,
+        "col": 2,
+        "legend": "123",
+        "xy": [
+          -17.565532,
+          -37.75
+        ],
+        "kicad_xy": [
+          11.13447,
+          89.45
+        ],
+        "cap_wh": [
+          5.756312,
+          7.9
+        ],
+        "window_wh": [
+          6.256312,
+          8.4
+        ]
+      },
+      {
+        "id": "K31",
+        "row": 4,
+        "col": 3,
+        "legend": ",",
+        "xy": [
+          -11.160373,
+          -37.75
+        ],
+        "kicad_xy": [
+          17.53963,
+          89.45
+        ],
+        "cap_wh": [
+          3.654007,
+          7.9
+        ],
+        "window_wh": [
+          4.154007,
+          8.4
+        ]
+      },
+      {
+        "id": "K32",
+        "row": 4,
+        "col": 4,
+        "legend": "SPACE",
+        "xy": [
+          -0.375412,
+          -37.75
+        ],
+        "kicad_xy": [
+          28.32459,
+          89.45
+        ],
+        "cap_wh": [
+          14.515917,
+          7.9
+        ],
+        "window_wh": [
+          15.015917,
+          8.4
+        ]
+      },
+      {
+        "id": "K33",
+        "row": 4,
+        "col": 5,
+        "legend": ".",
+        "xy": [
+          10.40955,
+          -37.75
+        ],
+        "kicad_xy": [
+          39.10955,
+          89.45
+        ],
+        "cap_wh": [
+          3.654007,
+          7.9
+        ],
+        "window_wh": [
+          4.154007,
+          8.4
+        ]
+      },
+      {
+        "id": "K34",
+        "row": 4,
+        "col": 6,
+        "legend": "ALT",
+        "xy": [
+          16.564435,
+          -37.75
+        ],
+        "kicad_xy": [
+          45.26443,
+          89.45
+        ],
+        "cap_wh": [
+          5.255763,
+          7.9
+        ],
+        "window_wh": [
+          5.755763,
+          8.4
+        ]
+      },
+      {
+        "id": "K35",
+        "row": 4,
+        "col": 7,
+        "legend": "OK",
+        "xy": [
+          24.396158,
+          -37.75
+        ],
+        "kicad_xy": [
+          53.09616,
+          89.45
+        ],
+        "cap_wh": [
+          7.007684,
+          7.9
+        ],
+        "window_wh": [
+          7.507684,
+          8.4
+        ]
+      }
+    ],
+    "window_r": 1.6,
+    "cap_r": 1.35,
+    "radial_gap": 0.25,
+    "underside_z": 21.0,
+    "dome_stack_max": 0.3,
+    "mat_pocket_center": [
+      0,
+      -20.875
+    ],
+    "pocket_wh": [
+      59.1,
+      45.3
+    ],
+    "pocket_depth": 0.75
+  },
+  "ports": [
+    {
+      "id": "SMA",
+      "axis": "+Y",
+      "center_xyz": [
+        -13.0,
+        59.0,
+        11.0
+      ],
+      "section": {
+        "diameter": 6.5
+      },
+      "through_y": [
+        52.0,
+        54.3
+      ],
+      "guard_counterbore_d": 14.0,
+      "guard_depth": 4.7
+    },
+    {
+      "id": "GPS",
+      "axis": "+Y",
+      "center_xyz": [
+        10.0,
+        59.0,
+        11.5
+      ],
+      "section": {
+        "xz": [
+          16.0,
+          13.0
+        ],
+        "r": 1.8
+      },
+      "seat_xz": [
+        18.4,
+        15.4
+      ],
+      "seat_r": 3.0,
+      "depth": 1.55
+    },
+    {
+      "id": "USB-C",
+      "axis": "+X",
+      "center_xyz": [
+        34.0,
+        -18.0,
+        11.5
+      ],
+      "section": {
+        "yz": [
+          12.4,
+          6.6
+        ],
+        "r": 2.5
+      },
+      "seat_yz": [
+        16.4,
+        10.6
+      ],
+      "seat_r": 4.5,
+      "depth": 1.8,
+      "pick_relief_yz": [
+        -26.2,
+        11.5
+      ],
+      "pick_d": 4.0,
+      "boot_inner_x": 29.9,
+      "nominal_bead_interference": 0
+    },
+    {
+      "id": "POWER",
+      "axis": "+X",
+      "center_xyz": [
+        34.0,
+        13.0,
+        11.5
+      ],
+      "section": {
+        "yz": [
+          10.0,
+          4.2
+        ],
+        "r": 0.9
+      },
+      "slider_center_y_range": [
+        11.2,
+        14.8
+      ]
+    },
+    {
+      "id": "SOS",
+      "axis": "+X",
+      "center_xyz": [
+        34.0,
+        32.0,
+        11.5
+      ],
+      "section": {
+        "diameter": 8.0
+      },
+      "counterbore_d": 11.4,
+      "depth": 1.8,
+      "travel": 0.4,
+      "plunger_at_rest_x": 27.25
+    },
+    {
+      "id": "CORD",
+      "axis": "+Z",
+      "center_xyz": [
+        -23.0,
+        -55.3,
+        22.7
+      ],
+      "section": {
+        "diameter": 3.8
+      },
+      "through_z": [
+        0,
+        22.7
+      ],
+      "chamfer": 0.45
+    },
+    {
+      "id": "LED",
+      "axis": "+Z",
+      "center_xyz": [
+        -24.0,
+        6.0,
+        22.7
+      ],
+      "section": {
+        "diameter": 3.2
+      },
+      "seat_d": 4.6,
+      "seat_from_bottom": 1.2,
+      "kicad_xy": [
+        4.7,
+        45.7
+      ]
+    }
+  ],
+  "battery": {
+    "type": "single flat top 18650 / integrated open frame + separate leaf contacts",
+    "axis": "+Y",
+    "center_xyz": [
+      -6.0,
+      0,
+      10.6
+    ],
+    "max_d": 18.2,
+    "max_length": 65.2,
+    "clear_wh": [
+      19.4,
+      69.0
+    ],
+    "contact_slots": [
+      {
+        "xyz": [
+          -6.0,
+          -34.5,
+          10.6
+        ],
+        "width_x": 6.4,
+        "z": [
+          7.1,
+          15.0
+        ],
+        "depth_y": 2.4
+      },
+      {
+        "xyz": [
+          -6.0,
+          34.5,
+          10.6
+        ],
+        "width_x": 6.4,
+        "z": [
+          7.1,
+          15.0
+        ],
+        "depth_y": 2.4
+      }
+    ],
+    "cover_center": [
+      -6.0,
+      0
+    ],
+    "cover_wh": [
+      26.0,
+      85.0
+    ],
+    "cover_t": 1.25,
+    "clearance": 0.3,
+    "tab_centers_x": [
+      -12.0,
+      0.0
+    ],
+    "tab_start_y": 42.5,
+    "tab_span_y": 2.25,
+    "tab_width": 6.0,
+    "tab_z": [
+      1.85,
+      3.45
+    ],
+    "release_xyz": [
+      -6.0,
+      -44.55,
+      0
+    ],
+    "release_wh": [
+      4.6,
+      4.1
+    ],
+    "clip_undercut": 0.6,
+    "clip_z": 9.3,
+    "opening_tilt_deg": 8.6
+  },
+  "reference_aabb": {
+    "pcb": [
+      [
+        -28.7,
+        -51.7,
+        19.9
+      ],
+      [
+        28.7,
+        51.7,
+        20.7
+      ]
+    ],
+    "cell": [
+      [
+        -15.1,
+        -32.6,
+        1.5
+      ],
+      [
+        3.1,
+        32.6,
+        19.7
+      ]
+    ],
+    "epd": [
+      [
+        -29.6,
+        11.4,
+        20.75
+      ],
+      [
+        29.6,
+        40.6,
+        21.75
+      ]
+    ],
+    "GNSS_patch": [
+      [
+        4.0,
+        47.6,
+        5.5
+      ],
+      [
+        16.0,
+        51.6,
+        17.5
+      ]
+    ],
+    "USB_module": [
+      [
+        16.4,
+        -24.5,
+        8.5
+      ],
+      [
+        28.9,
+        -11.5,
+        14.5
+      ]
+    ],
+    "switch_body": [
+      [
+        22.0,
+        6.5,
+        8.5
+      ],
+      [
+        28.9,
+        19.5,
+        14.5
+      ]
+    ],
+    "slider": [
+      [
+        28.9,
+        13.0,
+        9.9
+      ],
+      [
+        33.85,
+        16.6,
+        13.1
+      ]
+    ],
+    "SOS_switch": [
+      [
+        21.0,
+        27.5,
+        7.0
+      ],
+      [
+        27.2,
+        36.5,
+        16.0
+      ]
+    ],
+    "SMA_body": [
+      [
+        -17.6,
+        42.9,
+        6.4
+      ],
+      [
+        -8.4,
+        52.0,
+        15.6
+      ]
+    ],
+    "SMA_barrel": [
+      [
+        -16.15,
+        52.0,
+        7.85
+      ],
+      [
+        -9.85,
+        62.0,
+        14.15
+      ]
+    ],
+    "FPC": [
+      [
+        8.0,
+        9.1,
+        18.9
+      ],
+      [
+        18.0,
+        11.4,
+        21.38
+      ]
+    ],
+    "bolt_1": [
+      [
+        -27.6,
+        45.4,
+        16.05
+      ],
+      [
+        -22.4,
+        50.6,
+        22.9
+      ]
+    ],
+    "insert_1": [
+      [
+        -26.85,
+        46.15,
+        14.9
+      ],
+      [
+        -23.15,
+        49.85,
+        19.9
+      ]
+    ],
+    "bolt_2": [
+      [
+        22.4,
+        45.4,
+        16.05
+      ],
+      [
+        27.6,
+        50.6,
+        22.9
+      ]
+    ],
+    "insert_2": [
+      [
+        23.15,
+        46.15,
+        14.9
+      ],
+      [
+        26.85,
+        49.85,
+        19.9
+      ]
+    ],
+    "bolt_3": [
+      [
+        -27.6,
+        -50.6,
+        16.05
+      ],
+      [
+        -22.4,
+        -45.4,
+        22.9
+      ]
+    ],
+    "insert_3": [
+      [
+        -26.85,
+        -49.85,
+        14.9
+      ],
+      [
+        -23.15,
+        -46.15,
+        19.9
+      ]
+    ],
+    "bolt_4": [
+      [
+        22.4,
+        -50.6,
+        16.05
+      ],
+      [
+        27.6,
+        -45.4,
+        22.9
+      ]
+    ],
+    "insert_4": [
+      [
+        23.15,
+        -49.85,
+        14.9
+      ],
+      [
+        26.85,
+        -46.15,
+        19.9
+      ]
+    ]
+  },
+  "source_parameters": {
+    "width": 68.0,
+    "length": 118.0,
+    "height": 23.0,
+    "radius": 7.0,
+    "floor": 3.6,
+    "bay_w": 58.0,
+    "bay_l": 104.0,
+    "bay_r": 2.0,
+    "board_gap": 0.3,
+    "board_z": 19.9,
+    "board_t": 0.8,
+    "pitch_x": 50.0,
+    "pitch_y": 96.0,
+    "boss_d": 7.8,
+    "insert_d": 3.7,
+    "insert_depth": 5.8,
+    "cap_rise": 0.3,
+    "window_w": 58.0,
+    "window_h": 29.0,
+    "window_y": 26.0,
+    "window_r": 2.0,
+    "door_w": 26.0,
+    "door_l": 85.0,
+    "door_t": 1.25,
+    "door_gap": 0.3,
+    "door_r": 2.0,
+    "cell_x": -6.0,
+    "cell_d": 18.2,
+    "cell_l": 65.2,
+    "cell_z": 10.6,
+    "rail_gap": 19.4,
+    "rail_t": 2.2,
+    "rail_h": 15.0,
+    "stop_gap": 69.0,
+    "stop_t": 2.4,
+    "contact_slot": 6.4,
+    "contact_sill": 7.1,
+    "ledge_z": 1.55,
+    "tab_w": 6.0,
+    "tab_offset": 6.0,
+    "tab_l": 2.25,
+    "tab_t": 1.6,
+    "tab_z": 1.85,
+    "hook_w": 10.0,
+    "beam_t": 1.25,
+    "hook_bite": 0.6,
+    "hook_z": 9.3,
+    "ramp_h": 2.2,
+    "release_w": 4.6,
+    "screw_d": 2.9,
+    "head_d": 5.7,
+    "head_sink": 0.65,
+    "cord_x": -23.0,
+    "cord_y": -55.3,
+    "cord_d": 3.8,
+    "lens_lip": 1.4,
+    "lens_depth": 0.3,
+    "lens_t": 0.5,
+    "lens_gap": 0.2,
+    "panel_relief": 1.1,
+    "panel_margin": 1.1,
+    "led_x": -24.0,
+    "led_y": 6.0,
+    "led_d": 3.2,
+    "key_start": -4.0,
+    "key_dy": 11.25,
+    "key_h": 7.9,
+    "key_r": 1.35,
+    "key_gap": 0.25,
+    "key_span": 55.8,
+    "key_space": 1.7,
+    "key_deck_w": 58.6,
+    "key_deck_h": 44.8,
+    "web_t": 0.45,
+    "web_depth": 0.75,
+    "web_gap": 0.25,
+    "sma_x": -13.0,
+    "sma_z": 11.0,
+    "sma_d": 6.5,
+    "guard_d": 14.0,
+    "guard_depth": 4.7,
+    "gps_x": 10.0,
+    "gps_z": 11.5,
+    "gps_w": 16.0,
+    "gps_h": 13.0,
+    "gps_lip": 1.2,
+    "gps_depth": 1.55,
+    "usb_y": -18.0,
+    "usb_z": 11.5,
+    "usb_w": 12.4,
+    "usb_h": 6.6,
+    "usb_lip": 2.0,
+    "usb_depth": 1.8,
+    "power_y": 13.0,
+    "power_z": 11.5,
+    "power_w": 10.0,
+    "power_h": 4.2,
+    "sos_y": 32.0,
+    "sos_z": 11.5,
+    "sos_d": 8.0,
+    "sos_seat": 11.4,
+    "sos_depth": 1.8,
+    "port_gap": 0.25,
+    "plug_depth": 2.3,
+    "port_inset": 0.25,
+    "pipe_gap": 0.15,
+    "port_r": 1.8,
+    "slot_r": 0.9,
+    "led_flange": 4.6,
+    "rim_t": 1.55,
+    "tab_root": 1.85,
+    "hook_land": 3.5,
+    "hook_back": 1.7,
+    "tab_roof": 1.6,
+    "tab_slide": 2.65,
+    "tab_lift": 0.2,
+    "gps_thickness": 1.3,
+    "plug_r": 2.5,
+    "plug_pull": 4.0,
+    "port_step": 0.5,
+    "boot_stroke": 0.4,
+    "pad_r": 2.0,
+    "key_fillet": 0.6,
+    "edge_bevel": 0.55,
+    "base_round": 2.0,
+    "face_round": 0.85,
+    "grip_pitch": 4.0,
+    "grip_cut": 0.75,
+    "grip_d": 1.35,
+    "grip_low": 4.0,
+    "grip_high": 17.0,
+    "grip_run": 6.0,
+    "belt_z": 18.5,
+    "belt_h": 1.0,
+    "belt_cut": 0.6,
+    "mark_depth": 0.45,
+    "mark_len": 10.0,
+    "mark_pitch": 3.0,
+    "seal_bead": 0.5,
+    "seal_offset": 0.85,
+    "sos_flange": 9.8,
+    "sos_flange_t": 1.25,
+    "grill_span": 29.0,
+    "grill_depth": 0.55,
+    "grill_pitch": 3.4,
+    "grill_w": 1.6,
+    "grill_y": -50.5,
+    "label_x": 18.0,
+    "label_w": 16.0,
+    "label_l": 48.0,
+    "label_depth": 0.5,
+    "grip_count": 21,
+    "strap_bevel": 0.45,
+    "rail_bridge": 2.5,
+    "cap_chamfer": 0.22,
+    "usb_rim": 0.45,
+    "hatch_flute": 0.28,
+    "lens_bevel": 0.12,
+    "pipe_seat": 1.2,
+    "saddle_length": 4.0,
+    "saddle_positions": [
+      -29.0,
+      -12.0,
+      6.0,
+      26.0
+    ],
+    "saddle_edge": 0.05,
+    "board_r": 2.0,
+    "npth": 2.9,
+    "display_w": 59.2,
+    "display_h": 29.2,
+    "display_t": 1.0,
+    "cell_clear": 0.1,
+    "screen_r": 1.4,
+    "hinge_deg": 8.6,
+    "slide_start": 2.4,
+    "tab_bias": 0.28,
+    "flex_x": 13.0,
+    "flex_y": 9.1,
+    "flex_w": 14.0,
+    "flex_h": 1.8,
+    "flex_r": 0.75,
+    "relief_w": 15.6,
+    "relief_h": 4.0,
+    "relief_t": 0.85,
+    "relief_y": 9.85
+  }
+}

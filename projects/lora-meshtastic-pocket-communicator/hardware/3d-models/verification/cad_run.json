@@ -1,0 +1,766 @@
+{
+  "ok": true,
+  "out": ".",
+  "params": {
+    "width": 68.0,
+    "length": 118.0,
+    "height": 23.0,
+    "radius": 7.0,
+    "floor": 3.6,
+    "bay_w": 58.0,
+    "bay_l": 104.0,
+    "bay_r": 2.0,
+    "board_gap": 0.3,
+    "board_z": 19.9,
+    "board_t": 0.8,
+    "pitch_x": 50.0,
+    "pitch_y": 96.0,
+    "boss_d": 7.8,
+    "insert_d": 3.7,
+    "insert_depth": 5.8,
+    "cap_rise": 0.3,
+    "window_w": 58.0,
+    "window_h": 29.0,
+    "window_y": 26.0,
+    "window_r": 2.0,
+    "door_w": 26.0,
+    "door_l": 85.0,
+    "door_t": 1.25,
+    "door_gap": 0.3,
+    "door_r": 2.0,
+    "cell_x": -6.0,
+    "cell_d": 18.2,
+    "cell_l": 65.2,
+    "cell_z": 10.6,
+    "rail_gap": 19.4,
+    "rail_t": 2.2,
+    "rail_h": 15.0,
+    "stop_gap": 69.0,
+    "stop_t": 2.4,
+    "contact_slot": 6.4,
+    "contact_sill": 7.1,
+    "ledge_z": 1.55,
+    "tab_w": 6.0,
+    "tab_offset": 6.0,
+    "tab_l": 2.25,
+    "tab_t": 1.6,
+    "tab_z": 1.85,
+    "hook_w": 10.0,
+    "beam_t": 1.25,
+    "hook_bite": 0.6,
+    "hook_z": 9.3,
+    "ramp_h": 2.2,
+    "release_w": 4.6,
+    "screw_d": 2.9,
+    "head_d": 5.7,
+    "head_sink": 0.65,
+    "cord_x": -23.0,
+    "cord_y": -55.3,
+    "cord_d": 3.8,
+    "lens_lip": 1.4,
+    "lens_depth": 0.3,
+    "lens_t": 0.5,
+    "lens_gap": 0.2,
+    "panel_relief": 1.1,
+    "panel_margin": 1.1,
+    "led_x": -24.0,
+    "led_y": 6.0,
+    "led_d": 3.2,
+    "key_start": -4.0,
+    "key_dy": 11.25,
+    "key_h": 7.9,
+    "key_r": 1.35,
+    "key_gap": 0.25,
+    "key_span": 55.8,
+    "key_space": 1.7,
+    "key_deck_w": 58.6,
+    "key_deck_h": 44.8,
+    "web_t": 0.45,
+    "web_depth": 0.75,
+    "web_gap": 0.25,
+    "sma_x": -13.0,
+    "sma_z": 11.0,
+    "sma_d": 6.5,
+    "guard_d": 14.0,
+    "guard_depth": 4.7,
+    "gps_x": 10.0,
+    "gps_z": 11.5,
+    "gps_w": 16.0,
+    "gps_h": 13.0,
+    "gps_lip": 1.2,
+    "gps_depth": 1.55,
+    "usb_y": -18.0,
+    "usb_z": 11.5,
+    "usb_w": 12.4,
+    "usb_h": 6.6,
+    "usb_lip": 2.0,
+    "usb_depth": 1.8,
+    "power_y": 13.0,
+    "power_z": 11.5,
+    "power_w": 10.0,
+    "power_h": 4.2,
+    "sos_y": 32.0,
+    "sos_z": 11.5,
+    "sos_d": 8.0,
+    "sos_seat": 11.4,
+    "sos_depth": 1.8,
+    "port_gap": 0.25,
+    "plug_depth": 2.3,
+    "port_inset": 0.25,
+    "pipe_gap": 0.15,
+    "port_r": 1.8,
+    "slot_r": 0.9,
+    "led_flange": 4.6,
+    "rim_t": 1.55,
+    "tab_root": 1.85,
+    "hook_land": 3.5,
+    "hook_back": 1.7,
+    "tab_roof": 1.6,
+    "tab_slide": 2.65,
+    "tab_lift": 0.2,
+    "gps_thickness": 1.3,
+    "plug_r": 2.5,
+    "plug_pull": 4.0,
+    "port_step": 0.5,
+    "boot_stroke": 0.4,
+    "pad_r": 2.0,
+    "key_fillet": 0.6,
+    "edge_bevel": 0.55,
+    "base_round": 2.0,
+    "face_round": 0.85,
+    "grip_pitch": 4.0,
+    "grip_cut": 0.75,
+    "grip_d": 1.35,
+    "grip_low": 4.0,
+    "grip_high": 17.0,
+    "grip_run": 6.0,
+    "belt_z": 18.5,
+    "belt_h": 1.0,
+    "belt_cut": 0.6,
+    "mark_depth": 0.45,
+    "mark_len": 10.0,
+    "mark_pitch": 3.0,
+    "seal_bead": 0.5,
+    "seal_offset": 0.85,
+    "sos_flange": 9.8,
+    "sos_flange_t": 1.25,
+    "grill_span": 29.0,
+    "grill_depth": 0.55,
+    "grill_pitch": 3.4,
+    "grill_w": 1.6,
+    "grill_y": -50.5,
+    "label_x": 18.0,
+    "label_w": 16.0,
+    "label_l": 48.0,
+    "label_depth": 0.5,
+    "grip_count": 21,
+    "strap_bevel": 0.45,
+    "rail_bridge": 2.5,
+    "cap_chamfer": 0.22,
+    "usb_rim": 0.45,
+    "hatch_flute": 0.28,
+    "lens_bevel": 0.12,
+    "pipe_seat": 1.2,
+    "saddle_length": 4.0,
+    "saddle_positions": [
+      -29.0,
+      -12.0,
+      6.0,
+      26.0
+    ],
+    "saddle_edge": 0.05,
+    "board_r": 2.0,
+    "npth": 2.9,
+    "display_w": 59.2,
+    "display_h": 29.2,
+    "display_t": 1.0,
+    "cell_clear": 0.1,
+    "screen_r": 1.4,
+    "hinge_deg": 8.6,
+    "slide_start": 2.4,
+    "tab_bias": 0.28,
+    "flex_x": 13.0,
+    "flex_y": 9.1,
+    "flex_w": 14.0,
+    "flex_h": 1.8,
+    "flex_r": 0.75,
+    "relief_w": 15.6,
+    "relief_h": 4.0,
+    "relief_t": 0.85,
+    "relief_y": 9.85
+  },
+  "parts": {
+    "chassis": {
+      "stl": "parts/chassis.stl",
+      "step": "parts/chassis.step",
+      "color": "#25343e"
+    },
+    "fascia": {
+      "stl": "parts/fascia.stl",
+      "step": "parts/fascia.step",
+      "color": "#336067"
+    },
+    "hatch": {
+      "stl": "parts/hatch.stl",
+      "step": "parts/hatch.step",
+      "color": "#354a55"
+    },
+    "keymat": {
+      "stl": "parts/keymat.stl",
+      "step": "parts/keymat.step",
+      "color": "#243039"
+    },
+    "lens": {
+      "stl": "parts/lens.stl",
+      "step": "parts/lens.step",
+      "color": "#dfe5d6"
+    },
+    "lightpipe": {
+      "stl": "parts/lightpipe.stl",
+      "step": "parts/lightpipe.step",
+      "color": "#cef450"
+    },
+    "gps_radome": {
+      "stl": "parts/gps_radome.stl",
+      "step": "parts/gps_radome.step",
+      "color": "#1d2b35"
+    },
+    "usb_boot": {
+      "stl": "parts/usb_boot.stl",
+      "step": "parts/usb_boot.step",
+      "color": "#f0ac32"
+    },
+    "sos": {
+      "stl": "parts/sos.stl",
+      "step": "parts/sos.step",
+      "color": "#f5552e"
+    }
+  },
+  "check": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 5,
+    "parts": [
+      {
+        "name": "chassis",
+        "size_mm": [
+          68.0,
+          118.0,
+          20.7
+        ],
+        "watertight": true,
+        "triangles": 23596,
+        "volume_cm3": 58.957,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 0.0,
+          "p5": 2.2,
+          "median": 7.0,
+          "thin_share": 0.007
+        },
+        "overhang_mm2": 2680.5,
+        "bed_contact_mm2": 4311.3,
+        "overhang_z_mm": [
+          0.0,
+          19.5
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "2680.5 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "fascia",
+        "size_mm": [
+          68.0,
+          118.0,
+          2.0
+        ],
+        "watertight": true,
+        "triangles": 40540,
+        "volume_cm3": 8.107,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.12,
+          "p5": 1.25,
+          "median": 5.93,
+          "thin_share": 0.001
+        },
+        "overhang_mm2": 611.5,
+        "bed_contact_mm2": 4014.3,
+        "overhang_z_mm": [
+          0.1,
+          0.7
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "611.5 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "hatch",
+        "size_mm": [
+          26.0,
+          88.15,
+          11.5
+        ],
+        "watertight": true,
+        "triangles": 2688,
+        "volume_cm3": 2.951,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.04,
+          "p5": 1.67,
+          "median": 25.2,
+          "thin_share": 0.001
+        },
+        "overhang_mm2": 126.3,
+        "bed_contact_mm2": 2047.7,
+        "overhang_z_mm": [
+          0.2,
+          9.3
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "126.3 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "keymat",
+        "size_mm": [
+          58.6,
+          44.8,
+          2.0
+        ],
+        "watertight": true,
+        "triangles": 314668,
+        "volume_cm3": 3.122,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.82,
+          "p5": 2.58,
+          "median": 21.76,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 0.0,
+        "bed_contact_mm2": 2621.8,
+        "issues": []
+      },
+      {
+        "name": "lens",
+        "size_mm": [
+          60.4,
+          31.4,
+          0.5
+        ],
+        "watertight": true,
+        "triangles": 788,
+        "volume_cm3": 0.943,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.13,
+          "p5": 9.1,
+          "median": 31.0,
+          "thin_share": 0.001
+        },
+        "overhang_mm2": 0.0,
+        "bed_contact_mm2": 1887.8,
+        "issues": []
+      },
+      {
+        "name": "lightpipe",
+        "size_mm": [
+          4.3,
+          4.3,
+          2.0
+        ],
+        "watertight": true,
+        "triangles": 1004,
+        "volume_cm3": 0.023,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.2,
+          "p5": 1.29,
+          "median": 2.9,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 0.0,
+        "bed_contact_mm2": 14.5,
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "only 14.5 mm² flat on the bed: poor adhesion, consider a flat base or brim"
+          }
+        ]
+      },
+      {
+        "name": "gps_radome",
+        "size_mm": [
+          17.9,
+          14.9,
+          1.3
+        ],
+        "watertight": true,
+        "triangles": 524,
+        "volume_cm3": 0.338,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.3,
+          "p5": 4.18,
+          "median": 12.49,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 0.0,
+        "bed_contact_mm2": 260.2,
+        "issues": []
+      },
+      {
+        "name": "usb_boot",
+        "size_mm": [
+          10.1,
+          15.9,
+          3.85
+        ],
+        "watertight": true,
+        "triangles": 10556,
+        "volume_cm3": 0.384,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 0.5,
+          "p5": 2.74,
+          "median": 7.02,
+          "thin_share": 0.003
+        },
+        "overhang_mm2": 15.0,
+        "bed_contact_mm2": 128.4,
+        "issues": []
+      },
+      {
+        "name": "sos",
+        "size_mm": [
+          10.9,
+          10.9,
+          6.75
+        ],
+        "watertight": true,
+        "triangles": 9572,
+        "volume_cm3": 0.406,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.15,
+          "p5": 2.5,
+          "median": 6.75,
+          "thin_share": 0.001
+        },
+        "overhang_mm2": 38.9,
+        "bed_contact_mm2": 76.6,
+        "overhang_z_mm": [
+          0.0,
+          5.4
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "38.9 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      }
+    ],
+    "fit": [
+      {
+        "a": "chassis",
+        "b": "fascia",
+        "interference_mm3": -0.0,
+        "min_gap_mm": 0.0,
+        "closest_at": [
+          22.6,
+          -58.3,
+          20.7
+        ],
+        "issues": [
+          {
+            "level": "info",
+            "msg": "the parts touch (faces resting on each other); check that is where they should"
+          }
+        ]
+      },
+      {
+        "a": "chassis",
+        "b": "hatch",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.3,
+        "closest_at": [
+          5.4,
+          -42.8,
+          1.0
+        ]
+      },
+      {
+        "a": "chassis",
+        "b": "keymat",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.3,
+        "closest_at": [
+          29.0,
+          -22.5,
+          20.7
+        ]
+      },
+      {
+        "a": "chassis",
+        "b": "lens",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 1.7,
+        "closest_at": [
+          29.4,
+          27.9,
+          20.7
+        ]
+      },
+      {
+        "a": "chassis",
+        "b": "lightpipe",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 3.328,
+        "closest_at": [
+          -29.0,
+          4.1,
+          19.8
+        ]
+      },
+      {
+        "a": "chassis",
+        "b": "gps_radome",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.0,
+        "closest_at": [
+          1.6,
+          57.5,
+          8.4
+        ],
+        "issues": [
+          {
+            "level": "info",
+            "msg": "the parts touch (faces resting on each other); check that is where they should"
+          }
+        ]
+      },
+      {
+        "a": "chassis",
+        "b": "usb_boot",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.0,
+        "closest_at": [
+          32.2,
+          -25.3,
+          10.2
+        ],
+        "issues": [
+          {
+            "level": "info",
+            "msg": "the parts touch (faces resting on each other); check that is where they should"
+          }
+        ]
+      },
+      {
+        "a": "chassis",
+        "b": "sos",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.25,
+        "closest_at": [
+          29.8,
+          35.2,
+          9.1
+        ]
+      },
+      {
+        "a": "fascia",
+        "b": "hatch",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 9.28,
+        "closest_at": [
+          -8.5,
+          -43.7,
+          20.7
+        ]
+      },
+      {
+        "a": "fascia",
+        "b": "keymat",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.0,
+        "closest_at": [
+          -8.9,
+          -19.5,
+          21.4
+        ],
+        "issues": [
+          {
+            "level": "info",
+            "msg": "the parts touch (faces resting on each other); check that is where they should"
+          }
+        ]
+      },
+      {
+        "a": "fascia",
+        "b": "lens",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.0,
+        "closest_at": [
+          -29.5,
+          29.5,
+          22.4
+        ],
+        "issues": [
+          {
+            "level": "info",
+            "msg": "the parts touch (faces resting on each other); check that is where they should"
+          }
+        ]
+      },
+      {
+        "a": "fascia",
+        "b": "lightpipe",
+        "interference_mm3": -0.0,
+        "min_gap_mm": 0.0,
+        "closest_at": [
+          -25.2,
+          4.5,
+          21.9
+        ],
+        "issues": [
+          {
+            "level": "info",
+            "msg": "the parts touch (faces resting on each other); check that is where they should"
+          }
+        ]
+      },
+      {
+        "a": "fascia",
+        "b": "gps_radome",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 1.75,
+        "closest_at": [
+          12.6,
+          58.4,
+          20.7
+        ]
+      },
+      {
+        "a": "fascia",
+        "b": "usb_boot",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 4.15,
+        "closest_at": [
+          33.2,
+          -17.3,
+          20.7
+        ]
+      },
+      {
+        "a": "fascia",
+        "b": "sos",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 3.752,
+        "closest_at": [
+          32.6,
+          32.0,
+          20.7
+        ]
+      },
+      {
+        "a": "hatch",
+        "b": "keymat",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 9.5,
+        "closest_at": [
+          -5.2,
+          -42.2,
+          11.5
+        ]
+      },
+      {
+        "a": "hatch",
+        "b": "lightpipe",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 19.684,
+        "closest_at": [
+          -18.9,
+          6.9,
+          1.2
+        ]
+      },
+      {
+        "a": "keymat",
+        "b": "lens",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 8.832,
+        "closest_at": [
+          1.3,
+          1.5,
+          21.4
+        ]
+      },
+      {
+        "a": "keymat",
+        "b": "lightpipe",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 2.443,
+        "closest_at": [
+          -24.4,
+          1.4,
+          21.4
+        ]
+      },
+      {
+        "a": "keymat",
+        "b": "usb_boot",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 5.349,
+        "closest_at": [
+          29.2,
+          -19.8,
+          21.0
+        ]
+      },
+      {
+        "a": "lens",
+        "b": "lightpipe",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 2.311,
+        "closest_at": [
+          -23.8,
+          10.3,
+          22.7
+        ]
+      },
+      {
+        "a": "lens",
+        "b": "sos",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 6.005,
+        "closest_at": [
+          27.2,
+          31.7,
+          22.4
+        ]
+      }
+    ]
+  },
+  "sheet": "renders/sheet.png"
+}

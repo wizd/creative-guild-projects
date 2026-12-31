@@ -1,0 +1,12 @@
+M48
+; QuoteClock P2.0 Non-Plated Mechanical Mounting Holes (Phase 1 M2.5)
+METRIC,TZ
+T1C2.900
+%
+G05
+T1
+X3.500Y3.500
+X105.500Y3.500
+X3.500Y73.500
+X105.500Y73.500
+M30

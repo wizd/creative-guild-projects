@@ -1,0 +1,14 @@
+M48
+; ZenSand Mini Controller Rev 1.0 - NPTH Mounting Holes (4x M2.5, 78x48mm)
+METRIC,TZ
+T1C2.900
+%
+G90
+G05
+T1
+X3.500Y3.500
+X81.500Y3.500
+X3.500Y51.500
+X81.500Y51.500
+T0
+M30

@@ -1,0 +1,49 @@
+{
+  "pcb_down_to_tray": {
+    "step_xyz_mm": [
+      0,
+      0,
+      0.25
+    ],
+    "poses": 61,
+    "worst_mm3": 0.0
+  },
+  "loaded_cover_to_pcb": {
+    "step_xyz_mm": [
+      0,
+      0,
+      0.25
+    ],
+    "poses": 61,
+    "worst_mm3": 0.0
+  },
+  "plug_to_unit": {
+    "step_xyz_mm": [
+      0,
+      -0.25,
+      0
+    ],
+    "poses": 45,
+    "worst_mm3": 0.0
+  },
+  "key_to_switch_first_contact": {
+    "step_xyz_mm": [
+      0,
+      0,
+      -0.025
+    ],
+    "poses": 7,
+    "worst_mm3": 0.0
+  },
+  "rigid_snap_without_deflection": {
+    "step_xyz_mm": [
+      0,
+      0,
+      0.25
+    ],
+    "poses": 61,
+    "worst_mm3": 9.052984
+  },
+  "reversed_plug_blocked_mm3": 24.738,
+  "method": "Rigid poses sampled from seated position outward, except key. Blank cap. Positive collision expected for rigid snaps and inverted key only. No deflection simulation."
+}

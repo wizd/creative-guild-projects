@@ -1,0 +1,44 @@
+{
+  "project": "SleepHalo",
+  "slug": "contactless-mmwave-sleep-lamp",
+  "category": "hybrid",
+  "guild": {"batch": 2, "project_number": 58},
+  "phase": 1,
+  "revision": "A",
+  "license": "MIT",
+  "status": "Digital enclosure prototype. Dimensions in mm, angles in degrees. No physical fit, RF, thermal or sleep-performance qualification.",
+  "units": "mm",
+  "datum": {"origin": "centre of foot contact plane", "up": "+Z", "front": "-Y", "rear": "+Y", "right_when_viewed_from_front": "+X", "blender_m_per_unit": 1, "STL_and_3MF": "mm, individually bed oriented"},
+  "envelope": {"diameter_mm": 148, "height_mm": 162, "bounds_mm": [[-74,-74,0],[74,74,162]], "includes": "1 mm silicone foot and crown, excludes power cable"},
+  "print_parts": [
+    {"id":"P01_Keel", "assembled_z":[1,13], "lower_pilot_od":130.9, "pilot_z":[11,13]},
+    {"id":"P02_Veil", "assembled_z":[11,48], "socket_id":131.6, "socket_z":[11,13.35], "outer_radius_formula":"69 - (z-13)*tan(15 deg) for z=13..48", "inner_radius_formula":"outer radius - 1.2/cos(15 deg) for z=14.6..48"},
+    {"id":"P03_Halo", "assembled_z":[46,56], "lower_pilot_od":116.16, "seat_z":48, "emitter_seat_z":50.5, "wire_bore_diameter":66, "shade_pilot_od":105, "shade_pilot_height":5.5},
+    {"id":"P04_Cradle", "assembled_z":[10.6,44], "pcb_keepout_xy":[[-14.5,-55.145],[14.5,-34]], "rail_abs_x":[7.5,14.5], "harness_gap_width":15, "harness_gap_starts_z":14.5, "rail_plane":"y=-50+(z-29.8)*tan(15 deg)"},
+    {"id":"P05_Silk", "assembled_z":[50.5,160], "lower_id":106, "lower_od":108.4, "upper_id":51.6, "upper_od":54, "max_od":148},
+    {"id":"P06_Luna", "assembled_z":[155,162], "pilot_od":50.9, "pilot_id":47.2, "seat_z":160, "max_od":58, "print_rotation_x_deg":180}
+  ],
+  "diffuser": {"part":"P05_Silk", "material":"unfilled milky white PLA", "normal_wall_mm":1.2, "flutes":40, "twist_rad_per_mm":0.0078, "profile":"normal-offset open-ended annular shell, closed solid wall", "mode":"regular perimeter printing, nominal 3 x 0.40 mm. Spiralize OFF", "print_tip":"0.12-0.16 mm layer, inspect upper shoulder overhangs, test a translucent coupon first"},
+  "radar": {
+    "window_part":"P02_Veil", "window_type":"continuous conical annulus, locally normal to centre ray", "normal_wall_mm":1.2, "elevation_deg":15, "azimuth_deg":0, "unit_normal":[0,-0.96592583,0.25881905], "unit_up_in_board_plane":[0,0.25881905,0.96592583], "unit_width":[1,0,0],
+    "window_keepout":{"front_half":"y < 0", "x":[-20,20], "z":[15,46], "material":"single unfilled nonconductive polymer, solid perimeters only", "forbid":["metal","carbon","conductive fillers","foil","cables","fasteners","metallic pigments","extra skins or glue over aperture"], "artwork":"render-only. Leave bare for RF tests"},
+    "fixture":"P04 dual rails, nonconductive edge adhesive only. Depth measured outward from flat board back, including adhesive and components. Check rear protrusions separately.",
+    "module_options":[
+      {"name":"HLK-LD2410B", "GHz":24, "role":"presence, reference proxy in model", "assumed_envelope_whd":[35,7,5], "back_centre":[0,-50,29.8], "rail_shift_mm":0, "min_axis_air_mm":5.3515},
+      {"name":"MR60BHA1", "GHz":60, "role":"alternative breathing/heartbeat evaluation, separate electrical design", "assumed_envelope_whd":[35,30,7], "back_centre":[0,-50.5953,27.5784], "rail_shift_mm":-2.3, "min_axis_air_mm":3.2493}
+    ],
+    "limitations":"Alternative envelopes only, no pin header assumed. Check exact board revision and keepouts, rear component clearance, antenna pattern, insertion loss, multipath and module-specific spacing before freezing. Ray tests cover parallel rays only."
+  },
+  "base": {
+    "foot":{"od":110,"id":94,"z":[0,1]},
+    "ballast":{"pocket_diameter":82.8,"pocket_z":[3,9],"steel_od":82,"steel_thickness":4,"steel_z":[3,7],"clear_to_board":2,"retention":"insulating perimeter adhesive"},
+    "main_pcb":{"diameter":115,"thickness":1.6,"seat_diameter":115.7,"z":[9,10.6],"underside":"flat, no components, insulate ballast", "mount":"perimeter seat, sectors of removable RTV, no hole pattern", "top_clearance_rule":"reserve radar shoe and USB land, central components below z=40"},
+    "usb_c":{"cutout":"rounded rectangle through shell along Y", "width":13,"height":7,"corner_radius":3.1,"x_center":0,"z_center":20,"outward":"+Y", "connector_face_y":67.55,"connector_wh":[9.3,3.2],"support_footprint_xy":[[-7,47],[7,57]],"support_z":[10.6,18],"adapter_proxy_xy":[[-7.5,46],[7.5,60]],"adapter_z":[18,18.4],"note":"dimensioned envelope for a wired socket on an insulating pad. Select or shim to centre, check plug overmold and strain relief."}
+  },
+  "led_ring":{"quantity":24, "package_whd":[5,5,1.5], "type":"RGBWW, warm-white plus RGB-mixed amber setting", "pitch_circle_diameter":84, "angle_step_deg":15,"start_axis":"+X", "package_z":[55,56.5], "mcpcb":{"od":96,"id":70,"z":[53.5,55]}, "aluminium_spreader":{"od":98,"id":68,"z":[50.5,53.5]}, "bond":"thin thermal transfer film, allow for actual tape before fit"},
+  "touch":{"location":"P06 underside", "foil_od":46, "foil_id":34, "foil_z":[159.9,160],"cover_mm":2,"wire":"insulated tail along rear to centre opening, keep out of radar and LEDs. No wire modeled"},
+  "nominal_radial_gaps_mm":{"tray_wall":0.35,"wall_carrier_top":0.3,"carrier_shade":0.5,"shade_crown":0.35,"pcb_seat":0.35,"ballast_seat":0.4},
+  "tolerances":"Nominal CAD. Print mating coupons, measure actual diameters, compensate elephant foot and film build. Keep RF wall and optical path unchanged. No hardware tolerance stack has been certified.",
+  "diffuser_sampling":{"target_normal_offset_mm":1.2,"paired_ray_range_mm":[1.19998,1.20002],"nearest_inner_surface_from_outer_quad_centres_mm":[1.14166,1.20687],"nearest_inner_surface_from_outer_triangle_centres_mm":[1.13818,1.21035],"interpretation":"Nominal wall. Finite facets and curvature change local shortest distances. Inspect variable linewidth slicing before print."},
+  "qa":"geometry.json, validation.json, thickness.json and qa_check.json"
+}

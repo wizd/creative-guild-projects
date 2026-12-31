@@ -1,0 +1,18 @@
+# SleepHalo ESP32-C3 defaults (100% local-edge, zero cloud telemetry)
+CONFIG_IDF_TARGET="esp32c3"
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+
+# Local HTTP server for bedroom dashboard (LAN / SoftAP only)
+CONFIG_HTTPD_MAX_REQ_HDR_LEN=1024
+CONFIG_HTTPD_MAX_URI_LEN=256
+
+# FreeRTOS 1 kHz tick for smooth 25 kHz LED dimming envelopes & touch debounce
+CONFIG_FREERTOS_HZ=1000
+
+# Console via native USB Serial/JTAG (leaves UART0/1 free for mmWave radar)
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+
+# Privacy: disable unnecessary cloud/provisioning services
+CONFIG_ESP_WIFI_SOFTAP_SUPPORT=y

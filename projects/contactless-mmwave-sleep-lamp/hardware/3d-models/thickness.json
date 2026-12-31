@@ -1,0 +1,16 @@
+{
+  "unit": "mm",
+  "method": "P05 exterior quad centres to closest interior triangle, excluding annular ends",
+  "samples": 57600,
+  "min": 1.1416631937026978,
+  "p05": 1.1685458421707153,
+  "median": 1.1955533027648926,
+  "p95": 1.2017748355865479,
+  "max": 1.2068734169006348,
+  "triangle_centres": {
+    "samples": 115200,
+    "min": 1.138180136680603,
+    "median": 1.1946433782577515,
+    "max": 1.2103456258773804
+  }
+}

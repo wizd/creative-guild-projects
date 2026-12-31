@@ -1,0 +1,12 @@
+{
+  "file": "hardware/kicad/mainboard/sleephalo_main.kicad_pcb",
+  "tool": "sleephalo_independent_drc_v1 (KiCad 8 S-exp + geometry verifier)",
+  "footprint_count": 55,
+  "track_count": 170,
+  "via_count": 110,
+  "min_track_width_mm": 0.25,
+  "min_via_drill_mm": 0.3,
+  "error_count": 0,
+  "errors": [],
+  "pass": true
+}

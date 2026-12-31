@@ -1,0 +1,62 @@
+{
+  "parts": {
+    "key": {
+      "stl_is_volume": true,
+      "step_valid": true,
+      "step_mm3": 380.478,
+      "stl_mm3": 380.318,
+      "rebuild_max_dim_delta_mm": 0.002774
+    },
+    "hood": {
+      "stl_is_volume": true,
+      "step_valid": true,
+      "step_mm3": 688.076,
+      "stl_mm3": 688.074,
+      "rebuild_max_dim_delta_mm": 0.0
+    },
+    "tray": {
+      "stl_is_volume": true,
+      "step_valid": true,
+      "step_mm3": 7476.651,
+      "stl_mm3": 7476.356,
+      "rebuild_max_dim_delta_mm": 0.0
+    },
+    "cover": {
+      "stl_is_volume": true,
+      "step_valid": true,
+      "step_mm3": 10017.619,
+      "stl_mm3": 10016.946,
+      "rebuild_max_dim_delta_mm": 0.0
+    },
+    "power": {
+      "stl_is_volume": true,
+      "step_valid": true,
+      "step_mm3": 115.752,
+      "stl_mm3": 115.683,
+      "rebuild_max_dim_delta_mm": 0.001298
+    },
+    "cable_clip": {
+      "stl_is_volume": true,
+      "step_valid": true,
+      "step_mm3": 467.472,
+      "stl_mm3": 467.469,
+      "rebuild_max_dim_delta_mm": 0.0
+    },
+    "wifi": {
+      "stl_is_volume": true,
+      "step_valid": true,
+      "step_mm3": 115.752,
+      "stl_mm3": 115.683,
+      "rebuild_max_dim_delta_mm": 0.001298
+    },
+    "trigger": {
+      "stl_is_volume": true,
+      "step_valid": true,
+      "step_mm3": 115.752,
+      "stl_mm3": 115.683,
+      "rebuild_max_dim_delta_mm": 0.001298
+    }
+  },
+  "assembly_step_valid": true,
+  "svg_path_set_equal": true
+}

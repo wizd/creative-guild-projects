@@ -1,0 +1,19 @@
+{
+  "board": "sleephalo_main",
+  "reference": "mechanical/MECHANICAL_INTERFACE.json (Phase 1 Rev A)",
+  "checks": [
+    {
+      "check": "main_pcb_diameter_mm",
+      "expected": 115.0,
+      "actual": 115.0,
+      "pass": true
+    },
+    {
+      "check": "underside_zero_components",
+      "expected": 0,
+      "actual": 0,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

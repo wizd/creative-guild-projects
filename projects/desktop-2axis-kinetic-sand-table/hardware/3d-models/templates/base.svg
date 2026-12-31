@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="420mm" viewBox="0 0 297 420"><rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" fill="#122f33">
+<text x="12" y="16" text-anchor="start" font-size="6.2">ZENSAND MINI    /    BASE</text>
+<text x="12" y="24" text-anchor="start" font-size="3.6">TOP VIEW     •     1 : 1     •     mm     /     A3     /     100% actual size</text>
+<circle cx="148.5" cy="180" r="117.64" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<path d="M26.86,180 L270.14,180" stroke="#486165" stroke-width="0.16"/>
+<path d="M148.5,58.36 L148.5,301.64" stroke="#486165" stroke-width="0.16"/>
+<text x="148.5" y="54.36" text-anchor="middle" font-size="3.1">+Y    /    REAR</text>
+<text x="256.14" y="186" text-anchor="middle" font-size="3.1">+X</text>
+<circle cx="148.5" cy="180" r="114" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<circle cx="148.5" cy="180" r="14.5" fill="none" stroke="#b14f20" stroke-width="0.34"/>
+<circle cx="148.5" cy="180" r="6.55" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<text x="148.5" y="200" text-anchor="middle" font-size="3.1">P08   |   slot faces -Y</text>
+<rect x="106.0" y="82.5" width="85" height="55" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<text x="148.5" y="108" text-anchor="middle" font-size="3.1">PCB    85 × 55</text>
+<rect x="139.5" y="66.5" width="18" height="15" fill="none" stroke="#b14f20" stroke-width="0.34"/>
+<text x="163.5" y="75" text-anchor="middle" font-size="3.1">P07</text>
+<rect x="73.5" y="176.0" width="10" height="8" fill="none" stroke="#b14f20" stroke-width="0.34"/>
+<text x="78.5" y="190" text-anchor="middle" font-size="3.1">P09</text>
+<circle cx="236.75" cy="180" r="14" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<circle cx="244.75" cy="180" r="2.5" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<text x="236.5" y="156" text-anchor="middle" font-size="3.1">P10</text>
+<text x="148.5" y="265" text-anchor="middle" font-size="3.1">P02    /    FRONT</text>
+<path d="M76.5,180 L80.5,180" stroke="#486165" stroke-width="0.16"/>
+<path d="M78.5,178 L78.5,182" stroke="#486165" stroke-width="0.16"/>
+<path d="M146.5,74 L150.5,74" stroke="#486165" stroke-width="0.16"/>
+<path d="M148.5,72 L148.5,76" stroke="#486165" stroke-width="0.16"/>
+<circle cx="187.5" cy="134" r="3.25" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<path d="M185.5,134 L189.5,134" stroke="#486165" stroke-width="0.16"/>
+<path d="M187.5,132 L187.5,136" stroke="#486165" stroke-width="0.16"/>
+<circle cx="109.5" cy="134" r="3.25" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<path d="M107.5,134 L111.5,134" stroke="#486165" stroke-width="0.16"/>
+<path d="M109.5,132 L109.5,136" stroke="#486165" stroke-width="0.16"/>
+<circle cx="187.5" cy="86" r="3.25" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<path d="M185.5,86 L189.5,86" stroke="#486165" stroke-width="0.16"/>
+<path d="M187.5,84 L187.5,88" stroke="#486165" stroke-width="0.16"/>
+<circle cx="109.5" cy="86" r="3.25" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<path d="M107.5,86 L111.5,86" stroke="#486165" stroke-width="0.16"/>
+<path d="M109.5,84 L109.5,88" stroke="#486165" stroke-width="0.16"/>
+<circle cx="236.75" cy="162.5" r="3.25" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<path d="M234.75,162.5 L238.75,162.5" stroke="#486165" stroke-width="0.16"/>
+<path d="M236.75,160.5 L236.75,164.5" stroke="#486165" stroke-width="0.16"/>
+<circle cx="236.75" cy="197.5" r="3.25" fill="none" stroke="#19484b" stroke-width="0.18"/>
+<path d="M234.75,197.5 L238.75,197.5" stroke="#486165" stroke-width="0.16"/>
+<path d="M236.75,195.5 L236.75,199.5" stroke="#486165" stroke-width="0.16"/>
+<text x="12" y="311.64" text-anchor="start" font-size="3.2">P02   Register the four PCB posts and two motor posts before transferring centres.</text>
+<text x="12" y="317.64" text-anchor="start" font-size="3.2">P07   Align the connector with the rear opening before fixing the support.</text>
+<text x="12" y="323.64" text-anchor="start" font-size="3.2">P08   Centre the bearing tower. Orient the cable notch towards the front.</text>
+<text x="12" y="329.64" text-anchor="start" font-size="3.2">P09   Hall pedestal centred at X -70, Y 0. Check marker polarity first.</text>
+<text x="12" y="393" text-anchor="start" font-size="3.25">Copper outlines mark mounting footprints. Registration only. Do not drill through.</text>
+<path d="M12,405 L112,405" stroke="#486165" stroke-width="0.32"/>
+<path d="M12,405 L12,401" stroke="#486165" stroke-width="0.24"/>
+<path d="M22,405 L22,403" stroke="#486165" stroke-width="0.24"/>
+<path d="M32,405 L32,403" stroke="#486165" stroke-width="0.24"/>
+<path d="M42,405 L42,403" stroke="#486165" stroke-width="0.24"/>
+<path d="M52,405 L52,403" stroke="#486165" stroke-width="0.24"/>
+<path d="M62,405 L62,401" stroke="#486165" stroke-width="0.24"/>
+<path d="M72,405 L72,403" stroke="#486165" stroke-width="0.24"/>
+<path d="M82,405 L82,403" stroke="#486165" stroke-width="0.24"/>
+<path d="M92,405 L92,403" stroke="#486165" stroke-width="0.24"/>
+<path d="M102,405 L102,403" stroke="#486165" stroke-width="0.24"/>
+<path d="M112,405 L112,401" stroke="#486165" stroke-width="0.24"/>
+<text x="118" y="406" text-anchor="start" font-size="3.6">100 mm   /   check scale</text>
+</g></svg>

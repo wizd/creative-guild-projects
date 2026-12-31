@@ -1,0 +1,15 @@
+{
+  "name": "meshdeck-config",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MeshDeck MD55-A Offline WebSerial Configurator & Multi-Hop LoRa Mesh Topology Simulator",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node scripts/build.mjs && node --test tests/unit.test.mjs",
+    "test:e2e": "node tests/e2e.mjs"
+  }
+}

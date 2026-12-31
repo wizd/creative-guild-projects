@@ -1,0 +1,240 @@
+[
+  {
+    "id": "P01",
+    "file": "P01_Isolation_shoe.stl",
+    "size_mm": [
+      206.0,
+      206.0,
+      2.5
+    ],
+    "triangles": 1792,
+    "volume_cm3": 10.9392,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 3.365869189
+  },
+  {
+    "id": "P02",
+    "file": "P02_Saucer.stl",
+    "size_mm": [
+      235.28,
+      235.28,
+      22.0
+    ],
+    "triangles": 11522,
+    "volume_cm3": 127.0163,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 0.001799786
+  },
+  {
+    "id": "P03",
+    "file": "P03_Bamboo_barrel.stl",
+    "size_mm": [
+      240.0,
+      240.0,
+      43.0
+    ],
+    "triangles": 12362,
+    "volume_cm3": 183.8162,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 0.01439375
+  },
+  {
+    "id": "P04",
+    "file": "P04_Light_well.stl",
+    "size_mm": [
+      240.0,
+      240.0,
+      21.0
+    ],
+    "triangles": 17474,
+    "volume_cm3": 189.2048,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 0.027159103
+  },
+  {
+    "id": "P05",
+    "file": "P05_Sand_pan_205.stl",
+    "size_mm": [
+      210.3,
+      210.3,
+      5.0
+    ],
+    "triangles": 4092,
+    "volume_cm3": 74.6546,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 0.009702391
+  },
+  {
+    "id": "P06",
+    "file": "P06_Lift_bezel.stl",
+    "size_mm": [
+      238.0,
+      238.0,
+      3.0
+    ],
+    "triangles": 17408,
+    "volume_cm3": 31.9187,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 0.359362476
+  },
+  {
+    "id": "P07",
+    "file": "P07_IO_block.stl",
+    "size_mm": [
+      18.0,
+      15.0,
+      6.7
+    ],
+    "triangles": 12,
+    "volume_cm3": 1.809,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 50.25
+  },
+  {
+    "id": "P08",
+    "file": "P08_Bearing_tower.stl",
+    "size_mm": [
+      29.0,
+      29.0,
+      23.0
+    ],
+    "triangles": 2084,
+    "volume_cm3": 9.9333,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 0.022888483
+  },
+  {
+    "id": "P09",
+    "file": "P09_Theta_sensor_mount.stl",
+    "size_mm": [
+      10.0,
+      8.0,
+      20.5
+    ],
+    "triangles": 12,
+    "volume_cm3": 1.64,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 40.0
+  },
+  {
+    "id": "P10",
+    "file": "P10_Theta_bridge.stl",
+    "size_mm": [
+      29.0,
+      43.0,
+      3.0
+    ],
+    "triangles": 986,
+    "volume_cm3": 3.3698,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 0.083385003
+  },
+  {
+    "id": "P11",
+    "file": "P11_Theta_pinion_20.stl",
+    "size_mm": [
+      21.814,
+      21.814,
+      5.0
+    ],
+    "triangles": 1244,
+    "volume_cm3": 1.4307,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 0.097031841
+  },
+  {
+    "id": "P12",
+    "file": "P12_Theta_wheel_172.stl",
+    "size_mm": [
+      173.998,
+      173.998,
+      5.0
+    ],
+    "triangles": 12026,
+    "volume_cm3": 94.0986,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 0.004921411
+  },
+  {
+    "id": "P13",
+    "file": "P13_Rho_saddle.stl",
+    "size_mm": [
+      61.0,
+      26.0,
+      10.0
+    ],
+    "triangles": 652,
+    "volume_cm3": 6.732,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 0.075781971
+  },
+  {
+    "id": "P14",
+    "file": "P14_Rho_pinion_24.stl",
+    "size_mm": [
+      25.993,
+      25.993,
+      5.0
+    ],
+    "triangles": 1466,
+    "volume_cm3": 2.113,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 0.10745
+  },
+  {
+    "id": "P15",
+    "file": "P15_Captive_way.stl",
+    "size_mm": [
+      152.0,
+      23.4,
+      16.5
+    ],
+    "triangles": 60,
+    "volume_cm3": 40.1034,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 0.725
+  },
+  {
+    "id": "P16",
+    "file": "P16_Radial_shuttle.stl",
+    "size_mm": [
+      105.044,
+      23.0,
+      10.25
+    ],
+    "triangles": 1448,
+    "volume_cm3": 12.7164,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 0.005294587
+  },
+  {
+    "id": "P17",
+    "file": "P17_Tray_support.stl",
+    "size_mm": [
+      218.9,
+      218.9,
+      4.0
+    ],
+    "triangles": 3072,
+    "volume_cm3": 15.9215,
+    "self_pairs": 0,
+    "nonmanifold": 0,
+    "minimum_triangle_mm2": 3.386961496
+  }
+]

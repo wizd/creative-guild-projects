@@ -1,0 +1,27 @@
+{
+  "project": "MeshDeck MD55-A",
+  "verifier": "deterministic_python_erc_drc_v1",
+  "kicad_cli_executed": false,
+  "kicad_cli_note": "kicad-cli is not installed in this sandbox; validated via deterministic S-expression, ERC, DRC, mechanical-alignment, and RS-274X Gerber checks. Run hardware/scripts/run_kicad_cli.sh on a KiCad 8/9 host for final fab sign-off.",
+  "board_mm": {
+    "width": 57.4,
+    "length": 103.4,
+    "thickness": 0.8,
+    "layers": 4
+  },
+  "summary": {
+    "total_components": 121,
+    "front_flush_key_domes": 35,
+    "back_smt_components": 85,
+    "unique_nets": 113,
+    "tracks": 51,
+    "vias": 30,
+    "gerber_and_drill_files": 11,
+    "max_key_alignment_error_mm": 0.0,
+    "erc_drc_errors": 0,
+    "warnings": 0,
+    "passed": true
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,40 @@
+{
+  "project": "ZenSand Mini",
+  "slug": "desktop-2axis-kinetic-sand-table",
+  "category": "hybrid",
+  "guild": {"batch": 2, "sample": 60, "phase": 1, "license": "MIT", "revision": "1.0-prototype"},
+  "status": "digital design only, physical validation pending",
+  "coordinates": {"length_unit": "mm", "angle_unit": "deg unless tagged rad", "origin": "table centre on desk", "up": "+Z", "rear": "+Y", "theta_zero": "+X", "positive": "CCW seen from above", "rho_zero": "magnet axis on theta centre", "rotating_frame": "P12 at theta = 0; rack translates along local +X", "blend_units": "metres", "glb_units": "metres, Y up, coordinates [x,z,-y]", "print_units": "mm, each part centred XY, min Z=0"},
+  "envelope": {"diameter": 240, "height": 76, "finish": "matte ivory PETG and bamboo finish, optional metallic transfer", "outer_trim_excluded": "surface artwork, apply as flush transfer"},
+  "fixed_stack": [
+    {"id":"P01","name":"foot","z":[0,2.5],"od":206,"id_mm":192,"fit":"bond to P02"},
+    {"id":"P02","name":"base with posts","z":[2.5,24.5],"deck_z":5.5,"outer_seat_z":9,"od":235.28},
+    {"id":"P03","name":"bamboo finish drum","z":[9,52],"od":240,"id_mm":228,"fit":"align +Y to USB and bond lower edge"},
+    {"id":"P04","name":"top light well","z":[52,73],"od":240,"entry_bore":219.4,"tray_pocket":211,"lid_pocket":218.6,"fit":"removable at Z52, thin removable adhesive outside rear duct"},
+    {"id":"P17","name":"lower pan keeper","z":[52,56],"od":218.9,"id_mm":207,"fit":"bond at shoulder after P05, 0.25 radial relief"},
+    {"id":"P05","name":"quartz pan","z":[56,61],"od":210.3,"field_diameter":205,"floor_z":[56,58],"floor_thickness":2,"seat_overlap_radial":1.65,"radial_clearance":0.35,"install":"from below P04 before P17, seal perimeter"},
+    {"id":"OPT","name":"PMMA shield","od":218,"z":[70,73],"thickness":3,"radial_clearance":0.3},
+    {"id":"P06","name":"lift bezel","od":238,"id_mm":203.8,"z":[73,76],"fit":"removable adhesive dots on annulus outside PMMA"}
+  ],
+  "sand": {"media":"washed dry low-dust quartz","grain_range":[0.15,0.3],"initial_mass_g":[40,55],"nominal_visual_surface_z":59.39,"ball":{"diameter":10,"material":"GCr15 ferromagnetic steel","animated_center_z":63.28,"nominal_top_clearance":1.72},"max_test_fill_depth":1.4,"warning":"check lid clearance with piled sand and runout; dust cover carries no external load"},
+  "light": {"type":"5 V warm white COB continuous strip facing inward","cct_K":[2700,3000],"channel_r":[104.9,107.7],"channel_z":[61,68],"strip_max_width":6,"strip_max_thickness":1.5,"diffuser_thickness":1.3,"nominal_length":670,"rear_feed":"+Y at X=0; 4.2 wide return in P04 meets P03 inner duct; leave cut gap at rear"},
+  "motor_common": {"type":"28BYJ-48","count":2,"voltage_V":5,"assumed_case_diameter":28,"case_height":19,"tab_thickness":1,"mount_pitch":35,"output_eccentricity":8,"shaft_diameter":5,"shaft_across_flats":3,"gear_bore_diameter":5.24,"gear_bore_across_flats":3.22,"mesh_module":1,"pressure_angle_deg":20,"face_width":5,"verify":"check vendor offset, tab height, lead bulge and usable double-flat length before printing"},
+  "theta_axis": {
+    "frame":"fixed","case_xy":[88.25,0],"case_z":[5.5,24.5],"shaft_xy":[96.25,0],"holes_xy":[[88.25,-17.5],[88.25,17.5]],"pilot_d":2.54,"mount":{"id":"P10","centre":[88.25,0,27],"size":[29,43,3],"clearance_hole_d":3.4,"head_recess_d":6.12,"fastener":"2 x M3x10 low head"},
+    "gear":{"driver":"P11","driven":"P12","teeth":[20,172],"pitch_diameters":[20,172],"axis_distance":96.25,"z":[29.5,34.5],"motor_output_turns_per_table_turn":-8.6,"profile":"external involute flanks, relieved tooth thickness, straight root approximation"},
+    "support":{"id":"P08","xy":[0,0],"z":[5.5,28.5],"bearing":"608ZZ","bearing_size":[8,22,7],"bearing_z":[21.5,28.5],"bearing_pocket_d":22.2,"rotor_bore_d":8.15,"hollow_axle_od_id_length":[8,5,14],"axle_z":[20.5,34.5],"spacer_z":[28.5,29.5],"assembly":"seat outer race on shoulder and retain outer rim only; bond tube to inner race and rotor with concentric jig; isolate moving races"},
+    "rotary_connection":{"channels":8,"diameter_max":12.5,"body_length_max":14,"bore":13.1,"body_z":[5.5,19.5],"leads":"stationary bundle through side notch at -Y, rotating bundle through tube ID5 and P15 chase; four phases, motor common, sensor V/GND/OUT","status":"sourcing and wire bend radius require sample confirmation"},
+    "home":{"type":"Hall","id":"P09","block_center":[-70,0,15.75],"block_size":[10,8,20.5],"sensor_center":[-70,0,27],"magnet_local_center":[-70,0,30.7],"magnet_d_h":[4,2],"socket_d":4.2,"nominal_face_gap":1.7}
+  },
+  "rho_axis": {
+    "frame":"rotor","case_xy":[0,30.2],"case_z":[21.5,40.5],"shaft_xy":[0,22.2],"holes_xy":[[-17.5,30.2],[17.5,30.2]],"mount":{"id":"P13","deck_center":[0,29,43],"feet_centers_xy":[[-26.7,29],[26.7,29]],"feet_size_xy":[7,23],"foot_z":34.5,"aperture_xy_size":[45,35],"aperture_xy_center":[0,32.5],"fastener":"2 x M3x8 and low nuts"},
+    "pinion":{"id":"P14","teeth":24,"pitch_d":24,"z":[45.5,50.5],"advance_mm_per_turn":75.398223686,"rotation_rad":"rho_mm / 12"},
+    "guide":{"id":"P15","xy_center":[0,-3.4],"footprint":[152,23.4],"base_z":34.5,"deck_z":44.75,"lip_under_z":48.44,"running_gaps":{"below":0.25,"above_flange":0.44,"side":0.34},"fit":"subtract shim or sliding tape thickness from gaps, hand fit before bonding"},
+    "rack":{"id":"P16","travel":[0,88],"pitch_line_y":10,"pitch":3.141592654,"teeth":33,"body_z":[45,51],"flange_z":[45,48],"x_relative_to_magnet":[-96,9.045],"magnet_cup_od":15.6,"magnet_cup_id":12.3,"cup_floor_z":50.25,"limit":"software + home sensor; no positive end stop"},
+    "magnet":{"type":"N52 axial NdFeB","diameter":12,"height":5,"center_local":["rho_mm",0,52.75],"z":[50.25,55.25],"air_to_pan":0.75,"distance_to_top_of_floor":2.75,"distance_to_ball_bottom_demo":3.03},
+    "home":{"type":"Hall","sensor_center":[-7,-10.35,43.3],"pocket_size":[5,3.4,3.2],"magnet_center_at_zero":[-7,-10.28,45.95],"magnet_d_h":[2.5,1.5],"socket_d":2.74,"nominal_face_gap":0.8,"test":"verify trip and release with main magnet installed"}
+  },
+  "control": {"pcb":{"size":[85,55,1.6],"center":[0,70,11.3],"hole_d":2.9,"post_od":6.5,"pilot_d":2.12,"post_top_z":10.5,"hole_pitch":[78,48],"fastener":"4 x M2.5x6","holes_xy":[[-39,46],[39,46],[-39,94],[39,94]],"recommended_component_top_z_max":19},"usb_c":{"orientation":"+Y","shell_window_xz_center":[0,14.35],"window_width_height":[12.4,5.6],"connector_max_size":[10.6,17.8,4.3],"connector_center":[0,110.9,14.35],"block_id":"P07","block_center":[0,106,8.85],"power":"5 V only, current advertised by source must cover measured load, input fuse required"},"scope":"interface and component envelopes, no PCB routing or firmware"},
+  "trajectory": {"demo_seconds":6,"samples":145,"theta_rad":"-1.16 + 2*pi*3.25*u","rho_mm":"3.5 + 9.25*3.25*u","u":"1 - (1 - min(t_demo_s * 24 / 138, 1))^1.48","xy":"rho * [cos(theta), sin(theta)]","file":"spiral.csv","real_time":false,"preformed_border":"12-lobe decorative outer bed, hand rake regions outside 88 mm, not a motor path"},
+  "inspection": {"hardware_tested":false,"print_part_count":17,"mesh_results":"PRINT_CHECK.json","sweep_samples_per_pair":181,"nominal_intersections":{"theta_gear_pair":0,"rho_gear_rack":0,"rack_guide":0},"boundaries":"sampled nominal surfaces only, no tolerance, cable, load, powder or magnetic simulation"}
+}

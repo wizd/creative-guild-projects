@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MeshDeck MD55-A · Off-Grid LoRa Mesh Configurator &amp; Offline Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">MD55-A</div>
+      <div>
+        <h1>MESHDECK <span class="sub">OFF-GRID LORA CONFIGURATOR</span></h1>
+        <p class="tagline">AES-256-CTR + HMAC-SHA256 · WebSerial · 100% Offline Multi-Hop Simulator · MIT</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Workspace Views">
+      <button class="tab active" data-tab="config" role="tab" aria-selected="true">1. 设备配置与密钥 / WebSerial</button>
+      <button class="tab" data-tab="sim" role="tab" aria-selected="false">2. 离线多跳地图仿真 / Mesh Map</button>
+      <button class="tab" data-tab="deck" role="tab" aria-selected="false">3. E-Ink 与 35 键终端 / Hardware</button>
+    </nav>
+    <div class="conn-bar">
+      <span id="conn-pill" class="pill offline">未连接 · OFFLINE</span>
+      <button id="btn-connect-serial" class="btn secondary" title="连接实体 ESP32-S3 USB-C">连接 WebSerial</button>
+      <button id="btn-connect-virtual" class="btn primary">启动虚拟终端</button>
+      <button id="btn-disconnect" class="btn ghost hidden">断开</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: WEBSERIAL CONFIG & CRYPTO LAB -->
+    <section id="panel-config" class="panel active">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head">
+            <h2>射频与节点参数配置 · Radio &amp; Identity</h2>
+            <span class="chip" id="fw-badge">FW: --</span>
+          </div>
+          <form id="config-form" class="form-grid">
+            <label>
+              <span>节点呼号 Callsign (≤12)</span>
+              <input id="cfg-callsign" type="text" maxlength="12" value="BASE-01" required />
+            </label>
+            <label>
+              <span>频道名称 Channel</span>
+              <input id="cfg-channel" type="text" maxlength="16" value="PRIMARY" required />
+            </label>
+            <label>
+              <span>区域频段 Region</span>
+              <select id="cfg-region">
+                <option value="EU868">EU868 (869.525 MHz · Default SMT)</option>
+                <option value="US915">US915 (906.875 MHz · North America)</option>
+                <option value="CN470">CN470 (470.300 MHz · China 470-510)</option>
+                <option value="ISM433">ISM433 (433.920 MHz · 433 MHz Band)</option>
+                <option value="AS923">AS923 (923.200 MHz · Asia-Pacific)</option>
+              </select>
+            </label>
+            <label>
+              <span>载波频率 Frequency (Hz)</span>
+              <input id="cfg-freq" type="number" step="25000" value="869525000" required />
+            </label>
+            <label>
+              <span>扩频因子 SF (7–12)</span>
+              <select id="cfg-sf">
+                <option value="7">SF7 (高速/短距)</option>
+                <option value="8">SF8</option>
+                <option value="9" selected>SF9 (均衡推荐)</option>
+                <option value="10">SF10 (远距)</option>
+                <option value="11">SF11 (超远距)</option>
+                <option value="12">SF12 (极限灵敏度)</option>
+              </select>
+            </label>
+            <label>
+              <span>带宽 Bandwidth (kHz)</span>
+              <select id="cfg-bw">
+                <option value="125" selected>125 kHz</option>
+                <option value="250">250 kHz</option>
+                <option value="500">500 kHz</option>
+              </select>
+            </label>
+            <label>
+              <span>发射功率 TX Power (dBm)</span>
+              <input id="cfg-power" type="number" min="2" max="22" value="14" required />
+            </label>
+            <label>
+              <span>最大跳数 Max Hops (TTL 1–7)</span>
+              <input id="cfg-hops" type="number" min="1" max="7" value="3" required />
+            </label>
+            <label>
+              <span>位置信标周期 Beacon (s)</span>
+              <input id="cfg-beacon" type="number" min="10" max="3600" value="120" required />
+            </label>
+            <label>
+              <span>深睡超时 Deep Sleep (s)</span>
+              <input id="cfg-sleep" type="number" min="10" max="3600" value="60" required />
+            </label>
+
+            <label class="full">
+              <span>256-bit 频道预共享密钥 PSK (64 Hex · 仅存本地 NVS，严禁硬编码)</span>
+              <div class="key-row">
+                <input id="cfg-psk" type="text" class="mono" spellcheck="false" maxlength="64" required />
+                <button type="button" id="btn-gen-psk" class="btn accent">生成随机密钥</button>
+              </div>
+            </label>
+
+            <div class="kpi-strip full">
+              <div class="kpi">
+                <span class="kpi-label">Channel Hash</span>
+                <strong id="kpi-hash" class="mono">0x0000</strong>
+              </div>
+              <div class="kpi">
+                <span class="kpi-label">RX 灵敏度</span>
+                <strong id="kpi-sens">-131.0 dBm</strong>
+              </div>
+              <div class="kpi">
+                <span class="kpi-label">64B 空中时长</span>
+                <strong id="kpi-toa">267.3 ms</strong>
+              </div>
+              <div class="kpi">
+                <span class="kpi-label">18650 预估待机</span>
+                <strong id="kpi-battery">63.5 天</strong>
+              </div>
+            </div>
+
+            <div class="actions full">
+              <button type="submit" id="btn-save-config" class="btn primary">写入设备 NVS (SET_CONFIG)</button>
+              <button type="button" id="btn-export-json" class="btn secondary">导出脱敏配置</button>
+              <span id="config-status" class="status-msg"></span>
+            </div>
+          </form>
+        </div>
+
+        <div class="stack">
+          <div class="card">
+            <div class="card-head">
+              <h2>AES-256-CTR + HMAC-SHA256 帧实验室</h2>
+              <span class="chip ok">Web Crypto 同源算法</span>
+            </div>
+            <div class="lab-box">
+              <div class="key-row">
+                <input id="lab-plaintext" type="text" value="Trail clear. See you at camp." maxlength="200" />
+                <button id="btn-encrypt-frame" class="btn primary" type="button">加密并签名</button>
+                <button id="btn-tamper-test" class="btn danger" type="button">篡改 1-Bit 验证拦截</button>
+              </div>
+              <div class="hex-grid">
+                <div><span class="hex-label">Header (20B)</span><code id="lab-hdr">--</code></div>
+                <div><span class="hex-label">Ciphertext</span><code id="lab-ct">--</code></div>
+                <div><span class="hex-label">HMAC-SHA256 Tag (16B)</span><code id="lab-tag">--</code></div>
+              </div>
+              <div id="lab-verify-out" class="verify-banner">等待加密测试...</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h2>WebSerial JSON 协议终端 (115200 8N1)</h2>
+              <button id="btn-clear-log" class="btn ghost small" type="button">清空</button>
+            </div>
+            <pre id="serial-log" class="terminal" aria-live="polite"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: OFFLINE MULTI-HOP TOPOLOGY SIMULATOR -->
+    <section id="panel-sim" class="panel">
+      <div class="sim-layout">
+        <div class="card map-card">
+          <div class="card-head">
+            <h2>离线等高线地形与多跳洪泛拓扑 · Offline Map (12 × 8 km)</h2>
+            <div class="map-controls">
+              <select id="sim-scenario" aria-label="Terrain Scenario">
+                <option value="ridge">山谷徒步 · Ridge Trail</option>
+                <option value="urban">城市街区 · Urban Grid</option>
+                <option value="alpine">山地搜救 · Alpine SAR</option>
+              </select>
+              <button id="btn-add-node" class="btn secondary small" type="button">+ 添加中继节点</button>
+              <button id="btn-reset-sim" class="btn ghost small" type="button">重置场景</button>
+            </div>
+          </div>
+          <div class="map-wrap">
+            <svg id="topo-svg" viewBox="0 0 720 480" role="img" aria-label="Offline LoRa Mesh Topology Map"></svg>
+          </div>
+          <div class="map-legend">
+            <span><i class="dot origin"></i>源节点 Origin</span>
+            <span><i class="dot reached"></i>已解密送达 Reached</span>
+            <span><i class="dot online"></i>在线中继 Online</span>
+            <span><i class="dot rogue"></i>异密钥隔离 Wrong PSK</span>
+            <span><i class="dot offline"></i>故障/屏蔽 Offline</span>
+            <span class="hint">提示：点击节点选中，可切换故障屏蔽或设为源节点</span>
+          </div>
+        </div>
+
+        <div class="stack">
+          <div class="card">
+            <div class="card-head">
+              <h2>洪泛发包与故障注入控制</h2>
+              <span id="sim-link-count" class="chip">0 Links</span>
+            </div>
+            <div class="sim-form">
+              <label>
+                <span>广播明文消息</span>
+                <input id="sim-msg" type="text" value="Camp 2 water ok, ETA 16:30" maxlength="120" />
+              </label>
+              <div class="actions">
+                <button id="btn-run-flood" class="btn primary" type="button">发送加密广播</button>
+                <button id="btn-run-sos" class="btn danger" type="button">触发 SOS 紧急广播 (TTL≥5)</button>
+              </div>
+              <div id="selected-node-box" class="node-inspector">
+                <strong id="sel-node-title">选中节点：BASE-01</strong>
+                <div class="actions">
+                  <button id="btn-set-origin" class="btn secondary small" type="button">设为发送源</button>
+                  <button id="btn-toggle-online" class="btn ghost small" type="button">故障屏蔽 / 恢复</button>
+                  <button id="btn-toggle-key" class="btn ghost small" type="button">切换同/异密钥</button>
+                </div>
+              </div>
+            </div>
+            <div class="kpi-strip compact">
+              <div class="kpi"><span class="kpi-label">合法节点送达率</span><strong id="sim-delivery">--</strong></div>
+              <div class="kpi"><span class="kpi-label">最大跳数</span><strong id="sim-max-hops">--</strong></div>
+              <div class="kpi"><span class="kpi-label">空中发射</span><strong id="sim-air-tx">--</strong></div>
+              <div class="kpi"><span class="kpi-label">去重防风暴拦截</span><strong id="sim-dedup">--</strong></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h2>逐跳路由与验签事件流</h2>
+              <span id="sim-auth-fails" class="chip">Auth Reject: 0</span>
+            </div>
+            <div class="table-wrap">
+              <table class="hop-table">
+                <thead>
+                  <tr><th>#</th><th>时间</th><th>路径</th><th>跳/TTL</th><th>RSSI</th><th>结果</th></tr>
+                </thead>
+                <tbody id="sim-log-body">
+                  <tr><td colspan="6" class="muted">点击“发送加密广播”运行离线多跳仿真</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: E-INK + 35-KEY HARDWARE DECK PREVIEW -->
+    <section id="panel-deck" class="panel">
+      <div class="grid-2">
+        <div class="card deck-card">
+          <div class="card-head">
+            <h2>MD55-A 实体交互仿真 (2.13" E-Ink + 35 键 QWERTY)</h2>
+            <span class="chip" id="epd-refresh-badge">Full: 1 · Partial: 0</span>
+          </div>
+          <div class="device-shell">
+            <div class="device-bezel">
+              <div class="device-header-silk">
+                <span>MESHDECK</span>
+                <span class="silk-sub">OFF GRID / MD-55</span>
+              </div>
+              <div class="epd-frame">
+                <canvas id="epd-canvas" width="500" height="244" aria-label="2.13 inch E-Ink Screen Preview"></canvas>
+              </div>
+              <div class="led-row">
+                <span id="status-led" class="led-dot"></span>
+                <span>LINK · LORA / GNSS</span>
+                <span id="kbd-mod-indicator" class="mod-badge">abc</span>
+                <button id="btn-hw-sos" class="sos-mini" type="button">SOS</button>
+              </div>
+              <div id="qwerty-grid" class="qwerty-grid" role="group" aria-label="35-Key QWERTY Matrix"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>Phase 1 ↔ Phase 2 机电接口对齐清单</h2>
+            <span class="chip ok">0.000 mm 对齐误差</span>
+          </div>
+          <table class="spec-table">
+            <tbody>
+              <tr><th>板框外形</th><td>57.4 × 103.4 × 0.8 mm (4层 FR4 ENIG, R2.0 圆角)</td></tr>
+              <tr><th>四角安装孔</th><td>4× Ø2.90 mm NPTH @ (3.7,3.7), (53.7,3.7), (3.7,99.7), (53.7,99.7) + Ø8 禁布</td></tr>
+              <tr><th>正面 (F.Cu)</th><td>100% 齐平：仅 35 个 ENIG 锅仔片焊盘，零常规 SMD 突件</td></tr>
+              <tr><th>背面电池禁布</th><td>u = 8.7..36.7 mm, v = 5.7..97.7 mm 严禁布件/露铜（0 侵入）</td></tr>
+              <tr><th>主控与射频</th><td>ESP32-S3-MINI-1-N8 + SX1262 (QFN-24) + 32MHz TCXO + PE4259 + 50Ω CPWG → U.FL/SMA</td></tr>
+              <tr><th>电子纸接口</th><td>14.0 × 1.8 mm FPC 穿板槽 @ (41.7, 42.6) + 背面 24-pin 0.5mm FPC 座 + SSD1680 升压</td></tr>
+              <tr><th>18650 电池管理</th><td>TP4056 1A 充电 + DW01A/FS8205A 双保护 + SY8089 3.3V/2A 高效降压</td></tr>
+              <tr><th>按键矩阵防鬼影</th><td>4 行 × 10 列 + 19 颗 BAT54C 双肖特基二极管（全 35 键独立隔离）</td></tr>
+              <tr><th>外设与安全</th><td>USB-C 侧板排线 + USBLC6 ESD + 5×5mm SMD 蜂鸣器 + 反贴琥珀 LED + GNSS UART</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

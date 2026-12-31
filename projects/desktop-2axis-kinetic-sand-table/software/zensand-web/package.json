@@ -1,0 +1,22 @@
+{
+  "name": "zensand-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ZenSand Mini browser .thr pattern studio, real-time polar sand preview, and playlist WebUI",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "serve": "node server/mock-device-server.mjs",
+    "test:unit": "node --experimental-strip-types --test tests/unit.test.ts",
+    "test:e2e": "node tests/e2e.spec.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}

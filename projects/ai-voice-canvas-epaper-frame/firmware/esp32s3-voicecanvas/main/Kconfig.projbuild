@@ -1,0 +1,33 @@
+menu "VoiceCanvas Configuration"
+
+    config VC_WIFI_SSID
+        string "Wi-Fi SSID"
+        default "YourWiFiSSID"
+
+    config VC_WIFI_PASSWORD
+        string "Wi-Fi Password"
+        default ""
+
+    config VC_SERVER_URL
+        string "VoiceCanvas Server Base URL"
+        default "http://192.168.1.100:8787"
+
+    config VC_DEVICE_ID
+        string "Registered Device ID"
+        default "vc-frame-01"
+
+    config VC_DEVICE_TOKEN
+        string "Device Bearer API Token (from VoiceCanvas Studio)"
+        default ""
+
+    config VC_DEFAULT_SLEEP_SEC
+        int "Fallback Deep-Sleep Interval (seconds)"
+        default 3600
+        range 300 86400
+
+    config VC_MAX_RECORD_SEC
+        int "Maximum Push-To-Talk Recording Duration (seconds)"
+        default 10
+        range 2 15
+
+endmenu

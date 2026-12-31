@@ -1,0 +1,13 @@
+{
+  "name": "quoteclock-portal",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "QuoteClock Captive Portal Web App and Node 22 TypeScript Device Simulator",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.web.json && node scripts/sync_www.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.web.json --noEmit",
+    "start": "node dist/server.js",
+    "test:e2e": "node tests/portal.e2e.mjs"
+  }
+}

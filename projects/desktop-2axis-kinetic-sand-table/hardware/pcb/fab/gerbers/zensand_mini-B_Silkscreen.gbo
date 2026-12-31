@@ -1,0 +1,12 @@
+G04 ZenSand Mini Controller Rev 1.0 (85x55mm, MIT License)*
+%TF.GenerationSoftware,ZenSandMini,Generator,1.0*%
+%TF.FileFunction,Legend,Bot*%
+%TF.SameCoordinates,Original*%
+%FSLAX46Y46*%
+%MOMM*%
+%LPD*%
+%ADD10C,0.1500*%
+D10*
+X2000000Y2000000D02*
+X6000000Y2000000D01*
+M02*

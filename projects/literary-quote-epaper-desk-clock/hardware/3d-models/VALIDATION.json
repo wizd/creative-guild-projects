@@ -1,0 +1,169 @@
+{
+  "STL/01_Mat": {
+    "vertices": 1020,
+    "triangles": 2040,
+    "bounds_mm": [
+      105.4,
+      84.4,
+      3.3
+    ],
+    "volume_mm3": 9545.06825,
+    "max_delta_vs_stl_mm": 0.0,
+    "shells": 1,
+    "boundary_or_bad_edges": 0
+  },
+  "STL/02_Case": {
+    "vertices": 4001,
+    "triangles": 8010,
+    "bounds_mm": [
+      124.00001,
+      104.0,
+      56.0
+    ],
+    "volume_mm3": 180706.75364,
+    "max_delta_vs_stl_mm": 0.0,
+    "shells": 1,
+    "boundary_or_bad_edges": 0
+  },
+  "STL/03_Door": {
+    "vertices": 980,
+    "triangles": 1956,
+    "bounds_mm": [
+      115.0,
+      95.00001,
+      12.5
+    ],
+    "volume_mm3": 47043.13203,
+    "max_delta_vs_stl_mm": 0.0,
+    "shells": 1,
+    "boundary_or_bad_edges": 0
+  },
+  "STL/04_Crown": {
+    "vertices": 9186,
+    "triangles": 18368,
+    "bounds_mm": [
+      22.96382,
+      22.96382,
+      7.15
+    ],
+    "volume_mm3": 2513.99217,
+    "max_delta_vs_stl_mm": 0.0,
+    "shells": 1,
+    "boundary_or_bad_edges": 0
+  },
+  "3MF/01_Mat": {
+    "vertices": 1020,
+    "triangles": 2040,
+    "bounds_mm": [
+      105.4,
+      84.4,
+      3.3
+    ],
+    "volume_mm3": 9545.06949,
+    "max_delta_vs_stl_mm": 3.81e-06,
+    "shells": 1,
+    "boundary_or_bad_edges": 0
+  },
+  "3MF/02_Case": {
+    "vertices": 4001,
+    "triangles": 8010,
+    "bounds_mm": [
+      124.0,
+      104.0,
+      56.0
+    ],
+    "volume_mm3": 180706.75752,
+    "max_delta_vs_stl_mm": 3.81e-06,
+    "shells": 1,
+    "boundary_or_bad_edges": 0
+  },
+  "3MF/03_Door": {
+    "vertices": 980,
+    "triangles": 1956,
+    "bounds_mm": [
+      115.0,
+      95.00001,
+      12.5
+    ],
+    "volume_mm3": 47043.13444,
+    "max_delta_vs_stl_mm": 3.81e-06,
+    "shells": 1,
+    "boundary_or_bad_edges": 0
+  },
+  "3MF/04_Crown": {
+    "vertices": 9186,
+    "triangles": 18368,
+    "bounds_mm": [
+      22.96382,
+      22.96382,
+      7.15
+    ],
+    "volume_mm3": 2513.99216,
+    "max_delta_vs_stl_mm": 9.5e-07,
+    "shells": 1,
+    "boundary_or_bad_edges": 0
+  },
+  "PLATE/01_Mat": {
+    "vertices": 1020,
+    "triangles": 2040,
+    "bounds_mm": [
+      105.4,
+      84.4,
+      3.3
+    ],
+    "volume_mm3": 9545.06949,
+    "max_delta_vs_stl_mm": 3.81e-06,
+    "shells": 1,
+    "boundary_or_bad_edges": 0
+  },
+  "PLATE/02_Case": {
+    "vertices": 4001,
+    "triangles": 8010,
+    "bounds_mm": [
+      124.0,
+      104.0,
+      56.0
+    ],
+    "volume_mm3": 180706.75752,
+    "max_delta_vs_stl_mm": 3.81e-06,
+    "shells": 1,
+    "boundary_or_bad_edges": 0
+  },
+  "PLATE/03_Door": {
+    "vertices": 980,
+    "triangles": 1956,
+    "bounds_mm": [
+      115.0,
+      95.00001,
+      12.5
+    ],
+    "volume_mm3": 47043.13444,
+    "max_delta_vs_stl_mm": 3.81e-06,
+    "shells": 1,
+    "boundary_or_bad_edges": 0
+  },
+  "PLATE/04_Crown": {
+    "vertices": 9186,
+    "triangles": 18368,
+    "bounds_mm": [
+      22.96382,
+      22.96382,
+      7.15
+    ],
+    "volume_mm3": 2513.99216,
+    "max_delta_vs_stl_mm": 9.5e-07,
+    "shells": 1,
+    "boundary_or_bad_edges": 0
+  },
+  "GLB": {
+    "meshes": 27,
+    "triangles": 33688,
+    "images": 2,
+    "materials": 7,
+    "xyz_mm": [
+      132.0,
+      104.0,
+      56.0
+    ]
+  }
+}

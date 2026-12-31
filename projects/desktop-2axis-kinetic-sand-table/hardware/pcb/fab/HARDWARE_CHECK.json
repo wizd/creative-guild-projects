@@ -1,0 +1,41 @@
+{
+  "board_mm": [
+    85.0,
+    55.0,
+    1.6
+  ],
+  "mounting_holes_world_mm": [
+    [
+      -39.0,
+      46.0
+    ],
+    [
+      -39.0,
+      94.0
+    ],
+    [
+      39.0,
+      46.0
+    ],
+    [
+      39.0,
+      94.0
+    ]
+  ],
+  "max_component_height_mm": 4.5,
+  "max_component_top_z_mm": 16.6,
+  "phase1_z_limit_mm": 19,
+  "components_total": 56,
+  "components_populated": 43,
+  "components_dnp": 13,
+  "nets_count": 50,
+  "tracks_count": 193,
+  "vias_count": 74,
+  "erc_errors": 0,
+  "drc_errors": 0,
+  "mech_errors": 0,
+  "fab_errors": 0,
+  "total_errors": 0,
+  "warnings": [],
+  "note": "Verified by deterministic script; run hardware/scripts/kicad_cli_verify.sh on a KiCad 8/9 host for official kicad-cli sign-off."
+}

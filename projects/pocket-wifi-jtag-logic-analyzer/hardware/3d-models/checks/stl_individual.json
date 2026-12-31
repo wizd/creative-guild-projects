@@ -1,0 +1,233 @@
+{
+  "cable_clip": {
+    "name": "cable_clip",
+    "size_mm": [
+      24.14,
+      11.8,
+      6.2
+    ],
+    "watertight": true,
+    "triangles": 580,
+    "volume_cm3": 0.467,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+      "min": 0.93,
+      "p5": 1.65,
+      "median": 1.65,
+      "thin_share": 0.003
+    },
+    "overhang_mm2": 1.9,
+    "bed_contact_mm2": 74.9,
+    "issues": []
+  },
+  "cover": {
+    "name": "cover",
+    "size_mm": [
+      76.0,
+      42.0,
+      11.35
+    ],
+    "watertight": true,
+    "triangles": 88990,
+    "volume_cm3": 10.017,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+      "min": 0.22,
+      "p5": 1.8,
+      "median": 5.62,
+      "thin_share": 0.011,
+      "thin_at": [
+        [
+          23.5,
+          15.2,
+          0.1
+        ],
+        [
+          -29.0,
+          -12.2,
+          0.1
+        ],
+        [
+          16.2,
+          -6.3,
+          0.0
+        ],
+        [
+          37.3,
+          5.9,
+          11.4
+        ],
+        [
+          14.7,
+          -6.8,
+          0.0
+        ]
+      ]
+    },
+    "overhang_mm2": 355.3,
+    "bed_contact_mm2": 2636.3,
+    "overhang_z_mm": [
+      0.1,
+      8.7
+    ],
+    "issues": [
+      {
+        "level": "warn",
+        "msg": "1% of sampled surface is thinner than 1.2 mm (min 0.22); see thin_at, in bed coordinates"
+      },
+      {
+        "level": "warn",
+        "msg": "355.3 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+      }
+    ]
+  },
+  "hood": {
+    "name": "hood",
+    "size_mm": [
+      20.32,
+      8.9,
+      8.8
+    ],
+    "watertight": true,
+    "triangles": 1384,
+    "volume_cm3": 0.688,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+      "min": 0.98,
+      "p5": 1.2,
+      "median": 1.36,
+      "thin_share": 0.004
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 167.7,
+    "issues": []
+  },
+  "key": {
+    "name": "key",
+    "size_mm": [
+      12.4,
+      12.4,
+      3.9
+    ],
+    "watertight": true,
+    "triangles": 9320,
+    "volume_cm3": 0.38,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+      "min": 1.82,
+      "p5": 3.83,
+      "median": 8.22,
+      "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 110.1,
+    "issues": []
+  },
+  "power": {
+    "name": "power",
+    "size_mm": [
+      5.8,
+      5.8,
+      9.72
+    ],
+    "watertight": true,
+    "triangles": 9950,
+    "volume_cm3": 0.116,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+      "min": 1.36,
+      "p5": 3.14,
+      "median": 3.92,
+      "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 8.0,
+    "issues": [
+      {
+        "level": "warn",
+        "msg": "only 8.0 mm\u00b2 flat on the bed: poor adhesion, consider a flat base or brim"
+      }
+    ]
+  },
+  "tray": {
+    "name": "tray",
+    "size_mm": [
+      76.0,
+      42.0,
+      13.85
+    ],
+    "watertight": true,
+    "triangles": 10296,
+    "volume_cm3": 7.476,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+      "min": 1.24,
+      "p5": 1.75,
+      "median": 14.96,
+      "thin_share": 0.0
+    },
+    "overhang_mm2": 16.2,
+    "bed_contact_mm2": 3028.1,
+    "issues": []
+  },
+  "trigger": {
+    "name": "trigger",
+    "size_mm": [
+      5.8,
+      5.8,
+      9.72
+    ],
+    "watertight": true,
+    "triangles": 9950,
+    "volume_cm3": 0.116,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+      "min": 1.36,
+      "p5": 3.2,
+      "median": 3.93,
+      "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 8.0,
+    "issues": [
+      {
+        "level": "warn",
+        "msg": "only 8.0 mm\u00b2 flat on the bed: poor adhesion, consider a flat base or brim"
+      }
+    ]
+  },
+  "wifi": {
+    "name": "wifi",
+    "size_mm": [
+      5.8,
+      5.8,
+      9.72
+    ],
+    "watertight": true,
+    "triangles": 9950,
+    "volume_cm3": 0.116,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+      "min": 1.36,
+      "p5": 3.2,
+      "median": 3.9,
+      "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 8.0,
+    "issues": [
+      {
+        "level": "warn",
+        "msg": "only 8.0 mm\u00b2 flat on the bed: poor adhesion, consider a flat base or brim"
+      }
+    ]
+  }
+}
