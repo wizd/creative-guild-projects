@@ -11,7 +11,7 @@
 
 | 属性 / Field | 信息 / Details |
 |---|---|
-| 类别 / Category | 机械结构 / Mechanical (`mechanical`) |
+| 类别 / Category | 3D 打印 / 3D Print (`3d-print`) |
 | 难度 / Difficulty | ★★★☆☆ (3/5) |
 | 估算成本 / Est. Cost | ¥29 (4×SG90 + M3 + PLA) |
 | 当前状态 / Status | 完整交付 (21 件 STL + Blender 源码 + 清单) |

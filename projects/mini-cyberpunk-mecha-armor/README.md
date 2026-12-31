@@ -11,7 +11,7 @@
 
 | 属性 / Field | 信息 / Details |
 |---|---|
-| 类别 / Category | 机械结构 / Mechanical (`mechanical`) |
+| 类别 / Category | 跨界组合 / Hybrid (`hybrid`) |
 | 难度 / Difficulty | ★★★★☆ (4/5) |
 | 估算成本 / Est. Cost | ¥24 (2×SG90 + 双 LED + PLA) |
 | 当前状态 / Status | 完整交付 (27 件水密零件 + 舵机动效/静态展示双版本) |

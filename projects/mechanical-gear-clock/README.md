@@ -11,7 +11,7 @@
 
 | 属性 / Field | 信息 / Details |
 |---|---|
-| 类别 / Category | 机械结构 / Mechanical (`mechanical`) |
+| 类别 / Category | 3D 打印 / 3D Print (`3d-print`) |
 | 难度 / Difficulty | ★★★★☆ (4/5) |
 | 估算成本 / Est. Cost | ¥10 (PLA + 钢轴参考) |
 | 当前状态 / Status | 完整交付 (Blender 源码 + 36 件 STL + 1:1 钻孔图) |

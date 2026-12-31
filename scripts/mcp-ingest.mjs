@@ -1,0 +1,777 @@
+#!/usr/bin/env node
+/**
+ * Creative Guild — Idempotent MCP & Asset Ingestion CLI
+ *
+ * Publishes all 32 open-source MIT maker projects from this repository to
+ * https://guild.vcorp.ai strictly through:
+ *   - POST /mcp        (whoami, upload_asset, upsert_project, list_projects, delete_project)
+ *   - POST /api/assets (multipart/form-data for 3D models and deliverable files <= 50 MB)
+ *
+ * Credentials are read ONLY from environment variables (never hardcoded or printed):
+ *   GUILD_API_URL   (default: https://guild.vcorp.ai)
+ *   GUILD_API_TOKEN (required for live ingestion or --cleanup-samples)
+ *
+ * Usage:
+ *   node scripts/mcp-ingest.mjs --dry-run
+ *   GUILD_API_TOKEN=... node scripts/mcp-ingest.mjs [--only slug1,slug2] [--report ingest.json]
+ *   GUILD_API_TOKEN=<admin> node scripts/mcp-ingest.mjs --cleanup-samples
+ *   node scripts/mcp-ingest.mjs --verify
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const REPO_ROOT = path.resolve(__dirname, '..');
+const PROJECTS_DIR = path.join(REPO_ROOT, 'projects');
+
+const API_URL = (process.env.GUILD_API_URL || 'https://guild.vcorp.ai').replace(/\/+$/, '');
+const API_TOKEN = (process.env.GUILD_API_TOKEN || '').trim();
+const GITHUB_REPO = 'https://github.com/wizd/creative-guild-projects';
+
+const LEGACY_SAMPLE_SLUGS = [
+  'esp32-co2-monitor',
+  'sensor-dashboard-service',
+  'automatic-plant-waterer',
+  'hand-crank-gear-demo',
+  'esp32-desk-climate-monitor',
+  'low-poly-paper-lamp',
+  'round-bear-plush',
+  'one-piece-phone-stand',
+];
+
+const ALLOWED_FILE_EXTS = new Set([
+  '.jpg', '.jpeg', '.png', '.webp', '.stl', '.glb', '.gltf', '.3mf', '.step',
+  '.pdf', '.zip', '.dxf', '.csv', '.md',
+]);
+
+// Canonical 32-project metadata aligned 1:1 with projects_32_manifest.json
+const CATALOG = [
+  { number: 1, slug: 'desktop-weather-station-case', title_zh: '参数化桌面气象站外壳', title_en: 'Parametric Desktop Weather Station Enclosure', category: '3d-print', difficulty: 2, cost_estimate: 45 },
+  { number: 2, slug: 'modular-screw-organizer', title_zh: '模块化螺丝收纳盒', title_en: 'Modular Screw Organizer Box', category: '3d-print', difficulty: 1, cost_estimate: 3 },
+  { number: 3, slug: 'mechanical-gear-clock', title_zh: '齿轮时钟机构', title_en: 'Mechanical Gear Clock Mechanism', category: '3d-print', difficulty: 4, cost_estimate: 10 },
+  { number: 4, slug: 'mini-4axis-robot-arm', title_zh: '迷你机械臂', title_en: '4-Axis Mini Robotic Arm', category: '3d-print', difficulty: 3, cost_estimate: 29 },
+  { number: 5, slug: 'honeycomb-wall-organizer', title_zh: '蜂巢储物墙挂', title_en: 'Parametric Honeycomb Storage Wall', category: '3d-print', difficulty: 1, cost_estimate: 7 },
+  { number: 6, slug: 'hand-crank-generator', title_zh: '手摇发电机教学模型', title_en: 'Hand-Crank Generator Educational Model', category: '3d-print', difficulty: 3, cost_estimate: 18 },
+  { number: 7, slug: 'pixel-cat-plush', title_zh: '像素猫毛绒玩具', title_en: 'Pixel Cat Plush Toy', category: 'plush', difficulty: 2, cost_estimate: 18 },
+  { number: 8, slug: 'reversible-mood-octopus-plush', title_zh: '章鱼情绪翻转毛绒', title_en: 'Reversible Mood Octopus Plush', category: 'plush', difficulty: 3, cost_estimate: 15 },
+  { number: 9, slug: 'mini-dino-doll-outfit', title_zh: '迷你恐龙娃衣套装', title_en: '20cm Mini Dino Doll Outfit Set', category: 'plush', difficulty: 2, cost_estimate: 12 },
+  { number: 10, slug: 'pet-christmas-cape', title_zh: '宠物圣诞小披风', title_en: 'Pet Christmas Cape (Cat & Small Dog)', category: 'plush', difficulty: 2, cost_estimate: 15 },
+  { number: 11, slug: 'rocket-launchpad-papercraft', title_zh: '火箭发射台纸模', title_en: 'Rocket Launch Pad 3D Papercraft', category: 'papercraft', difficulty: 2, cost_estimate: 6 },
+  { number: 12, slug: 'chinese-dragon-boat-papercraft', title_zh: '中国龙船纸模', title_en: 'Chinese Dragon Boat 3D Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 8 },
+  { number: 13, slug: 'steampunk-airship-papercraft', title_zh: '蒸汽朋克飞艇纸模', title_en: 'Steampunk Airship AETHER Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 6 },
+  { number: 14, slug: 'mini-garden-cottage-papercraft', title_zh: '微缩花园小屋纸模', title_en: 'Miniature Garden Cottage 3D Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 6 },
+  { number: 15, slug: 'esp32-pomodoro-timer', title_zh: 'ESP32 桌面番茄钟', title_en: 'ESP32 Desktop Pomodoro Timer', category: 'electronics', difficulty: 3, cost_estimate: 45 },
+  { number: 16, slug: 'esp32-env-monitor', title_zh: 'ESP32 环境监测仪', title_en: 'ESP32 Environmental Monitor', category: 'electronics', difficulty: 3, cost_estimate: 85 },
+  { number: 17, slug: 'led-matrix-badge', title_zh: 'LED 矩阵徽章', title_en: '8x8 WS2812B LED Matrix Badge', category: 'electronics', difficulty: 4, cost_estimate: 75 },
+  { number: 18, slug: 'esp32-bluetooth-speaker', title_zh: 'ESP32 蓝牙音箱', title_en: 'ESP32 Bluetooth Stereo Speaker', category: 'electronics', difficulty: 4, cost_estimate: 91 },
+  { number: 19, slug: 'smart-companion-hardware', title_zh: '执行力小达人 V1', title_en: 'Action Hero V1 Desktop Companion', category: 'hybrid', difficulty: 5, cost_estimate: 176 },
+  { number: 20, slug: 'smart-plant-care-enclosure', title_zh: '智能植物养护器', title_en: 'Smart Plant Watering & Care Station', category: 'hybrid', difficulty: 3, cost_estimate: 50 },
+  { number: 21, slug: 'desktop-air-quality-lamp-enclosure', title_zh: '桌面空气质量灯', title_en: 'Desktop Air Quality Ambient Lamp', category: 'hybrid', difficulty: 3, cost_estimate: 85 },
+  { number: 22, slug: 'eink-weather-frame-enclosure', title_zh: '电子墨水天气屏', title_en: 'E-Ink Weather Display Frame', category: 'hybrid', difficulty: 3, cost_estimate: 95 },
+  { number: 23, slug: 'wifi-pixel-clock-enclosure', title_zh: 'WiFi 像素时钟', title_en: 'WiFi 16x16 Pixel Clock', category: 'hybrid', difficulty: 3, cost_estimate: 115 },
+  { number: 24, slug: 'mini-cyberpunk-mecha-armor', title_zh: '迷你赛博朋克机甲', title_en: 'Articulated Mini Cyberpunk Mech', category: 'hybrid', difficulty: 4, cost_estimate: 24 },
+  { number: 25, slug: 'family-task-board', title_zh: '家庭任务看板', title_en: 'Family Task Board (Next.js + ESP32-S3)', category: 'online-service', difficulty: 4, cost_estimate: 78 },
+  { number: 26, slug: 'pet-auto-feeder-enclosure', title_zh: '宠物自动喂食器', title_en: 'Smart Automatic Pet Feeder', category: 'online-service', difficulty: 3, cost_estimate: 80 },
+  { number: 27, slug: 'smart-doorbell-enclosure', title_zh: '智能门铃', title_en: 'ESP32-CAM Smart Video Doorbell', category: 'online-service', difficulty: 3, cost_estimate: 90 },
+  { number: 28, slug: 'garden-waterer-controller-box', title_zh: '远程花园浇水器', title_en: 'Remote 4-Zone Smart Garden Irrigator', category: 'online-service', difficulty: 3, cost_estimate: 120 },
+  { number: 29, slug: 'wooden-marble-run-track', title_zh: '木质弹珠轨道', title_en: 'Laser-Cut Wooden Marble Run Track', category: 'mechanical', difficulty: 3, cost_estimate: 20 },
+  { number: 30, slug: 'desktop-cam-automata', title_zh: '桌面机械凸轮自动机', title_en: 'TIDE Desktop Cam Automata (Whale & Waves)', category: 'mechanical', difficulty: 3, cost_estimate: 12 },
+  { number: 31, slug: 'iot-aquarium-controller-ip65-case', title_zh: '物联网鱼缸控制器', title_en: 'IoT Smart Aquarium Controller', category: 'hybrid', difficulty: 4, cost_estimate: 110 },
+  { number: 32, slug: 'modular-robot-chassis', title_zh: '模块化机器人底盘', title_en: 'Modular Dual-Layer Robot Chassis & Controller', category: 'hybrid', difficulty: 4, cost_estimate: 145 },
+];
+
+// Supplemental real-cost BOM breakdowns for JLCPCB/LCSC part-only BOMs (sourced from each project's REPORT.md)
+const REAL_BOM_OVERRIDES = {
+  'esp32-pomodoro-timer': [
+    { name_zh: 'ESP32-C3-MINI-1-N4 主控模组', name_en: 'ESP32-C3-MINI-1-N4 MCU Module', qty: 1, unit: 'pcs', unit_price: 15 },
+    { name_zh: '0.96寸 I2C OLED 显示屏', name_en: '0.96" I2C OLED Display', qty: 1, unit: 'pcs', unit_price: 9 },
+    { name_zh: '旋转编码器 + WS2812B LED + 蜂鸣器', name_en: 'Rotary Encoder + WS2812B LEDs + Buzzer', qty: 1, unit: 'set', unit_price: 7 },
+    { name_zh: 'TP4056/DW01A 充放电保护及贴片阻容件', name_en: 'TP4056/DW01A Power Path & SMD Passives', qty: 1, unit: 'set', unit_price: 8 },
+    { name_zh: '双层打样 PCB (嘉立创 Gerber)', name_en: '2-Layer PCB (JLCPCB Gerber)', qty: 1, unit: 'pcs', unit_price: 6 },
+  ],
+  'esp32-env-monitor': [
+    { name_zh: 'ESP32-S3-MINI-1-N8 主控模组', name_en: 'ESP32-S3-MINI-1-N8 MCU Module', qty: 1, unit: 'pcs', unit_price: 22 },
+    { name_zh: 'BME280 温湿度气压传感器', name_en: 'BME280 Temp/Humidity/Pressure Sensor', qty: 1, unit: 'pcs', unit_price: 12 },
+    { name_zh: 'BH1750 光照传感器 + PMS5003 PM2.5 模组', name_en: 'BH1750 Light Sensor + PMS5003 PM2.5 Module', qty: 1, unit: 'set', unit_price: 32 },
+    { name_zh: 'OLED 屏 + 60×45mm 双层 PCB 及贴片外围件', name_en: 'OLED + 60x45mm 2-Layer PCB & SMD Passives', qty: 1, unit: 'set', unit_price: 19 },
+  ],
+  'led-matrix-badge': [
+    { name_zh: 'ESP32-C3-MINI-1-N4 主控模组', name_en: 'ESP32-C3-MINI-1-N4 MCU Module', qty: 1, unit: 'pcs', unit_price: 22 },
+    { name_zh: 'WS2812B-2020 全彩 LED (8×8 矩阵)', name_en: 'WS2812B-2020 RGB LEDs (8x8 Matrix)', qty: 64, unit: 'pcs', unit_price: 0.65 },
+    { name_zh: '三轴加速度计/IMU (MPU-6050 或 SC7A20)', name_en: 'IMU / 3-Axis Accelerometer (MPU-6050 / SC7A20)', qty: 1, unit: 'pcs', unit_price: 6 },
+    { name_zh: 'USB-C 锂电充放电保护与 50×50mm PCB', name_en: 'USB-C LiPo Charger & 50x50mm PCB', qty: 1, unit: 'set', unit_price: 6 },
+  ],
+  'esp32-bluetooth-speaker': [
+    { name_zh: 'ESP32-WROOM-32E 经典蓝牙主控模组', name_en: 'ESP32-WROOM-32E Classic BT MCU Module', qty: 1, unit: 'pcs', unit_price: 18 },
+    { name_zh: '双路 MAX98357A I2S 功放 + PCM5102A DAC', name_en: 'Dual MAX98357A I2S Amps + PCM5102A DAC', qty: 1, unit: 'set', unit_price: 28 },
+    { name_zh: '80×50mm 双层 PCB + 18650 充放电及贴片件', name_en: '80x50mm 2-Layer PCB + 18650 Charger & SMDs', qty: 1, unit: 'set', unit_price: 23 },
+    { name_zh: '18650 锂电池 + 双扬声器单元', name_en: '18650 Li-ion Cell + Stereo Speakers', qty: 1, unit: 'set', unit_price: 22 },
+  ],
+  'wooden-marble-run-track': [
+    { name_zh: '3 mm 椴木胶合板激光切割件 (19 件轨道结构)', name_en: '3mm Basswood Plywood Laser-Cut Parts (19 pcs)', qty: 1, unit: 'set', unit_price: 12 },
+    { name_zh: 'PLA 3D 打印连接件与闸门 (14 件)', name_en: '3D-Printed PLA Brackets & Gates (14 pcs)', qty: 1, unit: 'set', unit_price: 4 },
+    { name_zh: 'Ø12–16 mm 钢珠/玻璃弹珠 + 木工白乳胶', name_en: '12-16mm Steel/Glass Marbles + Wood Glue', qty: 1, unit: 'set', unit_price: 4 },
+  ],
+  'desktop-air-quality-lamp-enclosure': [
+    { name_zh: 'PLA 底座/灯盘 + 半透明 PETG 柔光灯罩 (~88g)', name_en: 'PLA Base & Translucent PETG Diffuser (~88g)', qty: 1, unit: 'set', unit_price: 8 },
+    { name_zh: 'ESP32-C3 SuperMini 主控板', name_en: 'ESP32-C3 SuperMini Board', qty: 1, unit: 'pcs', unit_price: 15 },
+    { name_zh: 'PMS5003 激光 PM2.5 粉尘传感器', name_en: 'PMS5003 Laser PM2.5 Sensor', qty: 1, unit: 'pcs', unit_price: 52 },
+    { name_zh: 'Ø50mm 12× WS2812B LED 灯环 + 线材紧固件', name_en: '50mm 12x WS2812B Ring + Hardware', qty: 1, unit: 'set', unit_price: 10 },
+  ],
+  'eink-weather-frame-enclosure': [
+    { name_zh: 'PLA 3D 打印桌立相框壳体 (~47g)', name_en: '3D-Printed PLA Desk Frame (~47g)', qty: 1, unit: 'set', unit_price: 5 },
+    { name_zh: '2.9 寸 296×128 黑白红三色电子墨水屏', name_en: '2.9" 296x128 Tri-Color E-Ink Display', qty: 1, unit: 'pcs', unit_price: 62 },
+    { name_zh: 'ESP32-C3 主控板 + 锂电池与开关', name_en: 'ESP32-C3 MCU + LiPo Battery & Switch', qty: 1, unit: 'set', unit_price: 28 },
+  ],
+  'wifi-pixel-clock-enclosure': [
+    { name_zh: 'PLA 3D 打印蜂巢防串光壳体 (~416g)', name_en: '3D-Printed PLA Honeycomb Louver Enclosure (~416g)', qty: 1, unit: 'set', unit_price: 20 },
+    { name_zh: '16×16 WS2812B 柔性 LED 像素矩阵屏', name_en: '16x16 WS2812B Flexible LED Matrix', qty: 1, unit: 'pcs', unit_price: 55 },
+    { name_zh: 'ESP32 主控板 + 5V 电源与电子外围件', name_en: 'ESP32 MCU + 5V PSU & Electronics', qty: 1, unit: 'set', unit_price: 40 },
+  ],
+  'pet-auto-feeder-enclosure': [
+    { name_zh: 'PETG 3D 打印 500 mL 粮仓与闸门结构 (~376g)', name_en: '3D-Printed PETG 500mL Hopper & Gate (~376g)', qty: 1, unit: 'set', unit_price: 15 },
+    { name_zh: 'ESP32 主控板 + MG996R/SG90 舵机', name_en: 'ESP32 MCU + Servo Motor', qty: 1, unit: 'set', unit_price: 35 },
+    { name_zh: '红外对射落粮防堵传感器 + 电源与按键', name_en: 'IR Drop-Detection Sensor + PSU & Button', qty: 1, unit: 'set', unit_price: 30 },
+  ],
+  'smart-doorbell-enclosure': [
+    { name_zh: 'PETG/ASA 防雨壁挂壳体三件套 (~73g)', name_en: 'PETG/ASA Weather-Resistant Enclosure (~73g)', qty: 1, unit: 'set', unit_price: 8 },
+    { name_zh: 'ESP32-CAM 摄像头模组 + 麦克风/功放套件', name_en: 'ESP32-CAM Module + Mic/Speaker Audio Kit', qty: 1, unit: 'set', unit_price: 55 },
+    { name_zh: 'MicroSD 存储卡 + 按键、防水垫与供电模块', name_en: 'MicroSD Card + Button, Seal & Power Module', qty: 1, unit: 'set', unit_price: 27 },
+  ],
+  'garden-waterer-controller-box': [
+    { name_zh: 'PETG IP54 DIN 导轨控制盒与透明观察盖 (~174g)', name_en: 'PETG IP54 DIN-Rail Control Box (~174g)', qty: 1, unit: 'set', unit_price: 10 },
+    { name_zh: 'ESP32 主控板 + 4 路电磁阀 MOSFET 驱动电路', name_en: 'ESP32 MCU + 4-Zone Valve Driver Circuit', qty: 1, unit: 'set', unit_price: 45 },
+    { name_zh: '电容式土壤湿度传感器 + 12V 电磁阀与电源', name_en: 'Capacitive Soil Sensors + 12V Valves & PSU', qty: 1, unit: 'set', unit_price: 65 },
+  ],
+  'iot-aquarium-controller-ip65-case': [
+    { name_zh: 'PETG IP65 防水底壳 + 透明盖 + O 型圈 (~192g)', name_en: 'PETG IP65 Enclosure + Clear Lid & O-Ring', qty: 1, unit: 'set', unit_price: 12 },
+    { name_zh: '80×60mm 双层控制器 PCB 与 72 颗贴片件 (JLCPCB)', name_en: '80x60mm 2-Layer Controller PCB & SMDs (JLCPCB)', qty: 1, unit: 'set', unit_price: 55 },
+    { name_zh: 'DS18B20 防水水温探头 + pH 探头与继电器', name_en: 'Waterproof DS18B20 Probe + pH Probe & Relays', qty: 1, unit: 'set', unit_price: 43 },
+  ],
+  'modular-robot-chassis': [
+    { name_zh: 'PLA/PETG Ø150mm 双层底盘打印件', name_en: '3D-Printed 150mm Dual-Deck Chassis Parts', qty: 1, unit: 'set', unit_price: 20 },
+    { name_zh: 'N20 编码器减速电机 + Ø65mm 轮组', name_en: 'N20 Encoder Gear Motors + 65mm Wheels', qty: 2, unit: 'pcs', unit_price: 22 },
+    { name_zh: '88×68mm ESP32 电机驱动与传感器扩展板 (KiCad)', name_en: '88x68mm ESP32 Motor & Sensor PCB (KiCad)', qty: 1, unit: 'set', unit_price: 45 },
+    { name_zh: 'HC-SR04 超声波 + 红外巡线 + 双节 18650 供电', name_en: 'HC-SR04 Ultrasonic + IR Line + 2x18650 Power', qty: 1, unit: 'set', unit_price: 36 },
+  ],
+};
+
+function parseCsvLine(line) {
+  const out = [];
+  let cur = '';
+  let inQ = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (inQ) {
+      if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; }
+      else if (ch === '"') inQ = false;
+      else cur += ch;
+    } else {
+      if (ch === '"') inQ = true;
+      else if (ch === ',') { out.push(cur.trim()); cur = ''; }
+      else cur += ch;
+    }
+  }
+  out.push(cur.trim());
+  return out;
+}
+
+function numVal(raw, fallback = 0) {
+  if (raw === undefined || raw === null) return fallback;
+  const m = String(raw).replace(/,/g, '').match(/-?\d+(?:\.\d+)?/);
+  return m ? Number(m[0]) : fallback;
+}
+
+function parseBomFromCsv(slug, csvPath) {
+  if (REAL_BOM_OVERRIDES[slug]) return REAL_BOM_OVERRIDES[slug];
+  if (!fs.existsSync(csvPath)) return [];
+  const raw = fs.readFileSync(csvPath, 'utf8').replace(/^﻿/, '');
+  const lines = raw.split(/\r?\n/).filter((l) => l.trim());
+  if (lines.length < 2) return [];
+  const hdr = parseCsvLine(lines[0]).map((h) => h.toLowerCase());
+  const rows = lines.slice(1).map(parseCsvLine);
+
+  const items = [];
+  for (const r of rows) {
+    const joined = r.join(' ');
+    if (/总计|合计|total|自备工具|可选工具|选用/i.test(r[0] + ' ' + (r[1] || ''))) continue;
+
+    // Standard item,qty,unit,est_cost_cny,notes
+    if (hdr[0] === 'item') {
+      const rawName = r[0] || '';
+      const parts = rawName.split(/\s*\/\s*/);
+      const name_zh = parts[0].slice(0, 115);
+      const name_en = (parts[1] || parts[0]).slice(0, 115);
+      const qty = Math.max(0.01, numVal(r[1], 1));
+      const unit = (r[2] || 'pcs').slice(0, 20);
+      const totalOrUnit = Math.max(0, numVal(r[3], 0));
+      // Most simple BOMs list est_cost_cny as line subtotal
+      const unit_price = qty > 0 ? Number((totalOrUnit / qty).toFixed(2)) : totalOrUnit;
+      if (name_zh) items.push({ name_zh, name_en, qty, unit, unit_price });
+      continue;
+    }
+
+    // #06: ID,部件,Item,规格 Specification,数量 Qty,单位 Unit,估计单价 CNY,估计小计 CNY,备注 Notes
+    if (hdr[0] === 'id' && hdr[1] === '部件') {
+      const qty = Math.max(0.01, numVal(r[4], 1));
+      const unit = (r[5] || 'pcs').slice(0, 20);
+      const up = Math.max(0, numVal(r[6], 0));
+      items.push({ name_zh: (r[1] || r[2]).slice(0, 115), name_en: (r[2] || r[1]).slice(0, 115), qty, unit, unit_price: up });
+      continue;
+    }
+
+    // #07: 采购项,颜色及规格,部位,实裁片数,采购参考,单只裁片净耗或建议起填,参考金额（元）
+    if (hdr[0] === '采购项') {
+      const cost = Math.max(0, numVal(r[6], 0));
+      const name = `${r[0]} (${r[1]})`.slice(0, 115);
+      items.push({ name_zh: name, name_en: name, qty: 1, unit: 'set', unit_price: cost });
+      continue;
+    }
+
+    // #08: 项,物料或工序,规格或部位,每只数量,单位,假设单价（元）,金额（元）
+    if (hdr[0] === '项') {
+      const qty = Math.max(0.01, numVal(r[3], 1));
+      const unit = (r[4] || 'pcs').slice(0, 20);
+      const up = Math.max(0, numVal(r[5], 0));
+      const name = `${r[1]} (${r[2]})`.slice(0, 115);
+      items.push({ name_zh: name, name_en: name, qty, unit, unit_price: up });
+      continue;
+    }
+
+    // #09: 编号,名称,材料或规格,数量,单位,...,分摊估价CNY
+    if (hdr[0] === '编号' && hdr[1] === '名称') {
+      const qty = Math.max(0.01, numVal(r[3], 1));
+      const unit = (r[4] || 'pcs').slice(0, 20);
+      const sub = Math.max(0, numVal(r[9], 0));
+      const name = `${r[1]} — ${r[2]}`.slice(0, 115);
+      items.push({ name_zh: name, name_en: name, qty, unit, unit_price: Number((sub / qty).toFixed(2)) });
+      continue;
+    }
+
+    // #10: 尺码,编号,部位,材料,...,分摊金额_元 (use M size as primary BOM)
+    if (hdr[0] === '尺码') {
+      if (r[0] !== 'M') continue;
+      const qty = Math.max(0.01, numVal(r[7], 1));
+      const unit = (r[8] || 'pcs').slice(0, 20);
+      const sub = Math.max(0, numVal(r[14], 0));
+      const name = `${r[2]} (${r[3]} ${r[4]})`.slice(0, 115);
+      items.push({ name_zh: name, name_en: name, qty, unit, unit_price: Number((sub / qty).toFixed(2)) });
+      continue;
+    }
+
+    // #13 & #14 papercraft
+    if (hdr[0] === '项目') {
+      const is13 = hdr[1] === '类别';
+      const name = is13 ? `${r[2]} (${r[3]})`.slice(0, 115) : `${r[1]} (${r[2]})`.slice(0, 115);
+      const qty = Math.max(0.01, numVal(is13 ? r[4] : r[3], 1));
+      const unit = (is13 ? r[5] : r[4] || 'pcs').slice(0, 20);
+      const up = Math.max(0, numVal(is13 ? r[6] : r[5], 0));
+      if (up > 0) items.push({ name_zh: name, name_en: name, qty, unit, unit_price: up });
+      continue;
+    }
+
+    // #19: category,designator,part_name,spec,...,qty,unit_price_cny_100,...
+    if (hdr[0] === 'category' && hdr[2] === 'part_name') {
+      const qty = Math.max(0.01, numVal(r[6], 1));
+      const up = Math.max(0, numVal(r[7], 0));
+      const name = `${r[2]} (${r[0]})`.slice(0, 115);
+      items.push({ name_zh: name, name_en: name, qty, unit: 'pcs', unit_price: up });
+      continue;
+    }
+
+    // #25: 位号,名称,规格,数量,估价(元),说明
+    if (hdr[0] === '位号') {
+      const qty = Math.max(0.01, numVal(r[3], 1));
+      const sub = Math.max(0, numVal(r[4], 0));
+      const name = `${r[1]} (${r[2]})`.slice(0, 115);
+      items.push({ name_zh: name, name_en: name, qty, unit: 'pcs', unit_price: Number((sub / qty).toFixed(2)) });
+      continue;
+    }
+
+    // #30: 编号,部件,数量,材料,主色建议,...,估算_元
+    if (hdr[0] === '编号' && hdr[1] === '部件') {
+      const qty = Math.max(0.01, numVal(r[2], 1));
+      const sub = Math.max(0, numVal(r[15], 0));
+      const name = `${r[0]} ${r[1]} (${r[3]}/${r[4]})`.slice(0, 115);
+      items.push({ name_zh: name, name_en: name, qty, unit: 'pcs', unit_price: Number((sub / qty).toFixed(2)) });
+      continue;
+    }
+  }
+  return items.slice(0, 40);
+}
+
+function extractReadmeDescriptions(readmePath, fallbackZh, fallbackEn) {
+  if (!fs.existsSync(readmePath)) return { desc_zh: fallbackZh, desc_en: fallbackEn };
+  const txt = fs.readFileSync(readmePath, 'utf8');
+  const mZh = txt.match(/- \*\*中文\*\*：(.+)/);
+  const mEn = txt.match(/- \*\*English\*\*：(.+)/);
+  const zh = (mZh ? mZh[1].trim() : fallbackZh) + '（MIT 协议开源，完整源文件与组装文档见 GitHub 仓库。）';
+  const en = (mEn ? mEn[1].trim() : fallbackEn) + ' (MIT open-source license; full source files and build guides on GitHub.)';
+  return { desc_zh: zh.slice(0, 4800), desc_en: en.slice(0, 4800) };
+}
+
+function walkFiles(dir) {
+  const res = [];
+  if (!fs.existsSync(dir)) return res;
+  for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, ent.name);
+    if (ent.isDirectory()) res.push(...walkFiles(full));
+    else if (ent.isFile()) res.push(full);
+  }
+  return res;
+}
+
+function pickModels(projDir) {
+  const modelsRoot = path.join(projDir, 'hardware', '3d-models');
+  if (!fs.existsSync(modelsRoot)) return { glb: null, stl: null };
+
+  // Prefer top-level GLBs first
+  const topFiles = fs.readdirSync(modelsRoot)
+    .map((n) => path.join(modelsRoot, n))
+    .filter((f) => fs.statSync(f).isFile());
+  const topGlbs = topFiles.filter((f) => f.toLowerCase().endsWith('.glb'));
+  const preferredGlbOrder = ['assembly.glb', 'model.glb', 'draped.glb', 'model_inflated.glb', 'CG11.glb', 'dragon_boat.glb', 'Aether_13.glb', 'Creative_Guild_14.glb'];
+  let glb = null;
+  for (const pref of preferredGlbOrder) {
+    const hit = topGlbs.find((f) => path.basename(f) === pref);
+    if (hit) { glb = hit; break; }
+  }
+  if (!glb && topGlbs.length) glb = topGlbs[0];
+
+  // Pick a clean representative printable STL (50 KB - 10 MB) for manufacturing preview
+  const allStls = walkFiles(modelsRoot)
+    .filter((f) => f.toLowerCase().endsWith('.stl'))
+    .map((f) => ({ f, size: fs.statSync(f).size }))
+    .filter((x) => x.size > 10 * 1024 && x.size < 12 * 1024 * 1024)
+    .sort((a, b) => {
+      // Prefer main body/case/base/wheel/frame/keel over tiny fit tests
+      const score = (p) => {
+        const bn = path.basename(p).toLowerCase();
+        if (/fit|test|pin|spacer|clip|lock/.test(bn)) return 10;
+        if (/bottom|base|body|frame|keel|wheel|deck|lower|front|cell_1|humpback|assembly/.test(bn)) return 1;
+        return 5;
+      };
+      return score(a.f) - score(b.f) || b.size - a.size;
+    });
+  const stl = allStls.length ? allStls[0].f : null;
+  return { glb, stl };
+}
+
+function pickDeliverableFiles(projDir, excludePaths) {
+  const hwDir = path.join(projDir, 'hardware');
+  const all = walkFiles(hwDir)
+    .filter((f) => !excludePaths.has(f))
+    .filter((f) => {
+      const ext = path.extname(f).toLowerCase();
+      const sz = fs.statSync(f).size;
+      return ALLOWED_FILE_EXTS.has(ext) && sz > 0 && sz < 18 * 1024 * 1024;
+    });
+
+  const picked = [];
+  const addFirst = (pred) => {
+    const hit = all.find((f) => !picked.includes(f) && pred(f));
+    if (hit) picked.push(hit);
+  };
+
+  // Always include BOM CSV
+  const bom = path.join(hwDir, 'bom.csv');
+  if (fs.existsSync(bom)) picked.push(bom);
+
+  // Category-relevant key deliverables
+  addFirst((f) => /gerber.*\.zip$/i.test(f));
+  addFirst((f) => /schematic\.pdf$/i.test(f) || /family_board\.pdf$/i.test(f));
+  addFirst((f) => /papercraft_a4_color\.pdf$/i.test(f) || /patterns_a4_1to1\.pdf$/i.test(f));
+  addFirst((f) => /papercraft_a4_coloring\.pdf$/i.test(f) || /patterns_aama\.dxf$/i.test(f));
+  addFirst((f) => /parts\.3mf$/i.test(f));
+  addFirst((f) => /\.pdf$/i.test(f));
+  addFirst((f) => /\.dxf$/i.test(f));
+
+  return picked.slice(0, 4);
+}
+
+function buildPhases(entry, projDir, uploadedAssets) {
+  const cat = entry.category;
+  const ghBase = `${GITHUB_REPO}/tree/main/projects/${entry.slug}`;
+  const hasFirmware = fs.existsSync(path.join(projDir, 'firmware'));
+  const hasPcb = fs.existsSync(path.join(projDir, 'hardware', 'pcb'));
+  const hasSoftware = fs.existsSync(path.join(projDir, 'software'));
+
+  const designFiles = [];
+  const protoFiles = [];
+  const mfgFiles = [];
+  const prodFiles = [
+    { name: `GitHub: projects/${entry.slug}`, url: ghBase },
+    { name: 'README.md (GitHub)', url: `${ghBase}/README.md` },
+    { name: 'Assembly Guide (GitHub)', url: `${ghBase}/docs/assembly-guide.md` },
+  ];
+
+  if (uploadedAssets.glb) {
+    designFiles.push({ name: uploadedAssets.glb.origName, url: uploadedAssets.glb.url });
+  }
+  if (uploadedAssets.stl) {
+    mfgFiles.push({ name: uploadedAssets.stl.origName, url: uploadedAssets.stl.url });
+  }
+  for (const uf of uploadedAssets.files) {
+    const ln = uf.origName.toLowerCase();
+    if (ln.endsWith('.csv')) protoFiles.push({ name: uf.origName, url: uf.url });
+    else if (ln.includes('schematic') || ln.endsWith('.step')) designFiles.push({ name: uf.origName, url: uf.url });
+    else mfgFiles.push({ name: uf.origName, url: uf.url });
+  }
+  if (hasFirmware) protoFiles.push({ name: 'firmware/ (GitHub)', url: `${ghBase}/firmware` });
+  if (hasPcb) mfgFiles.push({ name: 'hardware/pcb/ (GitHub)', url: `${ghBase}/hardware/pcb` });
+  if (hasSoftware) prodFiles.push({ name: 'software/ (GitHub)', url: `${ghBase}/software` });
+
+  const templates = {
+    '3d-print': {
+      design: ['完成参数化 3D 结构建模、公差间隙校核与水密网格验证（0 几何错误），附 GLB 装配模型与源码。', 'Completed parametric 3D structural modeling, clearance checks, and watertight mesh verification with assembly GLB and source files.'],
+      prototype: ['提供公差试片或分件装配检查与完整 BOM 成本测算，便于首次打印快速校准。', 'Includes fit-test geometry, interference checks, and complete BOM cost breakdown for rapid first-print calibration.'],
+      manufacturing: ['可直接导入 Bambu Studio / PrusaSlicer / Cura 使用 0.2 mm 层高、PLA/PETG 免支撑或预设分盘 3MF 切片打印。', 'Ready to slice in Bambu Studio / PrusaSlicer / Cura at 0.2 mm layer height in PLA/PETG using the included STLs and 3MF plates.'],
+      product: ['完整 MIT 开源发布，包含全部 STL/STEP/3MF、参数源码、BOM 与图解组装手册。', 'Released under MIT with full STL/STEP/3MF packages, parametric source, BOM, and illustrated assembly guide.'],
+      assembly: [
+        { title_zh: '下载并核对切片参数', title_en: 'Slice & verify print settings', body_zh: '优先导入 hardware/3d-models/ 中的 3MF 分盘或独立 STL，建议 0.2 mm 层高、3 圈外壁、15–20% 填充。', body_en: 'Import the pre-arranged 3MF plates or individual STLs from hardware/3d-models/ at 0.2 mm layer height, 3 walls, and 15–20% infill.' },
+        { title_zh: '首件公差试配与清理', title_en: 'Test-fit & deburr', body_zh: '先试配卡扣、螺孔或轴套间隙，轻修底面毛边后再组装主结构件。', body_en: 'Test-fit snaps, bores, and clearances first; lightly deburr first-layer edges before final assembly.' },
+        { title_zh: '锁紧紧固件并功能验收', title_en: 'Fasten & verify function', body_zh: '对照 hardware/bom.csv 装入螺钉、电机或电子模块，参照 docs/assembly-guide.md 完成最终测试。', body_en: 'Install screws, motors, or modules per hardware/bom.csv and verify smooth operation using docs/assembly-guide.md.' },
+      ],
+    },
+    'plush': {
+      design: ['完成 3D 版型拓扑建模、分缝规划与充棉/试穿物理仿真，导出可旋转 3D GLB 预览。', 'Completed 3D garment/plush topology, seam placement, and cloth/stuffing simulation with interactive GLB preview.'],
+      prototype: ['完成 1:1 SLIM 展平、对缝长度等长校验与裁片 BOM 分摊成本核算。', 'Verified 1:1 SLIM flattening, seam-length matching, and fabric BOM cost estimation.'],
+      manufacturing: ['提供 1:1 A4 校准打印 PDF、工业 DXF-AAMA R12、切割机 HPGL PLT 与 SVG 矢量纸格。', 'Delivers production-ready 1:1 A4 calibrated PDF, industrial DXF-AAMA R12, HPGL PLT cutter plots, and SVG patterns.'],
+      product: ['完整 MIT 开源纸格包，支持家用打印机手工裁剪或工厂自动裁床批量打样。', 'Full MIT pattern kit ready for home A4 printing or automated factory cutting tables.'],
+      assembly: [
+        { title_zh: '100% 实际大小打印并校验标尺', title_en: 'Print at 100% scale & check ruler', body_zh: '打印 A4 1:1 纸样（关闭缩放），实测页底 100 mm 校准尺误差 ≤ 0.5 mm 后再裁布。', body_en: 'Print the 1:1 A4 pattern at 100% scale (no fit-to-page) and verify the 100 mm calibration bar before cutting fabric.' },
+        { title_zh: '按毛向排料裁剪与对位标记', title_en: 'Cut along nap direction & notch marks', body_zh: '严格沿纸格箭头标注的毛绒顺毛方向排版裁剪，保留 5–7 mm 缝份并标注对位刀口。', body_en: 'Align pattern grain/nap arrows on plush fleece before cutting, preserving seam allowances and alignment notches.' },
+        { title_zh: '车缝拼合、翻面与定型', title_en: 'Sew, turn right-side out & finish', body_zh: '参照 docs/assembly-guide.md 与缝制步骤图依次车缝合片、留返口翻面、填充或缝合软魔术贴。', body_en: 'Follow docs/assembly-guide.md and the sewing step diagram to stitch panels, turn out, stuff or attach low-profile Velcro.' },
+      ],
+    },
+    'papercraft': {
+      design: ['完成低多边形立体结构建模与视觉分色贴图，提供可交互 3D GLB 预览。', 'Completed low-poly 3D structural design and color mapping with interactive GLB preview.'],
+      prototype: ['完成刚体 0 重叠展平、山/谷折线区分与全套编号粘接舌片拓扑校验。', 'Verified zero-overlap rigid unfolding, mountain/valley fold markings, and numbered glue-tab pairing.'],
+      manufacturing: ['交付 300 DPI A4 全彩直打版与黑白亲子涂色版双 PDF，适配 160–200 g/m² 哑光白卡纸。', 'Provides 300 DPI A4 full-color and black-and-white coloring PDFs tailored for 160–200 gsm matte cardstock.'],
+      product: ['完整 MIT 开源立体纸模套件，含单页拼装图与低成本材料清单（约 ¥6–¥8）。', 'Complete MIT 3D papercraft kit with assembly chart and low-cost material list (~6–8 CNY).'],
+      assembly: [
+        { title_zh: '100% 原比例打印卡纸', title_en: 'Print on 180 gsm cardstock at 100%', body_zh: '选用 160–200 g/m² A4 哑光白卡纸，按实际大小单面打印全彩版或涂色版，核对 50 mm 校准尺。', body_en: 'Print color or coloring pages single-sided at 100% scale on 160–200 gsm matte cardstock and check the 50 mm scale bar.' },
+        { title_zh: '压痕折线与精细裁剪', title_en: 'Score fold lines & cut cleanly', body_zh: '用直尺配合无墨圆珠笔沿虚线（山折）和点划线（谷折）预压折痕，再沿实线轮廓裁剪。', body_en: 'Pre-score mountain (dashed) and valley (dash-dot) lines with a ruler and stylus before cutting solid outer lines.' },
+        { title_zh: '按编号粘接舌片拼装', title_en: 'Glue matching numbered tabs', body_zh: '使用白乳胶薄涂舌片，按 docs/assembly-guide.md 顺序逐组粘合对应编号并静置定型。', body_en: 'Apply thin PVA white glue to numbered tabs and join matching pairs step-by-step per docs/assembly-guide.md.' },
+      ],
+    },
+    'electronics': {
+      design: ['完成系统架构、引脚分配与 KiCad 原理图/双层 PCB 布局布线，通过 DRC/ERC 静态校验。', 'Completed system architecture, pinout assignment, and KiCad schematic/2-layer PCB layout passing DRC/ERC checks.'],
+      prototype: ['完成 ESP-IDF/PlatformIO 嵌入式固件、内嵌 Web 界面及主机单元/仿真端到端测试。', 'Completed ESP-IDF/PlatformIO firmware, embedded web UI, and host unit / QEMU / browser E2E verification.'],
+      manufacturing: ['导出嘉立创（JLCPCB）标准 RS-274X Gerber、SMT BOM、CPL 坐标与原理图 PDF（建议先小批打样实测）。', 'Generated JLCPCB-ready Gerber ZIP, SMT BOM, CPL placement file, and schematic PDF (prototype small batch before scaling).'],
+      product: ['完整 MIT 开源硬件与固件仓库，支持一键克隆编译、打板贴片与二次开发。', 'Complete MIT open-source hardware + firmware repository ready for fabrication, flashing, and community forks.'],
+      assembly: [
+        { title_zh: '嘉立创下单打板与元器件核对', title_en: 'Order PCB/SMT & inspect components', body_zh: '将 hardware/pcb/ 下的 Gerber 压缩包、BOM 与 CPL 上传至嘉立创，核对贴片极性与旋转角后下单试产 2–5 片。', body_en: 'Upload the Gerber ZIP, BOM, and CPL from hardware/pcb/ to JLCPCB, verify part orientations, and order a 2–5 board prototype.' },
+        { title_zh: '上电检查与手工焊件装配', title_en: 'Power-rail check & hand-solder headers', body_zh: '先测 5V/3.3V 电源轨无短路，再按 docs/assembly-guide.md 焊接排针、屏幕、电池座或传感器模块。', body_en: 'Check 5V/3.3V rails for shorts before hand-soldering headers, displays, batteries, or external sensors per docs/assembly-guide.md.' },
+        { title_zh: '编译烧录固件与 Web 联调', title_en: 'Flash firmware & verify Web UI', body_zh: '进入 firmware/ 按说明编译并烧录 ESP32 固件，配网后打开设备内置 Web 页面完成传感器与功能自检。', body_en: 'Build and flash the ESP32 firmware from firmware/, connect Wi-Fi, and run self-tests via the embedded Web dashboard.' },
+      ],
+    },
+    'mechanical': {
+      design: ['完成纯机械运动机构建模（凸轮/齿轮/重力轨道）、运动干涉与相位校验，提供 3D GLB 预览。', 'Completed pure-mechanical kinematic modeling (cams/gears/gravity tracks), motion clearance checks, and 3D GLB preview.'],
+      prototype: ['提供公差试件、完整分件表与材料成本估算，确保无电机无电池纯机械顺滑运行。', 'Includes tolerance fit-test gauges, full parts manifest, and cost estimate for smooth motor-free mechanical motion.'],
+      manufacturing: ['提供全套水密分件 STL / 3MF 分盘或激光切割 DXF 排料图，支持 3D 打印与激光加工直接出件。', 'Ships watertight part STLs, 3MF build plates, and/or laser-cut DXF layouts ready for immediate fabrication.'],
+      product: ['完整 MIT 开源机械教具与桌面摆件项目，附零件编号图与分步装配说明。', 'Complete MIT open-source kinetic desktop model with part callout map and step-by-step build instructions.'],
+      assembly: [
+        { title_zh: '加工全部结构件与传动件', title_en: 'Fabricate structural & drive parts', body_zh: '按 hardware/3d-models/ 中的 3MF/STL 或 DXF 加工全部零件，优先打印公差试片确认轴孔顺滑度。', body_en: 'Print the 3MF/STL plates or laser-cut DXF sheets in hardware/3d-models/, starting with the tolerance fit-test piece.' },
+        { title_zh: '按相位顺序安装轴系与轨道', title_en: 'Assemble shafts, cams & tracks in phase', body_zh: '对照 docs/assembly-guide.md 与编号图依次安装主轴、隔套、偏心轮或坡道支撑，确保零卡滞。', body_en: 'Mount shafts, spacers, cams, or track supports in exact phase order per docs/assembly-guide.md for friction-free motion.' },
+        { title_zh: '试转调校与锁定端帽', title_en: 'Spin-test & lock end caps', body_zh: '手动摇动或滚珠测试多圈确认动作连贯后，再对固定接头与端帽点胶锁固。', body_en: 'Crank or run marbles through multiple smooth cycles before bonding fixed joints and end caps.' },
+      ],
+    },
+    'hybrid': {
+      design: ['机电一体联合设计：参数化 3D 打印壳体/底盘与 ESP32 电子系统、KiCad 电路严格机械包络对齐。', 'Co-designed electro-mechanical architecture aligning parametric 3D-printed enclosures/chassis with ESP32 electronics and KiCad PCBs.'],
+      prototype: ['完成壳体 3D 验证 + ESP32 固件交叉编译/单元测试 + 离线 Web 监控界面全链路验证。', 'Completed 3D mechanical verification plus ESP32 firmware unit tests, cross-compilation, and web dashboard validation.'],
+      manufacturing: ['完整覆盖 3D 打印 STL/3MF/STEP、KiCad 原理图/PCB/Gerber 及结构+电子全量 BOM。', 'Delivers complete 3D-printable STL/3MF/STEP parts, KiCad schematics/PCBs/Gerbers, and unified mechanical + electronic BOMs.'],
+      product: ['完整 MIT 开源跨界整机项目（不再区分 Phase 1/2），一站式下载结构、电路与固件复刻。', 'Complete MIT open-source hybrid system uniting mechanical CAD, electronics, firmware, and web UI in one repository.'],
+      assembly: [
+        { title_zh: '打印壳体结构并核对装配孔位', title_en: '3D-print enclosure & verify mounting bosses', body_zh: '使用 hardware/3d-models/ 中的 3MF/STL 打印壳体或底盘，核对主板安装柱、屏幕开孔与密封槽。', body_en: 'Print the enclosure or chassis parts from hardware/3d-models/ and verify PCB standoffs, cutouts, and gasket channels.' },
+        { title_zh: '准备电路板/电子模块并烧录固件', title_en: 'Prepare PCB/modules & flash firmware', body_zh: '按 hardware/pcb/ 与 firmware/ 说明完成焊装与 ESP32 固件烧录，上电验证传感器与外设响应。', body_en: 'Assemble the PCB or modules from hardware/pcb/, flash the ESP32 firmware from firmware/, and verify sensor/actuator checks.' },
+        { title_zh: '总装入壳、密封与联调验收', title_en: 'Final integration & end-to-end test', body_zh: '将电子模组固定入壳体并理顺线束，按 docs/assembly-guide.md 与 docs/firmware-pcb-guide.md 完成整机联调。', body_en: 'Mount electronics inside the enclosure, route wiring cleanly, and run final integration tests per the build guides.' },
+      ],
+    },
+    'online-service': {
+      design: ['端云协同系统设计：涵盖联网控制端/Web 服务架构、3D 结构壳体或接线原理图与实时通信协议。', 'Connected edge-to-cloud system design covering web/WS service architecture, hardware enclosure/schematics, and real-time protocols.'],
+      prototype: ['完成 ESP32 联网固件、实时 Web/Next.js 控制台、本地硬件模拟器与 Playwright/QEMU 端到端测试。', 'Verified ESP32 networked firmware, real-time Web/Next.js console, hardware simulator, and Playwright/QEMU E2E tests.'],
+      manufacturing: ['提供 3D 打印外壳 STL/3MF（如适用）、KiCad 8/9 原理图、完整 BOM 与一键部署脚本。', 'Includes 3D-printable STL/3MF enclosures (where applicable), KiCad 8/9 schematics, full BOMs, and deployment scripts.'],
+      product: ['完整 MIT 开源联网软硬件方案，支持局域网离线部署与远程状态同步。', 'Complete MIT open-source connected solution supporting local LAN self-hosting and real-time remote control.'],
+      assembly: [
+        { title_zh: '打印外壳并完成硬件接线', title_en: 'Print enclosure & wire hardware', body_zh: '按 hardware/3d-models/ 与 hardware/pcb/ 完成壳体打印、ESP32 模组与传感器/执行器接线。', body_en: 'Print any enclosure parts in hardware/3d-models/ and wire the ESP32 controller and peripherals per hardware/pcb/.' },
+        { title_zh: '烧录联网固件并配置 Wi-Fi', title_en: 'Flash firmware & provision Wi-Fi', body_zh: '编译烧录 firmware/ 中的 ESP-IDF 固件，通过 AP 配网门户接入局域网并核对 NTP/WS 连通性。', body_en: 'Build and flash the ESP-IDF firmware in firmware/, provision Wi-Fi via the captive portal, and confirm connectivity.' },
+        { title_zh: '启动 Web 控制台完成远程联调', title_en: 'Launch Web console & verify sync', body_zh: '打开设备内置面板或启动 software/ 配套 Web 服务，实测实时状态推送、定时任务与控制闭环。', body_en: 'Open the embedded web UI or start the companion service in software/ to verify real-time sync, schedules, and control.' },
+      ],
+    },
+  };
+
+  const t = templates[cat] || templates['hybrid'];
+  return [
+    {
+      key: 'design',
+      status: 'done',
+      summary_zh: t.design[0],
+      summary_en: t.design[1],
+      ...(uploadedAssets.glb ? { model_url: uploadedAssets.glb.url } : {}),
+      files: designFiles,
+      assembly: [],
+    },
+    {
+      key: 'prototype',
+      status: 'done',
+      summary_zh: t.prototype[0],
+      summary_en: t.prototype[1],
+      files: protoFiles,
+      assembly: [],
+    },
+    {
+      key: 'manufacturing',
+      status: 'done',
+      summary_zh: t.manufacturing[0],
+      summary_en: t.manufacturing[1],
+      ...(uploadedAssets.stl ? { model_url: uploadedAssets.stl.url } : {}),
+      files: mfgFiles,
+      assembly: t.assembly,
+    },
+    {
+      key: 'product',
+      status: 'done',
+      summary_zh: t.product[0],
+      summary_en: t.product[1],
+      files: prodFiles,
+      assembly: [],
+    },
+  ];
+}
+
+let rpcSeq = 1;
+async function mcpCall(method, params = {}, token = API_TOKEN) {
+  const headers = { 'Content-Type': 'application/json' };
+  if (token) headers.Authorization = `Bearer ${token}`;
+  const res = await fetch(`${API_URL}/mcp`, {
+    method: 'POST',
+    headers,
+    body: JSON.stringify({ jsonrpc: '2.0', id: rpcSeq++, method, params }),
+  });
+  const text = await res.text();
+  let json;
+  try { json = JSON.parse(text); } catch {
+    throw new Error(`MCP ${method} HTTP ${res.status}: non-JSON response (${text.slice(0, 200)})`);
+  }
+  if (!res.ok || json.error) {
+    throw new Error(`MCP ${method} failed (HTTP ${res.status}): ${JSON.stringify(json.error || json)}`);
+  }
+  return json.result;
+}
+
+async function uploadViaMcp(kind, filePath, safeName) {
+  const buf = fs.readFileSync(filePath);
+  const result = await mcpCall('upload_asset', {
+    kind,
+    filename: safeName,
+    content_base64: buf.toString('base64'),
+  });
+  return result;
+}
+
+async function uploadViaMultipart(kind, filePath, safeName) {
+  const buf = fs.readFileSync(filePath);
+  const form = new FormData();
+  form.set('kind', kind);
+  form.set('file', new Blob([buf]), safeName);
+  const res = await fetch(`${API_URL}/api/assets`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${API_TOKEN}` },
+    body: form,
+  });
+  const text = await res.text();
+  let json;
+  try { json = JSON.parse(text); } catch {
+    throw new Error(`POST /api/assets (${safeName}) HTTP ${res.status}: ${text.slice(0, 200)}`);
+  }
+  if (!res.ok || !json.url) {
+    throw new Error(`POST /api/assets (${safeName}) HTTP ${res.status}: ${JSON.stringify(json)}`);
+  }
+  return json;
+}
+
+function sanitizeAssetName(slug, origName) {
+  const ext = path.extname(origName).toLowerCase();
+  const stem = path.basename(origName, path.extname(origName))
+    .replace(/[^a-zA-Z0-9._-]+/g, '_')
+    .replace(/^_+|_+$/g, '')
+    .slice(0, 40) || 'asset';
+  return `${slug}-${stem}${ext}`;
+}
+
+async function main() {
+  const args = process.argv.slice(2);
+  const dryRun = args.includes('--dry-run');
+  const cleanupSamples = args.includes('--cleanup-samples');
+  const verifyOnly = args.includes('--verify');
+  const onlyIdx = args.indexOf('--only');
+  const onlySet = onlyIdx >= 0 && args[onlyIdx + 1]
+    ? new Set(args[onlyIdx + 1].split(',').map((s) => s.trim()).filter(Boolean))
+    : null;
+  const reportIdx = args.indexOf('--report');
+  const reportPath = reportIdx >= 0 ? args[reportIdx + 1] : null;
+
+  if (verifyOnly) {
+    const listed = await mcpCall('list_projects', { limit: 100 }, '');
+    const slugs = new Set((listed.projects || []).map((p) => p.slug));
+    const expected = new Set(CATALOG.map((c) => c.slug));
+    const missing = [...expected].filter((s) => !slugs.has(s));
+    const extra = [...slugs].filter((s) => !expected.has(s));
+    const samplesLeft = LEGACY_SAMPLE_SLUGS.filter((s) => slugs.has(s));
+    const summary = { total: listed.total, expected: CATALOG.length, missing, extra, samplesLeft, counts: listed.counts };
+    console.log(JSON.stringify(summary, null, 2));
+    if (listed.total !== 32 || missing.length || samplesLeft.length) process.exit(1);
+    return;
+  }
+
+  if (cleanupSamples) {
+    if (!API_TOKEN) throw new Error('GUILD_API_TOKEN (admin) is required for --cleanup-samples');
+    const who = await mcpCall('whoami', {});
+    console.log('Authenticated as:', JSON.stringify(who));
+    if (who.role !== 'admin') throw new Error(`Expected admin role for --cleanup-samples, got ${who.role}`);
+    const deleted = [];
+    for (const slug of LEGACY_SAMPLE_SLUGS) {
+      try {
+        await mcpCall('delete_project', { project: slug });
+        console.log(`  [DELETED SAMPLE] ${slug}`);
+        deleted.push({ slug, status: 'deleted' });
+      } catch (e) {
+        if (String(e.message).includes('-32004')) {
+          console.log(`  [ALREADY ABSENT] ${slug}`);
+          deleted.push({ slug, status: 'absent' });
+        } else {
+          throw e;
+        }
+      }
+    }
+    const after = await mcpCall('list_projects', { limit: 100 });
+    console.log(`Cleanup done. Live total projects: ${after.total}`);
+    if (reportPath) fs.writeFileSync(reportPath, JSON.stringify({ who, deleted, totalAfter: after.total }, null, 2));
+    return;
+  }
+
+  if (!dryRun && !API_TOKEN) {
+    throw new Error('GUILD_API_TOKEN environment variable is required (or pass --dry-run)');
+  }
+
+  let who = null;
+  if (!dryRun) {
+    who = await mcpCall('whoami', {});
+    console.log('whoami:', JSON.stringify(who));
+    if (!who.authenticated) throw new Error('Authentication failed in whoami');
+  } else {
+    console.log('[DRY RUN] Validating all 32 project payloads locally...');
+  }
+
+  const targets = onlySet ? CATALOG.filter((c) => onlySet.has(c.slug)) : CATALOG;
+  const results = [];
+
+  for (const entry of targets) {
+    const projDir = path.join(PROJECTS_DIR, entry.slug);
+    if (!fs.existsSync(projDir)) throw new Error(`Missing project dir: ${projDir}`);
+
+    const thumbPath = path.join(projDir, 'docs', 'images', 'thumb.jpg');
+    if (!fs.existsSync(thumbPath)) throw new Error(`Missing thumb.jpg for ${entry.slug}`);
+
+    const { glb, stl } = pickModels(projDir);
+    const exclude = new Set([glb, stl].filter(Boolean));
+    const deliverableFiles = pickDeliverableFiles(projDir, exclude);
+    const bom = parseBomFromCsv(entry.slug, path.join(projDir, 'hardware', 'bom.csv'));
+    if (!bom.length) throw new Error(`Empty BOM parsed for ${entry.slug}`);
+    const { desc_zh, desc_en } = extractReadmeDescriptions(
+      path.join(projDir, 'README.md'),
+      entry.title_zh,
+      entry.title_en,
+    );
+
+    const uploaded = { thumb: null, glb: null, stl: null, files: [] };
+
+    if (dryRun) {
+      uploaded.thumb = { url: `/assets/thumbs/dry-${entry.slug}-thumb.jpg`, size_bytes: fs.statSync(thumbPath).size };
+      if (glb) uploaded.glb = { origName: path.basename(glb), url: `/assets/models/dry-${path.basename(glb)}`, size_bytes: fs.statSync(glb).size };
+      if (stl) uploaded.stl = { origName: path.basename(stl), url: `/assets/models/dry-${path.basename(stl)}`, size_bytes: fs.statSync(stl).size };
+      for (const f of deliverableFiles) {
+        uploaded.files.push({ origName: path.basename(f), url: `/assets/files/dry-${path.basename(f)}`, size_bytes: fs.statSync(f).size });
+      }
+    } else {
+      // 1. Thumbnail via MCP upload_asset (small JPEG <= 350 KB)
+      uploaded.thumb = await uploadViaMcp('thumb', thumbPath, sanitizeAssetName(entry.slug, 'thumb.jpg'));
+
+      // 2. 3D Models via POST /api/assets multipart (supports up to 50 MB)
+      if (glb) {
+        const up = await uploadViaMultipart('model', glb, sanitizeAssetName(entry.slug, path.basename(glb)));
+        uploaded.glb = { origName: path.basename(glb), ...up };
+      }
+      if (stl) {
+        const up = await uploadViaMultipart('model', stl, sanitizeAssetName(entry.slug, path.basename(stl)));
+        uploaded.stl = { origName: path.basename(stl), ...up };
+      }
+
+      // 3. Key deliverable files via POST /api/assets
+      for (const f of deliverableFiles) {
+        const up = await uploadViaMultipart('file', f, sanitizeAssetName(entry.slug, path.basename(f)));
+        uploaded.files.push({ origName: path.basename(f), ...up });
+      }
+    }
+
+    const phases = buildPhases(entry, projDir, uploaded);
+    const payload = {
+      slug: entry.slug,
+      title_zh: entry.title_zh,
+      title_en: entry.title_en,
+      description_zh: desc_zh,
+      description_en: desc_en,
+      category: entry.category,
+      phases,
+      bom,
+      cost_estimate: entry.cost_estimate,
+      difficulty: entry.difficulty,
+      license: 'MIT',
+      github_url: `${GITHUB_REPO}/tree/main/projects/${entry.slug}`,
+      thumbnail: uploaded.thumb.url,
+    };
+
+    if (dryRun) {
+      console.log(
+        `  [DRY OK] #${String(entry.number).padStart(2, '0')} ${entry.slug.padEnd(36)} | cat=${entry.category.padEnd(14)} | bom=${bom.length} | cost=¥${entry.cost_estimate} | glb=${uploaded.glb ? 'Y' : '-'} | stl=${uploaded.stl ? 'Y' : '-'} | files=${uploaded.files.length}`,
+      );
+      results.push({ number: entry.number, slug: entry.slug, category: entry.category, dryRun: true, bomCount: bom.length, cost: entry.cost_estimate, hasGlb: !!uploaded.glb, hasStl: !!uploaded.stl, fileCount: uploaded.files.length });
+    } else {
+      const upserted = await mcpCall('upsert_project', payload);
+      const proj = upserted.project || upserted;
+      console.log(
+        `  [${upserted.created ? 'CREATED' : 'UPDATED'}] #${String(entry.number).padStart(2, '0')} ${entry.slug} -> id=${proj.id} thumb=${uploaded.thumb.url} glb=${uploaded.glb?.url || '-'} stl=${uploaded.stl?.url || '-'}`,
+      );
+      results.push({
+        number: entry.number,
+        slug: entry.slug,
+        id: proj.id,
+        created: Boolean(upserted.created),
+        category: entry.category,
+        cost_estimate: entry.cost_estimate,
+        difficulty: entry.difficulty,
+        bom_count: bom.length,
+        thumbnail: uploaded.thumb.url,
+        glb_url: uploaded.glb?.url || null,
+        stl_url: uploaded.stl?.url || null,
+        files_uploaded: uploaded.files.map((x) => ({ name: x.origName, url: x.url, size_bytes: x.size_bytes })),
+      });
+    }
+  }
+
+  console.log(`\nCompleted ${results.length}/${targets.length} projects (${dryRun ? 'DRY RUN' : 'LIVE'}).`);
+  if (reportPath) {
+    fs.mkdirSync(path.dirname(path.resolve(reportPath)), { recursive: true });
+    fs.writeFileSync(reportPath, JSON.stringify({ apiUrl: API_URL, who, count: results.length, results }, null, 2));
+    console.log(`Saved report to ${reportPath}`);
+  }
+}
+
+main().catch((err) => {
+  console.error('INGEST ERROR:', err?.message || err);
+  process.exit(1);
+});
