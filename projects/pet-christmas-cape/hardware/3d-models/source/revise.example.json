@@ -1,0 +1,4 @@
+{
+  "M": {"back_delta_mm": 5, "half_width_delta_mm": -3, "collar_delta_mm": 5},
+  "S": {"back_delta_mm": 0, "half_width_delta_mm": 0, "collar_delta_mm": 0}
+}

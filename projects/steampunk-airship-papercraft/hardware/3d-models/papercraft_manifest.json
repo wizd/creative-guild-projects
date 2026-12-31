@@ -1,0 +1,1134 @@
+{
+  "title": "创客公会 #13 · 以太号 / AETHER — Victorian Airship",
+  "paper": "A4",
+  "paper_mm": [
+    297,
+    210
+  ],
+  "orientation": "landscape",
+  "dpi": 300,
+  "pixels": [
+    3508,
+    2480
+  ],
+  "difficulty": "hard",
+  "difficulty_label": "进阶 · 12 岁以上亲子协作",
+  "target_height_mm": 165.11,
+  "size_mm": {
+    "length": 229.0,
+    "width": 102.22,
+    "height": 165.11
+  },
+  "face_count": 224,
+  "island_count": 21,
+  "page_count": 5,
+  "glue_tab_pairs": 110,
+  "edge_pairs": 94,
+  "mounting_tab_pairs": 16,
+  "tab_width_mm": 4.5,
+  "axle_tab_width_mm": 3.7,
+  "estimated_build_minutes": 240,
+  "estimated_range_minutes": [
+    180,
+    300
+  ],
+  "recommended_paper_gsm": "160–200 g/m² A4",
+  "folds": {
+    "M": 173,
+    "V": 8
+  },
+  "qa": {
+    "status": "PASS",
+    "zero_overlap": true,
+    "all_fit_paper": true,
+    "overlap_area_mm2": 0,
+    "min_net_clearance_mm": 6.02,
+    "min_paper_margin_mm": 15.0,
+    "rigid_panel_distance_error_mm": 0.0,
+    "mated_endpoint_error_mm": 0.0,
+    "prepared_glb_triangles_accounted_for": 224,
+    "numbered_pairs_unique": true,
+    "lossless_pdf_streams_checked": true,
+    "physical_build_tested": false
+  },
+  "method": "Blender 5.3 + papercraft prep / unfold, then design-specific seam layout with rigid distance and GLB correspondence checks. Laminated backs share the same physical surface.",
+  "islands": [
+    {
+      "id": "P1",
+      "name": "腹面",
+      "page": 1,
+      "face_count": 12,
+      "glue_tabs": 8,
+      "fold_lines": 13,
+      "bounds_mm": [
+        36.5,
+        22.76,
+        271.386,
+        58.74
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "近侧下",
+      "page": 1,
+      "face_count": 12,
+      "glue_tabs": 8,
+      "fold_lines": 13,
+      "bounds_mm": [
+        36.5,
+        64.76,
+        271.386,
+        100.74
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "近侧",
+      "page": 1,
+      "face_count": 12,
+      "glue_tabs": 8,
+      "fold_lines": 13,
+      "bounds_mm": [
+        36.5,
+        106.76,
+        271.386,
+        142.74
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "近侧上",
+      "page": 1,
+      "face_count": 12,
+      "glue_tabs": 8,
+      "fold_lines": 13,
+      "bounds_mm": [
+        36.5,
+        148.76,
+        271.386,
+        184.74
+      ]
+    },
+    {
+      "id": "P5",
+      "name": "背面",
+      "page": 2,
+      "face_count": 12,
+      "glue_tabs": 8,
+      "fold_lines": 13,
+      "bounds_mm": [
+        36.5,
+        22.76,
+        271.386,
+        58.74
+      ]
+    },
+    {
+      "id": "P6",
+      "name": "远侧上",
+      "page": 2,
+      "face_count": 12,
+      "glue_tabs": 8,
+      "fold_lines": 13,
+      "bounds_mm": [
+        36.5,
+        64.76,
+        271.386,
+        100.74
+      ]
+    },
+    {
+      "id": "P7",
+      "name": "远侧",
+      "page": 2,
+      "face_count": 12,
+      "glue_tabs": 8,
+      "fold_lines": 13,
+      "bounds_mm": [
+        36.5,
+        106.76,
+        271.386,
+        142.74
+      ]
+    },
+    {
+      "id": "P8",
+      "name": "远侧下",
+      "page": 2,
+      "face_count": 12,
+      "glue_tabs": 8,
+      "fold_lines": 13,
+      "bounds_mm": [
+        36.5,
+        148.76,
+        271.386,
+        184.74
+      ]
+    },
+    {
+      "id": "P9",
+      "name": "艇首盖",
+      "page": 3,
+      "face_count": 6,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bounds_mm": [
+        195.0,
+        144.0,
+        217.0,
+        166.0
+      ]
+    },
+    {
+      "id": "P10",
+      "name": "艇尾盖",
+      "page": 3,
+      "face_count": 6,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bounds_mm": [
+        248.0,
+        145.0,
+        268.0,
+        165.0
+      ]
+    },
+    {
+      "id": "P11",
+      "name": "观景客舱",
+      "page": 3,
+      "face_count": 12,
+      "glue_tabs": 7,
+      "fold_lines": 12,
+      "bounds_mm": [
+        28.0,
+        23.5,
+        162.0,
+        136.0
+      ]
+    },
+    {
+      "id": "P12",
+      "name": "前吊架",
+      "page": 3,
+      "face_count": 8,
+      "glue_tabs": 5,
+      "fold_lines": 8,
+      "bounds_mm": [
+        194.0,
+        28.5,
+        262.5,
+        57.5
+      ]
+    },
+    {
+      "id": "P13",
+      "name": "后吊架",
+      "page": 3,
+      "face_count": 8,
+      "glue_tabs": 5,
+      "fold_lines": 8,
+      "bounds_mm": [
+        194.0,
+        83.5,
+        262.5,
+        112.5
+      ]
+    },
+    {
+      "id": "P14",
+      "name": "上方向舵",
+      "page": 4,
+      "face_count": 8,
+      "glue_tabs": 2,
+      "fold_lines": 3,
+      "bounds_mm": [
+        21.643,
+        26.0,
+        100.357,
+        70.5
+      ]
+    },
+    {
+      "id": "P15",
+      "name": "远侧平尾",
+      "page": 4,
+      "face_count": 8,
+      "glue_tabs": 2,
+      "fold_lines": 3,
+      "bounds_mm": [
+        111.643,
+        26.0,
+        190.357,
+        70.5
+      ]
+    },
+    {
+      "id": "P16",
+      "name": "下方向舵",
+      "page": 4,
+      "face_count": 8,
+      "glue_tabs": 2,
+      "fold_lines": 3,
+      "bounds_mm": [
+        21.643,
+        90.0,
+        100.357,
+        134.5
+      ]
+    },
+    {
+      "id": "P17",
+      "name": "近侧平尾",
+      "page": 4,
+      "face_count": 8,
+      "glue_tabs": 2,
+      "fold_lines": 3,
+      "bounds_mm": [
+        111.643,
+        90.0,
+        190.357,
+        134.5
+      ]
+    },
+    {
+      "id": "P18",
+      "name": "桨轴座",
+      "page": 4,
+      "face_count": 12,
+      "glue_tabs": 7,
+      "fold_lines": 12,
+      "bounds_mm": [
+        214.0,
+        30.3,
+        260.0,
+        92.0
+      ]
+    },
+    {
+      "id": "P19",
+      "name": "双叶螺旋桨",
+      "page": 4,
+      "face_count": 20,
+      "glue_tabs": 0,
+      "fold_lines": 1,
+      "bounds_mm": [
+        38.0,
+        157.6,
+        174.0,
+        172.4
+      ]
+    },
+    {
+      "id": "P20",
+      "name": "托柱",
+      "page": 5,
+      "face_count": 12,
+      "glue_tabs": 7,
+      "fold_lines": 12,
+      "bounds_mm": [
+        15.0,
+        23.5,
+        97.0,
+        112.0
+      ]
+    },
+    {
+      "id": "P21",
+      "name": "展示台",
+      "page": 5,
+      "face_count": 12,
+      "glue_tabs": 7,
+      "fold_lines": 12,
+      "bounds_mm": [
+        117.0,
+        20.5,
+        273.0,
+        177.0
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "key": "A1",
+      "tab": "P1",
+      "to": "P2",
+      "type": "edge",
+      "length_mm": 19.9657
+    },
+    {
+      "key": "N1",
+      "tab": "P1",
+      "to": "P9",
+      "type": "edge",
+      "length_mm": 9.1127
+    },
+    {
+      "key": "A2",
+      "tab": "P1",
+      "to": "P2",
+      "type": "edge",
+      "length_mm": 28.163
+    },
+    {
+      "key": "A3",
+      "tab": "P1",
+      "to": "P2",
+      "type": "edge",
+      "length_mm": 27.1946
+    },
+    {
+      "key": "A4",
+      "tab": "P1",
+      "to": "P2",
+      "type": "edge",
+      "length_mm": 76.0
+    },
+    {
+      "key": "A5",
+      "tab": "P1",
+      "to": "P2",
+      "type": "edge",
+      "length_mm": 36.6355
+    },
+    {
+      "key": "A6",
+      "tab": "P1",
+      "to": "P2",
+      "type": "edge",
+      "length_mm": 40.0573
+    },
+    {
+      "key": "T1",
+      "tab": "P1",
+      "to": "P10",
+      "type": "edge",
+      "length_mm": 8.2843
+    },
+    {
+      "key": "B1",
+      "tab": "P2",
+      "to": "P3",
+      "type": "edge",
+      "length_mm": 19.9657
+    },
+    {
+      "key": "N2",
+      "tab": "P2",
+      "to": "P9",
+      "type": "edge",
+      "length_mm": 9.1127
+    },
+    {
+      "key": "B2",
+      "tab": "P2",
+      "to": "P3",
+      "type": "edge",
+      "length_mm": 28.163
+    },
+    {
+      "key": "B3",
+      "tab": "P2",
+      "to": "P3",
+      "type": "edge",
+      "length_mm": 27.1946
+    },
+    {
+      "key": "B4",
+      "tab": "P2",
+      "to": "P3",
+      "type": "edge",
+      "length_mm": 76.0
+    },
+    {
+      "key": "B5",
+      "tab": "P2",
+      "to": "P3",
+      "type": "edge",
+      "length_mm": 36.6355
+    },
+    {
+      "key": "B6",
+      "tab": "P2",
+      "to": "P3",
+      "type": "edge",
+      "length_mm": 40.0573
+    },
+    {
+      "key": "T2",
+      "tab": "P2",
+      "to": "P10",
+      "type": "edge",
+      "length_mm": 8.2843
+    },
+    {
+      "key": "C1",
+      "tab": "P3",
+      "to": "P4",
+      "type": "edge",
+      "length_mm": 19.9657
+    },
+    {
+      "key": "N3",
+      "tab": "P3",
+      "to": "P9",
+      "type": "edge",
+      "length_mm": 9.1127
+    },
+    {
+      "key": "C2",
+      "tab": "P3",
+      "to": "P4",
+      "type": "edge",
+      "length_mm": 28.163
+    },
+    {
+      "key": "C3",
+      "tab": "P3",
+      "to": "P4",
+      "type": "edge",
+      "length_mm": 27.1946
+    },
+    {
+      "key": "C4",
+      "tab": "P3",
+      "to": "P4",
+      "type": "edge",
+      "length_mm": 76.0
+    },
+    {
+      "key": "C5",
+      "tab": "P3",
+      "to": "P4",
+      "type": "edge",
+      "length_mm": 36.6355
+    },
+    {
+      "key": "C6",
+      "tab": "P3",
+      "to": "P4",
+      "type": "edge",
+      "length_mm": 40.0573
+    },
+    {
+      "key": "T3",
+      "tab": "P3",
+      "to": "P10",
+      "type": "edge",
+      "length_mm": 8.2843
+    },
+    {
+      "key": "D1",
+      "tab": "P4",
+      "to": "P5",
+      "type": "edge",
+      "length_mm": 19.9657
+    },
+    {
+      "key": "N4",
+      "tab": "P4",
+      "to": "P9",
+      "type": "edge",
+      "length_mm": 9.1127
+    },
+    {
+      "key": "D2",
+      "tab": "P4",
+      "to": "P5",
+      "type": "edge",
+      "length_mm": 28.163
+    },
+    {
+      "key": "D3",
+      "tab": "P4",
+      "to": "P5",
+      "type": "edge",
+      "length_mm": 27.1946
+    },
+    {
+      "key": "D4",
+      "tab": "P4",
+      "to": "P5",
+      "type": "edge",
+      "length_mm": 76.0
+    },
+    {
+      "key": "D5",
+      "tab": "P4",
+      "to": "P5",
+      "type": "edge",
+      "length_mm": 36.6355
+    },
+    {
+      "key": "D6",
+      "tab": "P4",
+      "to": "P5",
+      "type": "edge",
+      "length_mm": 40.0573
+    },
+    {
+      "key": "T4",
+      "tab": "P4",
+      "to": "P10",
+      "type": "edge",
+      "length_mm": 8.2843
+    },
+    {
+      "key": "E1",
+      "tab": "P5",
+      "to": "P6",
+      "type": "edge",
+      "length_mm": 19.9657
+    },
+    {
+      "key": "N5",
+      "tab": "P5",
+      "to": "P9",
+      "type": "edge",
+      "length_mm": 9.1127
+    },
+    {
+      "key": "E2",
+      "tab": "P5",
+      "to": "P6",
+      "type": "edge",
+      "length_mm": 28.163
+    },
+    {
+      "key": "E3",
+      "tab": "P5",
+      "to": "P6",
+      "type": "edge",
+      "length_mm": 27.1946
+    },
+    {
+      "key": "E4",
+      "tab": "P5",
+      "to": "P6",
+      "type": "edge",
+      "length_mm": 76.0
+    },
+    {
+      "key": "E5",
+      "tab": "P5",
+      "to": "P6",
+      "type": "edge",
+      "length_mm": 36.6355
+    },
+    {
+      "key": "E6",
+      "tab": "P5",
+      "to": "P6",
+      "type": "edge",
+      "length_mm": 40.0573
+    },
+    {
+      "key": "T5",
+      "tab": "P5",
+      "to": "P10",
+      "type": "edge",
+      "length_mm": 8.2843
+    },
+    {
+      "key": "F1",
+      "tab": "P6",
+      "to": "P7",
+      "type": "edge",
+      "length_mm": 19.9657
+    },
+    {
+      "key": "N6",
+      "tab": "P6",
+      "to": "P9",
+      "type": "edge",
+      "length_mm": 9.1127
+    },
+    {
+      "key": "F2",
+      "tab": "P6",
+      "to": "P7",
+      "type": "edge",
+      "length_mm": 28.163
+    },
+    {
+      "key": "F3",
+      "tab": "P6",
+      "to": "P7",
+      "type": "edge",
+      "length_mm": 27.1946
+    },
+    {
+      "key": "F4",
+      "tab": "P6",
+      "to": "P7",
+      "type": "edge",
+      "length_mm": 76.0
+    },
+    {
+      "key": "F5",
+      "tab": "P6",
+      "to": "P7",
+      "type": "edge",
+      "length_mm": 36.6355
+    },
+    {
+      "key": "F6",
+      "tab": "P6",
+      "to": "P7",
+      "type": "edge",
+      "length_mm": 40.0573
+    },
+    {
+      "key": "T6",
+      "tab": "P6",
+      "to": "P10",
+      "type": "edge",
+      "length_mm": 8.2843
+    },
+    {
+      "key": "G1",
+      "tab": "P7",
+      "to": "P8",
+      "type": "edge",
+      "length_mm": 19.9657
+    },
+    {
+      "key": "N7",
+      "tab": "P7",
+      "to": "P9",
+      "type": "edge",
+      "length_mm": 9.1127
+    },
+    {
+      "key": "G2",
+      "tab": "P7",
+      "to": "P8",
+      "type": "edge",
+      "length_mm": 28.163
+    },
+    {
+      "key": "G3",
+      "tab": "P7",
+      "to": "P8",
+      "type": "edge",
+      "length_mm": 27.1946
+    },
+    {
+      "key": "G4",
+      "tab": "P7",
+      "to": "P8",
+      "type": "edge",
+      "length_mm": 76.0
+    },
+    {
+      "key": "G5",
+      "tab": "P7",
+      "to": "P8",
+      "type": "edge",
+      "length_mm": 36.6355
+    },
+    {
+      "key": "G6",
+      "tab": "P7",
+      "to": "P8",
+      "type": "edge",
+      "length_mm": 40.0573
+    },
+    {
+      "key": "T7",
+      "tab": "P7",
+      "to": "P10",
+      "type": "edge",
+      "length_mm": 8.2843
+    },
+    {
+      "key": "H1",
+      "tab": "P8",
+      "to": "P1",
+      "type": "edge",
+      "length_mm": 19.9657
+    },
+    {
+      "key": "N8",
+      "tab": "P8",
+      "to": "P9",
+      "type": "edge",
+      "length_mm": 9.1127
+    },
+    {
+      "key": "H2",
+      "tab": "P8",
+      "to": "P1",
+      "type": "edge",
+      "length_mm": 28.163
+    },
+    {
+      "key": "H3",
+      "tab": "P8",
+      "to": "P1",
+      "type": "edge",
+      "length_mm": 27.1946
+    },
+    {
+      "key": "H4",
+      "tab": "P8",
+      "to": "P1",
+      "type": "edge",
+      "length_mm": 76.0
+    },
+    {
+      "key": "H5",
+      "tab": "P8",
+      "to": "P1",
+      "type": "edge",
+      "length_mm": 36.6355
+    },
+    {
+      "key": "H6",
+      "tab": "P8",
+      "to": "P1",
+      "type": "edge",
+      "length_mm": 40.0573
+    },
+    {
+      "key": "T8",
+      "tab": "P8",
+      "to": "P10",
+      "type": "edge",
+      "length_mm": 8.2843
+    },
+    {
+      "key": "J1",
+      "tab": "P11",
+      "to": "P11",
+      "type": "edge",
+      "length_mm": 24.0
+    },
+    {
+      "key": "J2",
+      "tab": "P11",
+      "to": "P11",
+      "type": "edge",
+      "length_mm": 24.0
+    },
+    {
+      "key": "J3",
+      "tab": "P11",
+      "to": "P11",
+      "type": "edge",
+      "length_mm": 24.0
+    },
+    {
+      "key": "J4",
+      "tab": "P11",
+      "to": "P11",
+      "type": "edge",
+      "length_mm": 24.0
+    },
+    {
+      "key": "J5",
+      "tab": "P11",
+      "to": "P11",
+      "type": "edge",
+      "length_mm": 30.0
+    },
+    {
+      "key": "J6",
+      "tab": "P11",
+      "to": "P11",
+      "type": "edge",
+      "length_mm": 30.0
+    },
+    {
+      "key": "J7",
+      "tab": "P11",
+      "to": "P11",
+      "type": "edge",
+      "length_mm": 86.0
+    },
+    {
+      "key": "K2",
+      "tab": "P12",
+      "to": "P1",
+      "type": "landing",
+      "length_mm": 12.0
+    },
+    {
+      "key": "K3",
+      "tab": "P12",
+      "to": "P11",
+      "type": "landing",
+      "length_mm": 12.0
+    },
+    {
+      "key": "K4",
+      "tab": "P12",
+      "to": "P1",
+      "type": "landing",
+      "length_mm": 12.0
+    },
+    {
+      "key": "K5",
+      "tab": "P12",
+      "to": "P11",
+      "type": "landing",
+      "length_mm": 12.0
+    },
+    {
+      "key": "K1",
+      "tab": "P12",
+      "to": "P12",
+      "type": "edge",
+      "length_mm": 20.0
+    },
+    {
+      "key": "L2",
+      "tab": "P13",
+      "to": "P1",
+      "type": "landing",
+      "length_mm": 12.0
+    },
+    {
+      "key": "L3",
+      "tab": "P13",
+      "to": "P11",
+      "type": "landing",
+      "length_mm": 12.0
+    },
+    {
+      "key": "L4",
+      "tab": "P13",
+      "to": "P1",
+      "type": "landing",
+      "length_mm": 12.0
+    },
+    {
+      "key": "L5",
+      "tab": "P13",
+      "to": "P11",
+      "type": "landing",
+      "length_mm": 12.0
+    },
+    {
+      "key": "L1",
+      "tab": "P13",
+      "to": "P13",
+      "type": "edge",
+      "length_mm": 20.0
+    },
+    {
+      "key": "W1",
+      "tab": "P14",
+      "to": "P5",
+      "type": "landing",
+      "length_mm": 39.3573
+    },
+    {
+      "key": "W2",
+      "tab": "P14",
+      "to": "P5",
+      "type": "landing",
+      "length_mm": 39.3573
+    },
+    {
+      "key": "W3",
+      "tab": "P15",
+      "to": "P7",
+      "type": "landing",
+      "length_mm": 39.3573
+    },
+    {
+      "key": "W4",
+      "tab": "P15",
+      "to": "P7",
+      "type": "landing",
+      "length_mm": 39.3573
+    },
+    {
+      "key": "W5",
+      "tab": "P16",
+      "to": "P1",
+      "type": "landing",
+      "length_mm": 39.3573
+    },
+    {
+      "key": "W6",
+      "tab": "P16",
+      "to": "P1",
+      "type": "landing",
+      "length_mm": 39.3573
+    },
+    {
+      "key": "W7",
+      "tab": "P17",
+      "to": "P3",
+      "type": "landing",
+      "length_mm": 39.3573
+    },
+    {
+      "key": "W8",
+      "tab": "P17",
+      "to": "P3",
+      "type": "landing",
+      "length_mm": 39.3573
+    },
+    {
+      "key": "R1",
+      "tab": "P18",
+      "to": "P18",
+      "type": "edge",
+      "length_mm": 17.0
+    },
+    {
+      "key": "R2",
+      "tab": "P18",
+      "to": "P18",
+      "type": "edge",
+      "length_mm": 17.0
+    },
+    {
+      "key": "R3",
+      "tab": "P18",
+      "to": "P18",
+      "type": "edge",
+      "length_mm": 17.0
+    },
+    {
+      "key": "R4",
+      "tab": "P18",
+      "to": "P18",
+      "type": "edge",
+      "length_mm": 17.0
+    },
+    {
+      "key": "R5",
+      "tab": "P18",
+      "to": "P18",
+      "type": "edge",
+      "length_mm": 12.0
+    },
+    {
+      "key": "R6",
+      "tab": "P18",
+      "to": "P18",
+      "type": "edge",
+      "length_mm": 12.0
+    },
+    {
+      "key": "R7",
+      "tab": "P18",
+      "to": "P18",
+      "type": "edge",
+      "length_mm": 12.0
+    },
+    {
+      "key": "S1",
+      "tab": "P20",
+      "to": "P20",
+      "type": "edge",
+      "length_mm": 20.0
+    },
+    {
+      "key": "S2",
+      "tab": "P20",
+      "to": "P20",
+      "type": "edge",
+      "length_mm": 20.0
+    },
+    {
+      "key": "S3",
+      "tab": "P20",
+      "to": "P20",
+      "type": "edge",
+      "length_mm": 20.0
+    },
+    {
+      "key": "S4",
+      "tab": "P20",
+      "to": "P20",
+      "type": "edge",
+      "length_mm": 20.0
+    },
+    {
+      "key": "S5",
+      "tab": "P20",
+      "to": "P20",
+      "type": "edge",
+      "length_mm": 22.0
+    },
+    {
+      "key": "S6",
+      "tab": "P20",
+      "to": "P20",
+      "type": "edge",
+      "length_mm": 22.0
+    },
+    {
+      "key": "S7",
+      "tab": "P20",
+      "to": "P20",
+      "type": "edge",
+      "length_mm": 42.0
+    },
+    {
+      "key": "Z1",
+      "tab": "P21",
+      "to": "P21",
+      "type": "edge",
+      "length_mm": 12.0
+    },
+    {
+      "key": "Z2",
+      "tab": "P21",
+      "to": "P21",
+      "type": "edge",
+      "length_mm": 12.0
+    },
+    {
+      "key": "Z3",
+      "tab": "P21",
+      "to": "P21",
+      "type": "edge",
+      "length_mm": 12.0
+    },
+    {
+      "key": "Z4",
+      "tab": "P21",
+      "to": "P21",
+      "type": "edge",
+      "length_mm": 12.0
+    },
+    {
+      "key": "Z5",
+      "tab": "P21",
+      "to": "P21",
+      "type": "edge",
+      "length_mm": 64.0
+    },
+    {
+      "key": "Z6",
+      "tab": "P21",
+      "to": "P21",
+      "type": "edge",
+      "length_mm": 64.0
+    },
+    {
+      "key": "Z7",
+      "tab": "P21",
+      "to": "P21",
+      "type": "edge",
+      "length_mm": 132.0
+    }
+  ],
+  "files": {
+    "color_pdf": "papercraft_a4_color.pdf",
+    "coloring_pdf": "papercraft_a4_coloring.pdf",
+    "preview_sheet": "preview_sheet.png",
+    "assembly_guide": "assembly_guide.png",
+    "model": "Aether_13.glb",
+    "instructions": "REPORT.md",
+    "materials": "BOM.csv",
+    "license": "LICENSE",
+    "printable_guide": "assembly_guide_a4.pdf"
+  }
+}

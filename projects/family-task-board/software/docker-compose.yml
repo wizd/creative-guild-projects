@@ -1,0 +1,17 @@
+services:
+  board:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      # 容器内固定；换端口改下面 ports 左边的数字
+      PORT: 3000
+      HOST: 0.0.0.0
+      DATABASE_PATH: /data/board.db
+    ports:
+      - "3000:3000"
+    volumes:
+      - board-data:/data
+
+volumes:
+  board-data:

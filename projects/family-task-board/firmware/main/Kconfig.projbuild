@@ -1,0 +1,79 @@
+menu "家庭任务看板"
+
+    # 引脚默认值与 hardware/ 的原理图一致；hardware/check_pins.py 会核对。
+    # 限定 0–21 的脚在深睡时要保持电平或用于唤醒，其他脚做不到
+    config BOARD_PIN_SCK
+        int "屏幕与触摸共用 SPI 时钟"
+        default 12
+    config BOARD_PIN_MOSI
+        int "屏幕 SDI 与触摸 T_DIN"
+        default 11
+    config BOARD_PIN_MISO
+        int "触摸 T_DO（屏幕的 SDO 不要接）"
+        default 13
+    config BOARD_PIN_LCD_CS
+        int "屏幕 CS"
+        range 0 21
+        default 10
+    config BOARD_PIN_LCD_DC
+        int "屏幕 DC/RS"
+        default 9
+    config BOARD_PIN_LCD_RST
+        int "屏幕 RESET"
+        range 0 21
+        default 8
+    config BOARD_PIN_LCD_BL
+        int "背光控制"
+        range 0 21
+        default 7
+    config BOARD_PIN_TOUCH_CS
+        int "触摸 T_CS"
+        range 0 21
+        default 14
+    config BOARD_PIN_TOUCH_IRQ
+        int "触摸 T_IRQ（要能唤醒深睡，只能用 GPIO0–21）"
+        range 0 21
+        default 4
+    config BOARD_PIN_BUTTON
+        int "BOOT 键"
+        range 0 21
+        default 0
+
+    config BOARD_BL_ACTIVE_LOW
+        bool "背光低电平点亮"
+        default y
+        help
+            原理图用 P 沟道 MOS 管（AO3401A）开关背光，低电平点亮。
+            如果把屏幕的 LED 脚直接接到 GPIO，关掉此项。
+
+    config BOARD_LCD_CLOCK_MHZ
+        int "屏幕 SPI 时钟（MHz）"
+        range 10 80
+        default 40
+        help
+            40 MHz 超出 ILI9488 手册标称，但多数模块能用。花屏或有噪点就降到 20。
+
+    config BOARD_LCD_FLIP
+        bool "画面旋转 180 度"
+        default n
+
+    config BOARD_LCD_SWAP_RED_BLUE
+        bool "红蓝互换"
+        default n
+        help
+            红色显示成蓝色时打开。
+
+    config BOARD_LCD_INVERT
+        bool "反色（部分 IPS 屏需要）"
+        default n
+
+    config BOARD_SLEEP_AFTER_SECONDS
+        int "多少秒没有触摸后进入深睡"
+        range 30 86400
+        default 300
+
+    config BOARD_QEMU
+        bool "在 QEMU 里运行（虚拟屏、有线网、串口模拟触摸）"
+        default n
+
+endmenu

@@ -1,0 +1,2 @@
+# Added on top of sdkconfig.defaults for the emulator test
+CONFIG_SPEAKER_I2S_APLL=n

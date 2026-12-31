@@ -1,0 +1,14 @@
+{
+  "gear_samples": 361,
+  "identical_pairs": 2,
+  "speed_ratio": 36.0,
+  "contact_ratio": 1.2847663525616313,
+  "max_overlap_mm2": 0.0,
+  "overlap_with_085mm_extra_mm2": 0.0,
+  "fold_samples": 91,
+  "fold_overlap_mm3": 8.076284714104596e-13,
+  "rotation_samples": 180,
+  "rotation_overlap_mm3": 0.0,
+  "arm_above_base_mm": 3.208275911738916,
+  "fold_radius_mm": 5.0
+}

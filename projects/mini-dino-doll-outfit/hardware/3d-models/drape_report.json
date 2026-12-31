@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "mode": "gravity_drape_collision",
+  "frames": 24,
+  "initial_dims_mm": [
+    110.8,
+    79.8,
+    193.0
+  ],
+  "draped_dims_mm": [
+    110.8,
+    79.8,
+    192.9
+  ],
+  "glb": "draped.glb",
+  "preview_png": null,
+  "contact_sample": {
+    "vertices": 6714,
+    "inside_count": 0,
+    "inside_gt_1mm": 0,
+    "deepest_mm": 0,
+    "method": "GLB nearest face normal, sampled vertices, mm, proxy surfaces only"
+  },
+  "boundary_loops": 5,
+  "model_units": "metre",
+  "note": "Proxy shell, closed placket, face, two wrist and two leg openings. No fins or tail. Not a sewn-panel fit test."
+}

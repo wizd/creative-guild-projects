@@ -1,0 +1,20 @@
+{
+  "r12": "AC1009",
+  "entities": 277,
+  "closed_cut": 24,
+  "closed_sew": 24,
+  "notches": 94,
+  "arrows": 24,
+  "seam_pairs": 22,
+  "max_difference_mm": 4e-07,
+  "minimum_spacing_mm": 5.0,
+  "hpgl_counts": [
+    24,
+    14,
+    10
+  ],
+  "svg_count": 24,
+  "A4_pages": 4,
+  "rulers_100mm": 4,
+  "passed": true
+}

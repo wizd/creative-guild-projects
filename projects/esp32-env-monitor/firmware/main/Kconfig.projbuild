@@ -1,0 +1,20 @@
+menu "EnvMon"
+
+    config ENVMON_KNOB_COUNTS_PER_DETENT
+        int "Quadrature counts per knob detent"
+        range 1 4
+        default 2
+        help
+            2 for Alps EC11E18244AU / EC11E15244G1 (two detents per pulse).
+            4 for most generic 20-pulse EC11 encoders. If one click moves two
+            pages, raise it; if two clicks are needed for one page, lower it.
+
+    config ENVMON_SIM
+        bool "Simulated sensors and Ethernet for QEMU"
+        default n
+        select ETH_USE_OPENETH
+        help
+            Runs the real network, web, MQTT and OTA code in qemu-system-xtensa.
+            Sensor values are synthetic and the API reports "simulated": true.
+
+endmenu

@@ -1,0 +1,43 @@
+{
+  "name": "family-board-web",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@10.12.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx watch --include server.ts server.ts",
+    "build": "next build && node scripts/build-server.mjs",
+    "start": "NODE_ENV=production node dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "icons": "tsx scripts/export-icons.tsx",
+    "fixtures": "tsx scripts/make-fixtures.ts",
+    "test:e2e": "node --test tests/e2e/*.e2e.mjs",
+    "test:device": "node --test tests/device/*.test.mjs"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "lunar-typescript": "^1.9.1",
+    "next": "16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "ws": "^8.23.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

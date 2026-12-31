@@ -1,0 +1,643 @@
+{
+  "mode": "garment",
+  "category": "doll",
+  "preset": "cotton_doll_20cm",
+  "style": "hoodie",
+  "fabric_key": "mint",
+  "fabric": {
+    "name": "Mint short plush / thin coral fleece",
+    "seam_mm_doll": 5,
+    "hem_mm_doll": 8,
+    "placket_mm_doll": 12,
+    "warp_scale": 1,
+    "weft_scale": 1,
+    "roll_width_mm": 1600,
+    "gsm": 230,
+    "min_turn_width_mm": 12.0
+  },
+  "seam_allowance_mm": 5.0,
+  "piece_count_unique": 4,
+  "piece_count_total": 6,
+  "seam_pairs": [
+    {
+      "seam_id": "S1",
+      "piece_a": "P01",
+      "piece_b": "P02",
+      "len_a_mm": 61.4,
+      "len_b_mm": 61.4,
+      "delta_mm": 0.0
+    },
+    {
+      "seam_id": "S2",
+      "piece_a": "P03",
+      "piece_b": "P01",
+      "len_a_mm": 58.8,
+      "len_b_mm": 58.8,
+      "delta_mm": 0.0
+    }
+  ],
+  "nesting": {
+    "roll_width_mm": 1600.0,
+    "used_length_mm": 107.0,
+    "used_width_mm": 498.4,
+    "linear_meters_per_pc": 0.107,
+    "total_cut_area_m2": 0.0279,
+    "roll_utilization_pct": 16.3,
+    "bbox_utilization_pct": 52.4,
+    "nesting_saving_hint": null,
+    "placements": [
+      {
+        "piece_id": "P01",
+        "name": "Front_Bodice",
+        "copy_idx": 0,
+        "mirrored": false,
+        "x": 10.0,
+        "y": 10.0,
+        "w": 87.0,
+        "h": 87.0
+      },
+      {
+        "piece_id": "P02",
+        "name": "Back_Bodice_Placket",
+        "copy_idx": 0,
+        "mirrored": false,
+        "x": 107.0,
+        "y": 10.0,
+        "w": 55.5,
+        "h": 87.0
+      },
+      {
+        "piece_id": "P02",
+        "name": "Back_Bodice_Placket",
+        "copy_idx": 1,
+        "mirrored": true,
+        "x": 172.5,
+        "y": 10.0,
+        "w": 55.5,
+        "h": 87.0
+      },
+      {
+        "piece_id": "P03",
+        "name": "Sleeve",
+        "copy_idx": 0,
+        "mirrored": false,
+        "x": 238.0,
+        "y": 10.0,
+        "w": 68.8,
+        "h": 59.0
+      },
+      {
+        "piece_id": "P03",
+        "name": "Sleeve",
+        "copy_idx": 1,
+        "mirrored": true,
+        "x": 316.8,
+        "y": 10.0,
+        "w": 68.8,
+        "h": 59.0
+      },
+      {
+        "piece_id": "P04",
+        "name": "Neckband_Rib",
+        "copy_idx": 0,
+        "mirrored": false,
+        "x": 395.6,
+        "y": 10.0,
+        "w": 92.8,
+        "h": 28.0
+      }
+    ],
+    "fabric_weight_g_per_pc": 6.4
+  },
+  "pdf_pages": 3,
+  "files": {
+    "dxf": "work/base/patterns_aama.dxf",
+    "plt": "work/base/patterns.plt",
+    "svg": "work/base/patterns.svg",
+    "pdf": "work/base/patterns_a4_1to1.pdf"
+  },
+  "pieces": [
+    {
+      "id": "P01",
+      "name": "Front_Bodice",
+      "fabric": "mint",
+      "cut_qty": 1,
+      "mirror_pair": false,
+      "seam_allowance_mm": 5.0,
+      "edge_allowances_mm": {
+        "bottom": 8.0,
+        "right": 5.0,
+        "top": 5.0,
+        "left": 5.0
+      },
+      "sew_poly": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          77.0,
+          0.0
+        ],
+        [
+          77.0,
+          74.0
+        ],
+        [
+          0.0,
+          74.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          -5.0,
+          -8.0
+        ],
+        [
+          82.0,
+          -8.0
+        ],
+        [
+          82.0,
+          79.0
+        ],
+        [
+          -5.0,
+          79.0
+        ]
+      ],
+      "sew_area_mm2": 5698.0,
+      "cut_area_mm2": 7569.0,
+      "sew_perimeter_mm": 302.0,
+      "min_channel_width_mm": 74.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "seam_segments": [
+        {
+          "seam_id": "S1",
+          "pair_piece": "P02",
+          "length_mm": 61.4,
+          "points": [
+            [
+              77.0,
+              0.0
+            ],
+            [
+              77.0,
+              61.4
+            ]
+          ]
+        },
+        {
+          "seam_id": "S1",
+          "pair_piece": "P02",
+          "length_mm": 61.4,
+          "points": [
+            [
+              0.0,
+              61.4
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "notches": [
+        {
+          "seam_id": "S1",
+          "label": "S1-1",
+          "p_in": [
+            77.0,
+            30.7
+          ],
+          "p_out": [
+            81.0,
+            30.7
+          ],
+          "s_mm": 30.7
+        },
+        {
+          "seam_id": "S1",
+          "label": "S1-1",
+          "p_in": [
+            0.0,
+            30.7
+          ],
+          "p_out": [
+            -4.0,
+            30.7
+          ],
+          "s_mm": 30.7
+        }
+      ],
+      "relief_clips": [],
+      "nap_arrow": {
+        "start": [
+          38.5,
+          53.650000000000006
+        ],
+        "end": [
+          38.5,
+          20.349999999999998
+        ],
+        "direction": "top_to_bottom"
+      },
+      "turning_slot": null,
+      "landmarks": [],
+      "cut_bbox": {
+        "xmin": -5.0,
+        "ymin": -8.0,
+        "xmax": 82.0,
+        "ymax": 79.0,
+        "w": 87.0,
+        "h": 87.0
+      }
+    },
+    {
+      "id": "P02",
+      "name": "Back_Bodice_Placket",
+      "fabric": "mint",
+      "cut_qty": 2,
+      "mirror_pair": true,
+      "seam_allowance_mm": 5.0,
+      "edge_allowances_mm": {
+        "bottom": 8.0,
+        "right": 12.0,
+        "top": 5.0,
+        "left": 5.0
+      },
+      "sew_poly": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          38.5,
+          0.0
+        ],
+        [
+          38.5,
+          74.0
+        ],
+        [
+          0.0,
+          74.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          -5.0,
+          -8.0
+        ],
+        [
+          50.5,
+          -8.0
+        ],
+        [
+          50.5,
+          79.0
+        ],
+        [
+          -5.0,
+          79.0
+        ]
+      ],
+      "sew_area_mm2": 2849.0,
+      "cut_area_mm2": 4828.5,
+      "sew_perimeter_mm": 225.0,
+      "min_channel_width_mm": 38.5,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "seam_segments": [
+        {
+          "seam_id": "S1",
+          "pair_piece": "P01",
+          "length_mm": 61.4,
+          "points": [
+            [
+              0.0,
+              61.4
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      ],
+      "notches": [
+        {
+          "seam_id": "S1",
+          "label": "S1-1",
+          "p_in": [
+            0.0,
+            30.7
+          ],
+          "p_out": [
+            -4.0,
+            30.7
+          ],
+          "s_mm": 30.7
+        }
+      ],
+      "relief_clips": [],
+      "nap_arrow": {
+        "start": [
+          19.25,
+          53.650000000000006
+        ],
+        "end": [
+          19.25,
+          20.349999999999998
+        ],
+        "direction": "top_to_bottom"
+      },
+      "turning_slot": null,
+      "landmarks": [
+        {
+          "name": "velcro_top",
+          "xy": [
+            34.5,
+            59.2
+          ]
+        },
+        {
+          "name": "velcro_bot",
+          "xy": [
+            34.5,
+            14.8
+          ]
+        }
+      ],
+      "cut_bbox": {
+        "xmin": -5.0,
+        "ymin": -8.0,
+        "xmax": 50.5,
+        "ymax": 79.0,
+        "w": 55.5,
+        "h": 87.0
+      }
+    },
+    {
+      "id": "P03",
+      "name": "Sleeve",
+      "fabric": "mint",
+      "cut_qty": 2,
+      "mirror_pair": true,
+      "seam_allowance_mm": 5.0,
+      "edge_allowances_mm": {
+        "bottom": 8.0,
+        "right": 5.0,
+        "top": 5.0,
+        "left": 5.0
+      },
+      "sew_poly": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          58.8,
+          0.0
+        ],
+        [
+          58.8,
+          46.0
+        ],
+        [
+          0.0,
+          46.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          -5.0,
+          -8.0
+        ],
+        [
+          63.8,
+          -8.0
+        ],
+        [
+          63.8,
+          51.0
+        ],
+        [
+          -5.0,
+          51.0
+        ]
+      ],
+      "sew_area_mm2": 2704.8,
+      "cut_area_mm2": 4059.2,
+      "sew_perimeter_mm": 209.6,
+      "min_channel_width_mm": 46.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "seam_segments": [
+        {
+          "seam_id": "S2",
+          "pair_piece": "P01",
+          "length_mm": 58.8,
+          "points": [
+            [
+              58.8,
+              46.0
+            ],
+            [
+              0.0,
+              46.0
+            ]
+          ]
+        }
+      ],
+      "notches": [
+        {
+          "seam_id": "S2",
+          "label": "S2-1",
+          "p_in": [
+            29.4,
+            46.0
+          ],
+          "p_out": [
+            29.4,
+            50.0
+          ],
+          "s_mm": 29.4
+        }
+      ],
+      "relief_clips": [],
+      "nap_arrow": {
+        "start": [
+          29.4,
+          33.35
+        ],
+        "end": [
+          29.4,
+          12.65
+        ],
+        "direction": "top_to_bottom"
+      },
+      "turning_slot": null,
+      "landmarks": [],
+      "cut_bbox": {
+        "xmin": -5.0,
+        "ymin": -8.0,
+        "xmax": 63.8,
+        "ymax": 51.0,
+        "w": 68.8,
+        "h": 59.0
+      }
+    },
+    {
+      "id": "P04",
+      "name": "Neckband_Rib",
+      "fabric": "mint",
+      "cut_qty": 1,
+      "mirror_pair": false,
+      "seam_allowance_mm": 5.0,
+      "edge_allowances_mm": {
+        "bottom": 5.0,
+        "right": 5.0,
+        "top": 5.0,
+        "left": 5.0
+      },
+      "sew_poly": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          82.8,
+          0.0
+        ],
+        [
+          82.8,
+          18.0
+        ],
+        [
+          0.0,
+          18.0
+        ]
+      ],
+      "cut_poly": [
+        [
+          -5.0,
+          -5.0
+        ],
+        [
+          87.8,
+          -5.0
+        ],
+        [
+          87.8,
+          23.0
+        ],
+        [
+          -5.0,
+          23.0
+        ]
+      ],
+      "sew_area_mm2": 1490.4,
+      "cut_area_mm2": 2598.4,
+      "sew_perimeter_mm": 201.6,
+      "min_channel_width_mm": 18.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "seam_segments": [],
+      "notches": [
+        {
+          "seam_id": "P",
+          "label": "N1",
+          "p_in": [
+            0.0,
+            0.0
+          ],
+          "p_out": [
+            0.0,
+            -2.75
+          ],
+          "s_mm": 0.0
+        },
+        {
+          "seam_id": "P",
+          "label": "N2",
+          "p_in": [
+            50.4,
+            0.0
+          ],
+          "p_out": [
+            50.4,
+            -2.75
+          ],
+          "s_mm": 50.4
+        },
+        {
+          "seam_id": "P",
+          "label": "N3",
+          "p_in": [
+            82.8,
+            18.0
+          ],
+          "p_out": [
+            85.55,
+            18.0
+          ],
+          "s_mm": 100.8
+        },
+        {
+          "seam_id": "P",
+          "label": "N4",
+          "p_in": [
+            32.400000000000006,
+            18.0
+          ],
+          "p_out": [
+            32.400000000000006,
+            20.75
+          ],
+          "s_mm": 151.2
+        }
+      ],
+      "relief_clips": [],
+      "nap_arrow": {
+        "start": [
+          41.4,
+          15.0
+        ],
+        "end": [
+          41.4,
+          3.0
+        ],
+        "direction": "top_to_bottom"
+      },
+      "turning_slot": null,
+      "landmarks": [],
+      "cut_bbox": {
+        "xmin": -5.0,
+        "ymin": -5.0,
+        "xmax": 87.8,
+        "ymax": 23.0,
+        "w": 92.8,
+        "h": 28.0
+      }
+    }
+  ]
+}

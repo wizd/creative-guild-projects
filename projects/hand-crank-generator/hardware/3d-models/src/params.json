@@ -1,0 +1,236 @@
+{
+ "module": 1.5,
+ "driven": 12,
+ "driver": 72,
+ "pressure": 25.0,
+ "backlash": 0.25,
+ "tip": 1.32,
+ "dedendum": 1.8,
+ "height": 75.0,
+ "width": 220.0,
+ "depth": 84.0,
+ "base_h": 6.0,
+ "base_x": -16.0,
+ "side_t": 5.6,
+ "inside": 18.0,
+ "seat": 1.4,
+ "top": 142.0,
+ "xmin": -121.0,
+ "xmax": 88.0,
+ "face": 6.6,
+ "layer": 4.5,
+ "reach": 57.0,
+ "hinge": 31.0,
+ "lock": 12.0,
+ "console": 55.0,
+ "deck_w": 58.0,
+ "deck_d": 36.0,
+ "deck_h": 4.0,
+ "crank_t": 9.8,
+ "crank_face": -25.6,
+ "lever_t": 8.0,
+ "grip_r": 8.0,
+ "grip_len": 30.0,
+ "motor_d": 24.4,
+ "motor_y": 11.0,
+ "cage_len": 8.0,
+ "pinion_id": 1.95,
+ "flat_motor_d": 20.4,
+ "flat_motor_h": 15.4,
+ "fit": 0.2,
+ "slide": 0.22,
+ "pilot": 2.5,
+ "thru": 3.4,
+ "cb": 6.6,
+ "cb_h": 2.6,
+ "shaft": 11.0,
+ "flat": 4.0,
+ "journal": 8.0,
+ "head": 8.0,
+ "shaft_gap": 0.55,
+ "hub": 6.95,
+ "pin_end": -8.35,
+ "feet": [
+  -90,
+  -35,
+  25,
+  74
+ ],
+ "ties": [
+  [
+   -91,
+   135
+  ],
+  [
+   16,
+   135
+  ]
+ ],
+ "led": 5.3,
+ "terminal": 15.0,
+ "deck_fix": 23.0,
+ "cage_r": 16.0,
+ "ear": 18.5,
+ "screw_r": 4.6,
+ "roller_axle": 4.0,
+ "roller_head": 6.6,
+ "flange": 2.8,
+ "arm_r": 9.5,
+ "lever_r": 8.8,
+ "post_r": 5.4,
+ "seat_gap": 0.2,
+ "shaft_cap": 3.0,
+ "pin_cap": 2.6,
+ "spoke_count": 6,
+ "web_angle": 22.0,
+ "rim": 6.4,
+ "boss": 14.0,
+ "spoke_fillet": 3.0,
+ "corner": 9.0,
+ "nose": 9.0,
+ "nose_flat": 3.0,
+ "idler_depth": 3.25,
+ "idler_recess": 5.4,
+ "tooth_samples": 9,
+ "window": 5.0,
+ "angle": 125.0,
+ "relief": 1.5,
+ "head_depth": 3.1,
+ "edge": 0.55,
+ "inscribe": true,
+ "legend_size": 6.2,
+ "legend_depth": 0.65,
+ "flutes": 10,
+ "groove": 0.85,
+ "vent_width": 10.0,
+ "vent_length": 42.0,
+ "vent_step": 50.0,
+ "bore_depth": 14.0,
+ "roller_round": 1.1,
+ "axle_recess": 6.4,
+ "slot_corner": 0.45,
+ "top_round": 4.0,
+ "ball": 1.4,
+ "pilot_depth": 10.0,
+ "legend_y": -29.0,
+ "cup_bore": 7.0,
+ "deck_mark": 10.0,
+ "labels": [
+  [
+   -58,
+   "CREATIVE GUILD"
+  ],
+  [
+   6,
+   "06"
+  ],
+  [
+   65,
+   "36x  DYNAMO"
+  ]
+ ],
+ "dividers": [
+  -14,
+  26
+ ],
+ "window_pts": [
+  [
+   [
+    -113,
+    16
+   ],
+   [
+    -89,
+    16
+   ],
+   [
+    -74,
+    75
+   ],
+   [
+    -86,
+    132
+   ],
+   [
+    -99,
+    132
+   ],
+   [
+    -113,
+    117
+   ]
+  ],
+  [
+   [
+    -78,
+    16
+   ],
+   [
+    9,
+    16
+   ],
+   [
+    -11,
+    75
+   ],
+   [
+    3,
+    132
+   ],
+   [
+    -76,
+    132
+   ],
+   [
+    -52,
+    75
+   ]
+  ],
+  [
+   [
+    20,
+    16
+   ],
+   [
+    78,
+    16
+   ],
+   [
+    78,
+    51
+   ],
+   [
+    48,
+    51
+   ],
+   [
+    39,
+    75
+   ],
+   [
+    48,
+    99
+   ],
+   [
+    78,
+    99
+   ],
+   [
+    78,
+    132
+   ],
+   [
+    15,
+    132
+   ],
+   [
+    11,
+    75
+   ]
+  ]
+ ],
+ "corner_clip": 24.0,
+ "relief_w": 2.0,
+ "relief_len": 11.0,
+ "relief_angle": -25.0
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>EnvMon 环境监测仪</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%232a78d6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>EnvMon</h1>
+  <p id="conn" role="status">正在连接…</p>
+  <button id="open-settings" type="button">设置</button>
+</header>
+<main>
+  <p id="sim" class="notice" hidden>模拟数据：这是 QEMU 仿真固件，不是真实传感器读数。</p>
+  <div class="bar">
+    <div id="ranges" role="group" aria-label="时间范围">
+      <button type="button" data-h="1">1 小时</button>
+      <button type="button" data-h="6">6 小时</button>
+      <button type="button" data-h="24" aria-pressed="true">24 小时</button>
+    </div>
+    <button id="toggle-table" type="button" aria-pressed="false">数据表</button>
+  </div>
+  <section id="cards" aria-label="实时数据与趋势"></section>
+  <section id="table" hidden aria-label="历史数据表"><table><thead></thead><tbody></tbody></table></section>
+  <p id="aqi-note" class="muted"></p>
+</main>
+<footer class="muted" id="foot"></footer>
+
+<dialog id="settings" aria-labelledby="settings-title">
+  <div class="dlg-head"><h2 id="settings-title">设置</h2><button type="button" id="close-settings">关闭</button></div>
+  <form id="unlock">
+    <label>管理码<input id="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="8" required></label>
+    <p class="muted">8 位管理码显示在 OLED 的「系统」页。</p>
+    <button>解锁</button>
+  </form>
+  <form id="config" hidden>
+    <fieldset><legend>网络</legend>
+      <label>WiFi 名称<input name="wifi_ssid" maxlength="32" autocomplete="off"></label>
+      <label>WiFi 密码<input name="wifi_pass" type="password" maxlength="63" autocomplete="new-password"></label>
+      <label>主机名<input name="hostname" maxlength="31" pattern="[a-z0-9]([a-z0-9\-]*[a-z0-9])?" required></label>
+    </fieldset>
+    <fieldset><legend>MQTT</legend>
+      <label>服务器地址<input name="mqtt_uri" maxlength="127" placeholder="mqtt://192.168.1.10:1883"></label>
+      <label>用户名<input name="mqtt_user" maxlength="63" autocomplete="off"></label>
+      <label>密码<input name="mqtt_pass" type="password" maxlength="127" autocomplete="new-password"></label>
+      <label>主题前缀<input name="mqtt_topic" maxlength="63" required></label>
+      <label>上报间隔（秒）<input name="mqtt_interval" type="number" min="2" max="3600" required></label>
+      <label class="check"><input name="ha_discovery" type="checkbox">Home Assistant 自动发现</label>
+      <label class="check"><input name="influx" type="checkbox">同时发布 InfluxDB 行协议</label>
+    </fieldset>
+    <fieldset><legend>测量与显示</legend>
+      <label>AQI 标准<select name="aqi_us"><option value="0">中国 HJ 633-2026</option><option value="1">美国 EPA 2024</option></select></label>
+      <label>PM2.5 采样周期（分钟，0 为连续）<input name="pm_period" type="number" min="0" max="60" required></label>
+      <label>温度校准（℃）<input name="temp_offset" type="number" min="-10" max="10" step="0.1" required></label>
+      <label>OLED 自动熄屏（分钟，0 为常亮）<input name="oled_off" type="number" min="0" max="240" required></label>
+    </fieldset>
+    <button>保存并重启</button>
+  </form>
+  <form id="ota" hidden>
+    <fieldset><legend>固件更新</legend>
+      <label>固件文件（envmon.bin）<input name="file" type="file" accept=".bin" required></label>
+      <progress value="0" max="1" hidden></progress>
+      <button>上传并更新</button>
+    </fieldset>
+  </form>
+  <p id="msg" role="alert"></p>
+</dialog>
+<script src="/app.js" defer></script>
+</body>
+</html>

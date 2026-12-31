@@ -1,0 +1,92 @@
+{
+  "ok": true,
+  "error_count": 0,
+  "warning_count": 1,
+  "errors": [],
+  "warnings": [
+    "High piece count (24 cut pieces > 18 senior-DFM target): check sewing labor cost (+30%+) and consider consolidating panels with darts"
+  ],
+  "max_seam_delta_mm": 0.0,
+  "total_cut_pieces": 24,
+  "dxf_check": {
+    "exists": true,
+    "polylines": 277,
+    "lines": 0,
+    "splines": 0,
+    "layers_found": [
+      "0",
+      "1",
+      "11",
+      "15",
+      "4",
+      "7",
+      "8"
+    ]
+  },
+  "sim_summary": null,
+  "pieces": [
+    {
+      "id": "A",
+      "name": "Front",
+      "min_channel_width_mm": 50.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {},
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "B",
+      "name": "Back",
+      "min_channel_width_mm": 56.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {},
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "C",
+      "name": "Sleeve",
+      "min_channel_width_mm": 30.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {},
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "D",
+      "name": "Leg",
+      "min_channel_width_mm": 45.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {},
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "E",
+      "name": "Hood",
+      "min_channel_width_mm": 132.1,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {},
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "F",
+      "name": "Tail",
+      "min_channel_width_mm": 28.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {},
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "G",
+      "name": "Spike",
+      "min_channel_width_mm": 24.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {},
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

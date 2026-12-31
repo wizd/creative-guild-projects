@@ -1,0 +1,8 @@
+# 在 QEMU 里跑：idf.py -B build_qemu -D SDKCONFIG=build_qemu/sdkconfig -D SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.qemu" build
+CONFIG_BOARD_QEMU=y
+CONFIG_ETH_USE_OPENETH=y
+# QEMU 没有模拟 USB-Serial-JTAG 的时钟校准，不关会卡在启动阶段
+CONFIG_USJ_ENABLE_USB_SERIAL_JTAG=n
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+# QEMU 的模拟 flash 在 QIO 模式下写入不生效
+CONFIG_ESPTOOLPY_FLASHMODE_DIO=y

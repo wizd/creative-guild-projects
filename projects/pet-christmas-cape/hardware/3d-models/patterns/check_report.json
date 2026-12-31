@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": [],
+  "max_seam_delta_mm": 0.0,
+  "total_cut_pieces": 5,
+  "dxf_check": {
+    "exists": true,
+    "polylines": 155,
+    "lines": 0,
+    "splines": 0,
+    "layers_found": [
+      "0",
+      "1",
+      "11",
+      "15",
+      "4",
+      "7",
+      "8"
+    ]
+  },
+  "sim_summary": null,
+  "pieces": [
+    {
+      "id": "A",
+      "name": "Cape",
+      "min_channel_width_mm": 120.0,
+      "min_inner_radius_mm": 150.0,
+      "distortion": {
+        "method": "flat drafted, identity in 2D only",
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "B",
+      "name": "Fur border",
+      "min_channel_width_mm": 24.0,
+      "min_inner_radius_mm": 37.35,
+      "distortion": {
+        "method": "flat drafted, identity in 2D only",
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "C",
+      "name": "Collar",
+      "min_channel_width_mm": 35.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "method": "flat drafted, identity in 2D only",
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "D",
+      "name": "Lining",
+      "min_channel_width_mm": 35.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "method": "flat drafted, identity in 2D only",
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "E",
+      "name": "Pom",
+      "min_channel_width_mm": 78.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "method": "flat drafted, identity in 2D only",
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

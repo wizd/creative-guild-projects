@@ -1,0 +1,31 @@
+menu "Bluetooth speaker"
+
+    config SPEAKER_NAME
+        string "Bluetooth device name"
+        default "ESP32 Speaker"
+
+    config SPEAKER_AUTO_OFF_MIN
+        int "Power off after this many minutes without a connection (0 = never)"
+        range 0 240
+        default 15
+
+    config SPEAKER_OLED
+        bool "Drive an SSD1306 OLED when one is detected on the I2C header"
+        default y
+
+    config SPEAKER_I2S_APLL
+        bool "Clock I2S from the audio PLL"
+        default y
+        help
+            Gives jitter-free 44.1 kHz family clocks. Disable only where the
+            APLL is unavailable, for example in QEMU.
+
+    config SPEAKER_SELFTEST
+        bool "Build the bring-up self test instead of the speaker"
+        default n
+        help
+            Bluetooth stays off. The firmware plays test tones left, right and
+            on both channels, blinks the LEDs, beeps, and logs buttons and
+            battery voltage. Use it for the first power-up of a new board.
+
+endmenu

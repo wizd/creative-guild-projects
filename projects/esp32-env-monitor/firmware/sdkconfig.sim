@@ -1,0 +1,4 @@
+# QEMU build: idf.py -B build_sim -D SDKCONFIG=build_sim/sdkconfig -D SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.sim" build
+CONFIG_ENVMON_SIM=y
+CONFIG_ETH_USE_OPENETH=y
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
