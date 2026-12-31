@@ -1,0 +1,929 @@
+{
+  "title": "OrigamiScope: Deployable Hex-Mirror Space Telescope 3D Papercraft",
+  "slug": "origami-solar-space-telescope",
+  "category": "papercraft",
+  "license": "MIT",
+  "paper": "A4",
+  "paper_mm": [
+    210,
+    297
+  ],
+  "dpi": 300,
+  "pixels": [
+    2480,
+    3508
+  ],
+  "difficulty": "hard",
+  "target_height_mm": 135,
+  "face_count": 178,
+  "face_count_basis": "triangles in structural mesh, before optional laminated detail and excluding glue flaps",
+  "print_panels": 93,
+  "island_count": 39,
+  "page_count": 8,
+  "glue_tab_pairs": 35,
+  "estimated_build_minutes": 180,
+  "recommended_paper_gsm": "160–200",
+  "folds": {
+    "mountain": 74,
+    "valley": 15
+  },
+  "qa": {
+    "status": "PASS",
+    "zero_overlap": true,
+    "all_fit_paper": true,
+    "min_clearance_mm": 4.0,
+    "min_cut_margin_mm": 12.0,
+    "pages": [
+      {
+        "page": 1,
+        "parts": 2,
+        "pairs_tested": 1,
+        "intersection_mm2": 0.0,
+        "minimum_clearance_mm": 10.0
+      },
+      {
+        "page": 2,
+        "parts": 2,
+        "pairs_tested": 1,
+        "intersection_mm2": 0.0,
+        "minimum_clearance_mm": 4.0
+      },
+      {
+        "page": 3,
+        "parts": 2,
+        "pairs_tested": 1,
+        "intersection_mm2": 0.0,
+        "minimum_clearance_mm": 6.835
+      },
+      {
+        "page": 4,
+        "parts": 2,
+        "pairs_tested": 1,
+        "intersection_mm2": 0.0,
+        "minimum_clearance_mm": 9.67
+      },
+      {
+        "page": 5,
+        "parts": 2,
+        "pairs_tested": 1,
+        "intersection_mm2": 0.0,
+        "minimum_clearance_mm": 12.505
+      },
+      {
+        "page": 6,
+        "parts": 1,
+        "pairs_tested": 0,
+        "intersection_mm2": 0,
+        "minimum_clearance_mm": null
+      },
+      {
+        "page": 7,
+        "parts": 22,
+        "pairs_tested": 231,
+        "intersection_mm2": 0.0,
+        "minimum_clearance_mm": 9.0
+      },
+      {
+        "page": 8,
+        "parts": 6,
+        "pairs_tested": 15,
+        "intersection_mm2": 0.0,
+        "minimum_clearance_mm": 18.8
+      }
+    ],
+    "rigid_face_tolerance_mm": 1e-05,
+    "paired_tabs_verified": 35,
+    "physical_test": false,
+    "pdf_readback": {
+      "color": {
+        "pages_decoded": 8,
+        "ticks_per_page": 51,
+        "ruler_span_pixels": [
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590
+        ],
+        "measured_mm": [
+          49.96,
+          49.96,
+          49.96,
+          49.96,
+          49.96,
+          49.96,
+          49.96,
+          49.96
+        ]
+      },
+      "coloring": {
+        "pages_decoded": 8,
+        "ticks_per_page": 51,
+        "ruler_span_pixels": [
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590,
+          590
+        ],
+        "measured_mm": [
+          49.96,
+          49.96,
+          49.96,
+          49.96,
+          49.96,
+          49.96,
+          49.96,
+          49.96
+        ]
+      }
+    },
+    "model_readback": {
+      "mesh_nodes": 96,
+      "mirror_tiles": 18,
+      "segments_moving": 6,
+      "moving_nodes": 10,
+      "time_s": [
+        0,
+        3,
+        6
+      ],
+      "peak_degrees": [
+        12.0,
+        12.0
+      ],
+      "return_error_mm": 0.0,
+      "size_LWH_mm": [
+        209.589,
+        144.844,
+        135.0
+      ]
+    }
+  },
+  "dimensions_mm_LWH": [
+    209.589,
+    144.844,
+    135.0
+  ],
+  "mirror_segments": 18,
+  "thermal_sheets": 5,
+  "channels": [
+    {
+      "id": "P11",
+      "web_mm": 70.24136957662486,
+      "angle_deg": 65.07673504531472
+    },
+    {
+      "id": "P12",
+      "web_mm": 68.24790937111422,
+      "angle_deg": 68.96509357339741
+    },
+    {
+      "id": "P13",
+      "web_mm": 68.24790937111422,
+      "angle_deg": 68.96509357339741
+    }
+  ],
+  "islands": [
+    {
+      "id": "P1",
+      "page": 1,
+      "group": "P1",
+      "face_count": 12,
+      "glue_tabs": 7,
+      "fold_lines": 12,
+      "bbox_mm": [
+        12.0,
+        34.0,
+        116.0,
+        209.0
+      ]
+    },
+    {
+      "id": "P2",
+      "page": 1,
+      "group": "P2",
+      "face_count": 12,
+      "glue_tabs": 7,
+      "fold_lines": 12,
+      "bbox_mm": [
+        126.0,
+        34.0,
+        196.0,
+        137.0
+      ]
+    },
+    {
+      "id": "P3",
+      "page": 2,
+      "group": "P3",
+      "face_count": 14,
+      "glue_tabs": 0,
+      "fold_lines": 4,
+      "bbox_mm": [
+        32.5,
+        25.0,
+        177.5,
+        235.0
+      ]
+    },
+    {
+      "id": "S3",
+      "page": 2,
+      "group": "P3",
+      "face_count": 8,
+      "glue_tabs": 1,
+      "fold_lines": 4,
+      "bbox_mm": [
+        14.0,
+        239.0,
+        116.0,
+        275.0
+      ]
+    },
+    {
+      "id": "P4",
+      "page": 3,
+      "group": "P4",
+      "face_count": 14,
+      "glue_tabs": 0,
+      "fold_lines": 4,
+      "bbox_mm": [
+        34.4575,
+        27.835,
+        175.5425,
+        232.165
+      ]
+    },
+    {
+      "id": "S4",
+      "page": 3,
+      "group": "P4",
+      "face_count": 8,
+      "glue_tabs": 1,
+      "fold_lines": 4,
+      "bbox_mm": [
+        14.0,
+        239.0,
+        116.0,
+        275.0
+      ]
+    },
+    {
+      "id": "P5",
+      "page": 4,
+      "group": "P5",
+      "face_count": 14,
+      "glue_tabs": 0,
+      "fold_lines": 4,
+      "bbox_mm": [
+        36.415,
+        30.67,
+        173.585,
+        229.33
+      ]
+    },
+    {
+      "id": "S5",
+      "page": 4,
+      "group": "P5",
+      "face_count": 8,
+      "glue_tabs": 1,
+      "fold_lines": 4,
+      "bbox_mm": [
+        14.0,
+        239.0,
+        116.0,
+        275.0
+      ]
+    },
+    {
+      "id": "P6",
+      "page": 5,
+      "group": "P6",
+      "face_count": 14,
+      "glue_tabs": 0,
+      "fold_lines": 4,
+      "bbox_mm": [
+        38.3725,
+        33.505,
+        171.6275,
+        226.495
+      ]
+    },
+    {
+      "id": "S6",
+      "page": 5,
+      "group": "P6",
+      "face_count": 8,
+      "glue_tabs": 1,
+      "fold_lines": 4,
+      "bbox_mm": [
+        14.0,
+        239.0,
+        116.0,
+        275.0
+      ]
+    },
+    {
+      "id": "P7",
+      "page": 6,
+      "group": "P7",
+      "face_count": 14,
+      "glue_tabs": 0,
+      "fold_lines": 4,
+      "bbox_mm": [
+        40.33,
+        36.34,
+        169.67,
+        223.66
+      ]
+    },
+    {
+      "id": "P8",
+      "page": 7,
+      "group": "P8",
+      "face_count": 18,
+      "glue_tabs": 1,
+      "fold_lines": 3,
+      "bbox_mm": [
+        13.0,
+        34.0,
+        113.0,
+        143.0
+      ]
+    },
+    {
+      "id": "P9.01",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        15.0,
+        166.0,
+        35.92,
+        184.1173
+      ]
+    },
+    {
+      "id": "P9.02",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        46.0,
+        166.0,
+        66.92,
+        184.1173
+      ]
+    },
+    {
+      "id": "P9.03",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        77.0,
+        166.0,
+        97.92,
+        184.1173
+      ]
+    },
+    {
+      "id": "P9.04",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        108.0,
+        166.0,
+        128.92,
+        184.1173
+      ]
+    },
+    {
+      "id": "P9.05",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        139.0,
+        166.0,
+        159.92,
+        184.1173
+      ]
+    },
+    {
+      "id": "P9.06",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        170.0,
+        166.0,
+        190.92,
+        184.1173
+      ]
+    },
+    {
+      "id": "P9.07",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        15.0,
+        197.0,
+        35.92,
+        215.1173
+      ]
+    },
+    {
+      "id": "P9.08",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        46.0,
+        197.0,
+        66.92,
+        215.1173
+      ]
+    },
+    {
+      "id": "P9.09",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        77.0,
+        197.0,
+        97.92,
+        215.1173
+      ]
+    },
+    {
+      "id": "P9.10",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        108.0,
+        197.0,
+        128.92,
+        215.1173
+      ]
+    },
+    {
+      "id": "P9.11",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        139.0,
+        197.0,
+        159.92,
+        215.1173
+      ]
+    },
+    {
+      "id": "P9.12",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        170.0,
+        197.0,
+        190.92,
+        215.1173
+      ]
+    },
+    {
+      "id": "P9.13",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        15.0,
+        228.0,
+        35.92,
+        246.1173
+      ]
+    },
+    {
+      "id": "P9.14",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        46.0,
+        228.0,
+        66.92,
+        246.1173
+      ]
+    },
+    {
+      "id": "P9.15",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        77.0,
+        228.0,
+        97.92,
+        246.1173
+      ]
+    },
+    {
+      "id": "P9.16",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        108.0,
+        228.0,
+        128.92,
+        246.1173
+      ]
+    },
+    {
+      "id": "P9.17",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        139.0,
+        228.0,
+        159.92,
+        246.1173
+      ]
+    },
+    {
+      "id": "P9.18",
+      "page": 7,
+      "group": "P9",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        170.0,
+        228.0,
+        190.92,
+        246.1173
+      ]
+    },
+    {
+      "id": "P8L",
+      "page": 7,
+      "group": "P8",
+      "face_count": 1,
+      "glue_tabs": 2,
+      "fold_lines": 2,
+      "bbox_mm": [
+        122.0,
+        34.0,
+        148.0,
+        80.0
+      ]
+    },
+    {
+      "id": "P8R",
+      "page": 7,
+      "group": "P8",
+      "face_count": 1,
+      "glue_tabs": 2,
+      "fold_lines": 2,
+      "bbox_mm": [
+        160.0,
+        34.0,
+        186.0,
+        80.0
+      ]
+    },
+    {
+      "id": "P8B",
+      "page": 7,
+      "group": "P8",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        131.0,
+        89.0,
+        169.0,
+        139.0
+      ]
+    },
+    {
+      "id": "P10",
+      "page": 8,
+      "group": "P10",
+      "face_count": 10,
+      "glue_tabs": 6,
+      "fold_lines": 10,
+      "bbox_mm": [
+        16.0,
+        39.0,
+        73.0,
+        76.0
+      ]
+    },
+    {
+      "id": "P11",
+      "page": 8,
+      "group": "P11",
+      "face_count": 6,
+      "glue_tabs": 2,
+      "fold_lines": 4,
+      "bbox_mm": [
+        19.0,
+        112.0,
+        30.0,
+        192.2414
+      ]
+    },
+    {
+      "id": "P12",
+      "page": 8,
+      "group": "P12",
+      "face_count": 6,
+      "glue_tabs": 2,
+      "fold_lines": 4,
+      "bbox_mm": [
+        49.0,
+        112.0,
+        60.0,
+        190.2479
+      ]
+    },
+    {
+      "id": "P13",
+      "page": 8,
+      "group": "P13",
+      "face_count": 6,
+      "glue_tabs": 2,
+      "fold_lines": 4,
+      "bbox_mm": [
+        79.0,
+        112.0,
+        90.0,
+        190.2479
+      ]
+    },
+    {
+      "id": "P14",
+      "page": 8,
+      "group": "P14",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        106.0,
+        43.0,
+        129.2,
+        63.0918
+      ]
+    },
+    {
+      "id": "P14B",
+      "page": 8,
+      "group": "P14",
+      "face_count": 4,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bbox_mm": [
+        148.0,
+        43.0,
+        171.2,
+        63.0918
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "number": 1,
+      "tab": "P1",
+      "mate": "P1"
+    },
+    {
+      "number": 2,
+      "tab": "P1",
+      "mate": "P1"
+    },
+    {
+      "number": 3,
+      "tab": "P1",
+      "mate": "P1"
+    },
+    {
+      "number": 4,
+      "tab": "P1",
+      "mate": "P1"
+    },
+    {
+      "number": 5,
+      "tab": "P1",
+      "mate": "P1"
+    },
+    {
+      "number": 6,
+      "tab": "P1",
+      "mate": "P1"
+    },
+    {
+      "number": 7,
+      "tab": "P1",
+      "mate": "P1"
+    },
+    {
+      "number": 8,
+      "tab": "P2",
+      "mate": "P2"
+    },
+    {
+      "number": 9,
+      "tab": "P2",
+      "mate": "P2"
+    },
+    {
+      "number": 10,
+      "tab": "P2",
+      "mate": "P2"
+    },
+    {
+      "number": 11,
+      "tab": "P2",
+      "mate": "P2"
+    },
+    {
+      "number": 12,
+      "tab": "P2",
+      "mate": "P2"
+    },
+    {
+      "number": 13,
+      "tab": "P2",
+      "mate": "P2"
+    },
+    {
+      "number": 14,
+      "tab": "P2",
+      "mate": "P2"
+    },
+    {
+      "number": 15,
+      "tab": "S3",
+      "mate": "S3"
+    },
+    {
+      "number": 16,
+      "tab": "S4",
+      "mate": "S4"
+    },
+    {
+      "number": 17,
+      "tab": "S5",
+      "mate": "S5"
+    },
+    {
+      "number": 18,
+      "tab": "S6",
+      "mate": "S6"
+    },
+    {
+      "number": 19,
+      "tab": "P8",
+      "mate": "P7"
+    },
+    {
+      "number": 20,
+      "tab": "P8L",
+      "mate": "P8B"
+    },
+    {
+      "number": 21,
+      "tab": "P8L",
+      "mate": "P7"
+    },
+    {
+      "number": 22,
+      "tab": "P8R",
+      "mate": "P8B"
+    },
+    {
+      "number": 23,
+      "tab": "P8R",
+      "mate": "P7"
+    },
+    {
+      "number": 24,
+      "tab": "P10",
+      "mate": "P10"
+    },
+    {
+      "number": 25,
+      "tab": "P10",
+      "mate": "P8"
+    },
+    {
+      "number": 26,
+      "tab": "P10",
+      "mate": "P8"
+    },
+    {
+      "number": 27,
+      "tab": "P11",
+      "mate": "P8 / P9.01"
+    },
+    {
+      "number": 28,
+      "tab": "P11",
+      "mate": "P14B"
+    },
+    {
+      "number": 29,
+      "tab": "P12",
+      "mate": "P8 / P9.08"
+    },
+    {
+      "number": 30,
+      "tab": "P12",
+      "mate": "P14B"
+    },
+    {
+      "number": 31,
+      "tab": "P13",
+      "mate": "P8 / P9.12"
+    },
+    {
+      "number": 32,
+      "tab": "P13",
+      "mate": "P14B"
+    },
+    {
+      "number": 33,
+      "tab": "P10",
+      "mate": "P10"
+    },
+    {
+      "number": 34,
+      "tab": "P10",
+      "mate": "P10"
+    },
+    {
+      "number": 35,
+      "tab": "P10",
+      "mate": "P10"
+    }
+  ],
+  "files": {
+    "color_pdf": "papercraft_a4_color.pdf",
+    "coloring_pdf": "papercraft_a4_coloring.pdf",
+    "preview_sheet": "preview_sheet.png",
+    "assembly_guide": "assembly_guide.png",
+    "model": "model.glb",
+    "cover": "thumbnail.png",
+    "bom": "BOM.csv",
+    "source": "src/"
+  },
+  "animation_seconds": 6
+}

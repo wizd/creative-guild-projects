@@ -1,0 +1,10 @@
+01_plinth.3mf 1 PASS
+02_crank.3mf 13 PASS
+03_annual.3mf 1 PASS
+04_ecliptic.3mf 1 PASS
+05_train.3mf 42 PASS
+06_sun.3mf 6 PASS
+07_TPU.3mf 1 PASS
+08_coupon.3mf 1 PASS
+STL / 3MF PASS 66 189680 7.622070313573204e-06
+Volume mm3 excluding fit coupon 689174.2129999996

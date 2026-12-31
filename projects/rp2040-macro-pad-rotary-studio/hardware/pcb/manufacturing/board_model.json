@@ -1,0 +1,5019 @@
+{
+  "name": "MacroDeck",
+  "slug": "rp2040-macro-pad-rotary-studio",
+  "revision": "1.0",
+  "board": {
+    "width_mm": 104.0,
+    "height_mm": 88.0,
+    "thickness_mm": 1.6,
+    "corner_radius_mm": 4.0
+  },
+  "key_grid": {
+    "cols_x_mm": [
+      23.425,
+      42.475,
+      61.525,
+      80.575
+    ],
+    "rows_y_mm": [
+      37.5,
+      56.55,
+      75.6
+    ],
+    "pitch_mm": 19.05
+  },
+  "mounting_holes_mm": [
+    [
+      6.0,
+      6.0
+    ],
+    [
+      98.0,
+      6.0
+    ],
+    [
+      6.0,
+      82.0
+    ],
+    [
+      98.0,
+      82.0
+    ]
+  ],
+  "encoders": [
+    {
+      "ref": "ENC1",
+      "x_mm": 19.0,
+      "y_mm": 17.0,
+      "shaft_dia_mm": 7.5
+    },
+    {
+      "ref": "ENC2",
+      "x_mm": 85.0,
+      "y_mm": 17.0,
+      "shaft_dia_mm": 7.5
+    }
+  ],
+  "oled": {
+    "ref": "J2",
+    "center_x_mm": 52.0,
+    "center_y_mm": 17.0,
+    "window_w_mm": 26.0,
+    "window_h_mm": 8.0
+  },
+  "usb_c": {
+    "ref": "J1",
+    "x_mm": 52.0,
+    "y_mm": 4.2,
+    "cutout_w_mm": 11.0,
+    "cutout_h_mm": 5.5
+  },
+  "stats": {
+    "total_components": 88,
+    "smt_components": 81,
+    "tracks": 71,
+    "vias": 20,
+    "nets": 83
+  },
+  "components": [
+    {
+      "ref": "U1",
+      "value": "RP2040",
+      "footprint": "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm",
+      "lcsc": "C2040",
+      "x": 52.0,
+      "y": 21.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 8.2,
+      "courtyard_h": 8.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -3.45,
+          "y": -2.6,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "15",
+          "x": -2.6,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC2_A",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "29",
+          "x": 3.45,
+          "y": 2.6,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO18_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "43",
+          "x": 2.6,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -3.45,
+          "y": -2.2,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO0_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "16",
+          "x": -2.2,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC2_B",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "30",
+          "x": 3.45,
+          "y": 2.2,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO19_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "44",
+          "x": 2.2,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": -3.45,
+          "y": -1.8,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO1_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "17",
+          "x": -1.8,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC2_SW",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "31",
+          "x": 3.45,
+          "y": 1.8,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO20_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "45",
+          "x": 1.8,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+1V1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": -3.45,
+          "y": -1.4,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "18",
+          "x": -1.4,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_DIN",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "32",
+          "x": 3.45,
+          "y": 1.4,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO21_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "46",
+          "x": 1.4,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DM_R",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "5",
+          "x": -3.45,
+          "y": -1.0,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "19",
+          "x": -1.0,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO16_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "33",
+          "x": 3.45,
+          "y": 1.0,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "47",
+          "x": 1.0,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DP_R",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "6",
+          "x": -3.45,
+          "y": -0.6000000000000001,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "20",
+          "x": -0.6000000000000001,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "XIN",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "34",
+          "x": 3.45,
+          "y": 0.6000000000000001,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO22_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "48",
+          "x": 0.6000000000000001,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "7",
+          "x": -3.45,
+          "y": -0.19999999999999973,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "21",
+          "x": -0.19999999999999973,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "XOUT",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "35",
+          "x": 3.45,
+          "y": 0.19999999999999973,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO23_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "49",
+          "x": 0.19999999999999973,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "8",
+          "x": -3.45,
+          "y": 0.20000000000000018,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "22",
+          "x": 0.20000000000000018,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "36",
+          "x": 3.45,
+          "y": -0.20000000000000018,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO24_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "50",
+          "x": -0.20000000000000018,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+1V1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "9",
+          "x": -3.45,
+          "y": 0.6000000000000001,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "23",
+          "x": 0.6000000000000001,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+1V1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "37",
+          "x": 3.45,
+          "y": -0.6000000000000001,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO25_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "51",
+          "x": -0.6000000000000001,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SD3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "10",
+          "x": -3.45,
+          "y": 1.0,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "24",
+          "x": 1.0,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "SWCLK",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "38",
+          "x": 3.45,
+          "y": -1.0,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO26_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "52",
+          "x": -1.0,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SCLK",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "11",
+          "x": -3.45,
+          "y": 1.4,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "25",
+          "x": 1.4,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "SWDIO",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "39",
+          "x": 3.45,
+          "y": -1.4,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO27_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "53",
+          "x": -1.4,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SD0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "12",
+          "x": -3.45,
+          "y": 1.8000000000000003,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC1_A",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "26",
+          "x": 1.8000000000000003,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "RUN",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "40",
+          "x": 3.45,
+          "y": -1.8000000000000003,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO28_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "54",
+          "x": -1.8000000000000003,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SD2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "13",
+          "x": -3.45,
+          "y": 2.2000000000000006,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC1_B",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "27",
+          "x": 2.2000000000000006,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "I2C_SDA",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "41",
+          "x": 3.45,
+          "y": -2.2000000000000006,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GPIO29_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "55",
+          "x": -2.2000000000000006,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SD1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "14",
+          "x": -3.45,
+          "y": 2.6,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC1_SW",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "28",
+          "x": 2.6,
+          "y": 3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "I2C_SCL",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "42",
+          "x": 3.45,
+          "y": -2.6,
+          "w": 0.7,
+          "h": 0.22,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "56",
+          "x": -2.6,
+          "y": -3.45,
+          "w": 0.22,
+          "h": 0.7,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SS",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "57",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 3.2,
+          "h": 3.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "U2",
+      "value": "W25Q16JVUXIQ",
+      "footprint": "Package_SON:USON-8-1EP_2x3mm_P0.5mm",
+      "lcsc": "C179173",
+      "x": 41.0,
+      "y": 21.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.2,
+      "courtyard_h": 4.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.45,
+          "y": -1.2,
+          "w": 0.8,
+          "h": 0.42,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SS",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -1.45,
+          "y": -0.3999999999999999,
+          "w": 0.8,
+          "h": 0.42,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SD1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": -1.45,
+          "y": 0.40000000000000013,
+          "w": 0.8,
+          "h": 0.42,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SD2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": -1.45,
+          "y": 1.2000000000000004,
+          "w": 0.8,
+          "h": 0.42,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "5",
+          "x": 1.45,
+          "y": 1.2,
+          "w": 0.8,
+          "h": 0.42,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SD0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "6",
+          "x": 1.45,
+          "y": 0.3999999999999999,
+          "w": 0.8,
+          "h": 0.42,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SCLK",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "7",
+          "x": 1.45,
+          "y": -0.40000000000000013,
+          "w": 0.8,
+          "h": 0.42,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SD3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "8",
+          "x": 1.45,
+          "y": -1.2000000000000004,
+          "w": 0.8,
+          "h": 0.42,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "9",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 1.4,
+          "h": 2.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "Y1",
+      "value": "12MHz",
+      "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+      "lcsc": "C9002",
+      "x": 63.0,
+      "y": 21.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.0,
+      "courtyard_h": 3.3,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.1,
+          "y": -0.85,
+          "w": 1.1,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "XIN",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 1.1,
+          "y": -0.85,
+          "w": 1.1,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": 1.1,
+          "y": 0.85,
+          "w": 1.1,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "XOUT_R",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": -1.1,
+          "y": 0.85,
+          "w": 1.1,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "J1",
+      "value": "USB-C-16P",
+      "footprint": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "lcsc": "C165948",
+      "x": 52.0,
+      "y": 4.2,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 9.6,
+      "courtyard_h": 7.6,
+      "smt": true,
+      "pads": [
+        {
+          "num": "A1B12",
+          "x": -3.2,
+          "y": -2.5,
+          "w": 0.3,
+          "h": 1.15,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "A4B9",
+          "x": -2.4,
+          "y": -2.5,
+          "w": 0.3,
+          "h": 1.15,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "VBUS_RAW",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "B8",
+          "x": -1.75,
+          "y": -2.5,
+          "w": 0.3,
+          "h": 1.15,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_SBU2_NC",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "A5",
+          "x": -1.25,
+          "y": -2.5,
+          "w": 0.3,
+          "h": 1.15,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_CC1",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "B7",
+          "x": -0.75,
+          "y": -2.5,
+          "w": 0.3,
+          "h": 1.15,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DM",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "A6",
+          "x": -0.25,
+          "y": -2.5,
+          "w": 0.3,
+          "h": 1.15,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DP",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "A7",
+          "x": 0.25,
+          "y": -2.5,
+          "w": 0.3,
+          "h": 1.15,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DM",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "B6",
+          "x": 0.75,
+          "y": -2.5,
+          "w": 0.3,
+          "h": 1.15,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DP",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "A8",
+          "x": 1.25,
+          "y": -2.5,
+          "w": 0.3,
+          "h": 1.15,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_SBU1_NC",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "B5",
+          "x": 1.75,
+          "y": -2.5,
+          "w": 0.3,
+          "h": 1.15,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_CC2",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "B4A9",
+          "x": 2.4,
+          "y": -2.5,
+          "w": 0.3,
+          "h": 1.15,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "VBUS_RAW",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "B1A12",
+          "x": 3.2,
+          "y": -2.5,
+          "w": 0.3,
+          "h": 1.15,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "S1",
+          "x": -4.32,
+          "y": -2.0,
+          "w": 1.1,
+          "h": 2.0,
+          "kind": "thru_hole",
+          "drill": 0.65,
+          "net": "GND",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "S2",
+          "x": 4.32,
+          "y": -2.0,
+          "w": 1.1,
+          "h": 2.0,
+          "kind": "thru_hole",
+          "drill": 0.65,
+          "net": "GND",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "S3",
+          "x": -4.32,
+          "y": 1.8,
+          "w": 1.1,
+          "h": 2.0,
+          "kind": "thru_hole",
+          "drill": 0.65,
+          "net": "GND",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "S4",
+          "x": 4.32,
+          "y": 1.8,
+          "w": 1.1,
+          "h": 2.0,
+          "kind": "thru_hole",
+          "drill": 0.65,
+          "net": "GND",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "U3",
+      "value": "USBLC6-2SC6",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "lcsc": "C7519",
+      "x": 39.5,
+      "y": 5.5,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 3.6,
+      "courtyard_h": 3.4,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.1,
+          "y": -0.95,
+          "w": 0.95,
+          "h": 0.55,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DM",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "2",
+          "x": -1.1,
+          "y": 0.0,
+          "w": 0.95,
+          "h": 0.55,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "3",
+          "x": -1.1,
+          "y": 0.95,
+          "w": 0.95,
+          "h": 0.55,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DP",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "4",
+          "x": 1.1,
+          "y": 0.95,
+          "w": 0.95,
+          "h": 0.55,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DP",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "5",
+          "x": 1.1,
+          "y": 0.0,
+          "w": 0.95,
+          "h": 0.55,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "6",
+          "x": 1.1,
+          "y": -0.95,
+          "w": 0.95,
+          "h": 0.55,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DM",
+          "layer": "F.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "F1",
+      "value": "500mA",
+      "footprint": "Fuse:Fuse_0805_2012Metric",
+      "lcsc": "C70075",
+      "x": 64.0,
+      "y": 5.5,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 3.2,
+      "courtyard_h": 2.0,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "VBUS_RAW",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "F.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "U4",
+      "value": "ME6211C33M5G",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "lcsc": "C82942",
+      "x": 71.5,
+      "y": 5.5,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 3.6,
+      "courtyard_h": 3.4,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.1,
+          "y": -0.95,
+          "w": 0.95,
+          "h": 0.55,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "2",
+          "x": -1.1,
+          "y": 0.0,
+          "w": 0.95,
+          "h": 0.55,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "3",
+          "x": -1.1,
+          "y": 0.95,
+          "w": 0.95,
+          "h": 0.55,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "4",
+          "x": 1.1,
+          "y": 0.95,
+          "w": 0.95,
+          "h": 0.55,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LDO_NC",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "5",
+          "x": 1.1,
+          "y": -0.95,
+          "w": 0.95,
+          "h": 0.55,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "F.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW_BOOT",
+      "value": "BOOTSEL",
+      "footprint": "Button_Switch_SMD:SW_SPST_PTS810",
+      "lcsc": "C318884",
+      "x": 32.0,
+      "y": 14.0,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 6.8,
+      "courtyard_h": 3.4,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.9,
+          "y": 0.0,
+          "w": 1.4,
+          "h": 1.6,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "BOOT_R",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 2.9,
+          "y": 0.0,
+          "w": 1.4,
+          "h": 1.6,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW_RST",
+      "value": "RESET",
+      "footprint": "Button_Switch_SMD:SW_SPST_PTS810",
+      "lcsc": "C318884",
+      "x": 72.0,
+      "y": 14.0,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 6.8,
+      "courtyard_h": 3.4,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.9,
+          "y": 0.0,
+          "w": 1.4,
+          "h": 1.6,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "RUN",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 2.9,
+          "y": 0.0,
+          "w": 1.4,
+          "h": 1.6,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "ENC1",
+      "value": "EC11E",
+      "footprint": "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm",
+      "lcsc": "",
+      "x": 19.0,
+      "y": 17.0,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 13.5,
+      "courtyard_h": 16.5,
+      "smt": false,
+      "pads": [
+        {
+          "num": "A",
+          "x": -2.5,
+          "y": 7.5,
+          "w": 1.8,
+          "h": 1.8,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "ENC1_A",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "C",
+          "x": 0.0,
+          "y": 7.5,
+          "w": 1.8,
+          "h": 1.8,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "GND",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "B",
+          "x": 2.5,
+          "y": 7.5,
+          "w": 1.8,
+          "h": 1.8,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "ENC1_B",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "S1",
+          "x": -2.5,
+          "y": -7.0,
+          "w": 1.8,
+          "h": 1.8,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "ENC1_SW",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "S2",
+          "x": 2.5,
+          "y": -7.0,
+          "w": 1.8,
+          "h": 1.8,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "GND",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "MP1",
+          "x": -5.85,
+          "y": 0.0,
+          "w": 2.8,
+          "h": 2.8,
+          "kind": "thru_hole",
+          "drill": 1.8,
+          "net": "GND",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "MP2",
+          "x": 5.85,
+          "y": 0.0,
+          "w": 2.8,
+          "h": 2.8,
+          "kind": "thru_hole",
+          "drill": 1.8,
+          "net": "GND",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "ENC2",
+      "value": "EC11E",
+      "footprint": "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm",
+      "lcsc": "",
+      "x": 85.0,
+      "y": 17.0,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 13.5,
+      "courtyard_h": 16.5,
+      "smt": false,
+      "pads": [
+        {
+          "num": "A",
+          "x": -2.5,
+          "y": 7.5,
+          "w": 1.8,
+          "h": 1.8,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "ENC2_A",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "C",
+          "x": 0.0,
+          "y": 7.5,
+          "w": 1.8,
+          "h": 1.8,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "GND",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "B",
+          "x": 2.5,
+          "y": 7.5,
+          "w": 1.8,
+          "h": 1.8,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "ENC2_B",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "S1",
+          "x": -2.5,
+          "y": -7.0,
+          "w": 1.8,
+          "h": 1.8,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "ENC2_SW",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "S2",
+          "x": 2.5,
+          "y": -7.0,
+          "w": 1.8,
+          "h": 1.8,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "GND",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "MP1",
+          "x": -5.85,
+          "y": 0.0,
+          "w": 2.8,
+          "h": 2.8,
+          "kind": "thru_hole",
+          "drill": 1.8,
+          "net": "GND",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "MP2",
+          "x": 5.85,
+          "y": 0.0,
+          "w": 2.8,
+          "h": 2.8,
+          "kind": "thru_hole",
+          "drill": 1.8,
+          "net": "GND",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "J2",
+      "value": "OLED_0.91_I2C",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "lcsc": "",
+      "x": 52.0,
+      "y": 11.2,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 10.6,
+      "courtyard_h": 3.0,
+      "smt": false,
+      "pads": [
+        {
+          "num": "1",
+          "x": -3.81,
+          "y": 0.0,
+          "w": 1.7,
+          "h": 1.7,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "GND",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "2",
+          "x": -1.27,
+          "y": 0.0,
+          "w": 1.7,
+          "h": 1.7,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "+3V3",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "3",
+          "x": 1.27,
+          "y": 0.0,
+          "w": 1.7,
+          "h": 1.7,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "I2C_SCL",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "4",
+          "x": 3.81,
+          "y": 0.0,
+          "w": 1.7,
+          "h": 1.7,
+          "kind": "thru_hole",
+          "drill": 1.0,
+          "net": "I2C_SDA",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R1",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C21190",
+      "x": 63.0,
+      "y": 17.2,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "XOUT",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "XOUT_R",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R2",
+      "value": "27.4R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25190",
+      "x": 47.0,
+      "y": 13.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DP",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DP_R",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R3",
+      "value": "27.4R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25190",
+      "x": 51.0,
+      "y": 13.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DM",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_DM_R",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R4",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25804",
+      "x": 36.5,
+      "y": 19.0,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SS",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R5",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C21190",
+      "x": 36.5,
+      "y": 16.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "QSPI_SS",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "BOOT_R",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R6",
+      "value": "5.1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C23186",
+      "x": 44.5,
+      "y": 6.2,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_CC1",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "F.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R7",
+      "value": "5.1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C23186",
+      "x": 59.5,
+      "y": 6.2,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "USB_CC2",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "F.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R8",
+      "value": "330R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C23138",
+      "x": 41.0,
+      "y": 26.8,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_DIN",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D0",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R9",
+      "value": "4.7k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C23162",
+      "x": 56.5,
+      "y": 14.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "I2C_SDA",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R10",
+      "value": "4.7k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C23162",
+      "x": 60.5,
+      "y": 14.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "I2C_SCL",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R11",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25804",
+      "x": 68.5,
+      "y": 18.0,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "RUN",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R12",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25804",
+      "x": 29.0,
+      "y": 20.0,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC1_A",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R13",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25804",
+      "x": 29.0,
+      "y": 22.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC1_B",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R14",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25804",
+      "x": 75.0,
+      "y": 20.0,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC2_A",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "R15",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25804",
+      "x": 75.0,
+      "y": 22.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC2_B",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C1",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "x": 45.5,
+      "y": 25.0,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C2",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "x": 45.5,
+      "y": 27.2,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C3",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "x": 58.5,
+      "y": 25.0,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C4",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "x": 58.5,
+      "y": 27.2,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C5",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "x": 45.5,
+      "y": 18.0,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C6",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "x": 58.5,
+      "y": 18.0,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C7",
+      "value": "1uF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C15849",
+      "x": 49.5,
+      "y": 27.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+1V1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C8",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "x": 54.5,
+      "y": 27.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+1V1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C9",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "x": 41.0,
+      "y": 17.8,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C10",
+      "value": "18pF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C1647",
+      "x": 63.0,
+      "y": 25.2,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "XIN",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C11",
+      "value": "18pF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C1647",
+      "x": 67.0,
+      "y": 25.2,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "XOUT_R",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C12",
+      "value": "10uF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C19702",
+      "x": 67.8,
+      "y": 8.8,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "F.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C13",
+      "value": "10uF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C19702",
+      "x": 75.5,
+      "y": 8.8,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+3V3",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "F.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C14",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "x": 34.5,
+      "y": 5.5,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "F.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "F.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C15",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "x": 29.0,
+      "y": 25.0,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC1_A",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C16",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "x": 29.0,
+      "y": 27.2,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC1_B",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C17",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "x": 75.0,
+      "y": 25.0,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC2_A",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C18",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "x": 75.0,
+      "y": 27.2,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ENC2_B",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C19",
+      "value": "10uF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C19702",
+      "x": 12.0,
+      "y": 37.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C20",
+      "value": "10uF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C19702",
+      "x": 12.0,
+      "y": 56.55,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "C21",
+      "value": "10uF",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C19702",
+      "x": 12.0,
+      "y": 75.6,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 2.8,
+      "courtyard_h": 1.5,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.85,
+          "h": 0.95,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW1",
+      "value": "Kailh_MX_K1",
+      "footprint": "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_Hotswap",
+      "lcsc": "C2803347",
+      "x": 23.425,
+      "y": 37.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 14.2,
+      "courtyard_h": 14.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -7.08,
+          "y": -2.54,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 5.84,
+          "y": -5.08,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R0C0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 4.0,
+          "h": 4.0,
+          "kind": "np_thru_hole",
+          "drill": 4.0,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": -3.81,
+          "y": -2.54,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": 2.54,
+          "y": -5.08,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "D1",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "lcsc": "C2098",
+      "x": 29.825000000000003,
+      "y": 42.3,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.2,
+      "courtyard_h": 2.0,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R0C0",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "LED1",
+      "value": "SK6812MINI-E",
+      "footprint": "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm",
+      "lcsc": "C2843785",
+      "x": 21.925,
+      "y": 42.58,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 5.8,
+      "courtyard_h": 3.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": 2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": 2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D0",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW2",
+      "value": "Kailh_MX_K2",
+      "footprint": "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_Hotswap",
+      "lcsc": "C2803347",
+      "x": 42.475,
+      "y": 37.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 14.2,
+      "courtyard_h": 14.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -7.08,
+          "y": -2.54,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 5.84,
+          "y": -5.08,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R0C1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 4.0,
+          "h": 4.0,
+          "kind": "np_thru_hole",
+          "drill": 4.0,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": -3.81,
+          "y": -2.54,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": 2.54,
+          "y": -5.08,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "D2",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "lcsc": "C2098",
+      "x": 48.875,
+      "y": 42.3,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.2,
+      "courtyard_h": 2.0,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R0C1",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "LED2",
+      "value": "SK6812MINI-E",
+      "footprint": "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm",
+      "lcsc": "C2843785",
+      "x": 40.975,
+      "y": 42.58,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 5.8,
+      "courtyard_h": 3.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": 2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": 2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D1",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW3",
+      "value": "Kailh_MX_K3",
+      "footprint": "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_Hotswap",
+      "lcsc": "C2803347",
+      "x": 61.525,
+      "y": 37.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 14.2,
+      "courtyard_h": 14.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -7.08,
+          "y": -2.54,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 5.84,
+          "y": -5.08,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R0C2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 4.0,
+          "h": 4.0,
+          "kind": "np_thru_hole",
+          "drill": 4.0,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": -3.81,
+          "y": -2.54,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": 2.54,
+          "y": -5.08,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "D3",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "lcsc": "C2098",
+      "x": 67.925,
+      "y": 42.3,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.2,
+      "courtyard_h": 2.0,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R0C2",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "LED3",
+      "value": "SK6812MINI-E",
+      "footprint": "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm",
+      "lcsc": "C2843785",
+      "x": 60.025,
+      "y": 42.58,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 5.8,
+      "courtyard_h": 3.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": 2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": 2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D2",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW4",
+      "value": "Kailh_MX_K4",
+      "footprint": "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_Hotswap",
+      "lcsc": "C2803347",
+      "x": 80.575,
+      "y": 37.5,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 14.2,
+      "courtyard_h": 14.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -7.08,
+          "y": -2.54,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 5.84,
+          "y": -5.08,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R0C3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 4.0,
+          "h": 4.0,
+          "kind": "np_thru_hole",
+          "drill": 4.0,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": -3.81,
+          "y": -2.54,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": 2.54,
+          "y": -5.08,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "D4",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "lcsc": "C2098",
+      "x": 86.97500000000001,
+      "y": 42.3,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.2,
+      "courtyard_h": 2.0,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R0C3",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "LED4",
+      "value": "SK6812MINI-E",
+      "footprint": "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm",
+      "lcsc": "C2843785",
+      "x": 79.075,
+      "y": 42.58,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 5.8,
+      "courtyard_h": 3.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D4",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": 2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": 2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D3",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW5",
+      "value": "Kailh_MX_K5",
+      "footprint": "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_Hotswap",
+      "lcsc": "C2803347",
+      "x": 23.425,
+      "y": 56.55,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 14.2,
+      "courtyard_h": 14.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -7.08,
+          "y": -2.54,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 5.84,
+          "y": -5.08,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R1C0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 4.0,
+          "h": 4.0,
+          "kind": "np_thru_hole",
+          "drill": 4.0,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": -3.81,
+          "y": -2.54,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": 2.54,
+          "y": -5.08,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "D5",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "lcsc": "C2098",
+      "x": 29.825000000000003,
+      "y": 61.349999999999994,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.2,
+      "courtyard_h": 2.0,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R1C0",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "LED5",
+      "value": "SK6812MINI-E",
+      "footprint": "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm",
+      "lcsc": "C2843785",
+      "x": 21.925,
+      "y": 61.629999999999995,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 5.8,
+      "courtyard_h": 3.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D5",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": 2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": 2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D4",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW6",
+      "value": "Kailh_MX_K6",
+      "footprint": "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_Hotswap",
+      "lcsc": "C2803347",
+      "x": 42.475,
+      "y": 56.55,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 14.2,
+      "courtyard_h": 14.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -7.08,
+          "y": -2.54,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 5.84,
+          "y": -5.08,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R1C1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 4.0,
+          "h": 4.0,
+          "kind": "np_thru_hole",
+          "drill": 4.0,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": -3.81,
+          "y": -2.54,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": 2.54,
+          "y": -5.08,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "D6",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "lcsc": "C2098",
+      "x": 48.875,
+      "y": 61.349999999999994,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.2,
+      "courtyard_h": 2.0,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R1C1",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "LED6",
+      "value": "SK6812MINI-E",
+      "footprint": "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm",
+      "lcsc": "C2843785",
+      "x": 40.975,
+      "y": 61.629999999999995,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 5.8,
+      "courtyard_h": 3.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D6",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": 2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": 2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D5",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW7",
+      "value": "Kailh_MX_K7",
+      "footprint": "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_Hotswap",
+      "lcsc": "C2803347",
+      "x": 61.525,
+      "y": 56.55,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 14.2,
+      "courtyard_h": 14.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -7.08,
+          "y": -2.54,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 5.84,
+          "y": -5.08,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R1C2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 4.0,
+          "h": 4.0,
+          "kind": "np_thru_hole",
+          "drill": 4.0,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": -3.81,
+          "y": -2.54,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": 2.54,
+          "y": -5.08,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "D7",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "lcsc": "C2098",
+      "x": 67.925,
+      "y": 61.349999999999994,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.2,
+      "courtyard_h": 2.0,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R1C2",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "LED7",
+      "value": "SK6812MINI-E",
+      "footprint": "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm",
+      "lcsc": "C2843785",
+      "x": 60.025,
+      "y": 61.629999999999995,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 5.8,
+      "courtyard_h": 3.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D7",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": 2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": 2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D6",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW8",
+      "value": "Kailh_MX_K8",
+      "footprint": "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_Hotswap",
+      "lcsc": "C2803347",
+      "x": 80.575,
+      "y": 56.55,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 14.2,
+      "courtyard_h": 14.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -7.08,
+          "y": -2.54,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 5.84,
+          "y": -5.08,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R1C3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 4.0,
+          "h": 4.0,
+          "kind": "np_thru_hole",
+          "drill": 4.0,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": -3.81,
+          "y": -2.54,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": 2.54,
+          "y": -5.08,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "D8",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "lcsc": "C2098",
+      "x": 86.97500000000001,
+      "y": 61.349999999999994,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.2,
+      "courtyard_h": 2.0,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R1C3",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "LED8",
+      "value": "SK6812MINI-E",
+      "footprint": "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm",
+      "lcsc": "C2843785",
+      "x": 79.075,
+      "y": 61.629999999999995,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 5.8,
+      "courtyard_h": 3.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D8",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": 2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": 2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D7",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW9",
+      "value": "Kailh_MX_K9",
+      "footprint": "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_Hotswap",
+      "lcsc": "C2803347",
+      "x": 23.425,
+      "y": 75.6,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 14.2,
+      "courtyard_h": 14.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -7.08,
+          "y": -2.54,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 5.84,
+          "y": -5.08,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R2C0",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 4.0,
+          "h": 4.0,
+          "kind": "np_thru_hole",
+          "drill": 4.0,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": -3.81,
+          "y": -2.54,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": 2.54,
+          "y": -5.08,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "D9",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "lcsc": "C2098",
+      "x": 29.825000000000003,
+      "y": 80.39999999999999,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.2,
+      "courtyard_h": 2.0,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R2C0",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "LED9",
+      "value": "SK6812MINI-E",
+      "footprint": "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm",
+      "lcsc": "C2843785",
+      "x": 21.925,
+      "y": 80.67999999999999,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 5.8,
+      "courtyard_h": 3.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D9",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": 2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": 2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D8",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW10",
+      "value": "Kailh_MX_K10",
+      "footprint": "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_Hotswap",
+      "lcsc": "C2803347",
+      "x": 42.475,
+      "y": 75.6,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 14.2,
+      "courtyard_h": 14.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -7.08,
+          "y": -2.54,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 5.84,
+          "y": -5.08,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R2C1",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 4.0,
+          "h": 4.0,
+          "kind": "np_thru_hole",
+          "drill": 4.0,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": -3.81,
+          "y": -2.54,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": 2.54,
+          "y": -5.08,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "D10",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "lcsc": "C2098",
+      "x": 48.875,
+      "y": 80.39999999999999,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.2,
+      "courtyard_h": 2.0,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R2C1",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "LED10",
+      "value": "SK6812MINI-E",
+      "footprint": "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm",
+      "lcsc": "C2843785",
+      "x": 40.975,
+      "y": 80.67999999999999,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 5.8,
+      "courtyard_h": 3.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D10",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": 2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": 2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D9",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW11",
+      "value": "Kailh_MX_K11",
+      "footprint": "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_Hotswap",
+      "lcsc": "C2803347",
+      "x": 61.525,
+      "y": 75.6,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 14.2,
+      "courtyard_h": 14.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -7.08,
+          "y": -2.54,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 5.84,
+          "y": -5.08,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R2C2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 4.0,
+          "h": 4.0,
+          "kind": "np_thru_hole",
+          "drill": 4.0,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": -3.81,
+          "y": -2.54,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": 2.54,
+          "y": -5.08,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "D11",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "lcsc": "C2098",
+      "x": 67.925,
+      "y": 80.39999999999999,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.2,
+      "courtyard_h": 2.0,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R2C2",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "LED11",
+      "value": "SK6812MINI-E",
+      "footprint": "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm",
+      "lcsc": "C2843785",
+      "x": 60.025,
+      "y": 80.67999999999999,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 5.8,
+      "courtyard_h": 3.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D11",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": 2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": 2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D10",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "SW12",
+      "value": "Kailh_MX_K12",
+      "footprint": "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB_Hotswap",
+      "lcsc": "C2803347",
+      "x": 80.575,
+      "y": 75.6,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 14.2,
+      "courtyard_h": 14.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -7.08,
+          "y": -2.54,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "COL3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 5.84,
+          "y": -5.08,
+          "w": 2.55,
+          "h": 2.5,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R2C3",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 4.0,
+          "h": 4.0,
+          "kind": "np_thru_hole",
+          "drill": 4.0,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": -3.81,
+          "y": -2.54,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        },
+        {
+          "num": "",
+          "x": 2.54,
+          "y": -5.08,
+          "w": 3.05,
+          "h": 3.05,
+          "kind": "np_thru_hole",
+          "drill": 3.05,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "D12",
+      "value": "1N4148W",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "lcsc": "C2098",
+      "x": 86.97500000000001,
+      "y": 80.39999999999999,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 4.2,
+      "courtyard_h": 2.0,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "ROW2",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": 1.65,
+          "y": 0.0,
+          "w": 1.0,
+          "h": 1.2,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "MAT_R2C3",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "LED12",
+      "value": "SK6812MINI-E",
+      "footprint": "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm",
+      "lcsc": "C2843785",
+      "x": 79.075,
+      "y": 80.67999999999999,
+      "rot": 0.0,
+      "side": "B",
+      "courtyard_w": 5.8,
+      "courtyard_h": 3.2,
+      "smt": true,
+      "pads": [
+        {
+          "num": "1",
+          "x": -2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "+5V",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "2",
+          "x": -2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_END_NC",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "3",
+          "x": 2.2,
+          "y": 0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "GND",
+          "layer": "B.Cu"
+        },
+        {
+          "num": "4",
+          "x": 2.2,
+          "y": -0.75,
+          "w": 1.2,
+          "h": 0.9,
+          "kind": "smd",
+          "drill": 0.0,
+          "net": "LED_D11",
+          "layer": "B.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "H1",
+      "value": "M2.5_Mount",
+      "footprint": "MountingHole:MountingHole_2.7mm_M2.5",
+      "lcsc": "",
+      "x": 6.0,
+      "y": 6.0,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 5.2,
+      "courtyard_h": 5.2,
+      "smt": false,
+      "pads": [
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 2.7,
+          "h": 2.7,
+          "kind": "np_thru_hole",
+          "drill": 2.7,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "H2",
+      "value": "M2.5_Mount",
+      "footprint": "MountingHole:MountingHole_2.7mm_M2.5",
+      "lcsc": "",
+      "x": 98.0,
+      "y": 6.0,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 5.2,
+      "courtyard_h": 5.2,
+      "smt": false,
+      "pads": [
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 2.7,
+          "h": 2.7,
+          "kind": "np_thru_hole",
+          "drill": 2.7,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "H3",
+      "value": "M2.5_Mount",
+      "footprint": "MountingHole:MountingHole_2.7mm_M2.5",
+      "lcsc": "",
+      "x": 6.0,
+      "y": 82.0,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 5.2,
+      "courtyard_h": 5.2,
+      "smt": false,
+      "pads": [
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 2.7,
+          "h": 2.7,
+          "kind": "np_thru_hole",
+          "drill": 2.7,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    },
+    {
+      "ref": "H4",
+      "value": "M2.5_Mount",
+      "footprint": "MountingHole:MountingHole_2.7mm_M2.5",
+      "lcsc": "",
+      "x": 98.0,
+      "y": 82.0,
+      "rot": 0.0,
+      "side": "F",
+      "courtyard_w": 5.2,
+      "courtyard_h": 5.2,
+      "smt": false,
+      "pads": [
+        {
+          "num": "",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 2.7,
+          "h": 2.7,
+          "kind": "np_thru_hole",
+          "drill": 2.7,
+          "net": "",
+          "layer": "*.Cu"
+        }
+      ]
+    }
+  ]
+}

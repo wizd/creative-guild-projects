@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "note": "Qualitative Blender Cloth+Pressure preview (trend-level only; physical stuffing test still required)",
+  "pressure": 0.85,
+  "frames": 24,
+  "target_dims_mm": [
+    220.033,
+    376.0,
+    166.0
+  ],
+  "inflated_dims_mm": [
+    217.678,
+    376.904,
+    178.701
+  ],
+  "delta_w_pct": -1.07,
+  "delta_d_pct": 0.24,
+  "delta_h_pct": 7.65,
+  "glb": "model_inflated.glb",
+  "solver_unit_mm": 100,
+  "volume_l": 8.965805230589423,
+  "gravity": 0,
+  "watertight": true
+}

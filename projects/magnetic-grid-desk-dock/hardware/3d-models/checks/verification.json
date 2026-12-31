@@ -1,0 +1,212 @@
+{
+  "components": {
+    "A": {
+      "volume_STL_mm3": 362086.315,
+      "volume_STEP_mm3": 362085.847,
+      "magnets": 20,
+      "estimate": {
+        "layers": 110,
+        "solid_integral_cm3": 362.021,
+        "PLA_g": 161.49
+      }
+    },
+    "B1": {
+      "volume_STL_mm3": 28679.032,
+      "volume_STEP_mm3": 28678.872,
+      "magnets": 6,
+      "estimate": {
+        "layers": 77,
+        "solid_integral_cm3": 28.67,
+        "PLA_g": 14.81
+      }
+    },
+    "B2": {
+      "volume_STL_mm3": 28679.032,
+      "volume_STEP_mm3": 28678.872,
+      "magnets": 6,
+      "estimate": {
+        "layers": 77,
+        "solid_integral_cm3": 28.67,
+        "PLA_g": 14.81
+      }
+    },
+    "B3": {
+      "volume_STL_mm3": 28679.032,
+      "volume_STEP_mm3": 28678.872,
+      "magnets": 6,
+      "estimate": {
+        "layers": 77,
+        "solid_integral_cm3": 28.67,
+        "PLA_g": 14.81
+      }
+    },
+    "B4": {
+      "volume_STL_mm3": 28679.032,
+      "volume_STEP_mm3": 28678.872,
+      "magnets": 6,
+      "estimate": {
+        "layers": 77,
+        "solid_integral_cm3": 28.67,
+        "PLA_g": 14.81
+      }
+    },
+    "B5": {
+      "volume_STL_mm3": 28679.032,
+      "volume_STEP_mm3": 28678.872,
+      "magnets": 6,
+      "estimate": {
+        "layers": 77,
+        "solid_integral_cm3": 28.67,
+        "PLA_g": 14.81
+      }
+    },
+    "C": {
+      "volume_STL_mm3": 47407.802,
+      "volume_STEP_mm3": 47407.954,
+      "magnets": 4,
+      "estimate": {
+        "layers": 115,
+        "solid_integral_cm3": 47.397,
+        "PLA_g": 28.4
+      }
+    },
+    "D": {
+      "volume_STL_mm3": 62072.306,
+      "volume_STEP_mm3": 62070.262,
+      "magnets": 0,
+      "estimate": {
+        "layers": 50,
+        "solid_integral_cm3": 62.079,
+        "PLA_g": 34.83
+      }
+    },
+    "E": {
+      "volume_STL_mm3": 27231.176,
+      "volume_STEP_mm3": 27231.534,
+      "magnets": 4,
+      "estimate": {
+        "layers": 195,
+        "solid_integral_cm3": 27.192,
+        "PLA_g": 22.6
+      }
+    },
+    "F": {
+      "volume_STL_mm3": 19189.388,
+      "volume_STEP_mm3": 19189.802,
+      "magnets": 4,
+      "estimate": {
+        "layers": 100,
+        "solid_integral_cm3": 19.18,
+        "PLA_g": 11.15
+      }
+    },
+    "G": {
+      "volume_STL_mm3": 87000.318,
+      "volume_STEP_mm3": 87007.078,
+      "magnets": 0,
+      "estimate": {
+        "layers": 165,
+        "solid_integral_cm3": 87.021,
+        "PLA_g": 43.17
+      }
+    },
+    "H": {
+      "volume_STL_mm3": 30330.044,
+      "volume_STEP_mm3": 30329.392,
+      "magnets": 4,
+      "estimate": {
+        "layers": 90,
+        "solid_integral_cm3": 30.31,
+        "PLA_g": 20.22
+      }
+    },
+    "I": {
+      "volume_STL_mm3": 52631.918,
+      "volume_STEP_mm3": 52631.809,
+      "magnets": 4,
+      "estimate": {
+        "layers": 290,
+        "solid_integral_cm3": 52.637,
+        "PLA_g": 38.34
+      }
+    }
+  },
+  "PLA_g": 434.25,
+  "pockets": 70,
+  "assembly_mm": [
+    264.5,
+    95.0,
+    160.1728
+  ],
+  "assembly_bodies": {
+    "STEP": 13,
+    "STL": 13,
+    "GLB": 13
+  },
+  "motion_and_gauges": {
+    "assembly": {
+      "pairs": 78,
+      "maximum_overlap_mm3": 0.0
+    },
+    "slide_vs_track": {
+      "pairs": 45,
+      "maximum_overlap_mm3": 0.0
+    },
+    "rotation": {
+      "pairs": 36,
+      "maximum_overlap_mm3": 0.0
+    },
+    "tongue": {
+      "pairs": 6,
+      "maximum_overlap_mm3": 0.0
+    },
+    "lift": {
+      "pairs": 20,
+      "maximum_overlap_mm3": 0.0
+    },
+    "gauge_G": {
+      "pairs": 12,
+      "maximum_overlap_mm3": 0.0
+    },
+    "pen": {
+      "pairs": 2,
+      "maximum_overlap_mm3": 0.0
+    },
+    "gauge_I": {
+      "pairs": 1,
+      "maximum_overlap_mm3": 0.0
+    },
+    "gauge_E": {
+      "pairs": 1,
+      "maximum_overlap_mm3": 0.0
+    },
+    "watch": {
+      "pairs": 1,
+      "maximum_overlap_mm3": 0.0
+    },
+    "puck": {
+      "pairs": 1,
+      "maximum_overlap_mm3": 0.0
+    }
+  },
+  "plate_counts": {
+    "parts.3mf": [
+      1,
+      6,
+      3,
+      3
+    ],
+    "01_navy.3mf": [
+      1
+    ],
+    "02_apricot.3mf": [
+      6
+    ],
+    "03_linen.3mf": [
+      3
+    ],
+    "04_lagoon.3mf": [
+      3
+    ]
+  }
+}

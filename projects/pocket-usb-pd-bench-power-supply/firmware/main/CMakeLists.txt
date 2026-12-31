@@ -1,0 +1,17 @@
+idf_component_register(
+    SRCS
+        "src/tps55288_codec.cpp"
+        "src/ina226_codec.cpp"
+        "src/energy_meter.cpp"
+        "src/preset_manager.cpp"
+        "src/protection_fsm.cpp"
+        "src/protocol.cpp"
+        "src/hal_esp32c3.cpp"
+        "src/app_main.cpp"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        driver
+        esp_adc
+        esp_timer
+)

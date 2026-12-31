@@ -1,0 +1,434 @@
+[
+  {
+    "ok": true,
+    "overlap": 0.0854,
+    "min_overlap": 0.08,
+    "axis": "y",
+    "a": "Keel",
+    "b": "Reveal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0854,
+    "min_overlap": 0.08,
+    "axis": "y",
+    "a": "Reveal",
+    "b": "Deck"
+  },
+  {
+    "ok": true,
+    "overlap": 0.015,
+    "min_overlap": 0.0149,
+    "axis": "x",
+    "a": "Flywheel",
+    "b": "Oilite"
+  },
+  {
+    "ok": true,
+    "overlap": 0.008,
+    "min_overlap": 0.0079,
+    "axis": "x",
+    "a": "Crown",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.005,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "x",
+    "a": "Stop",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.01,
+    "min_overlap": 0.0099,
+    "axis": "x",
+    "a": "Spindle",
+    "b": "Bridge_R"
+  },
+  {
+    "ok": true,
+    "overlap": 0.015,
+    "min_overlap": 0.0149,
+    "axis": "x",
+    "a": "Spindle",
+    "b": "Oilite"
+  },
+  {
+    "ok": true,
+    "overlap": 0.013,
+    "min_overlap": 0.0129,
+    "axis": "x",
+    "a": "Handle_pin",
+    "b": "Finger_roll"
+  },
+  {
+    "ok": true,
+    "overlap": 0.002,
+    "min_overlap": 0.00199,
+    "axis": "x",
+    "a": "Round_belt",
+    "b": "Crown"
+  },
+  {
+    "ok": true,
+    "overlap": 0.002,
+    "min_overlap": 0.00199,
+    "axis": "x",
+    "a": "Round_belt",
+    "b": "Flywheel"
+  },
+  {
+    "ok": true,
+    "overlap": 0.012,
+    "min_overlap": 0.01199,
+    "axis": "z",
+    "a": "Bridge_L",
+    "b": "Deck"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0069900000000000006,
+    "axis": "x",
+    "a": "Race_outer_L",
+    "b": "Bridge_L"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0069900000000000006,
+    "axis": "x",
+    "a": "Race_inner_L",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0048,
+    "min_overlap": 0.00479,
+    "axis": "x",
+    "a": "Thrust_L",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.012,
+    "min_overlap": 0.01199,
+    "axis": "z",
+    "a": "Bridge_R",
+    "b": "Deck"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0069900000000000006,
+    "axis": "x",
+    "a": "Race_outer_R",
+    "b": "Bridge_R"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0069900000000000006,
+    "axis": "x",
+    "a": "Race_inner_R",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0048,
+    "min_overlap": 0.00479,
+    "axis": "x",
+    "a": "Thrust_R",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_01_000deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0065,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_01_000deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_02_020deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_02_020deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_03_040deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_03_040deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_04_060deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_04_060deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_05_080deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_05_080deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_06_100deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_06_100deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_07_120deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_07_120deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_08_140deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_08_140deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_09_160deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_09_160deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_10_180deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_10_180deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_11_200deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_11_200deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_12_220deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_12_220deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_13_240deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_13_240deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_14_260deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_14_260deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_15_280deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_15_280deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_16_300deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_16_300deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_17_320deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_17_320deg",
+    "b": "Index_pin"
+  },
+  {
+    "ok": true,
+    "overlap": 0.007,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_18_340deg",
+    "b": "Journal"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0065,
+    "min_overlap": 0.0064800000000000005,
+    "axis": "x",
+    "a": "Vane_18_340deg",
+    "b": "Index_pin"
+  }
+]

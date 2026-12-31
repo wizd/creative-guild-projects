@@ -1,0 +1,272 @@
+{
+  "open": {
+    "diameter_mm": 118.0000039603715,
+    "height_mm": 128.0,
+    "pairs": 55,
+    "max_overlap_mm3": 0.0,
+    "intersections_mm3": {
+      "basin / crown": 0.0,
+      "basin / upper1": 0.0,
+      "basin / upper2": 0.0,
+      "basin / upper3": 0.0,
+      "basin / lower1": 0.0,
+      "basin / lower2": 0.0,
+      "basin / lower3": 0.0,
+      "basin / folio": 0.0,
+      "basin / fan_lid": 0.0,
+      "basin / dose_clip": 0.0,
+      "crown / upper1": 0.0,
+      "crown / upper2": 0.0,
+      "crown / upper3": 0.0,
+      "crown / lower1": 0.0,
+      "crown / lower2": 0.0,
+      "crown / lower3": 0.0,
+      "crown / folio": 0.0,
+      "crown / fan_lid": 0.0,
+      "crown / dose_clip": 0.0,
+      "upper1 / upper2": 0.0,
+      "upper1 / upper3": 0.0,
+      "upper1 / lower1": 0.0,
+      "upper1 / lower2": 0.0,
+      "upper1 / lower3": 0.0,
+      "upper1 / folio": 0.0,
+      "upper1 / fan_lid": 0.0,
+      "upper1 / dose_clip": 0.0,
+      "upper2 / upper3": 0.0,
+      "upper2 / lower1": 0.0,
+      "upper2 / lower2": 0.0,
+      "upper2 / lower3": 0.0,
+      "upper2 / folio": 0.0,
+      "upper2 / fan_lid": 0.0,
+      "upper2 / dose_clip": 0.0,
+      "upper3 / lower1": 0.0,
+      "upper3 / lower2": 0.0,
+      "upper3 / lower3": 0.0,
+      "upper3 / folio": 0.0,
+      "upper3 / fan_lid": 0.0,
+      "upper3 / dose_clip": 0.0,
+      "lower1 / lower2": 0.0,
+      "lower1 / lower3": 0.0,
+      "lower1 / folio": 0.0,
+      "lower1 / fan_lid": 0.0,
+      "lower1 / dose_clip": 0.0,
+      "lower2 / lower3": 0.0,
+      "lower2 / folio": 0.0,
+      "lower2 / fan_lid": 0.0,
+      "lower2 / dose_clip": 0.0,
+      "lower3 / folio": 0.0,
+      "lower3 / fan_lid": 0.0,
+      "lower3 / dose_clip": 0.0,
+      "folio / fan_lid": 0.0,
+      "folio / dose_clip": 0.0,
+      "fan_lid / dose_clip": 0.0
+    }
+  },
+  "folded": {
+    "diameter_mm": 110.00000379820236,
+    "height_mm": 20.00000000000001,
+    "pairs": 28,
+    "max_overlap_mm3": 0.0,
+    "intersections_mm3": {
+      "basin / crown": 0.0,
+      "basin / upper1": 0.0,
+      "basin / upper2": 0.0,
+      "basin / upper3": 0.0,
+      "basin / lower1": 0.0,
+      "basin / lower2": 0.0,
+      "basin / lower3": 0.0,
+      "crown / upper1": 0.0,
+      "crown / upper2": 0.0,
+      "crown / upper3": 0.0,
+      "crown / lower1": 0.0,
+      "crown / lower2": 0.0,
+      "crown / lower3": 0.0,
+      "upper1 / upper2": 0.0,
+      "upper1 / upper3": 0.0,
+      "upper1 / lower1": 0.0,
+      "upper1 / lower2": 0.0,
+      "upper1 / lower3": 0.0,
+      "upper2 / upper3": 0.0,
+      "upper2 / lower1": 0.0,
+      "upper2 / lower2": 0.0,
+      "upper2 / lower3": 0.0,
+      "upper3 / lower1": 0.0,
+      "upper3 / lower2": 0.0,
+      "upper3 / lower3": 0.0,
+      "lower1 / lower2": 0.0,
+      "lower1 / lower3": 0.0,
+      "lower2 / lower3": 0.0
+    }
+  },
+  "upper1_scan": {
+    "axial": 15,
+    "turn": 33,
+    "max_mm3": 2.1316282072803006e-14
+  },
+  "lower1_scan": {
+    "axial": 15,
+    "turn": 33,
+    "max_mm3": 2.4424906541753444e-15
+  },
+  "free_hinge": {
+    "samples": 181,
+    "max_mm3": 0.0,
+    "leaf_gap_mm": 0.4
+  },
+  "paper_gauge": {
+    "slant_mm": 130,
+    "angle_deg": 90,
+    "sheets": 15,
+    "per_sheet_mm": 0.85,
+    "interference_mm3": 0.0
+  },
+  "use_gauges": {
+    "seat_lower_d": 60.0,
+    "seat_upper_d": 70.62324495308911,
+    "apex_z": 66.83847577293368,
+    "cup_mm": [
+      82,
+      74,
+      95
+    ],
+    "cone_outer_d": 104,
+    "radial_test_relief_mm": 0.1,
+    "cup_cone_mm3": 0.0,
+    "cup_part_mm3": 0.0,
+    "cone_part_mm3": 0.0
+  },
+  "scoop_ml": 15.002778093556575,
+  "stl": {
+    "basin": {
+      "watertight": true,
+      "bodies": 1,
+      "step_volume_cm3": 42.36330637498041,
+      "stl_volume_cm3": 42.356689443074885,
+      "step_stl_delta_percent": 0.01561948882591313
+    },
+    "crown": {
+      "watertight": true,
+      "bodies": 1,
+      "step_volume_cm3": 43.5880388165472,
+      "stl_volume_cm3": 43.59935220051509,
+      "step_stl_delta_percent": 0.02595524890558476
+    },
+    "dose_clip": {
+      "watertight": true,
+      "bodies": 1,
+      "step_volume_cm3": 12.425518616522325,
+      "stl_volume_cm3": 12.425571249870124,
+      "step_stl_delta_percent": 0.0004235907524074989
+    },
+    "fan_lid": {
+      "watertight": true,
+      "bodies": 1,
+      "step_volume_cm3": 67.99067143297253,
+      "stl_volume_cm3": 67.96532313902858,
+      "step_stl_delta_percent": 0.03728201738519843
+    },
+    "folio": {
+      "watertight": true,
+      "bodies": 1,
+      "step_volume_cm3": 55.960004945962936,
+      "stl_volume_cm3": 55.952936524343,
+      "step_stl_delta_percent": 0.01263120263617079
+    },
+    "lower1": {
+      "watertight": true,
+      "bodies": 1,
+      "step_volume_cm3": 1.792888592915713,
+      "stl_volume_cm3": 1.7928710808191628,
+      "step_stl_delta_percent": 0.0009767531914284255
+    },
+    "lower2": {
+      "watertight": true,
+      "bodies": 1,
+      "step_volume_cm3": 1.7928885929157194,
+      "stl_volume_cm3": 1.7928710808090198,
+      "step_stl_delta_percent": 0.000976753757542248
+    },
+    "lower3": {
+      "watertight": true,
+      "bodies": 1,
+      "step_volume_cm3": 1.7928885929177552,
+      "stl_volume_cm3": 1.7928710808726185,
+      "step_stl_delta_percent": 0.0009767503238000685
+    },
+    "upper1": {
+      "watertight": true,
+      "bodies": 1,
+      "step_volume_cm3": 2.047686529328095,
+      "stl_volume_cm3": 2.0477933187958004,
+      "step_stl_delta_percent": 0.0052151277149192765
+    },
+    "upper2": {
+      "watertight": true,
+      "bodies": 1,
+      "step_volume_cm3": 2.0476865293288675,
+      "stl_volume_cm3": 2.047793318389445,
+      "step_stl_delta_percent": 0.005215107832556853
+    },
+    "upper3": {
+      "watertight": true,
+      "bodies": 1,
+      "step_volume_cm3": 2.0476865293290074,
+      "stl_volume_cm3": 2.047793318522576,
+      "step_stl_delta_percent": 0.005215114327250525
+    }
+  },
+  "plates": {
+    "parts.3mf": {
+      "components": 11,
+      "max_xyz_mm": [
+        783.1665191650391,
+        231.49999618530273,
+        17.790000915527344
+      ],
+      "min_xyz_mm": [
+        14.01824951171875,
+        15.00054931640625,
+        0.0
+      ]
+    },
+    "01_stand.3mf": {
+      "components": 8,
+      "max_xyz_mm": [
+        241.98175048828125,
+        214.4992218017578,
+        10.800000190734863
+      ],
+      "min_xyz_mm": [
+        14.01824951171875,
+        15.00054931640625,
+        0.0
+      ]
+    },
+    "02_folio.3mf": {
+      "components": 1,
+      "max_xyz_mm": [
+        233.16651916503906,
+        205.0,
+        16.0
+      ],
+      "min_xyz_mm": [
+        22.833480834960938,
+        51.0,
+        0.0
+      ]
+    },
+    "03_lid_and_clip.3mf": {
+      "components": 2,
+      "max_xyz_mm": [
+        233.16651916503906,
+        231.49999618530273,
+        17.790000915527344
+      ],
+      "min_xyz_mm": [
+        22.833480834960938,
+        22.0,
+        0.0
+      ]
+    }
+  }
+}

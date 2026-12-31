@@ -1,0 +1,1191 @@
+{
+  "glb": {
+    "meshes": 28,
+    "materials": 28,
+    "triangles": 73770,
+    "xyz_mm": [
+      115.0,
+      225.0,
+      185.0
+    ],
+    "emissive": [
+      "cold",
+      "hot",
+      "amber",
+      "paper",
+      "ice"
+    ]
+  },
+  "meshes": {
+    "parts/A_Street.stl": {
+      "triangles": 3448,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 147304.2639,
+      "bounds_mm": [
+        115.0,
+        185.0,
+        7.4
+      ]
+    },
+    "parts/B_West.stl": {
+      "triangles": 2532,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 213322.5744,
+      "bounds_mm": [
+        185.0,
+        221.0,
+        5.5
+      ]
+    },
+    "parts/C_East.stl": {
+      "triangles": 2520,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 213322.5663,
+      "bounds_mm": [
+        185.0,
+        221.0,
+        5.5
+      ]
+    },
+    "parts/D_Roof.stl": {
+      "triangles": 172,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 117623.9982,
+      "bounds_mm": [
+        115.0,
+        185.0,
+        6.0
+      ]
+    },
+    "parts/E_MoonGate.stl": {
+      "triangles": 6560,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 147296.6939,
+      "bounds_mm": [
+        107.4,
+        212.5,
+        23.3
+      ]
+    },
+    "parts/F_Service.stl": {
+      "triangles": 12,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 3291.5626,
+      "bounds_mm": [
+        12.5,
+        175.55,
+        1.5
+      ]
+    },
+    "parts/G_Izakaya.stl": {
+      "triangles": 2362,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 124279.8566,
+      "bounds_mm": [
+        35.5,
+        106.0,
+        39.6
+      ]
+    },
+    "parts/H1_Stool.stl": {
+      "triangles": 1356,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1768.1279,
+      "bounds_mm": [
+        16.0,
+        16.0,
+        27.6
+      ]
+    },
+    "parts/H2_Stool.stl": {
+      "triangles": 1356,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1768.1278,
+      "bounds_mm": [
+        16.0,
+        16.0,
+        27.6
+      ]
+    },
+    "parts/H3_Stool.stl": {
+      "triangles": 1356,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1768.1278,
+      "bounds_mm": [
+        16.0,
+        16.0,
+        27.6
+      ]
+    },
+    "parts/J_Vend.stl": {
+      "triangles": 4186,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 50966.8844,
+      "bounds_mm": [
+        30.5,
+        63.6,
+        29.45
+      ]
+    },
+    "parts/K1_Shoyu.stl": {
+      "triangles": 1592,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 894.6239,
+      "bounds_mm": [
+        17.2873,
+        15.2,
+        21.9632
+      ]
+    },
+    "parts/K2_Shoyu.stl": {
+      "triangles": 1592,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 894.6239,
+      "bounds_mm": [
+        17.2873,
+        15.2,
+        21.9632
+      ]
+    },
+    "parts/K3_Shoyu.stl": {
+      "triangles": 1592,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 894.6239,
+      "bounds_mm": [
+        17.2873,
+        15.2,
+        21.9632
+      ]
+    },
+    "parts/K4_Stockpot.stl": {
+      "triangles": 1252,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 2295.6311,
+      "bounds_mm": [
+        15.4,
+        18.0,
+        17.3
+      ]
+    },
+    "parts/K5_Spice.stl": {
+      "triangles": 460,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 314.814,
+      "bounds_mm": [
+        11.0,
+        6.0,
+        12.5
+      ]
+    },
+    "parts/K6_Spice.stl": {
+      "triangles": 460,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 314.8139,
+      "bounds_mm": [
+        11.0,
+        6.0,
+        12.5
+      ]
+    },
+    "parts/L_Noren.stl": {
+      "triangles": 6886,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 73867.4991,
+      "bounds_mm": [
+        108.5,
+        69.3918,
+        31.0
+      ]
+    },
+    "parts/M1_Chochin.stl": {
+      "triangles": 3244,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 4911.7665,
+      "bounds_mm": [
+        21.7754,
+        18.5507,
+        34.0
+      ]
+    },
+    "parts/M2_Chochin.stl": {
+      "triangles": 3244,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 4911.7667,
+      "bounds_mm": [
+        21.7754,
+        18.5507,
+        34.0
+      ]
+    },
+    "parts/M3_Chochin.stl": {
+      "triangles": 3244,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 4891.3188,
+      "bounds_mm": [
+        19.9754,
+        18.5507,
+        34.0
+      ]
+    },
+    "parts/N_YoruMen.stl": {
+      "triangles": 2418,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 31692.8056,
+      "bounds_mm": [
+        39.3,
+        86.0,
+        11.17
+      ]
+    },
+    "parts/P_Umami.stl": {
+      "triangles": 2424,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 9379.1654,
+      "bounds_mm": [
+        44.5,
+        40.0,
+        8.28
+      ]
+    },
+    "parts/Q_Substation.stl": {
+      "triangles": 10318,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 130308.4313,
+      "bounds_mm": [
+        92.0,
+        207.6,
+        19.9
+      ]
+    },
+    "parts/R_Condenser.stl": {
+      "triangles": 2824,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 22219.3998,
+      "bounds_mm": [
+        38.5,
+        30.0,
+        21.82
+      ]
+    },
+    "parts/S_Loft.stl": {
+      "triangles": 4816,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 92808.8968,
+      "bounds_mm": [
+        120.0,
+        93.0,
+        14.5
+      ]
+    },
+    "parts/T1_Catenary.stl": {
+      "triangles": 772,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1506.8153,
+      "bounds_mm": [
+        89.5,
+        36.7,
+        4.0
+      ]
+    },
+    "parts/T2_Catenary.stl": {
+      "triangles": 772,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1257.6154,
+      "bounds_mm": [
+        86.5,
+        36.7,
+        4.0
+      ]
+    },
+    "plates/01_street_roof.stl": {
+      "triangles": 3620,
+      "shells": 2,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 264928.2605,
+      "bounds_mm": [
+        238.0,
+        185.0,
+        7.4
+      ]
+    },
+    "plates/02_west.stl": {
+      "triangles": 2532,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 213322.5749,
+      "bounds_mm": [
+        185.0,
+        221.0,
+        5.5
+      ]
+    },
+    "plates/03_east.stl": {
+      "triangles": 2520,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 213322.5661,
+      "bounds_mm": [
+        185.0,
+        221.0,
+        5.5
+      ]
+    },
+    "plates/04_gate_utility.stl": {
+      "triangles": 16890,
+      "shells": 3,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 280896.6869,
+      "bounds_mm": [
+        228.5,
+        212.5,
+        23.3
+      ]
+    },
+    "plates/05_facades.stl": {
+      "triangles": 24636,
+      "shells": 8,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 385759.5213,
+      "bounds_mm": [
+        224.3,
+        233.7,
+        39.6
+      ]
+    },
+    "plates/06_tables.stl": {
+      "triangles": 23572,
+      "shells": 13,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 47847.768,
+      "bounds_mm": [
+        180.5,
+        122.5507,
+        34.0
+      ]
+    },
+    "assembly.3mf/A_Street": {
+      "triangles": 3448,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 147304.2639,
+      "bounds_mm": [
+        115.0,
+        185.0,
+        7.4
+      ]
+    },
+    "assembly.3mf/D_Roof": {
+      "triangles": 172,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 117623.9982,
+      "bounds_mm": [
+        115.0,
+        185.0,
+        6.0
+      ]
+    },
+    "assembly.3mf/F_Service": {
+      "triangles": 12,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 3291.5626,
+      "bounds_mm": [
+        12.5,
+        175.55,
+        1.5
+      ]
+    },
+    "assembly.3mf/B_West": {
+      "triangles": 2532,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 213322.5744,
+      "bounds_mm": [
+        5.5,
+        185.0,
+        221.0
+      ]
+    },
+    "assembly.3mf/C_East": {
+      "triangles": 2520,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 213322.5689,
+      "bounds_mm": [
+        5.5,
+        185.0,
+        221.0
+      ]
+    },
+    "assembly.3mf/E_MoonGate": {
+      "triangles": 6560,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 147296.6981,
+      "bounds_mm": [
+        107.4,
+        23.3,
+        212.5
+      ]
+    },
+    "assembly.3mf/G_Izakaya": {
+      "triangles": 2362,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 124279.8608,
+      "bounds_mm": [
+        35.5,
+        106.0,
+        39.6
+      ]
+    },
+    "assembly.3mf/H1_Stool": {
+      "triangles": 1356,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1768.1279,
+      "bounds_mm": [
+        16.0,
+        16.0,
+        27.6
+      ]
+    },
+    "assembly.3mf/H2_Stool": {
+      "triangles": 1356,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1768.1278,
+      "bounds_mm": [
+        16.0,
+        16.0,
+        27.6
+      ]
+    },
+    "assembly.3mf/H3_Stool": {
+      "triangles": 1356,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1768.1278,
+      "bounds_mm": [
+        16.0,
+        16.0,
+        27.6
+      ]
+    },
+    "assembly.3mf/K1_Shoyu": {
+      "triangles": 1592,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 894.6239,
+      "bounds_mm": [
+        17.2873,
+        15.2,
+        21.9632
+      ]
+    },
+    "assembly.3mf/K2_Shoyu": {
+      "triangles": 1592,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 894.6239,
+      "bounds_mm": [
+        17.2873,
+        15.2,
+        21.9632
+      ]
+    },
+    "assembly.3mf/K3_Shoyu": {
+      "triangles": 1592,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 894.6239,
+      "bounds_mm": [
+        17.2873,
+        15.2,
+        21.9632
+      ]
+    },
+    "assembly.3mf/K4_Stockpot": {
+      "triangles": 1252,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 2295.6311,
+      "bounds_mm": [
+        15.4,
+        18.0,
+        17.3
+      ]
+    },
+    "assembly.3mf/K5_Spice": {
+      "triangles": 460,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 314.814,
+      "bounds_mm": [
+        11.0,
+        6.0,
+        12.5
+      ]
+    },
+    "assembly.3mf/K6_Spice": {
+      "triangles": 460,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 314.8139,
+      "bounds_mm": [
+        11.0,
+        6.0,
+        12.5
+      ]
+    },
+    "assembly.3mf/L_Noren": {
+      "triangles": 6886,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 73867.4991,
+      "bounds_mm": [
+        31.0,
+        108.5,
+        69.3918
+      ]
+    },
+    "assembly.3mf/M1_Chochin": {
+      "triangles": 3244,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 4911.7665,
+      "bounds_mm": [
+        21.7754,
+        18.5507,
+        34.0
+      ]
+    },
+    "assembly.3mf/M2_Chochin": {
+      "triangles": 3244,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 4911.7667,
+      "bounds_mm": [
+        21.7754,
+        18.5507,
+        34.0
+      ]
+    },
+    "assembly.3mf/M3_Chochin": {
+      "triangles": 3244,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 4891.3188,
+      "bounds_mm": [
+        19.9754,
+        18.5507,
+        34.0
+      ]
+    },
+    "assembly.3mf/J_Vend": {
+      "triangles": 4186,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 50966.8856,
+      "bounds_mm": [
+        30.5,
+        29.45,
+        63.6
+      ]
+    },
+    "assembly.3mf/N_YoruMen": {
+      "triangles": 2418,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 31692.8056,
+      "bounds_mm": [
+        39.3,
+        11.17,
+        86.0
+      ]
+    },
+    "assembly.3mf/P_Umami": {
+      "triangles": 2424,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 9379.1654,
+      "bounds_mm": [
+        44.5,
+        8.28,
+        40.0
+      ]
+    },
+    "assembly.3mf/Q_Substation": {
+      "triangles": 10318,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 130308.4299,
+      "bounds_mm": [
+        19.9,
+        92.0,
+        207.6
+      ]
+    },
+    "assembly.3mf/R_Condenser": {
+      "triangles": 2824,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 22219.3998,
+      "bounds_mm": [
+        38.5,
+        21.82,
+        30.0
+      ]
+    },
+    "assembly.3mf/S_Loft": {
+      "triangles": 4816,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 92808.8968,
+      "bounds_mm": [
+        14.5,
+        120.0,
+        93.0
+      ]
+    },
+    "assembly.3mf/T1_Catenary": {
+      "triangles": 772,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1506.8153,
+      "bounds_mm": [
+        89.5,
+        4.0,
+        36.7
+      ]
+    },
+    "assembly.3mf/T2_Catenary": {
+      "triangles": 772,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1257.6154,
+      "bounds_mm": [
+        86.5,
+        4.0,
+        36.7
+      ]
+    },
+    "01_street_roof.3mf/A_Street": {
+      "triangles": 3448,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 147304.2663,
+      "bounds_mm": [
+        115.0,
+        185.0,
+        7.4
+      ]
+    },
+    "01_street_roof.3mf/D_Roof": {
+      "triangles": 172,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 117623.9972,
+      "bounds_mm": [
+        115.0,
+        185.0,
+        6.0
+      ]
+    },
+    "02_west.3mf/B_West": {
+      "triangles": 2532,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 213322.5753,
+      "bounds_mm": [
+        185.0,
+        221.0,
+        5.5
+      ]
+    },
+    "03_east.3mf/C_East": {
+      "triangles": 2520,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 213322.5669,
+      "bounds_mm": [
+        185.0,
+        221.0,
+        5.5
+      ]
+    },
+    "04_gate_utility.3mf/E_MoonGate": {
+      "triangles": 6560,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 147296.6928,
+      "bounds_mm": [
+        107.4,
+        212.5,
+        23.3
+      ]
+    },
+    "04_gate_utility.3mf/Q_Substation": {
+      "triangles": 10318,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 130308.4292,
+      "bounds_mm": [
+        92.0,
+        207.6,
+        19.9
+      ]
+    },
+    "04_gate_utility.3mf/F_Service": {
+      "triangles": 12,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 3291.5626,
+      "bounds_mm": [
+        12.5,
+        175.55,
+        1.5
+      ]
+    },
+    "05_facades.3mf/L_Noren": {
+      "triangles": 6886,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 73867.4991,
+      "bounds_mm": [
+        108.5,
+        69.3918,
+        31.0
+      ]
+    },
+    "05_facades.3mf/S_Loft": {
+      "triangles": 4816,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 92808.8968,
+      "bounds_mm": [
+        120.0,
+        93.0,
+        14.5
+      ]
+    },
+    "05_facades.3mf/G_Izakaya": {
+      "triangles": 2362,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 124279.8754,
+      "bounds_mm": [
+        35.5,
+        106.0,
+        39.6
+      ]
+    },
+    "05_facades.3mf/J_Vend": {
+      "triangles": 4186,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 50966.8822,
+      "bounds_mm": [
+        30.5,
+        63.6,
+        29.45
+      ]
+    },
+    "05_facades.3mf/N_YoruMen": {
+      "triangles": 2418,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 31692.8063,
+      "bounds_mm": [
+        39.3,
+        86.0,
+        11.17
+      ]
+    },
+    "05_facades.3mf/P_Umami": {
+      "triangles": 2424,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 9379.1635,
+      "bounds_mm": [
+        44.5,
+        40.0,
+        8.28
+      ]
+    },
+    "05_facades.3mf/T1_Catenary": {
+      "triangles": 772,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1506.8153,
+      "bounds_mm": [
+        89.5,
+        36.7,
+        4.0
+      ]
+    },
+    "05_facades.3mf/T2_Catenary": {
+      "triangles": 772,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1257.6154,
+      "bounds_mm": [
+        86.5,
+        36.7,
+        4.0
+      ]
+    },
+    "06_tables.3mf/H1_Stool": {
+      "triangles": 1356,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1768.1278,
+      "bounds_mm": [
+        16.0,
+        16.0,
+        27.6
+      ]
+    },
+    "06_tables.3mf/H2_Stool": {
+      "triangles": 1356,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1768.1276,
+      "bounds_mm": [
+        16.0,
+        16.0,
+        27.6
+      ]
+    },
+    "06_tables.3mf/H3_Stool": {
+      "triangles": 1356,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 1768.1279,
+      "bounds_mm": [
+        16.0,
+        16.0,
+        27.6
+      ]
+    },
+    "06_tables.3mf/K1_Shoyu": {
+      "triangles": 1592,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 894.624,
+      "bounds_mm": [
+        17.2873,
+        15.2,
+        21.9632
+      ]
+    },
+    "06_tables.3mf/K2_Shoyu": {
+      "triangles": 1592,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 894.6239,
+      "bounds_mm": [
+        17.2873,
+        15.2,
+        21.9632
+      ]
+    },
+    "06_tables.3mf/K3_Shoyu": {
+      "triangles": 1592,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 894.6239,
+      "bounds_mm": [
+        17.2873,
+        15.2,
+        21.9632
+      ]
+    },
+    "06_tables.3mf/M1_Chochin": {
+      "triangles": 3244,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 4911.7668,
+      "bounds_mm": [
+        21.7754,
+        18.5507,
+        34.0
+      ]
+    },
+    "06_tables.3mf/M2_Chochin": {
+      "triangles": 3244,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 4911.767,
+      "bounds_mm": [
+        21.7754,
+        18.5507,
+        34.0
+      ]
+    },
+    "06_tables.3mf/M3_Chochin": {
+      "triangles": 3244,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 4891.3187,
+      "bounds_mm": [
+        19.9754,
+        18.5507,
+        34.0
+      ]
+    },
+    "06_tables.3mf/K4_Stockpot": {
+      "triangles": 1252,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 2295.6313,
+      "bounds_mm": [
+        15.4,
+        18.0,
+        17.3
+      ]
+    },
+    "06_tables.3mf/K5_Spice": {
+      "triangles": 460,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 314.8135,
+      "bounds_mm": [
+        11.0,
+        6.0,
+        12.5
+      ]
+    },
+    "06_tables.3mf/K6_Spice": {
+      "triangles": 460,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 314.8133,
+      "bounds_mm": [
+        11.0,
+        6.0,
+        12.5
+      ]
+    },
+    "06_tables.3mf/R_Condenser": {
+      "triangles": 2824,
+      "shells": 1,
+      "nonmanifold": 0,
+      "self_hits": 0,
+      "degenerate": 0,
+      "volume_mm3": 22219.4008,
+      "bounds_mm": [
+        38.5,
+        30.0,
+        21.82
+      ]
+    }
+  }
+}

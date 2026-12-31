@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "parts": [
+    {
+      "name": "test_track",
+      "size_mm": [
+        43.0,
+        19.0,
+        15.0
+      ],
+      "watertight": true,
+      "triangles": 548,
+      "volume_cm3": 6.858,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 2.6,
+        "p5": 4.5,
+        "median": 6.09,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 817.0,
+      "issues": []
+    },
+    {
+      "name": "test_key",
+      "size_mm": [
+        33.5,
+        19.0,
+        12.6
+      ],
+      "watertight": true,
+      "triangles": 1926,
+      "volume_cm3": 6.938,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 3.11,
+        "p5": 4.66,
+        "median": 12.6,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 47.3,
+      "bed_contact_mm2": 590.0,
+      "issues": []
+    }
+  ],
+  "fit": [
+    {
+      "a": "test_track",
+      "b": "test_key",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -4.6,
+        9.2,
+        6.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    }
+  ]
+}

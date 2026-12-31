@@ -1,0 +1,156 @@
+{
+  "S": {
+    "pages": 10,
+    "rulers_mm": [
+      100.0,
+      100.0
+    ],
+    "pairs": 13,
+    "max_delta_mm": 4.547473508864641e-13,
+    "master": {
+      "dxf": "AC1009",
+      "entities": 312,
+      "cuts": 9,
+      "min_gap_mm": 12.0,
+      "plt_max_axis_error_mm": 0.0125
+    },
+    "markers": {
+      "sun": {
+        "dxf": "AC1009",
+        "entities": 5,
+        "cuts": 5,
+        "min_gap_mm": 10.0,
+        "plt_max_axis_error_mm": 0.0125
+      },
+      "net": {
+        "dxf": "AC1009",
+        "entities": 2,
+        "cuts": 2,
+        "min_gap_mm": 10.1848,
+        "plt_max_axis_error_mm": 0.0125
+      },
+      "sea": {
+        "dxf": "AC1009",
+        "entities": 4,
+        "cuts": 4,
+        "min_gap_mm": 10.0,
+        "plt_max_axis_error_mm": 0.0125
+      },
+      "clear": {
+        "dxf": "AC1009",
+        "entities": 1,
+        "cuts": 1,
+        "min_gap_mm": null,
+        "plt_max_axis_error_mm": 0.0125
+      }
+    }
+  },
+  "M": {
+    "pages": 12,
+    "rulers_mm": [
+      100.0,
+      100.0
+    ],
+    "pairs": 13,
+    "max_delta_mm": 9.094947017729282e-13,
+    "master": {
+      "dxf": "AC1009",
+      "entities": 312,
+      "cuts": 9,
+      "min_gap_mm": 12.0,
+      "plt_max_axis_error_mm": 0.0125
+    },
+    "markers": {
+      "sun": {
+        "dxf": "AC1009",
+        "entities": 5,
+        "cuts": 5,
+        "min_gap_mm": 10.0,
+        "plt_max_axis_error_mm": 0.0125
+      },
+      "net": {
+        "dxf": "AC1009",
+        "entities": 2,
+        "cuts": 2,
+        "min_gap_mm": 10.5067,
+        "plt_max_axis_error_mm": 0.0125
+      },
+      "sea": {
+        "dxf": "AC1009",
+        "entities": 4,
+        "cuts": 4,
+        "min_gap_mm": 10.0,
+        "plt_max_axis_error_mm": 0.0125
+      },
+      "clear": {
+        "dxf": "AC1009",
+        "entities": 1,
+        "cuts": 1,
+        "min_gap_mm": null,
+        "plt_max_axis_error_mm": 0.012
+      }
+    }
+  },
+  "SM": {
+    "pages": 22,
+    "rulers_mm": [
+      100.0,
+      100.0
+    ],
+    "pairs": 26,
+    "max_delta_mm": 9.094947017729282e-13,
+    "master": {
+      "dxf": "AC1009",
+      "entities": 624,
+      "cuts": 18,
+      "min_gap_mm": 12.0,
+      "plt_max_axis_error_mm": 0.0125
+    },
+    "markers": {
+      "sun": {
+        "dxf": "AC1009",
+        "entities": 10,
+        "cuts": 10,
+        "min_gap_mm": 10.0,
+        "plt_max_axis_error_mm": 0.0125
+      },
+      "net": {
+        "dxf": "AC1009",
+        "entities": 4,
+        "cuts": 4,
+        "min_gap_mm": 10.0,
+        "plt_max_axis_error_mm": 0.0125
+      },
+      "sea": {
+        "dxf": "AC1009",
+        "entities": 8,
+        "cuts": 8,
+        "min_gap_mm": 10.0,
+        "plt_max_axis_error_mm": 0.0125
+      },
+      "clear": {
+        "dxf": "AC1009",
+        "entities": 2,
+        "cuts": 2,
+        "min_gap_mm": 10.2613,
+        "plt_max_axis_error_mm": 0.0125
+      }
+    }
+  },
+  "draped_S.glb": {
+    "meshes": 164,
+    "embedded": true
+  },
+  "draped.glb": {
+    "meshes": 164,
+    "embedded": true
+  },
+  "thumbnail.png": [
+    1920,
+    1440
+  ],
+  "rear_S.png": [
+    1440,
+    1080
+  ]
+}

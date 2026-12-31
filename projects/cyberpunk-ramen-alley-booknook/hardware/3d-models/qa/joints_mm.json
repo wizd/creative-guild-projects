@@ -1,0 +1,746 @@
+[
+  {
+    "ok": true,
+    "overlap": 5.5,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "D_Roof",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 185.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "D_Roof",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 4.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "D_Roof",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 12.5,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "F_Service",
+    "b": "D_Roof"
+  },
+  {
+    "ok": true,
+    "overlap": 175.55,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "F_Service",
+    "b": "D_Roof"
+  },
+  {
+    "ok": true,
+    "overlap": 1.5,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "F_Service",
+    "b": "D_Roof"
+  },
+  {
+    "ok": true,
+    "overlap": 5.5,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "B_West",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 185.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "B_West",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 5.4,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "B_West",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 5.5,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "C_East",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 185.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "C_East",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 5.4,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "C_East",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 1.7,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "E_MoonGate",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 23.3,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "E_MoonGate",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 212.5,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "E_MoonGate",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 35.5,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "G_Izakaya",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 106.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "G_Izakaya",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "G_Izakaya",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 16.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "H1_Stool",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 16.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "H1_Stool",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "H1_Stool",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 16.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "H2_Stool",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 16.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "H2_Stool",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "H2_Stool",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 16.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "H3_Stool",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 16.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "H3_Stool",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "H3_Stool",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 17.28727,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "K1_Shoyu",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 15.2,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "K1_Shoyu",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "K1_Shoyu",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 17.28727,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "K2_Shoyu",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 15.2,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "K2_Shoyu",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "K2_Shoyu",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 17.28727,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "K3_Shoyu",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 15.2,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "K3_Shoyu",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "K3_Shoyu",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 15.4,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "K4_Stockpot",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 18.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "K4_Stockpot",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "K4_Stockpot",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 11.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "K5_Spice",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 6.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "K5_Spice",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "K5_Spice",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 11.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "K6_Spice",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 6.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "K6_Spice",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "K6_Spice",
+    "b": "G_Izakaya"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "L_Noren",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 108.5,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "L_Noren",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 69.39178,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "L_Noren",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "M1_Chochin",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 18.55072,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "M1_Chochin",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 34.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "M1_Chochin",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "M2_Chochin",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 18.55072,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "M2_Chochin",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 34.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "M2_Chochin",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 10.1,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "M3_Chochin",
+    "b": "Q_Substation"
+  },
+  {
+    "ok": true,
+    "overlap": 18.55072,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "M3_Chochin",
+    "b": "Q_Substation"
+  },
+  {
+    "ok": true,
+    "overlap": 34.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "M3_Chochin",
+    "b": "Q_Substation"
+  },
+  {
+    "ok": true,
+    "overlap": 30.5,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "J_Vend",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 29.45,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "J_Vend",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "J_Vend",
+    "b": "A_Street"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "N_YoruMen",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 11.17,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "N_YoruMen",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 86.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "N_YoruMen",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "P_Umami",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 8.28,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "P_Umami",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 40.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "P_Umami",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "Q_Substation",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 92.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "Q_Substation",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 207.6,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "Q_Substation",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "R_Condenser",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 21.82,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "R_Condenser",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 30.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "R_Condenser",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "S_Loft",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 120.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "S_Loft",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 93.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "S_Loft",
+    "b": "B_West"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "T1_Catenary",
+    "b": "S_Loft"
+  },
+  {
+    "ok": true,
+    "overlap": 4.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "T1_Catenary",
+    "b": "S_Loft"
+  },
+  {
+    "ok": true,
+    "overlap": 34.7,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "T1_Catenary",
+    "b": "S_Loft"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "T2_Catenary",
+    "b": "S_Loft"
+  },
+  {
+    "ok": true,
+    "overlap": 4.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "T2_Catenary",
+    "b": "S_Loft"
+  },
+  {
+    "ok": true,
+    "overlap": 35.7,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "T2_Catenary",
+    "b": "S_Loft"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "T1_Catenary",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 4.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "T1_Catenary",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 36.7,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "T1_Catenary",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 16.9,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "T2_Catenary",
+    "b": "Q_Substation"
+  },
+  {
+    "ok": true,
+    "overlap": 4.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "T2_Catenary",
+    "b": "Q_Substation"
+  },
+  {
+    "ok": true,
+    "overlap": 35.7,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "T2_Catenary",
+    "b": "Q_Substation"
+  },
+  {
+    "ok": true,
+    "overlap": 5.5,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "D_Roof",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 185.0,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "D_Roof",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 4.0,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "D_Roof",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 1.7,
+    "min_overlap": -0.0001,
+    "axis": "x",
+    "a": "E_MoonGate",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 23.3,
+    "min_overlap": -0.0001,
+    "axis": "y",
+    "a": "E_MoonGate",
+    "b": "C_East"
+  },
+  {
+    "ok": true,
+    "overlap": 212.5,
+    "min_overlap": -0.0001,
+    "axis": "z",
+    "a": "E_MoonGate",
+    "b": "C_East"
+  }
+]

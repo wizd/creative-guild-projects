@@ -1,0 +1,34 @@
+{
+  "shell_mm": [
+    115.0,
+    185.0,
+    225.0
+  ],
+  "includes_pane_in_fit": true,
+  "pairs_checked": 406,
+  "positive_aabb_candidates": 22,
+  "intersections_mm3": {
+    "A_Street / B_West": 0.0,
+    "A_Street / C_East": 0.0,
+    "A_Street / E_MoonGate": 0.0,
+    "A_Street / PMMA": 0.0,
+    "D_Roof / F_Service": 0.0,
+    "D_Roof / B_West": 2.7284841053187847e-12,
+    "D_Roof / C_East": 3.637978807091713e-12,
+    "B_West / E_MoonGate": 0,
+    "B_West / PMMA": 0,
+    "C_East / E_MoonGate": 0,
+    "C_East / PMMA": 0,
+    "K1_Shoyu / K4_Stockpot": 0,
+    "K1_Shoyu / L_Noren": 0,
+    "K2_Shoyu / L_Noren": 0,
+    "K3_Shoyu / L_Noren": 0,
+    "K4_Stockpot / K5_Spice": 0,
+    "K4_Stockpot / L_Noren": 0,
+    "K5_Spice / L_Noren": 0,
+    "K6_Spice / L_Noren": 0,
+    "L_Noren / M1_Chochin": 0,
+    "M3_Chochin / Q_Substation": 0,
+    "Q_Substation / T2_Catenary": 0
+  }
+}

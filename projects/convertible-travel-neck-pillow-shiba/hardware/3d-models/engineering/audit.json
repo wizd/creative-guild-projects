@@ -1,0 +1,39 @@
+{
+  "r12_entities_by_layer": {
+    "1": 32,
+    "8": 32,
+    "4": 489,
+    "7": 64,
+    "11": 65,
+    "15": 569
+  },
+  "seam_groups": 36,
+  "max_delta_mm": 4.55438794233487e-07,
+  "max_arc_to_dxf_mm": 6.691643296212755e-06,
+  "max_hpgl_offset_mm": 0.016751922322300696,
+  "min_cut_gap_mm": 5.999999153932606,
+  "cut_only_counts": {
+    "G": 15,
+    "C": 5,
+    "L": 8,
+    "T": 4
+  },
+  "minimum_turn_mm": 32.0,
+  "a4_pages": 34,
+  "bar_length_mm": 100.0,
+  "overlap_mm": 10,
+  "display_glb_meshes": 61,
+  "body_extents_XYZ_mm": {
+    "A1": [
+      309.92,
+      309.92,
+      110.92
+    ],
+    "B1": [
+      231.54,
+      201.97,
+      232.0
+    ]
+  },
+  "BOM_CNY": 100.4
+}

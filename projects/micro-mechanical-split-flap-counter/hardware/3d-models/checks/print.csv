@@ -1,0 +1,56 @@
+part,plate,dx_mm,dy_mm,dz_mm,solid_cm3,solid_equiv_g,wall_min_mm,wall_p5_mm,thin_share,overhang_mm2,bed_mm2,issues
+hood,01_shell,165.0,78.0,88.0,129.628,160.739,1.1,3.0,0.001,1387.2,12051.1,
+floor,01_shell,165.0,78.0,4.0,50.464,62.575,0.58,9.17,0.004,287.3,12273.7,
+fascia,02_drums,155.72,87.12,13.4,28.056,34.789,1.16,3.9,0.0,544.1,6144.3,"544.1 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+spine,01_shell,164.4,6.4,5.9,5.096,6.319,5.4,5.7,0.0,208.4,564.7,"208.4 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+H_index,02_drums,56.26,54.16,38.52,8.932,11.076,1.3,2.5,0.0,0.0,2164.0,
+H_collar,02_drums,12.0,12.0,4.6,0.343,0.425,2.5,2.5,0.0,0.0,74.6,
+H_wheel,02_drums,45.33,45.33,12.5,9.053,11.226,1.09,1.48,0.005,0.0,1350.6,
+H_leaf_3,03_cards,39.9,27.8,1.8,1.589,1.97,0.52,2.83,0.005,245.4,722.5,"245.4 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+H_leaf_4,03_cards,39.9,27.8,1.8,1.599,1.983,0.52,2.75,0.009,244.5,725.2,"244.5 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+H_leaf_5,03_cards,39.9,27.8,1.8,1.579,1.958,0.52,3.05,0.009,271.0,702.2,"271.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+H_leaf_6,03_cards,39.9,27.8,1.8,1.618,2.006,0.52,3.13,0.01,279.3,686.7,"279.3 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+H_leaf_7,03_cards,39.9,27.8,1.8,1.579,1.958,0.52,3.21,0.005,239.5,726.5,"239.5 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+H_leaf_8,03_cards,39.9,27.8,1.8,1.569,1.946,0.52,3.09,0.01,311.0,658.6,"311.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+H_leaf_9,03_cards,39.9,27.8,1.8,1.571,1.948,0.52,2.57,0.008,291.9,674.2,"291.9 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+H_leaf_0,03_cards,39.9,27.8,1.8,1.594,1.977,0.52,3.12,0.005,288.0,678.0,"288.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+H_leaf_1,03_cards,39.9,27.8,1.8,1.619,2.008,0.52,3.85,0.005,173.3,792.7,"173.3 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+H_leaf_2,03_cards,39.9,27.8,1.8,1.599,1.983,0.52,3.51,0.005,238.0,728.0,"238.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+T_index,02_drums,56.26,54.16,38.52,8.92,11.061,1.3,2.22,0.0,0.0,2159.9,
+T_collar,02_drums,12.0,12.0,4.3,0.321,0.398,2.5,2.5,0.0,0.0,74.6,
+T_stud,02_drums,2.1,2.1,6.6,0.023,0.029,2.1,2.1,0.0,0.0,3.5,"only 3.5 mm² flat on the bed: poor adhesion, consider a flat base or brim"
+T_wheel,02_drums,45.33,45.33,12.5,9.053,11.226,1.09,1.48,0.005,0.0,1350.6,
+T_leaf_2,03_cards,39.9,27.8,1.8,1.599,1.983,0.52,3.54,0.005,239.8,728.0,"239.8 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+T_leaf_3,03_cards,39.9,27.8,1.8,1.589,1.97,0.52,2.86,0.005,247.2,722.5,"247.2 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+T_leaf_4,03_cards,39.9,27.8,1.8,1.599,1.983,0.52,2.76,0.009,248.1,725.2,"248.1 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+T_leaf_5,03_cards,39.9,27.8,1.8,1.579,1.958,0.52,2.95,0.009,263.8,702.2,"263.8 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+T_leaf_6,03_cards,39.9,27.8,1.8,1.618,2.006,0.52,3.11,0.01,279.3,686.7,"279.3 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+T_leaf_7,03_cards,39.9,27.8,1.8,1.579,1.958,0.52,3.12,0.005,243.1,726.5,"243.1 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+T_leaf_8,03_cards,39.9,27.8,1.8,1.569,1.946,0.52,3.09,0.01,307.4,658.6,"307.4 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+T_leaf_9,03_cards,39.9,27.8,1.8,1.571,1.948,0.52,2.63,0.008,291.9,674.2,"291.9 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+T_leaf_0,03_cards,39.9,27.8,1.8,1.594,1.977,0.52,3.17,0.005,288.0,678.0,"288.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+T_leaf_1,03_cards,39.9,27.8,1.8,1.619,2.008,0.52,3.85,0.005,173.3,792.7,"173.3 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+U_index,02_drums,56.26,54.16,38.52,8.92,11.061,1.3,2.33,0.0,0.0,2159.9,
+U_collar,02_drums,12.0,12.0,4.3,0.321,0.398,2.5,2.5,0.0,0.0,74.6,
+U_stud,02_drums,2.1,2.1,6.6,0.023,0.029,2.1,2.1,0.0,0.0,3.5,"only 3.5 mm² flat on the bed: poor adhesion, consider a flat base or brim"
+U_wheel,02_drums,40.0,38.47,11.7,6.513,8.076,0.29,1.48,0.007,0.0,1094.5,
+U_leaf_8,03_cards,39.9,27.8,1.8,1.569,1.946,0.52,3.02,0.012,309.2,658.6,"1% of sampled surface is thinner than 1.2 mm (min 0.52); see thin_at, in bed coordinates / 309.2 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+U_leaf_9,03_cards,39.9,27.8,1.8,1.571,1.948,0.52,2.74,0.007,295.5,674.2,"295.5 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+U_leaf_0,03_cards,39.9,27.8,1.8,1.594,1.977,0.52,3.05,0.007,295.2,678.0,"295.2 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+U_leaf_1,03_cards,39.9,27.8,1.8,1.619,2.008,0.52,3.57,0.006,173.3,792.7,"173.3 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+U_leaf_2,03_cards,39.9,27.8,1.8,1.599,1.983,0.52,3.46,0.007,238.0,728.0,"238.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+U_leaf_3,03_cards,39.9,27.8,1.8,1.589,1.97,0.52,2.63,0.007,247.2,722.5,"247.2 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+U_leaf_4,03_cards,39.9,27.8,1.8,1.599,1.983,0.52,2.84,0.007,240.9,725.2,"240.9 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+U_leaf_5,03_cards,39.9,27.8,1.8,1.579,1.958,0.52,2.95,0.01,263.8,702.2,"263.8 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+U_leaf_6,03_cards,39.9,27.8,1.8,1.618,2.006,0.52,3.07,0.01,279.3,686.7,"279.3 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+U_leaf_7,03_cards,39.9,27.8,1.8,1.579,1.958,0.52,2.87,0.009,239.5,726.5,"239.5 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+transfer_0,02_drums,23.65,23.65,7.64,2.271,2.816,0.14,1.62,0.015,37.0,318.0,"1% of sampled surface is thinner than 1.2 mm (min 0.14); see thin_at, in bed coordinates / 37.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+tower_0,02_drums,50.5,16.0,10.7,1.909,2.367,2.8,4.0,0.0,0.0,646.5,
+transfer_1,02_drums,23.65,23.65,7.64,2.271,2.816,0.14,1.62,0.015,37.0,318.0,"1% of sampled surface is thinner than 1.2 mm (min 0.14); see thin_at, in bed coordinates / 37.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+tower_1,02_drums,50.5,16.0,10.7,1.909,2.367,2.8,4.0,0.0,0.0,646.5,
+H_click,04_PETG,36.8,21.03,2.75,0.489,0.606,1.55,1.55,0.0,0.0,177.8,
+T_click,04_PETG,36.8,21.03,2.75,0.489,0.606,1.55,1.55,0.0,0.0,177.8,
+U_click,04_PETG,36.8,21.03,2.75,0.489,0.606,1.55,1.55,0.0,0.0,177.8,
+paddle,04_PETG,29.85,50.81,9.4,2.983,3.699,0.9,1.65,0.018,38.3,476.0,"2% of sampled surface is thinner than 1.2 mm (min 0.90); see thin_at, in bed coordinates"
+pushcap,04_PETG,13.3,8.0,6.0,0.468,0.58,0.5,1.29,0.038,38.3,57.7,"4% of sampled surface is thinner than 1.2 mm (min 0.50); see thin_at, in bed coordinates / 38.3 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+stop_pin,04_PETG,3.0,3.0,9.3,0.066,0.082,3.0,3.0,0.0,0.0,7.1,"only 7.1 mm² flat on the bed: poor adhesion, consider a flat base or brim"

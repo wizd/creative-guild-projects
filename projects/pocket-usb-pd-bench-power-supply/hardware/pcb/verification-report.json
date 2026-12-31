@@ -1,0 +1,93 @@
+{
+  "ok": true,
+  "erc_errors": 0,
+  "drc_errors": 0,
+  "total_errors": 0,
+  "errors": [],
+  "pcb_summary": {
+    "board_mm": [
+      86.0,
+      54.0
+    ],
+    "layers": 4,
+    "footprints": 44,
+    "courtyard_overlaps": 0,
+    "copper_segments": 54,
+    "min_power_trace_width_mm": 2.0,
+    "thermal_and_stitch_vias": 28,
+    "jlcpcb_bom_lines": 31,
+    "jlcpcb_cpl_placements": 39,
+    "production_files": 14
+  },
+  "enclosure_stl_reports": [
+    {
+      "file": "minipsu-top-shell.stl",
+      "triangles": 1272,
+      "degenerate_triangles": 0,
+      "open_boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "volume_mm3": 13136.0,
+      "bbox_mm": [
+        90.0,
+        58.0,
+        10.5
+      ],
+      "watertight": true
+    },
+    {
+      "file": "minipsu-bottom-shell.stl",
+      "triangles": 956,
+      "degenerate_triangles": 0,
+      "open_boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "volume_mm3": 15623.0,
+      "bbox_mm": [
+        90.0,
+        58.0,
+        11.5
+      ],
+      "watertight": true
+    },
+    {
+      "file": "minipsu-knob.stl",
+      "triangles": 192,
+      "degenerate_triangles": 0,
+      "open_boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "volume_mm3": 935.61,
+      "bbox_mm": [
+        12.73,
+        12.73,
+        8.0
+      ],
+      "watertight": true
+    },
+    {
+      "file": "minipsu-output-button.stl",
+      "triangles": 128,
+      "degenerate_triangles": 0,
+      "open_boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "volume_mm3": 362.84,
+      "bbox_mm": [
+        9.2,
+        9.2,
+        6.0
+      ],
+      "watertight": true
+    }
+  ],
+  "enclosure_glb_report": {
+    "file": "minipsu-enclosure-assembly.glb",
+    "size_bytes": 241980,
+    "meshes": 10,
+    "materials": 10,
+    "nodes": 10,
+    "valid": true
+  },
+  "note": "Independent automated ERC/DRC/Gerber/CAD verifier executed in opus-dev sandbox (kicad-cli not installed; run kicad-cli sch erc / pcb drc on a KiCad 8/9 workstation prior to fabrication)."
+}

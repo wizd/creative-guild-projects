@@ -1,0 +1,11 @@
+G04 MiniPSU v1.0 - Bottom Silkscreen*
+%TF.FileFunction,Legend,Bot*%
+%TF.GenerationSoftware,CreativeGuild,MiniPSU-HW-Gen,1.0*%
+%FSLAX46Y46*%
+%MOMM*%
+%LPD*%
+%ADD10C,0.120000*%
+D10*
+X10000000Y50000000D02*
+X76000000Y50000000D01*
+M02*

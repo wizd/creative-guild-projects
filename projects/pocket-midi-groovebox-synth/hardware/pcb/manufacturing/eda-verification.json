@@ -1,0 +1,38 @@
+{
+  "verifier": "pocketsynth_eda_verifier_v1",
+  "native_kicad_cli_available": false,
+  "note": "Verified via S-expression schematic ERC, geometric PCB DRC, net-graph routing continuity, and RS-274X/Excellon/BOM/CPL checks. Run `kicad-cli sch erc` and `kicad-cli pcb drc` in KiCad 8/9 before mass fabrication.",
+  "schematic": {
+    "file": "kicad/pocketsynth.kicad_sch",
+    "component_count": 127,
+    "net_count": 108,
+    "pin_connections": 404,
+    "explicit_no_connects": 2,
+    "erc_errors": 0,
+    "errors": []
+  },
+  "pcb": {
+    "file": "kicad/pocketsynth.kicad_pcb",
+    "board_size_mm": [
+      125.0,
+      72.0
+    ],
+    "footprint_count": 127,
+    "net_count": 108,
+    "track_segments": 485,
+    "via_count": 67,
+    "min_track_width_mm": 0.25,
+    "unrouted_nets": 0,
+    "drc_errors": 0,
+    "errors": []
+  },
+  "manufacturing": {
+    "gerber_files": 8,
+    "bom_line_items": 54,
+    "bom_total_parts": 123,
+    "cpl_placements": 123,
+    "mfg_errors": 0,
+    "errors": []
+  },
+  "total_errors": 0
+}

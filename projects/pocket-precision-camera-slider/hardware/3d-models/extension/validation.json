@@ -1,0 +1,68 @@
+{
+  "components": 66,
+  "bounds_mm": [
+    [
+      -110.0,
+      -48.417,
+      -22.0
+    ],
+    [
+      330.0,
+      46.0,
+      169.0
+    ]
+  ],
+  "pairs": 115,
+  "max_intersection_mm3": 0.00019091470701928343,
+  "overlap": [],
+  "pitch": 3.1884057971014492,
+  "beta_deg": 9.830317483044924,
+  "radius": 9.134109777447906,
+  "alpha_t": 20.273916629569925,
+  "advance": 57.391304347826086,
+  "twist_deg": -8.151799713202614,
+  "gear_sweep": {
+    "samples": 65,
+    "center_x": 110.0,
+    "max_mm3": 0.0
+  },
+  "tangential_first_contact_mm": [
+    0.11953124999999998,
+    0.12070312499999998
+  ],
+  "clamp_endpoints": {
+    "60": {
+      "gap": 60.0,
+      "rod_overlap": 44.0,
+      "bolt_depth": 43.1,
+      "max_mm3": 0.0
+    },
+    "76": {
+      "gap": 76.0,
+      "rod_overlap": 28.0,
+      "bolt_depth": 27.1,
+      "max_mm3": 0.0
+    },
+    "92": {
+      "gap": 92.0,
+      "rod_overlap": 12.0,
+      "bolt_depth": 11.1,
+      "max_mm3": 0.0
+    }
+  },
+  "print": {
+    "bounds_mm": [
+      [
+        10.0,
+        9.0,
+        0.0
+      ],
+      [
+        230.0,
+        99.0,
+        22.0
+      ]
+    ],
+    "count": 2
+  }
+}

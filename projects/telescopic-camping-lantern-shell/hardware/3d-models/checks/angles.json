@@ -1,0 +1,114 @@
+[
+  {
+    "extended": false,
+    "tilt": 0,
+    "height_mm": 210.0,
+    "pairs": 190,
+    "max_mm3": 6.449164736403333e-05,
+    "conflicts": []
+  },
+  {
+    "extended": false,
+    "tilt": 45,
+    "height_mm": 210.0,
+    "pairs": 190,
+    "max_mm3": 6.945495761698013e-05,
+    "conflicts": []
+  },
+  {
+    "extended": false,
+    "tilt": 90,
+    "height_mm": 210.0,
+    "pairs": 190,
+    "max_mm3": 5.228847412850261e-05,
+    "conflicts": []
+  },
+  {
+    "extended": false,
+    "tilt": 117,
+    "height_mm": 223.332,
+    "pairs": 190,
+    "max_mm3": 6.907417126949874e-05,
+    "conflicts": []
+  },
+  {
+    "extended": false,
+    "tilt": 135,
+    "height_mm": 234.597,
+    "pairs": 190,
+    "max_mm3": 6.945538668545959e-05,
+    "conflicts": []
+  },
+  {
+    "extended": false,
+    "tilt": 162,
+    "height_mm": 244.724,
+    "pairs": 190,
+    "max_mm3": 6.748950124614323e-05,
+    "conflicts": []
+  },
+  {
+    "extended": false,
+    "tilt": 180,
+    "height_mm": 246.0,
+    "pairs": 190,
+    "max_mm3": 6.449356268041758e-05,
+    "conflicts": []
+  },
+  {
+    "extended": true,
+    "tilt": 0,
+    "height_mm": 478.7,
+    "pairs": 190,
+    "max_mm3": 5.0135520006378e-09,
+    "conflicts": []
+  },
+  {
+    "extended": true,
+    "tilt": 45,
+    "height_mm": 478.7,
+    "pairs": 190,
+    "max_mm3": 5.0135520006378e-09,
+    "conflicts": []
+  },
+  {
+    "extended": true,
+    "tilt": 90,
+    "height_mm": 478.7,
+    "pairs": 190,
+    "max_mm3": 5.0135520006378e-09,
+    "conflicts": []
+  },
+  {
+    "extended": true,
+    "tilt": 117,
+    "height_mm": 492.032,
+    "pairs": 190,
+    "max_mm3": 5.0135520006378e-09,
+    "conflicts": []
+  },
+  {
+    "extended": true,
+    "tilt": 135,
+    "height_mm": 503.297,
+    "pairs": 190,
+    "max_mm3": 5.0135520006378e-09,
+    "conflicts": []
+  },
+  {
+    "extended": true,
+    "tilt": 162,
+    "height_mm": 513.424,
+    "pairs": 190,
+    "max_mm3": 5.0135520006378e-09,
+    "conflicts": []
+  },
+  {
+    "extended": true,
+    "tilt": 180,
+    "height_mm": 514.7,
+    "pairs": 190,
+    "max_mm3": 5.0135520006378e-09,
+    "conflicts": []
+  }
+]

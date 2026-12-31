@@ -1,0 +1,18 @@
+{
+  "raw_xyz_mm": [
+    219.30521726608276,
+    402.69309282302856,
+    191.24598614871502
+  ],
+  "fit_xyz": [
+    1.0031681085501685,
+    0.9933122944718298,
+    0.9411962239041711
+  ],
+  "target_xyz_mm": [
+    220.0,
+    400.0,
+    180.0
+  ],
+  "method": "Presentation fit at assembly, cosmetic only. Keep raw simulated shell as calibration reference."
+}

@@ -1,0 +1,590 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-a68375c2/work/build",
+ "params": {
+  "folded": false,
+  "accessories": true,
+  "stand_d": 118.0,
+  "height": 128.0,
+  "pack_d": 110.0,
+  "pack_h": 20.0,
+  "tray_h": 10.8,
+  "floor": 1.8,
+  "tray_inner": 45.0,
+  "throat": 30.0,
+  "band_inner": 44.0,
+  "inner_w": 7.5,
+  "ribs": 16,
+  "sweep": 14.0,
+  "rib_angle": 7.6,
+  "cone_angle": 60.0,
+  "leg_r": 52.7,
+  "leaf": 3.8,
+  "hinge_gap": 0.4,
+  "lock_pitch": 10.0,
+  "end_r": 5.0,
+  "row_pitch": 13.4,
+  "key_r": 50.1,
+  "head_w": 6.4,
+  "stem_w": 3.4,
+  "head_h": 2.8,
+  "stem_h": 3.2,
+  "fit": 0.28,
+  "turn": 16.0,
+  "shoulder": 3.0,
+  "pilot": 2.5,
+  "pivot_bore": 3.6,
+  "countersink": 6.5,
+  "window_w": 4.8,
+  "window_l": 29.0,
+  "window_z": 31.5,
+  "foot_inset": 6.1,
+  "magnet_r": 49.35,
+  "magnet_d": 6.35,
+  "magnet_depth": 2.25,
+  "folio_r": 136.0,
+  "folio_margin": 9.0,
+  "case_h": 16.0,
+  "case_wall": 2.0,
+  "lid_h": 3.8,
+  "ear_r": 5.45,
+  "ear_shift": 3.4,
+  "vents": 11,
+  "vent_span": 62.0,
+  "vent_r": 98.0,
+  "vent_w": 3.2,
+  "vent_l": 37.0,
+  "case_x": 172.0,
+  "case_y": -75.0,
+  "scoop_x": 100.0,
+  "scoop_y": -105.0,
+  "scoop_r": 17.5,
+  "scoop_wall": 2.0,
+  "scoop_depth": 15.79,
+  "handle_len": 124.0,
+  "handle_w": 16.0,
+  "handle_t": 4.0,
+  "jaw_gap": 0.48,
+  "jaw_mouth": 5.0,
+  "jaw_start": 53.0,
+  "jaw_flare": 10.0,
+  "lanyard_d": 6.0,
+  "edge": 0.8,
+  "bevel": 0.35,
+  "thumb": 11.0,
+  "grip_r": 1.65,
+  "grip_bite": 0.95,
+  "grip_n": 7,
+  "grip_step": 5.0,
+  "brand_size": 1.0,
+  "brand_y": 47.0,
+  "mark_depth": 0.55,
+  "bowl_fillet": 3.0,
+  "cap_round": 2.2
+ },
+ "parts": {
+  "basin": {
+   "stl": "parts/basin.stl",
+   "step": "parts/basin.step",
+   "color": "#174B48"
+  },
+  "crown": {
+   "stl": "parts/crown.stl",
+   "step": "parts/crown.step",
+   "color": "#174B48"
+  },
+  "upper1": {
+   "stl": "parts/upper1.stl",
+   "step": "parts/upper1.step",
+   "color": "#80B8A2"
+  },
+  "upper2": {
+   "stl": "parts/upper2.stl",
+   "step": "parts/upper2.step",
+   "color": "#80B8A2"
+  },
+  "upper3": {
+   "stl": "parts/upper3.stl",
+   "step": "parts/upper3.step",
+   "color": "#80B8A2"
+  },
+  "lower1": {
+   "stl": "parts/lower1.stl",
+   "step": "parts/lower1.step",
+   "color": "#EC733F"
+  },
+  "lower2": {
+   "stl": "parts/lower2.stl",
+   "step": "parts/lower2.step",
+   "color": "#EC733F"
+  },
+  "lower3": {
+   "stl": "parts/lower3.stl",
+   "step": "parts/lower3.step",
+   "color": "#EC733F"
+  },
+  "folio": {
+   "stl": "parts/folio.stl",
+   "step": "parts/folio.step",
+   "color": "#174B48"
+  },
+  "fan_lid": {
+   "stl": "parts/fan_lid.stl",
+   "step": "parts/fan_lid.step",
+   "color": "#80B8A2"
+  },
+  "dose_clip": {
+   "stl": "parts/dose_clip.stl",
+   "step": "parts/dose_clip.step",
+   "color": "#EC733F"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "parts": [
+   {
+    "name": "basin",
+    "size_mm": [
+     109.96,
+     110.0,
+     10.8
+    ],
+    "watertight": true,
+    "triangles": 57260,
+    "volume_cm3": 42.357,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.18,
+     "p5": 2.92,
+     "median": 26.31,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 483.2,
+    "bed_contact_mm2": 9006.7,
+    "issues": []
+   },
+   {
+    "name": "crown",
+    "size_mm": [
+     109.96,
+     110.0,
+     9.2
+    ],
+    "watertight": true,
+    "triangles": 59052,
+    "volume_cm3": 43.599,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.91,
+     "p5": 2.75,
+     "median": 9.2,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 236.1,
+    "bed_contact_mm2": 4236.4,
+    "issues": []
+   },
+   {
+    "name": "upper1",
+    "size_mm": [
+     12.29,
+     75.0,
+     3.8
+    ],
+    "watertight": true,
+    "triangles": 4394,
+    "volume_cm3": 2.048,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.18,
+     "p5": 2.6,
+     "median": 3.8,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 553.6,
+    "issues": []
+   },
+   {
+    "name": "upper2",
+    "size_mm": [
+     12.29,
+     75.0,
+     3.8
+    ],
+    "watertight": true,
+    "triangles": 4394,
+    "volume_cm3": 2.048,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.18,
+     "p5": 2.6,
+     "median": 3.8,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 553.6,
+    "issues": []
+   },
+   {
+    "name": "upper3",
+    "size_mm": [
+     12.29,
+     75.0,
+     3.8
+    ],
+    "watertight": true,
+    "triangles": 4394,
+    "volume_cm3": 2.048,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.18,
+     "p5": 2.6,
+     "median": 3.8,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 553.6,
+    "issues": []
+   },
+   {
+    "name": "lower1",
+    "size_mm": [
+     12.29,
+     65.0,
+     3.8
+    ],
+    "watertight": true,
+    "triangles": 1996,
+    "volume_cm3": 1.793,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.27,
+     "p5": 2.6,
+     "median": 3.8,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 474.3,
+    "issues": []
+   },
+   {
+    "name": "lower2",
+    "size_mm": [
+     12.29,
+     65.0,
+     3.8
+    ],
+    "watertight": true,
+    "triangles": 1996,
+    "volume_cm3": 1.793,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.27,
+     "p5": 2.6,
+     "median": 3.8,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 474.3,
+    "issues": []
+   },
+   {
+    "name": "lower3",
+    "size_mm": [
+     12.29,
+     65.0,
+     3.8
+    ],
+    "watertight": true,
+    "triangles": 1996,
+    "volume_cm3": 1.793,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.3,
+     "p5": 2.6,
+     "median": 3.8,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 474.3,
+    "issues": []
+   },
+   {
+    "name": "folio",
+    "size_mm": [
+     210.33,
+     154.0,
+     16.0
+    ],
+    "watertight": true,
+    "triangles": 13366,
+    "volume_cm3": 55.953,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.66,
+     "p5": 2.0,
+     "median": 73.41,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 188.1,
+    "bed_contact_mm2": 18792.8,
+    "issues": []
+   },
+   {
+    "name": "fan_lid",
+    "size_mm": [
+     210.33,
+     154.0,
+     3.8
+    ],
+    "watertight": true,
+    "triangles": 16600,
+    "volume_cm3": 67.965,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.0,
+     "p5": 6.4,
+     "median": 32.85,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 437.9,
+    "bed_contact_mm2": 17381.7,
+    "issues": []
+   },
+   {
+    "name": "dose_clip",
+    "size_mm": [
+     143.5,
+     39.0,
+     17.79
+    ],
+    "watertight": true,
+    "triangles": 38132,
+    "volume_cm3": 12.426,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.99,
+     "p5": 2.0,
+     "median": 7.76,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 188.2,
+    "bed_contact_mm2": 2539.8,
+    "issues": []
+   }
+  ],
+  "fit": [
+   {
+    "a": "basin",
+    "b": "lower1",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     47.0,
+     -3.5,
+     10.8
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "basin",
+    "b": "lower2",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -23.5,
+     41.9,
+     10.8
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "basin",
+    "b": "lower3",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -27.5,
+     -46.4,
+     10.8
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "crown",
+    "b": "upper1",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     47.6,
+     2.5,
+     118.8
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "crown",
+    "b": "upper2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -29.3,
+     45.4,
+     118.8
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "crown",
+    "b": "upper3",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -25.4,
+     -47.0,
+     118.8
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "upper1",
+    "b": "lower1",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     53.7,
+     0.2,
+     69.0
+    ]
+   },
+   {
+    "a": "upper2",
+    "b": "lower2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     -28.4,
+     48.7,
+     56.4
+    ]
+   },
+   {
+    "a": "upper3",
+    "b": "lower3",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     -26.5,
+     -46.3,
+     52.5
+    ]
+   },
+   {
+    "a": "lower1",
+    "b": "folio",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 18.249,
+    "closest_at": [
+     58.7,
+     -0.2,
+     13.3
+    ]
+   },
+   {
+    "a": "lower1",
+    "b": "fan_lid",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 18.397,
+    "closest_at": [
+     58.9,
+     -0.4,
+     13.8
+    ]
+   },
+   {
+    "a": "folio",
+    "b": "fan_lid",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     211.8,
+     63.2,
+     16.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "folio",
+    "b": "dose_clip",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 13.011,
+    "closest_at": [
+     171.5,
+     -84.0,
+     4.0
+    ]
+   },
+   {
+    "a": "fan_lid",
+    "b": "dose_clip",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 18.345,
+    "closest_at": [
+     171.3,
+     -83.1,
+     16.0
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

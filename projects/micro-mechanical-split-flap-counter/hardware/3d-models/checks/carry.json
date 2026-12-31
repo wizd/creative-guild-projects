@@ -1,0 +1,59 @@
+{
+  "assumptions": "Rigid bodies on slot-centre paths. Locking a star is a geometric engagement control only.",
+  "reference": 328,
+  "samples_per_case": 145,
+  "cases": {
+    "099": {
+      "end": "100",
+      "travel_deg": {
+        "H": 36.0,
+        "T": 36.0,
+        "U": 36.0
+      },
+      "max_overlap_mm3": {
+        "U_drive_pin_vs_train": 0.0,
+        "U_spur_mesh": 0.0,
+        "U_index_vs_train": 0.0,
+        "U_train_vs_post": 0.0,
+        "U_drive_pin_vs_post": 0.0,
+        "U_gear_vs_post": 0.0,
+        "T_drive_pin_vs_train": 0.0,
+        "T_spur_mesh": 0.0,
+        "T_index_vs_train": 0.0,
+        "T_train_vs_post": 0.0,
+        "T_drive_pin_vs_post": 0.0,
+        "T_gear_vs_post": 0.0
+      },
+      "locked_star_control_mm3": {
+        "T_to_H": 11.59827,
+        "U_to_T": 11.59826
+      }
+    },
+    "999": {
+      "end": "000",
+      "travel_deg": {
+        "H": 36.0,
+        "T": 36.0,
+        "U": 36.0
+      },
+      "max_overlap_mm3": {
+        "U_drive_pin_vs_train": 0.0,
+        "U_spur_mesh": 0.0,
+        "U_index_vs_train": 0.0,
+        "U_train_vs_post": 0.0,
+        "U_drive_pin_vs_post": 0.0,
+        "U_gear_vs_post": 0.0,
+        "T_drive_pin_vs_train": 0.0,
+        "T_spur_mesh": 0.0,
+        "T_index_vs_train": 0.0,
+        "T_train_vs_post": 0.0,
+        "T_drive_pin_vs_post": 0.0,
+        "T_gear_vs_post": 0.0
+      },
+      "locked_star_control_mm3": {
+        "T_to_H": 11.59827,
+        "U_to_T": 11.59826
+      }
+    }
+  }
+}

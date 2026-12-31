@@ -1,0 +1,19 @@
+{
+  "suite": "pocketsynth_host_dsp_tests",
+  "passed": 19,
+  "failed": 0,
+  "wav_metrics": {
+    "file": "pocketsynth_demo.wav",
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "bit_depth": 16,
+    "frames": 363469,
+    "duration_sec": 8.242,
+    "peak_norm": 0.65610,
+    "peak_dbfs": -3.66,
+    "rms_dbfs": -18.00,
+    "dc_offset": 0.000011,
+    "max_sample_delta": 0.25577,
+    "clipped_samples": 0
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "ok": true,
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": [],
+  "max_seam_delta_mm": 0.0,
+  "total_cut_pieces": 12,
+  "dxf_check": {
+    "exists": true,
+    "polylines": 312,
+    "lines": 0,
+    "splines": 0,
+    "layers_found": [
+      "0",
+      "1",
+      "10",
+      "11",
+      "12",
+      "4",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  "sim_summary": null,
+  "pieces": [
+    {
+      "id": "SA",
+      "name": "Back",
+      "min_channel_width_mm": 163.8,
+      "min_inner_radius_mm": 9.26,
+      "distortion": {
+        "basis": "native 2D, no 3D flattening"
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SB",
+      "name": "Bib",
+      "min_channel_width_mm": 42.0,
+      "min_inner_radius_mm": 9.22,
+      "distortion": {
+        "basis": "native 2D, no 3D flattening"
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SC",
+      "name": "Hood R",
+      "min_channel_width_mm": 105.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "basis": "native 2D, no 3D flattening"
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SK",
+      "name": "Hood L",
+      "min_channel_width_mm": 105.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "basis": "native 2D, no 3D flattening"
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SD",
+      "name": "Casing",
+      "min_channel_width_mm": 24.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "basis": "native 2D, no 3D flattening"
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SE",
+      "name": "Fly",
+      "min_channel_width_mm": 76.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "basis": "native 2D, no 3D flattening"
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SF",
+      "name": "Bond",
+      "min_channel_width_mm": 44.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "basis": "native 2D, no 3D flattening"
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SG",
+      "name": "Guard",
+      "min_channel_width_mm": 38.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "basis": "native 2D, no 3D flattening"
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SV",
+      "name": "Visor",
+      "min_channel_width_mm": 42.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "basis": "native 2D, no 3D flattening"
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

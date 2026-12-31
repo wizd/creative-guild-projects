@@ -1,0 +1,105 @@
+{
+  "pin": [
+    {
+      "leaf": 1,
+      "angle": 0,
+      "pin_center_error_mm": 6.9e-06
+    },
+    {
+      "leaf": 2,
+      "angle": 20,
+      "pin_center_error_mm": 7.1e-06
+    },
+    {
+      "leaf": 3,
+      "angle": 40,
+      "pin_center_error_mm": 5.5e-06
+    },
+    {
+      "leaf": 4,
+      "angle": 60,
+      "pin_center_error_mm": 4.8e-06
+    },
+    {
+      "leaf": 5,
+      "angle": 80,
+      "pin_center_error_mm": 8.8e-06
+    },
+    {
+      "leaf": 6,
+      "angle": 100,
+      "pin_center_error_mm": 8.8e-06
+    },
+    {
+      "leaf": 7,
+      "angle": 120,
+      "pin_center_error_mm": 6.3e-06
+    },
+    {
+      "leaf": 8,
+      "angle": 140,
+      "pin_center_error_mm": 9.7e-06
+    },
+    {
+      "leaf": 9,
+      "angle": 160,
+      "pin_center_error_mm": 9.7e-06
+    },
+    {
+      "leaf": 10,
+      "angle": 180,
+      "pin_center_error_mm": 7.3e-06
+    },
+    {
+      "leaf": 11,
+      "angle": 200,
+      "pin_center_error_mm": 7.4e-06
+    },
+    {
+      "leaf": 12,
+      "angle": 220,
+      "pin_center_error_mm": 9.7e-06
+    },
+    {
+      "leaf": 13,
+      "angle": 240,
+      "pin_center_error_mm": 4e-06
+    },
+    {
+      "leaf": 14,
+      "angle": 260,
+      "pin_center_error_mm": 7.3e-06
+    },
+    {
+      "leaf": 15,
+      "angle": 280,
+      "pin_center_error_mm": 7.2e-06
+    },
+    {
+      "leaf": 16,
+      "angle": 300,
+      "pin_center_error_mm": 5.6e-06
+    },
+    {
+      "leaf": 17,
+      "angle": 320,
+      "pin_center_error_mm": 8.6e-06
+    },
+    {
+      "leaf": 18,
+      "angle": 340,
+      "pin_center_error_mm": 7.8e-06
+    }
+  ],
+  "gap_mm": {
+    "wing_above_deck": 63.984,
+    "wing_left_upright": 2.0,
+    "wing_right_upright_conservative": 2.0,
+    "adjacent_excluding_hubs": 2.8,
+    "flywheel_above_deck": 4.0,
+    "crank_head_to_belt": 0.65,
+    "trim_head_to_belt": 0.65,
+    "wheel_to_bridge": 1.0
+  },
+  "self_intersections": {}
+}

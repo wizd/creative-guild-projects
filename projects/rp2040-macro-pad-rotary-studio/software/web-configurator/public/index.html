@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MacroDeck Studio · RP2040 WebHID Configurator</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="brand-mark" aria-hidden="true"><span>MD</span></div>
+        <div>
+          <h1 class="brand-title">MACRODECK <span class="slash">//</span> STUDIO</h1>
+          <p class="brand-sub">RP2040 12-Key Hot-Swap Dual-Encoder · Driverless WebHID Configurator</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <span id="conn-pill" class="status-pill sim">SIMULATOR · RP2040 v1.0.0</span>
+        <button type="button" id="btn-connect-hid" class="btn-primary btn-sm">Connect WebHID</button>
+        <button type="button" id="btn-sim-mode" class="btn-ghost btn-sm">Simulator</button>
+        <div class="divider"></div>
+        <button type="button" id="btn-export-json" class="btn-ghost btn-sm">Export JSON</button>
+        <button type="button" id="btn-import-json" class="btn-ghost btn-sm">Import JSON</button>
+        <input type="file" id="file-import-json" accept="application/json" hidden />
+        <button type="button" id="btn-save-flash" class="btn-accent btn-sm">Save Flash</button>
+        <button type="button" id="btn-factory-reset" class="btn-danger btn-sm">Reset</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="stage-col">
+        <div class="stage-controls">
+          <div id="layer-tabs" class="layer-tabs" role="tablist" aria-label="MacroDeck Layers"></div>
+          <div class="mode-switch" role="group" aria-label="Deck Interaction Mode">
+            <button type="button" id="mode-remap" class="active">Remap Mode</button>
+            <button type="button" id="mode-test">Live Test</button>
+          </div>
+        </div>
+
+        <div class="hardware-chassis">
+          <div class="usbc-notch">USB-C · RP2040</div>
+          <span class="screw tl"></span><span class="screw tr"></span>
+          <span class="screw bl"></span><span class="screw br"></span>
+
+          <div class="top-strip">
+            <div id="enc-wrap-0" class="encoder-unit">
+              <div class="enc-header">ENC 1 · LEFT</div>
+              <div class="enc-ring">
+                <button type="button" id="enc-dial-0" class="enc-dial" title="Click to edit or scroll to rotate">
+                  <span class="enc-notch"></span>
+                </button>
+              </div>
+              <div class="enc-btns">
+                <button type="button" id="enc-0-ccw" title="Rotate Counter-Clockwise">↺</button>
+                <button type="button" id="enc-0-press" title="Push Switch">●</button>
+                <button type="button" id="enc-0-cw" title="Rotate Clockwise">↻</button>
+              </div>
+              <div id="enc-meta-0" class="enc-meta"></div>
+            </div>
+
+            <div class="oled-housing">
+              <div class="oled-bezel">
+                <canvas id="oled-canvas" width="256" height="64" aria-label="0.91 inch 128x32 OLED Display"></canvas>
+              </div>
+              <div class="oled-caption">0.91" 128×32 I2C OLED · 0x3C</div>
+            </div>
+
+            <div id="enc-wrap-1" class="encoder-unit">
+              <div class="enc-header">ENC 2 · RIGHT</div>
+              <div class="enc-ring">
+                <button type="button" id="enc-dial-1" class="enc-dial" title="Click to edit or scroll to rotate">
+                  <span class="enc-notch"></span>
+                </button>
+              </div>
+              <div class="enc-btns">
+                <button type="button" id="enc-1-ccw" title="Rotate Counter-Clockwise">↺</button>
+                <button type="button" id="enc-1-press" title="Push Switch">●</button>
+                <button type="button" id="enc-1-cw" title="Rotate Clockwise">↻</button>
+              </div>
+              <div id="enc-meta-1" class="enc-meta"></div>
+            </div>
+          </div>
+
+          <div id="key-grid" class="key-grid" aria-label="3x4 Hot-Swap Mechanical Key Matrix"></div>
+
+          <div class="chassis-footer">
+            <span>KAILH MX HOT-SWAP · 1N4148W NKRO · SK6812MINI-E RGB</span>
+            <span>MIT OPEN HARDWARE · CREATIVE GUILD #51</span>
+          </div>
+        </div>
+
+        <div class="monitor-card">
+          <div class="monitor-head">
+            <span>LIVE HID / MACRO EVENT MONITOR</span>
+            <span class="mono-tag">VID 0x2E8A · PID 0x4D44 · 64B HID</span>
+          </div>
+          <div id="hid-event-list" class="event-list"></div>
+        </div>
+      </section>
+
+      <aside class="inspector-col">
+        <div class="inspector-tabs" role="tablist">
+          <button type="button" data-tab="binding" class="active">Keymap</button>
+          <button type="button" data-tab="rgb">RGB Studio</button>
+          <button type="button" data-tab="macros">AI Macros</button>
+          <button type="button" data-tab="packets">WebHID Hex</button>
+        </div>
+
+        <div class="inspector-body">
+          <div id="panel-binding" class="inspector-panel"></div>
+          <div id="panel-rgb" class="inspector-panel" hidden></div>
+          <div id="panel-macros" class="inspector-panel" hidden></div>
+          <div id="panel-packets" class="inspector-panel" hidden></div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "erc_errors": 0,
+  "drc_errors": 0,
+  "mfg_errors": 0,
+  "mesh_errors": 0,
+  "board_stats": {
+    "total_components": 88,
+    "smt_components": 81,
+    "tracks": 71,
+    "vias": 20,
+    "nets": 83
+  },
+  "meshes": [
+    {
+      "file": "macrodeck_case_bottom.stl",
+      "triangles": 404,
+      "volume_cm3": 75.431,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "file": "macrodeck_plate.stl",
+      "triangles": 1320,
+      "volume_cm3": 9.619,
+      "open_edges": 0,
+      "non_manifold_edges": 0
+    },
+    {
+      "file": "macrodeck_assembly.glb",
+      "bytes": 170368,
+      "materials": 8,
+      "primitives": 8
+    },
+    {
+      "file": "macrodeck_case_bottom.glb",
+      "bytes": 29912,
+      "materials": 1,
+      "primitives": 1
+    },
+    {
+      "file": "macrodeck_plate.glb",
+      "bytes": 95860,
+      "materials": 1,
+      "primitives": 1
+    }
+  ],
+  "errors": []
+}

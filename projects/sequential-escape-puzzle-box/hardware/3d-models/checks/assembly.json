@@ -1,0 +1,335 @@
+[
+  {
+    "phase": "A1",
+    "parts": [
+      "foot"
+    ],
+    "against": [
+      "plinth"
+    ],
+    "offset": [
+      0,
+      -16,
+      0
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "A2",
+    "parts": [
+      "cup"
+    ],
+    "against": [
+      "plinth",
+      "foot"
+    ],
+    "offset": [
+      0,
+      0,
+      22
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "B1",
+    "parts": [
+      "fork"
+    ],
+    "against": [
+      "frame"
+    ],
+    "offset": [
+      0,
+      0,
+      -16
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "B2",
+    "parts": [
+      "fork",
+      "frame"
+    ],
+    "against": [
+      "cup"
+    ],
+    "offset": [
+      0,
+      0,
+      26
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "B3",
+    "parts": [
+      "deck"
+    ],
+    "against": [
+      "frame",
+      "fork"
+    ],
+    "offset": [
+      0,
+      0,
+      16
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "B4",
+    "parts": [
+      "gravity"
+    ],
+    "against": [
+      "frame",
+      "fork",
+      "deck",
+      "cup"
+    ],
+    "offset": [
+      0,
+      0,
+      24
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "C1",
+    "parts": [
+      "blade"
+    ],
+    "against": [
+      "cup",
+      "frame",
+      "plinth",
+      "deck",
+      "foot",
+      "fork"
+    ],
+    "offset": [
+      0,
+      -22,
+      0
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "C2",
+    "parts": [
+      "mask",
+      "tracery"
+    ],
+    "against": [
+      "plinth",
+      "blade",
+      "cup",
+      "deck",
+      "frame"
+    ],
+    "offset": [
+      0,
+      -18,
+      0
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "C3",
+    "parts": [
+      "key"
+    ],
+    "against": [
+      "fork",
+      "frame",
+      "deck",
+      "cup"
+    ],
+    "offset": [
+      22,
+      0,
+      0
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "D1",
+    "parts": [
+      "dial"
+    ],
+    "against": [
+      "lid"
+    ],
+    "offset": [
+      0,
+      0,
+      17
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "D2",
+    "parts": [
+      "cam"
+    ],
+    "against": [
+      "dial",
+      "lid"
+    ],
+    "offset": [
+      0,
+      0,
+      -15
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "D3",
+    "parts": [
+      "rose"
+    ],
+    "against": [
+      "dial"
+    ],
+    "offset": [
+      0,
+      0,
+      9
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "E1",
+    "parts": [
+      "lid",
+      "dial",
+      "cam",
+      "rose"
+    ],
+    "against": [
+      "plinth",
+      "cup",
+      "frame",
+      "mask",
+      "blade",
+      "key",
+      "foot",
+      "deck",
+      "gravity",
+      "fork",
+      "tracery"
+    ],
+    "offset": [
+      0,
+      0,
+      15
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "E2",
+    "parts": [
+      "stop"
+    ],
+    "against": [
+      "lid",
+      "dial",
+      "cam",
+      "rose",
+      "plinth",
+      "cup",
+      "frame",
+      "mask",
+      "blade",
+      "key",
+      "foot",
+      "deck",
+      "gravity",
+      "fork",
+      "tracery"
+    ],
+    "offset": [
+      -10,
+      0,
+      0
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "E3",
+    "parts": [
+      "north"
+    ],
+    "against": [
+      "lid",
+      "dial",
+      "cam",
+      "rose",
+      "plinth",
+      "cup",
+      "frame",
+      "mask",
+      "blade",
+      "key",
+      "foot",
+      "deck",
+      "gravity",
+      "fork",
+      "tracery",
+      "stop"
+    ],
+    "offset": [
+      0,
+      12,
+      0
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  },
+  {
+    "phase": "E4",
+    "parts": [
+      "south"
+    ],
+    "against": [
+      "lid",
+      "dial",
+      "cam",
+      "rose",
+      "plinth",
+      "cup",
+      "frame",
+      "mask",
+      "blade",
+      "key",
+      "foot",
+      "deck",
+      "gravity",
+      "fork",
+      "tracery",
+      "stop"
+    ],
+    "offset": [
+      0,
+      -12,
+      0
+    ],
+    "positions": 41,
+    "peak_mm3": 0
+  }
+]

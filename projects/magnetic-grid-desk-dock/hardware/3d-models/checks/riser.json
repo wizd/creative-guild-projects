@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "parts": [
+    {
+      "name": "J_riser",
+      "size_mm": [
+        27.99,
+        27.24,
+        9.4
+      ],
+      "watertight": true,
+      "triangles": 24456,
+      "volume_cm3": 3.059,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 3.82,
+        "p5": 5.0,
+        "median": 5.0,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 1.9,
+      "bed_contact_mm2": 288.1,
+      "issues": []
+    }
+  ],
+  "fit": [],
+  "watch_with_spacer_mm3": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

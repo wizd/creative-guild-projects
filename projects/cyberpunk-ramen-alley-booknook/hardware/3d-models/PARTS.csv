@@ -1,0 +1,29 @@
+plate,part,up,bed_x,bed_y,assembly_min_x,assembly_min_y,assembly_min_z,width,depth,height,triangles,solid_mm3,finish
+01_street_roof,A_Street,Z,9,35,0.0,0.0,0.0,115.0,185.0,7.4,3448,147304.264,navy ink pave1 pave2 pave3
+01_street_roof,D_Roof,-Z,132,35,0.0,0.0,219.0,115.0,185.0,6.0,172,117623.998,navy ink brass
+02_west,B_West,X,35,17,0.0,0.0,2.0,5.5,185.0,221.0,2532,213322.574,navy brass copper
+03_east,C_East,-X,35,17,109.5,0.0,2.0,5.5,185.0,221.0,2520,213322.569,navy brass copper
+04_gate_utility,E_MoonGate,-Y,14,22,3.8,158.0,6.0,107.4,23.3,212.5,6560,147296.698,navy ink jade slate brass red tea gold cold hot amber paper ice
+04_gate_utility,Q_Substation,-X,130,22,89.6,64.0,7.4,19.9,92.0,207.6,10318,130308.43,navy ink jade slate brass copper tea blue gold hot amber ice
+04_gate_utility,F_Service,Z,230,32,51.25,9.25,223.5,12.5,175.55,1.5,12,3291.563,slate
+05_facades,L_Noren,X,12,14,5.5,25.5,47.4,31.0,108.5,69.3918,6886,73867.499,jade brass wood cedar tea ivory noren gold amber
+05_facades,S_Loft,X,12,93,5.5,34.0,122.0,14.5,120.0,93.0,4816,92808.897,jade brass copper wood tea gold amber paper
+05_facades,G_Izakaya,Z,145,16,5.5,25.0,7.4,35.5,106.0,39.6,2362,124279.861,ink brass wood cedar tea amber
+05_facades,J_Vend,-Y,191,16,79.0,31.55,7.4,30.5,29.45,63.6,4186,50966.886,ink jade brass steel red lacquer tea ivory blue gold mint cold hot
+05_facades,N_YoruMen,-Y,195,90,5.5,10.83,121.0,39.3,11.17,86.0,2418,31692.806,ink brass copper tea hot amber
+05_facades,P_Umami,-Y,147,135,65.0,16.72,119.0,44.5,8.28,40.0,2424,9379.165,ink jade brass copper cold
+05_facades,T1_Catenary,Y,10,211,20.0,55.0,180.3,89.5,4.0,36.7,772,1506.815,ink brass copper
+05_facades,T2_Catenary,Y,106,211,20.0,105.0,179.3,86.5,4.0,36.7,772,1257.615,ink brass copper
+06_tables,H1_Stool,Z,48,59,41.0,32.0,7.4,16.0,16.0,27.6,1356,1768.128,ink brass steel red lacquer
+06_tables,H2_Stool,Z,95,59,41.0,66.0,7.4,16.0,16.0,27.6,1356,1768.128,ink brass steel red lacquer
+06_tables,H3_Stool,Z,142,59,41.0,100.0,7.4,16.0,16.0,27.6,1356,1768.128,ink brass steel red lacquer
+06_tables,K1_Shoyu,Z,48,94,22.4,31.4,47.0,17.2873,15.2,21.9632,1592,894.624,jade cedar ivory blue gold soup chive
+06_tables,K2_Shoyu,Z,95,94,22.4,68.4,47.0,17.2873,15.2,21.9632,1592,894.624,jade cedar ivory blue gold soup chive
+06_tables,K3_Shoyu,Z,142,94,22.4,103.4,47.0,17.2873,15.2,21.9632,1592,894.624,jade cedar ivory blue gold soup chive
+06_tables,M1_Chochin,Z,45,163,5.5,8.5246,72.0,21.7754,18.5507,34.0,3244,4911.767,ink brass red tea paper
+06_tables,M2_Chochin,Z,92,163,5.5,136.7246,60.0,21.7754,18.5507,34.0,3244,4911.767,ink brass red tea paper
+06_tables,M3_Chochin,Z,139,163,79.7246,118.7246,82.0,19.9754,18.5507,34.0,3244,4891.319,ink brass red tea paper
+06_tables,K4_Stockpot,Z,48,128,11.8,43.2,47.0,15.4,18.0,17.3,1252,2295.631,ink brass steel chrome
+06_tables,K5_Spice,Z,95,128,25.0,58.0,47.0,11.0,6.0,12.5,460,314.814,ink brass red tea gold
+06_tables,K6_Spice,Z,142,128,25.0,92.0,47.0,11.0,6.0,12.5,460,314.814,ink brass red tea gold
+06_tables,R_Condenser,-Y,187,110,71.0,26.18,174.0,38.5,21.82,30.0,2824,22219.4,ink jade slate brass steel hot

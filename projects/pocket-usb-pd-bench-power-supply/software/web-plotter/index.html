@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MiniPSU — Pocket USB-PD Programmable Lab Power Supply</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div class="viz-root app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">MP</div>
+          <div>
+            <h1>MiniPSU <span class="badge-sub">1.2–20 V / 0–3 A CV·CC</span></h1>
+            <p class="subtitle">Pocket USB-PD Programmable Lab Power Supply · 50 Hz Telemetry Plotter</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <div class="connection-pill" id="conn-pill" data-state="demo">
+            <span class="dot" aria-hidden="true"></span>
+            <span id="conn-label">Offline Demo · 50 Hz</span>
+          </div>
+          <button id="btn-webserial" class="btn btn-primary" type="button">Connect WebSerial</button>
+          <button id="btn-demo-toggle" class="btn btn-ghost" type="button">Demo Mode</button>
+          <button id="btn-theme" class="btn btn-ghost" type="button" aria-label="Toggle light or dark theme">Light Mode</button>
+        </div>
+      </header>
+
+      <section class="kpi-strip" aria-label="Live Electrical Telemetry">
+        <article class="kpi-card">
+          <div class="kpi-head">
+            <span class="swatch swatch-v" aria-hidden="true"></span>
+            <span class="kpi-title">Output Voltage</span>
+            <span class="kpi-meta" id="kpi-vset">Set 5.00 V</span>
+          </div>
+          <div class="kpi-value" id="kpi-vout">0.000 <span class="unit">V</span></div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-head">
+            <span class="swatch swatch-i" aria-hidden="true"></span>
+            <span class="kpi-title">Output Current</span>
+            <span class="kpi-meta" id="kpi-iset">Lim 2.00 A</span>
+          </div>
+          <div class="kpi-value" id="kpi-iout">0.000 <span class="unit">A</span></div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-head">
+            <span class="swatch swatch-p" aria-hidden="true"></span>
+            <span class="kpi-title">Output Power</span>
+            <span class="kpi-meta" id="kpi-eff">PD 20.0 V</span>
+          </div>
+          <div class="kpi-value" id="kpi-pout">0.00 <span class="unit">W</span></div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-head">
+            <span class="kpi-title">Energy Meter</span>
+            <button id="btn-reset-energy" class="link-btn" type="button">Reset</button>
+          </div>
+          <div class="kpi-value kpi-value-sm">
+            <span id="kpi-mah">0.00</span> <span class="unit">mAh</span>
+            <span class="sep">·</span>
+            <span id="kpi-wh">0.000</span> <span class="unit">Wh</span>
+          </div>
+        </article>
+        <article class="kpi-card kpi-status-card">
+          <div class="kpi-head">
+            <span class="kpi-title">Protection & Thermal</span>
+            <span class="kpi-meta" id="kpi-temp">35.0 °C</span>
+          </div>
+          <div class="status-row">
+            <span class="mode-badge" id="mode-badge" data-mode="OFF">
+              <span class="mode-icon" id="mode-icon" aria-hidden="true">●</span>
+              <span id="mode-text">OUTPUT OFF</span>
+            </span>
+            <span class="fault-text" id="fault-text">No Faults</span>
+          </div>
+        </article>
+      </section>
+
+      <main class="workspace">
+        <aside class="control-panel" aria-label="Power Supply Controls">
+          <section class="panel-card output-card">
+            <div class="panel-title-row">
+              <h2>Master Output Stage</h2>
+              <span class="hw-tag">Back-to-Back MOS</span>
+            </div>
+            <button id="btn-output-toggle" class="estop-btn" type="button" data-active="false">
+              <span class="estop-cap" aria-hidden="true"></span>
+              <span class="estop-labels">
+                <strong id="output-btn-title">OUTPUT OFF</strong>
+                <small id="output-btn-sub">Click to energize terminals (4mm / XT30)</small>
+              </span>
+            </button>
+            <button id="btn-clear-fault" class="btn btn-warn full-width hidden" type="button">
+              Clear Latched Fault
+            </button>
+          </section>
+
+          <section class="panel-card">
+            <div class="panel-title-row">
+              <h2>Quick Presets</h2>
+              <span class="hw-tag">5 Slots</span>
+            </div>
+            <div class="preset-grid" id="preset-grid" role="group" aria-label="Voltage Presets"></div>
+          </section>
+
+          <section class="panel-card">
+            <div class="panel-title-row">
+              <h2>Programmable Setpoint</h2>
+              <span class="hw-tag">TPS55288 I2C</span>
+            </div>
+            <div class="field-group">
+              <label for="input-voltage">Target Voltage (1.20 – 20.00 V)</label>
+              <div class="slider-row">
+                <input id="range-voltage" type="range" min="1.2" max="20" step="0.05" value="5.0" />
+                <input id="input-voltage" type="number" min="1.2" max="20" step="0.05" value="5.00" />
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="input-current">Current Limit (0.05 – 3.00 A)</label>
+              <div class="slider-row">
+                <input id="range-current" type="range" min="0.05" max="3.0" step="0.05" value="2.0" />
+                <input id="input-current" type="number" min="0.05" max="3.0" step="0.05" value="2.00" />
+              </div>
+            </div>
+            <button id="btn-apply-setpoint" class="btn btn-primary full-width" type="button">
+              Apply Voltage & Current Limit
+            </button>
+          </section>
+
+          <section class="panel-card" id="demo-controls-card">
+            <div class="panel-title-row">
+              <h2>Offline Demo Load</h2>
+              <span class="hw-tag">Simulator</span>
+            </div>
+            <label class="sr-only" for="select-profile">Simulated Load Profile</label>
+            <select id="select-profile" class="select-input">
+              <option value="step-burst">MCU Dynamic Step Burst (CV)</option>
+              <option value="resistive">Constant 6 Ω Bench Load (CV)</option>
+              <option value="cc-foldback">Heavy 2.2 Ω Load (CC Foldback)</option>
+              <option value="liion-charge">1S Li-Ion CC/CV Charging Curve</option>
+            </select>
+            <div class="fault-inject-row">
+              <button id="btn-inject-ovp" class="btn btn-ghost btn-sm" type="button">Inject OVP</button>
+              <button id="btn-inject-ocp" class="btn btn-ghost btn-sm" type="button">Inject OCP</button>
+            </div>
+          </section>
+        </aside>
+
+        <section class="plotter-area" aria-label="Real-Time Power Waveforms">
+          <div class="toolbar">
+            <div class="toolbar-group" role="group" aria-label="Time Window">
+              <button class="seg-btn" data-window="10" type="button">10s</button>
+              <button class="seg-btn active" data-window="30" type="button">30s</button>
+              <button class="seg-btn" data-window="60" type="button">60s</button>
+            </div>
+            <div class="toolbar-group">
+              <button id="btn-pause" class="btn btn-ghost btn-sm" type="button">Pause</button>
+              <button id="btn-clear" class="btn btn-ghost btn-sm" type="button">Clear</button>
+              <button id="btn-table-toggle" class="btn btn-ghost btn-sm" type="button">Table View</button>
+              <button id="btn-export-csv" class="btn btn-primary btn-sm" type="button">Export CSV</button>
+            </div>
+          </div>
+
+          <div class="charts-stack" id="charts-stack">
+            <div class="chart-card">
+              <div class="chart-header">
+                <div class="chart-title">
+                  <span class="swatch swatch-v" aria-hidden="true"></span>
+                  <span>Output Voltage</span>
+                  <span class="chart-unit">(V)</span>
+                </div>
+                <span class="chart-live" id="chart-live-v">-- V</span>
+              </div>
+              <canvas id="canvas-voltage" class="wave-canvas" aria-label="Voltage waveform chart"></canvas>
+            </div>
+
+            <div class="chart-card">
+              <div class="chart-header">
+                <div class="chart-title">
+                  <span class="swatch swatch-i" aria-hidden="true"></span>
+                  <span>Output Current</span>
+                  <span class="chart-unit">(A)</span>
+                </div>
+                <span class="chart-live" id="chart-live-i">-- A</span>
+              </div>
+              <canvas id="canvas-current" class="wave-canvas" aria-label="Current waveform chart"></canvas>
+            </div>
+
+            <div class="chart-card">
+              <div class="chart-header">
+                <div class="chart-title">
+                  <span class="swatch swatch-p" aria-hidden="true"></span>
+                  <span>Output Power</span>
+                  <span class="chart-unit">(W)</span>
+                </div>
+                <span class="chart-live" id="chart-live-p">-- W</span>
+              </div>
+              <canvas id="canvas-power" class="wave-canvas" aria-label="Power waveform chart"></canvas>
+            </div>
+
+            <div id="chart-tooltip" class="chart-tooltip hidden" role="status" aria-live="polite"></div>
+          </div>
+
+          <div id="table-panel" class="table-panel hidden" aria-label="Recent Telemetry Table">
+            <div class="table-head-row">
+              <h3>Recent Telemetry Samples (Latest 40 frames)</h3>
+              <span id="sample-count-label">0 samples captured</span>
+            </div>
+            <div class="table-scroll">
+              <table class="telemetry-table">
+                <thead>
+                  <tr>
+                    <th>Time (s)</th>
+                    <th>V_out (V)</th>
+                    <th>V_set (V)</th>
+                    <th>I_out (A)</th>
+                    <th>I_lim (A)</th>
+                    <th>Power (W)</th>
+                    <th>Temp (°C)</th>
+                    <th>Mode</th>
+                  </tr>
+                </thead>
+                <tbody id="telemetry-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

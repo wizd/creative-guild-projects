@@ -1,0 +1,104 @@
+{
+  "A_rail": {
+    "area_gt45_with_tolerance_mm2": 258.37,
+    "elevations_mm": [
+      1.2,
+      6.94
+    ],
+    "min_outside_45_and_bridges": -0.7071052383058019
+  },
+  "B1_slide": {
+    "area_gt45_with_tolerance_mm2": 64.44,
+    "elevations_mm": [
+      0.09,
+      2.15
+    ],
+    "min_outside_45_and_bridges": -0.7170643810441856
+  },
+  "B2_slide": {
+    "area_gt45_with_tolerance_mm2": 64.44,
+    "elevations_mm": [
+      0.09,
+      2.15
+    ],
+    "min_outside_45_and_bridges": -0.7170643810441856
+  },
+  "B3_slide": {
+    "area_gt45_with_tolerance_mm2": 64.44,
+    "elevations_mm": [
+      0.09,
+      2.15
+    ],
+    "min_outside_45_and_bridges": -0.7170643810441856
+  },
+  "B4_slide": {
+    "area_gt45_with_tolerance_mm2": 64.44,
+    "elevations_mm": [
+      0.09,
+      2.15
+    ],
+    "min_outside_45_and_bridges": -0.7170643810441856
+  },
+  "B5_slide": {
+    "area_gt45_with_tolerance_mm2": 64.44,
+    "elevations_mm": [
+      0.09,
+      2.15
+    ],
+    "min_outside_45_and_bridges": -0.7170643810441856
+  },
+  "C_cradle": {
+    "area_gt45_with_tolerance_mm2": 120.71,
+    "elevations_mm": [
+      2.15
+    ],
+    "min_outside_45_and_bridges": -0.7071076467005938
+  },
+  "D_panel": {
+    "area_gt45_with_tolerance_mm2": 0.0,
+    "elevations_mm": [],
+    "min_outside_45_and_bridges": -0.7071091820338586
+  },
+  "E_hub": {
+    "area_gt45_with_tolerance_mm2": 121.27,
+    "elevations_mm": [
+      0.22,
+      0.25,
+      2.15
+    ],
+    "min_outside_45_and_bridges": -0.7194974570449267
+  },
+  "F_turntable": {
+    "area_gt45_with_tolerance_mm2": 120.71,
+    "elevations_mm": [
+      2.15
+    ],
+    "min_outside_45_and_bridges": -0.7071076467005938
+  },
+  "G_rotor": {
+    "area_gt45_with_tolerance_mm2": 12.03,
+    "elevations_mm": [
+      0.02,
+      0.09,
+      0.12,
+      0.16,
+      0.26,
+      16.83
+    ],
+    "min_outside_45_and_bridges": -0.7138113812119116
+  },
+  "H_charge": {
+    "area_gt45_with_tolerance_mm2": 120.71,
+    "elevations_mm": [
+      2.15
+    ],
+    "min_outside_45_and_bridges": -0.7071076467005938
+  },
+  "I_notes": {
+    "area_gt45_with_tolerance_mm2": 120.71,
+    "elevations_mm": [
+      2.15
+    ],
+    "min_outside_45_and_bridges": -0.7071076467005938
+  }
+}

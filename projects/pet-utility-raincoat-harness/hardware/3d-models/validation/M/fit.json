@@ -1,0 +1,23 @@
+{
+  "size": "M",
+  "vertices": 1927,
+  "frames": 10,
+  "fps": 200,
+  "gravity_m_s2": 9.81,
+  "back_bbox_mm": [
+    [
+      -85.303,
+      -0.433,
+      147.694
+    ],
+    [
+      85.148,
+      345.209,
+      278.01
+    ]
+  ],
+  "mean_dz_mm": -7.742,
+  "min_radial_clearance_mm": 3.297,
+  "inside_torso_vertices": 0,
+  "scope": "A only / torso collider, accessory geometry staged separately"
+}

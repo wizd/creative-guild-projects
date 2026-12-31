@@ -1,0 +1,96 @@
+{
+  "ok": true,
+  "errors": 0,
+  "warnings": 1,
+  "parts": [
+    {
+      "name": "guide_sample",
+      "size_mm": [
+        38.26,
+        46.23,
+        22.0
+      ],
+      "watertight": true,
+      "triangles": 7208,
+      "volume_cm3": 31.633,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.04,
+        "p5": 1.81,
+        "median": 22.0,
+        "thin_share": 0.025,
+        "thin_at": [
+          [
+            18.2,
+            -20.9,
+            8.6
+          ],
+          [
+            3.8,
+            -20.7,
+            9.1
+          ],
+          [
+            -16.5,
+            -20.8,
+            12.9
+          ],
+          [
+            19.1,
+            -21.8,
+            2.5
+          ],
+          [
+            18.4,
+            -21.3,
+            4.7
+          ]
+        ]
+      },
+      "overhang_mm2": 12.7,
+      "bed_contact_mm2": 1726.6,
+      "issues": [
+        {
+          "level": "warn",
+          "msg": "3% of sampled surface is thinner than 1.2 mm (min 0.04); see thin_at, in bed coordinates"
+        }
+      ]
+    },
+    {
+      "name": "fit_sample",
+      "size_mm": [
+        15.6,
+        40.0,
+        16.0
+      ],
+      "watertight": true,
+      "triangles": 88,
+      "volume_cm3": 6.756,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.32,
+        "p5": 4.18,
+        "median": 8.0,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 422.3,
+      "issues": []
+    }
+  ],
+  "fit": [
+    {
+      "a": "guide_sample",
+      "b": "fit_sample",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.2,
+      "closest_at": [
+        -6.7,
+        13.4,
+        18.9
+      ]
+    }
+  ]
+}

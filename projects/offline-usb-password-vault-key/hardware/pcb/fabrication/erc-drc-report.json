@@ -1,0 +1,17 @@
+{
+  "validator": "zerovault-static-erc-drc-v1",
+  "kicad_cli_available": false,
+  "erc_errors": 0,
+  "drc_errors": 0,
+  "fab_errors": 0,
+  "total_errors": 0,
+  "warnings": [],
+  "errors": [],
+  "stats": {
+    "components": 35,
+    "nets": 33,
+    "tracks": 120,
+    "vias": 19,
+    "gerber_files": 10
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "paths": [
+    {
+      "step": "01",
+      "poses": 33,
+      "tests": 561,
+      "max_mm3": 0,
+      "issues": []
+    },
+    {
+      "step": "02a",
+      "poses": 9,
+      "tests": 153,
+      "max_mm3": 0,
+      "issues": []
+    },
+    {
+      "step": "02b",
+      "poses": 21,
+      "tests": 357,
+      "max_mm3": 0,
+      "issues": []
+    },
+    {
+      "step": "02c",
+      "poses": 21,
+      "tests": 357,
+      "max_mm3": 0,
+      "issues": []
+    },
+    {
+      "step": "03",
+      "poses": 91,
+      "tests": 4095,
+      "max_mm3": 0,
+      "issues": []
+    },
+    {
+      "step": "04",
+      "poses": 49,
+      "tests": 833,
+      "max_mm3": 0,
+      "issues": []
+    },
+    {
+      "step": "05a",
+      "poses": 19,
+      "tests": 323,
+      "max_mm3": 0,
+      "issues": []
+    },
+    {
+      "step": "05b",
+      "poses": 33,
+      "tests": 1089,
+      "max_mm3": 0,
+      "issues": []
+    },
+    {
+      "step": "06",
+      "poses": 27,
+      "tests": 459,
+      "max_mm3": 0,
+      "issues": []
+    },
+    {
+      "step": "07",
+      "poses": 74,
+      "tests": 4144,
+      "max_mm3": 0,
+      "issues": []
+    }
+  ],
+  "locks": [
+    {
+      "step": "02",
+      "pair": [
+        "blade",
+        "foot"
+      ],
+      "test": {
+        "down": 2,
+        "dx": 1.1111111111111112
+      },
+      "mm3": 44.97919424284891
+    },
+    {
+      "step": "03",
+      "pair": [
+        "cam",
+        "blade"
+      ],
+      "test": {
+        "angle": 22.5
+      },
+      "mm3": 32.6400146484375
+    },
+    {
+      "step": "04",
+      "pair": [
+        "key",
+        "cam"
+      ],
+      "test": {
+        "pull": 3,
+        "angle": 45
+      },
+      "mm3": 17.528321799522093
+    },
+    {
+      "step": "05",
+      "pair": [
+        "fork",
+        "key"
+      ],
+      "test": {
+        "stroke": 2
+      },
+      "mm3": 31.166466210968792
+    },
+    {
+      "step": "06",
+      "pair": [
+        "gravity",
+        "fork"
+      ],
+      "test": {
+        "tilt": 3
+      },
+      "mm3": 80.78405992113403
+    },
+    {
+      "step": "07",
+      "pair": [
+        "lid",
+        "gravity"
+      ],
+      "test": {
+        "cover": 2
+      },
+      "mm3": 13.003216854849601
+    }
+  ],
+  "overtravel_mm3": 2.8483148644936165,
+  "reset": {
+    "samples": 71,
+    "peak_mm3": 1.8235244004406865e-14
+  },
+  "passes": true
+}

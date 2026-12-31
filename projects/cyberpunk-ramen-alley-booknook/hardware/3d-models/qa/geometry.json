@@ -1,0 +1,782 @@
+{
+  "A_Street": {
+    "size": [
+      115.0,
+      185.0,
+      7.4
+    ],
+    "volume": 147304.264,
+    "faces": 3448,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "navy",
+      "ink",
+      "pave1",
+      "pave2",
+      "pave3"
+    ],
+    "plate": "01_street_roof",
+    "up": "Z",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "D_Roof": {
+    "size": [
+      115.0,
+      185.0,
+      6.0
+    ],
+    "volume": 117623.998,
+    "faces": 172,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "navy",
+      "ink",
+      "brass"
+    ],
+    "plate": "01_street_roof",
+    "up": "-Z",
+    "origin_mm": [
+      0.0,
+      0.0,
+      219.0
+    ]
+  },
+  "F_Service": {
+    "size": [
+      12.5,
+      175.55,
+      1.5
+    ],
+    "volume": 3291.563,
+    "faces": 12,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "slate"
+    ],
+    "plate": "04_gate_utility",
+    "up": "Z",
+    "origin_mm": [
+      51.25,
+      9.25,
+      223.5
+    ]
+  },
+  "B_West": {
+    "size": [
+      5.5,
+      185.0,
+      221.0
+    ],
+    "volume": 213322.574,
+    "faces": 2532,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "navy",
+      "brass",
+      "copper"
+    ],
+    "plate": "02_west",
+    "up": "X",
+    "origin_mm": [
+      0.0,
+      0.0,
+      2.0
+    ]
+  },
+  "C_East": {
+    "size": [
+      5.5,
+      185.0,
+      221.0
+    ],
+    "volume": 213322.569,
+    "faces": 2520,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "navy",
+      "brass",
+      "copper"
+    ],
+    "plate": "03_east",
+    "up": "-X",
+    "origin_mm": [
+      109.5,
+      0.0,
+      2.0
+    ]
+  },
+  "E_MoonGate": {
+    "size": [
+      107.4,
+      23.3,
+      212.5
+    ],
+    "volume": 147296.698,
+    "faces": 6560,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "navy",
+      "ink",
+      "jade",
+      "slate",
+      "brass",
+      "red",
+      "tea",
+      "gold",
+      "cold",
+      "hot",
+      "amber",
+      "paper",
+      "ice"
+    ],
+    "plate": "04_gate_utility",
+    "up": "-Y",
+    "origin_mm": [
+      3.799999952316284,
+      158.0,
+      6.0
+    ]
+  },
+  "G_Izakaya": {
+    "size": [
+      35.5,
+      106.0,
+      39.6
+    ],
+    "volume": 124279.861,
+    "faces": 2362,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "brass",
+      "wood",
+      "cedar",
+      "tea",
+      "amber"
+    ],
+    "plate": "05_facades",
+    "up": "Z",
+    "origin_mm": [
+      5.5,
+      25.0,
+      7.400000095367432
+    ]
+  },
+  "H1_Stool": {
+    "size": [
+      16.0,
+      16.0,
+      27.6
+    ],
+    "volume": 1768.128,
+    "faces": 1356,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "brass",
+      "steel",
+      "red",
+      "lacquer"
+    ],
+    "plate": "06_tables",
+    "up": "Z",
+    "origin_mm": [
+      41.0,
+      32.0,
+      7.400000095367432
+    ]
+  },
+  "H2_Stool": {
+    "size": [
+      16.0,
+      16.0,
+      27.6
+    ],
+    "volume": 1768.128,
+    "faces": 1356,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "brass",
+      "steel",
+      "red",
+      "lacquer"
+    ],
+    "plate": "06_tables",
+    "up": "Z",
+    "origin_mm": [
+      41.0,
+      66.0,
+      7.400000095367432
+    ]
+  },
+  "H3_Stool": {
+    "size": [
+      16.0,
+      16.0,
+      27.6
+    ],
+    "volume": 1768.128,
+    "faces": 1356,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "brass",
+      "steel",
+      "red",
+      "lacquer"
+    ],
+    "plate": "06_tables",
+    "up": "Z",
+    "origin_mm": [
+      41.0,
+      100.0,
+      7.400000095367432
+    ]
+  },
+  "K1_Shoyu": {
+    "size": [
+      17.2873,
+      15.2,
+      21.9632
+    ],
+    "volume": 894.624,
+    "faces": 1592,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "jade",
+      "cedar",
+      "ivory",
+      "blue",
+      "gold",
+      "soup",
+      "chive"
+    ],
+    "plate": "06_tables",
+    "up": "Z",
+    "origin_mm": [
+      22.399999618530273,
+      31.399999618530273,
+      47.0
+    ]
+  },
+  "K2_Shoyu": {
+    "size": [
+      17.2873,
+      15.2,
+      21.9632
+    ],
+    "volume": 894.624,
+    "faces": 1592,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "jade",
+      "cedar",
+      "ivory",
+      "blue",
+      "gold",
+      "soup",
+      "chive"
+    ],
+    "plate": "06_tables",
+    "up": "Z",
+    "origin_mm": [
+      22.399999618530273,
+      68.4000015258789,
+      47.0
+    ]
+  },
+  "K3_Shoyu": {
+    "size": [
+      17.2873,
+      15.2,
+      21.9632
+    ],
+    "volume": 894.624,
+    "faces": 1592,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "jade",
+      "cedar",
+      "ivory",
+      "blue",
+      "gold",
+      "soup",
+      "chive"
+    ],
+    "plate": "06_tables",
+    "up": "Z",
+    "origin_mm": [
+      22.399999618530273,
+      103.4000015258789,
+      47.0
+    ]
+  },
+  "K4_Stockpot": {
+    "size": [
+      15.4,
+      18.0,
+      17.3
+    ],
+    "volume": 2295.631,
+    "faces": 1252,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "brass",
+      "steel",
+      "chrome"
+    ],
+    "plate": "06_tables",
+    "up": "Z",
+    "origin_mm": [
+      11.800000190734863,
+      43.20000076293945,
+      47.0
+    ]
+  },
+  "K5_Spice": {
+    "size": [
+      11.0,
+      6.0,
+      12.5
+    ],
+    "volume": 314.814,
+    "faces": 460,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "brass",
+      "red",
+      "tea",
+      "gold"
+    ],
+    "plate": "06_tables",
+    "up": "Z",
+    "origin_mm": [
+      25.0,
+      58.0,
+      47.0
+    ]
+  },
+  "K6_Spice": {
+    "size": [
+      11.0,
+      6.0,
+      12.5
+    ],
+    "volume": 314.814,
+    "faces": 460,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "brass",
+      "red",
+      "tea",
+      "gold"
+    ],
+    "plate": "06_tables",
+    "up": "Z",
+    "origin_mm": [
+      25.0,
+      92.0,
+      47.0
+    ]
+  },
+  "L_Noren": {
+    "size": [
+      31.0,
+      108.5,
+      69.3918
+    ],
+    "volume": 73867.499,
+    "faces": 6886,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "jade",
+      "brass",
+      "wood",
+      "cedar",
+      "tea",
+      "ivory",
+      "noren",
+      "gold",
+      "amber"
+    ],
+    "plate": "05_facades",
+    "up": "X",
+    "origin_mm": [
+      5.5,
+      25.5,
+      47.400001525878906
+    ]
+  },
+  "M1_Chochin": {
+    "size": [
+      21.7754,
+      18.5507,
+      34.0
+    ],
+    "volume": 4911.767,
+    "faces": 3244,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "brass",
+      "red",
+      "tea",
+      "paper"
+    ],
+    "plate": "06_tables",
+    "up": "Z",
+    "origin_mm": [
+      5.5,
+      8.5246000289917,
+      72.0
+    ]
+  },
+  "M2_Chochin": {
+    "size": [
+      21.7754,
+      18.5507,
+      34.0
+    ],
+    "volume": 4911.767,
+    "faces": 3244,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "brass",
+      "red",
+      "tea",
+      "paper"
+    ],
+    "plate": "06_tables",
+    "up": "Z",
+    "origin_mm": [
+      5.5,
+      136.72459411621094,
+      60.0
+    ]
+  },
+  "M3_Chochin": {
+    "size": [
+      19.9754,
+      18.5507,
+      34.0
+    ],
+    "volume": 4891.319,
+    "faces": 3244,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "brass",
+      "red",
+      "tea",
+      "paper"
+    ],
+    "plate": "06_tables",
+    "up": "Z",
+    "origin_mm": [
+      79.72460174560547,
+      118.72460174560547,
+      82.0
+    ]
+  },
+  "J_Vend": {
+    "size": [
+      30.5,
+      29.45,
+      63.6
+    ],
+    "volume": 50966.886,
+    "faces": 4186,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "jade",
+      "brass",
+      "steel",
+      "red",
+      "lacquer",
+      "tea",
+      "ivory",
+      "blue",
+      "gold",
+      "mint",
+      "cold",
+      "hot"
+    ],
+    "plate": "05_facades",
+    "up": "-Y",
+    "origin_mm": [
+      79.0,
+      31.549999237060547,
+      7.400000095367432
+    ]
+  },
+  "N_YoruMen": {
+    "size": [
+      39.3,
+      11.17,
+      86.0
+    ],
+    "volume": 31692.806,
+    "faces": 2418,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "brass",
+      "copper",
+      "tea",
+      "hot",
+      "amber"
+    ],
+    "plate": "05_facades",
+    "up": "-Y",
+    "origin_mm": [
+      5.5,
+      10.829999923706055,
+      121.0
+    ]
+  },
+  "P_Umami": {
+    "size": [
+      44.5,
+      8.28,
+      40.0
+    ],
+    "volume": 9379.165,
+    "faces": 2424,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "jade",
+      "brass",
+      "copper",
+      "cold"
+    ],
+    "plate": "05_facades",
+    "up": "-Y",
+    "origin_mm": [
+      65.0,
+      16.719999313354492,
+      119.0
+    ]
+  },
+  "Q_Substation": {
+    "size": [
+      19.9,
+      92.0,
+      207.6
+    ],
+    "volume": 130308.43,
+    "faces": 10318,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "navy",
+      "ink",
+      "jade",
+      "slate",
+      "brass",
+      "copper",
+      "tea",
+      "blue",
+      "gold",
+      "hot",
+      "amber",
+      "ice"
+    ],
+    "plate": "04_gate_utility",
+    "up": "-X",
+    "origin_mm": [
+      89.5999984741211,
+      64.0,
+      7.400000095367432
+    ]
+  },
+  "R_Condenser": {
+    "size": [
+      38.5,
+      21.82,
+      30.0
+    ],
+    "volume": 22219.4,
+    "faces": 2824,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "jade",
+      "slate",
+      "brass",
+      "steel",
+      "hot"
+    ],
+    "plate": "06_tables",
+    "up": "-Y",
+    "origin_mm": [
+      71.0,
+      26.18000030517578,
+      174.0
+    ]
+  },
+  "S_Loft": {
+    "size": [
+      14.5,
+      120.0,
+      93.0
+    ],
+    "volume": 92808.897,
+    "faces": 4816,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "jade",
+      "brass",
+      "copper",
+      "wood",
+      "tea",
+      "gold",
+      "amber",
+      "paper"
+    ],
+    "plate": "05_facades",
+    "up": "X",
+    "origin_mm": [
+      5.5,
+      34.0,
+      122.0
+    ]
+  },
+  "T1_Catenary": {
+    "size": [
+      89.5,
+      4.0,
+      36.7
+    ],
+    "volume": 1506.815,
+    "faces": 772,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "brass",
+      "copper"
+    ],
+    "plate": "05_facades",
+    "up": "Y",
+    "origin_mm": [
+      20.0,
+      55.0,
+      180.3000030517578
+    ]
+  },
+  "T2_Catenary": {
+    "size": [
+      86.5,
+      4.0,
+      36.7
+    ],
+    "volume": 1257.615,
+    "faces": 772,
+    "nonmanifold": 0,
+    "degenerate": 0,
+    "self_intersections": 0,
+    "shells": 1,
+    "materials": [
+      "ink",
+      "brass",
+      "copper"
+    ],
+    "plate": "05_facades",
+    "up": "Y",
+    "origin_mm": [
+      20.0,
+      105.0,
+      179.3000030517578
+    ]
+  }
+}

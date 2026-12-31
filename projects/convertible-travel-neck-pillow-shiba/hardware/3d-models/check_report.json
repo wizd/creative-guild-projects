@@ -1,0 +1,322 @@
+{
+  "ok": true,
+  "error_count": 0,
+  "warning_count": 1,
+  "errors": [],
+  "warnings": [
+    "High piece count (32 cut pieces > 18 senior-DFM target): check sewing labor cost (+30%+) and consider consolidating panels with darts"
+  ],
+  "max_seam_delta_mm": 0.0,
+  "total_cut_pieces": 32,
+  "dxf_check": {
+    "exists": true,
+    "polylines": 1251,
+    "lines": 0,
+    "splines": 0,
+    "layers_found": [
+      "0",
+      "1",
+      "11",
+      "15",
+      "4",
+      "7",
+      "8"
+    ]
+  },
+  "sim_summary": {
+    "ok": true,
+    "note": "Qualitative Blender Cloth+Pressure preview (trend-level only; physical stuffing test still required)",
+    "pressure": 0.005,
+    "frames": 32,
+    "target_dims_mm": [
+      297.0,
+      297.0,
+      98.0
+    ],
+    "inflated_dims_mm": [
+      298.1,
+      297.1,
+      98.9
+    ],
+    "delta_w_pct": 0.38,
+    "delta_d_pct": 0.04,
+    "delta_h_pct": 0.88,
+    "glb": "engineering/A/pressure.glb",
+    "glb_units": "m"
+  },
+  "pieces": [
+    {
+      "id": "A1",
+      "name": "Crown",
+      "min_channel_width_mm": 82.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.99752,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.285
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "A2",
+      "name": "Base",
+      "min_channel_width_mm": 82.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.99752,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.285
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "L1",
+      "name": "Core deck",
+      "min_channel_width_mm": 79.54,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.9676,
+        "max_stretch": 0.97,
+        "max_angle_deg": 0.285
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "A3",
+      "name": "Upper zip",
+      "min_channel_width_mm": 42.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.9978,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.023
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "A4",
+      "name": "Lower zip",
+      "min_channel_width_mm": 42.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.9978,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.023
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "A5",
+      "name": "Throat",
+      "min_channel_width_mm": 84.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.9984,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.015
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "L2",
+      "name": "Core outer",
+      "min_channel_width_mm": 81.48,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.96787,
+        "max_stretch": 0.97,
+        "max_angle_deg": 0.023
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "L3",
+      "name": "Core inner",
+      "min_channel_width_mm": 81.48,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.96845,
+        "max_stretch": 0.97,
+        "max_angle_deg": 0.015
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "B1",
+      "name": "Rear L",
+      "min_channel_width_mm": 270.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.92107,
+        "max_stretch": 1.04745,
+        "max_angle_deg": 9.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "B2",
+      "name": "Hip L",
+      "min_channel_width_mm": 270.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.92107,
+        "max_stretch": 1.04745,
+        "max_angle_deg": 9.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "B3",
+      "name": "Cheek L",
+      "min_channel_width_mm": 270.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.92107,
+        "max_stretch": 1.04745,
+        "max_angle_deg": 9.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "B4",
+      "name": "Face",
+      "min_channel_width_mm": 270.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.92107,
+        "max_stretch": 1.04745,
+        "max_angle_deg": 9.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "B5",
+      "name": "Cheek R",
+      "min_channel_width_mm": 270.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.92107,
+        "max_stretch": 1.04745,
+        "max_angle_deg": 9.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "B6",
+      "name": "Hip R",
+      "min_channel_width_mm": 270.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.92107,
+        "max_stretch": 1.04745,
+        "max_angle_deg": 9.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "B7",
+      "name": "Rear R",
+      "min_channel_width_mm": 270.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.92107,
+        "max_stretch": 1.04745,
+        "max_angle_deg": 9.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "E1",
+      "name": "Ear G",
+      "min_channel_width_mm": 62.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "E2",
+      "name": "Ear C",
+      "min_channel_width_mm": 62.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "T1",
+      "name": "Curl",
+      "min_channel_width_mm": 34.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "S1",
+      "name": "Snap 1",
+      "min_channel_width_mm": 32.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "S2",
+      "name": "Snap 2",
+      "min_channel_width_mm": 32.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "F1",
+      "name": "Zip flap",
+      "min_channel_width_mm": 36.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

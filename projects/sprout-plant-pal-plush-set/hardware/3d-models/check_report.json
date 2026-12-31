@@ -1,0 +1,445 @@
+{
+  "ok": true,
+  "error_count": 0,
+  "warning_count": 1,
+  "errors": [],
+  "warnings": [
+    "High piece count (22 cut pieces > 18 senior-DFM target): check sewing labor cost (+30%+) and consider consolidating panels with darts"
+  ],
+  "max_seam_delta_mm": 0.01,
+  "total_cut_pieces": 22,
+  "dxf_check": {
+    "exists": true,
+    "polylines": 529,
+    "lines": 0,
+    "splines": 0,
+    "layers_found": [
+      "0",
+      "1",
+      "10",
+      "11",
+      "12",
+      "15",
+      "4",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  "sim_summary": {
+    "ok": true,
+    "note": "Qualitative Blender Cloth+Pressure preview (trend-level only; physical stuffing test still required)",
+    "pressure": 0.04,
+    "frames": 24,
+    "target_dims_mm": [
+      112.0,
+      112.0,
+      102.0
+    ],
+    "inflated_dims_mm": [
+      112.7,
+      112.7,
+      103.8
+    ],
+    "delta_w_pct": 0.62,
+    "delta_d_pct": 0.62,
+    "delta_h_pct": 1.75,
+    "glb": "model_inflated.glb"
+  },
+  "pieces": [
+    {
+      "id": "A1",
+      "name": "Smile",
+      "min_channel_width_mm": 42.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.945,
+        "max_stretch": 1.076,
+        "max_angle_deg": 4.1
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "A2",
+      "name": "Side +",
+      "min_channel_width_mm": 42.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.945,
+        "max_stretch": 1.076,
+        "max_angle_deg": 4.1
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "A3",
+      "name": "Side -",
+      "min_channel_width_mm": 42.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.945,
+        "max_stretch": 1.076,
+        "max_angle_deg": 4.1
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "A4",
+      "name": "Back",
+      "min_channel_width_mm": 42.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 0.945,
+        "max_stretch": 1.076,
+        "max_angle_deg": 4.1
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "B1",
+      "name": "Leaf",
+      "min_channel_width_mm": 22.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "B2",
+      "name": "Leaf",
+      "min_channel_width_mm": 22.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "B3",
+      "name": "Leaf",
+      "min_channel_width_mm": 22.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "B4",
+      "name": "Leaf",
+      "min_channel_width_mm": 22.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "C1",
+      "name": "Foot",
+      "min_channel_width_mm": 24.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "C2",
+      "name": "Foot",
+      "min_channel_width_mm": 24.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "C3",
+      "name": "Foot",
+      "min_channel_width_mm": 24.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "C4",
+      "name": "Foot",
+      "min_channel_width_mm": 24.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "D1",
+      "name": "Shell",
+      "min_channel_width_mm": 90.0,
+      "min_inner_radius_mm": 271.314,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "D2",
+      "name": "Shell disk",
+      "min_channel_width_mm": 90.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H1",
+      "name": "Batting",
+      "min_channel_width_mm": 60.0,
+      "min_inner_radius_mm": 273.314,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "H2",
+      "name": "Batting disk",
+      "min_channel_width_mm": 96.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "J1",
+      "name": "Stay",
+      "min_channel_width_mm": 60.0,
+      "min_inner_radius_mm": 273.314,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "J2",
+      "name": "Stay disk",
+      "min_channel_width_mm": 96.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "E1",
+      "name": "Liner",
+      "min_channel_width_mm": 90.0,
+      "min_inner_radius_mm": 193.786,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "E2",
+      "name": "Liner disk",
+      "min_channel_width_mm": 90.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "F",
+      "name": "Cuff",
+      "min_channel_width_mm": 124.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "G",
+      "name": "Soil",
+      "min_channel_width_mm": 124.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "independent_readback": {
+    "dxf_entity_count": 529,
+    "closed_cuts": 22,
+    "sew_contours": 18,
+    "min_cut_gap_mm": 9.0,
+    "dxf_hpgl_max_axis_error_mm": [
+      5e-05,
+      0.012497
+    ],
+    "material_plot_files": 9,
+    "pdf_A4_pages": 12,
+    "pdf_100mm_bars": 12,
+    "glb_dims_xyz_mm": [
+      131.8578,
+      131.8859,
+      180.0
+    ],
+    "glb_groups": [
+      "01 • LIFT / Sprout",
+      "02 • KEEP / Pot"
+    ],
+    "bulb_sim_xyz_mm": [
+      112.699,
+      112.699,
+      103.7816
+    ],
+    "sim_closed_after_uv_weld": true,
+    "min_opening_mm": 22.0,
+    "seam_max_delta_mm": 0.006043,
+    "dxf_seam_lengths_mm": {
+      "S10": [
+        314.153034,
+        314.159077
+      ],
+      "S12": [
+        295.303858,
+        295.309437
+      ],
+      "S14": [
+        36.0,
+        36.0
+      ],
+      "R3": [
+        389.5575,
+        389.5575
+      ],
+      "S13": [
+        36.0,
+        36.0
+      ],
+      "R2": [
+        389.5575,
+        389.5575
+      ],
+      "S9": [
+        65.115258,
+        65.115258
+      ],
+      "R1": [
+        389.557182,
+        389.557036
+      ],
+      "S11": [
+        61.846634,
+        61.846634
+      ],
+      "S1": [
+        189.755496,
+        189.755442
+      ],
+      "S4": [
+        189.75548,
+        189.755442
+      ],
+      "S2": [
+        189.755535,
+        189.755486
+      ],
+      "S3": [
+        189.755535,
+        189.75548
+      ],
+      "S5": [
+        161.038828,
+        161.038828
+      ],
+      "S6": [
+        161.038828,
+        161.038828
+      ],
+      "S7": [
+        92.479359,
+        92.479391
+      ],
+      "S8": [
+        92.479348,
+        92.479359
+      ],
+      "R4": [
+        389.557182,
+        389.5575
+      ],
+      "R5": [
+        389.557182,
+        389.5575
+      ]
+    }
+  }
+}

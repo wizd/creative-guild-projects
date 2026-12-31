@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PocketSynth Patch Studio — 4-Track Groovebox &amp; WebMIDI Editor</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div class="chassis">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-dot"></div>
+          <div>
+            <h1>POCKETSYNTH <span class="badge-rev">STUDIO v1.0</span></h1>
+            <p class="subtitle">Open-Source 4-Track Pocket Groovebox · WebAudio + WebMIDI (.JSON / .SYX)</p>
+          </div>
+        </div>
+        <div class="io-actions">
+          <select id="preset-select" aria-label="Factory Presets"></select>
+          <button id="btn-export-json" type="button" class="btn-ghost">Export .JSON</button>
+          <button id="btn-export-syx" type="button" class="btn-accent">Export .SYX</button>
+          <button id="btn-import" type="button" class="btn-ghost">Import</button>
+          <input id="file-import" type="file" accept=".json,.syx" hidden />
+          <button id="btn-webmidi" type="button" class="btn-midi">WebMIDI Sync</button>
+        </div>
+      </header>
+
+      <section class="deck-top">
+        <div class="transport-panel">
+          <button id="btn-play" type="button" class="play-btn">▶ PLAY</button>
+          <div class="patch-meta">
+            <span class="meta-k">ACTIVE PATTERN</span>
+            <strong id="patch-title">Berlin Electro</strong>
+          </div>
+          <div class="global-sliders">
+            <label class="slider-card">
+              <span>TEMPO <strong id="val-bpm">124 BPM</strong></span>
+              <input id="ctrl-bpm" type="range" min="60" max="200" step="1" value="124" />
+            </label>
+            <label class="slider-card">
+              <span>SWING <strong id="val-swing">28%</strong></span>
+              <input id="ctrl-swing" type="range" min="0" max="75" step="1" value="28" />
+            </label>
+            <label class="slider-card knob-accent">
+              <span>RV1 CUTOFF <strong id="val-master-cutoff">72%</strong></span>
+              <input id="ctrl-master-cutoff" type="range" min="0" max="100" step="1" value="72" />
+            </label>
+            <label class="slider-card knob-accent">
+              <span>RV2 RESO <strong id="val-master-reso">25%</strong></span>
+              <input id="ctrl-master-reso" type="range" min="0" max="100" step="1" value="25" />
+            </label>
+          </div>
+        </div>
+
+        <div class="oled-bezel">
+          <div class="oled-caption">1.3&quot; SH1106 OLED MONITOR · 128×64</div>
+          <canvas id="oled-canvas" width="280" height="120"></canvas>
+        </div>
+      </section>
+
+      <section class="sequencer-section">
+        <div class="section-head">
+          <h2>4-TRACK × 16-STEP MATRIX</h2>
+          <div class="track-tools">
+            <button id="btn-rand-track" type="button" class="btn-mini">Randomize Track</button>
+            <button id="btn-clear-track" type="button" class="btn-mini">Clear Track</button>
+          </div>
+        </div>
+        <div id="sequencer-grid" class="sequencer-grid"></div>
+      </section>
+
+      <section class="deck-bottom">
+        <div class="panel synth-panel">
+          <div class="panel-head">
+            <h3 id="synth-track-title">Track 1 · Drums</h3>
+            <label class="inline-select">
+              WAVE
+              <select id="ctrl-waveform">
+                <option value="0">PolyBLEP Saw</option>
+                <option value="1">PolyBLEP Square</option>
+                <option value="2">Triangle / Drum</option>
+                <option value="3">2-OP FM</option>
+              </select>
+            </label>
+          </div>
+          <div class="param-grid">
+            <label class="param-item"><span>LEVEL <b id="val-level">112</b></span><input id="ctrl-level" type="range" min="0" max="127" /></label>
+            <label class="param-item"><span>CUTOFF <b id="val-cutoff">115</b></span><input id="ctrl-cutoff" type="range" min="0" max="127" /></label>
+            <label class="param-item"><span>RESO <b id="val-reso">18</b></span><input id="ctrl-reso" type="range" min="0" max="127" /></label>
+            <label class="param-item"><span>FM / DETUNE <b id="val-extra">48</b></span><input id="ctrl-extra" type="range" min="0" max="127" /></label>
+            <label class="param-item"><span>ATTACK <b id="val-attack">0</b></span><input id="ctrl-attack" type="range" min="0" max="127" /></label>
+            <label class="param-item"><span>DECAY <b id="val-decay">48</b></span><input id="ctrl-decay" type="range" min="0" max="127" /></label>
+            <label class="param-item"><span>SUSTAIN <b id="val-sustain">0</b></span><input id="ctrl-sustain" type="range" min="0" max="127" /></label>
+            <label class="param-item"><span>RELEASE <b id="val-release">32</b></span><input id="ctrl-release" type="range" min="0" max="127" /></label>
+          </div>
+        </div>
+
+        <div class="panel inspector-panel">
+          <div class="panel-head">
+            <h3>STEP INSPECTOR</h3>
+            <span id="inspector-label" class="pill">DRM Step 1</span>
+          </div>
+          <div class="inspector-grid">
+            <label class="chk-pill"><input id="step-active" type="checkbox" /> Active</label>
+            <label class="chk-pill"><input id="step-accent" type="checkbox" /> Accent</label>
+            <label class="inspector-field">
+              <span>NOTE / VOICE</span>
+              <select id="step-note"></select>
+            </label>
+            <label id="chord-type-wrap" class="inspector-field">
+              <span>CHORD TYPE</span>
+              <select id="step-chord"></select>
+            </label>
+            <label class="param-item"><span>VELOCITY <b id="val-step-velocity">100</b></span><input id="step-velocity" type="range" min="1" max="127" /></label>
+            <label class="param-item"><span>GATE <b id="val-step-gate">65%</b></span><input id="step-gate" type="range" min="1" max="127" /></label>
+          </div>
+        </div>
+      </section>
+
+      <footer class="statusbar">
+        <span id="status-banner">Ready — click PLAY to audition live WebAudio synthesis or Export .SYX for PocketSynth ESP32-S3 hardware.</span>
+        <span class="license-note">Creative Guild Open Hardware · MIT License</span>
+      </footer>
+    </div>
+
+    <script type="module" src="./dist/main.js"></script>
+  </body>
+</html>

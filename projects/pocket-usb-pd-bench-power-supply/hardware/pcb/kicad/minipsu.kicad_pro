@@ -1,0 +1,101 @@
+{
+  "board": {
+    "3dviewports": [],
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.1,
+        "copper_line_width": 0.2,
+        "copper_text_size_h": 1.5,
+        "copper_text_size_v": 1.5,
+        "silk_line_width": 0.12
+      },
+      "rules": {
+        "min_clearance": 0.15,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_silk_clearance": 0.1,
+        "min_track_width": 0.15,
+        "min_via_annular_width": 0.125,
+        "min_via_diameter": 0.5,
+        "min_through_hole_diameter": 0.3
+      }
+    },
+    "layer_presets": []
+  },
+  "meta": {
+    "filename": "minipsu.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "clearance": 0.15,
+        "name": "Default",
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.25,
+        "name": "POWER_HIGH",
+        "track_width": 2.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.15,
+        "diff_pair_gap": 0.15,
+        "diff_pair_width": 0.2,
+        "name": "USB_DIFF",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      }
+    ],
+    "netclass_assignments": {
+      "VBUS_PD": [
+        "POWER_HIGH"
+      ],
+      "VBUS_RAW": [
+        "POWER_HIGH"
+      ],
+      "SW1": [
+        "POWER_HIGH"
+      ],
+      "SW2": [
+        "POWER_HIGH"
+      ],
+      "VOUT_RAW": [
+        "POWER_HIGH"
+      ],
+      "VOUT_SENSE": [
+        "POWER_HIGH"
+      ],
+      "VOUT_PROT": [
+        "POWER_HIGH"
+      ],
+      "USB_DP": [
+        "USB_DIFF"
+      ],
+      "USB_DN": [
+        "USB_DIFF"
+      ]
+    }
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "f976adad-e971-5178-a0c5-5857627a8403",
+      "Root"
+    ]
+  ],
+  "text_variables": {
+    "PROJECT_NAME": "MiniPSU Pocket USB-PD Programmable Lab Power Supply",
+    "REV": "1.0",
+    "LICENSE": "MIT"
+  }
+}
