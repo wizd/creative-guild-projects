@@ -1,0 +1,433 @@
+{
+  "title": "锦鳞龙舟 | Dragon Boat",
+  "paper": "A4",
+  "paper_mm": [
+    210.0,
+    297.0
+  ],
+  "difficulty": "hard",
+  "difficulty_label": "玩家版 (12岁+ / Detailed)",
+  "target_height_mm": 102.0,
+  "face_count": 302,
+  "island_count": 67,
+  "page_count": 5,
+  "glue_tab_pairs": 0,
+  "tab_width_mm": 4.5,
+  "estimated_build_minutes": 168,
+  "recommended_paper_gsm": "160–200g A4 卡纸 / Cardstock",
+  "qa": {
+    "zero_overlap": true,
+    "all_fit_paper": true,
+    "status": "PASS"
+  },
+  "islands": [
+    {
+      "id": "P1",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P2",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P3",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P4",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P5",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P6",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P7",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P8",
+      "face_count": 7,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P9",
+      "face_count": 7,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P10",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P11",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P12",
+      "face_count": 7,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P13",
+      "face_count": 7,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P14",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P15",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P16",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P17",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P18",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P19",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P20",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P21",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P22",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P23",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P24",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P25",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P26",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P27",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P28",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P29",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P30",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P31",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P32",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P33",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P34",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P35",
+      "face_count": 14,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P36",
+      "face_count": 14,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P37",
+      "face_count": 17,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P38",
+      "face_count": 17,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P39",
+      "face_count": 6,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P40",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P41",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P42",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P43",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P44",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P45",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P46",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P47",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P48",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P49",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P50",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P51",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P52",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P53",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P54",
+      "face_count": 11,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P55",
+      "face_count": 11,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P56",
+      "face_count": 11,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P57",
+      "face_count": 11,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P58",
+      "face_count": 11,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P59",
+      "face_count": 11,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P60",
+      "face_count": 11,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P61",
+      "face_count": 11,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P62",
+      "face_count": 11,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P63",
+      "face_count": 11,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P64",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P65",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P66",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    },
+    {
+      "id": "P67",
+      "face_count": 2,
+      "glue_tabs": 0,
+      "fold_lines": 0
+    }
+  ],
+  "files": {
+    "color_pdf": "papercraft_a4_color.pdf",
+    "coloring_pdf": "papercraft_a4_coloring.pdf",
+    "preview_sheet": "preview_sheet.png",
+    "assembly_guide": "assembly_guide.png"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "solids": {
+    "base": {
+      "step_valid": true,
+      "stl_volume": true,
+      "step_cm3": 41.6631,
+      "mesh_delta_pct": 0.1089
+    },
+    "deck": {
+      "step_valid": true,
+      "stl_volume": true,
+      "step_cm3": 13.125,
+      "mesh_delta_pct": 0.0424
+    },
+    "shade": {
+      "step_valid": true,
+      "stl_volume": true,
+      "step_cm3": 16.1602,
+      "mesh_delta_pct": 0.0722
+    }
+  },
+  "overlap_mm3": {
+    "PMS5003_top_insertion / base": 0,
+    "harness / base": 0,
+    "PCB_and_4mm_components_drop_in / base": 0,
+    "plug_13x6.5_insertion / base": 0,
+    "plug_13x6.5_insertion / deck": 0,
+    "USBC_socket / base": 0,
+    "USBC_socket / deck": 0,
+    "LED_D50x4 / deck": 0,
+    "LED_D50x4 / shade": 0,
+    "screw_head_-1 / deck": 0,
+    "screw_head_-1 / shade": 0,
+    "screw_head_1 / deck": 0,
+    "screw_head_1 / shade": 0,
+    "lead_clear_path / base": 0,
+    "lead_clear_path / deck": 0,
+    "open_vent_-1 / base": 0,
+    "open_vent_-2 / base": 0,
+    "open_vent_-3 / base": 0,
+    "open_vent_-4 / base": 0,
+    "open_vent_-5 / base": 0,
+    "open_vent_1 / base": 0,
+    "open_vent_2 / base": 0,
+    "open_vent_3 / base": 0,
+    "open_vent_4 / base": 0,
+    "open_vent_5 / base": 0
+  },
+  "clearance_mm": {
+    "sensor_to_case": 0.45,
+    "pcb_to_case": 0.5317,
+    "shade_radial": 0.3,
+    "ring_radial": 0.4,
+    "USB_center_z": 48.75
+  },
+  "projected_area_per_bank_mm2": 346.14
+}

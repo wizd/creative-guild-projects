@@ -1,0 +1,185 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-225c9f3b/work/options",
+ "params": {
+  "width": 120.0,
+  "height": 80.0,
+  "depth": 45.0,
+  "front_depth": 21.0,
+  "wall_thickness": 2.4,
+  "corner_radius": 10.0,
+  "oled_width": 34,
+  "oled_height": 17,
+  "oled_z": 42.0,
+  "oled_radius": 1.8,
+  "oled_pitch_x": 40.0,
+  "oled_pitch_z": 24.0,
+  "oled_standoff": 4.0,
+  "pcb_width": 62,
+  "pcb_height": 29,
+  "pcb_inset": 3.5,
+  "pcb_standoff": 4.0,
+  "pcb_z": 42.0,
+  "pcb_thickness": 1.6,
+  "pcb_edge_gap": 0.6,
+  "board_post_d": 5.8,
+  "board_pilot": 1.6,
+  "usb_width": 13.0,
+  "usb_height": 7.2,
+  "usb_radius": 2.4,
+  "usb_offset": 1.7,
+  "usb_z_shift": 0.0,
+  "battery_diameter": 19,
+  "battery_length": 69,
+  "holder_extra_length": 12.0,
+  "holder_extra_dia": 2.0,
+  "holder_clearance": 0.45,
+  "holder_wall": 2.0,
+  "wire_exit": 9.0,
+  "foot_x": 43.0,
+  "foot_d": 9.6,
+  "foot_recess": 0.6,
+  "vent_slot_width": 2.8,
+  "vent_slot_count": 13,
+  "vent_pitch": 4.4,
+  "vent_length": 13.0,
+  "vent_x": -15.0,
+  "vent_depth": 11.0,
+  "intake_width": 2.4,
+  "intake_pitch": 4.6,
+  "intake_count": 15,
+  "intake_length": 8.0,
+  "intake_z": 14.0,
+  "bme_x": -28.2,
+  "bme_width": 16.0,
+  "bme_length": 13.0,
+  "bh_x": 31.0,
+  "bh_width": 20.0,
+  "bh_length": 15.0,
+  "light_d": 8.0,
+  "sensor_drop": 6.0,
+  "rail_width": 3.0,
+  "rail_wall": 1.6,
+  "rail_gap": 0.35,
+  "screw_x": 50.0,
+  "screw_z": 12.0,
+  "screw_post_d": 8.6,
+  "screw_pilot": 2.4,
+  "screw_clear": 3.5,
+  "screw_head_d": 6.6,
+  "screw_drill": 12.0,
+  "joint_gap": 0.25,
+  "clip_z": 64.0,
+  "clip_width": 8.0,
+  "clip_thickness": 2.0,
+  "clip_gap": 0.9,
+  "clip_bite": 0.65,
+  "clip_rise": 1.75,
+  "clip_lead": 2.0,
+  "clip_flat": 0.8,
+  "clip_reach": 6.8,
+  "clip_start": 1.55,
+  "clip_slot_gap": 0.35,
+  "clip_slot_end": 5.7,
+  "stop_width": 4.0,
+  "stop_height": 10.0,
+  "guide_x": 46.5,
+  "guide_width": 6.0,
+  "guide_thickness": 2.0,
+  "guide_length": 3.0,
+  "guide_gap": 0.3,
+  "face_bevel": 1.0,
+  "joint_bevel": 0.35,
+  "window_bevel": 0.7,
+  "bezel_width": 49.0,
+  "bezel_height": 32.0,
+  "bezel_radius": 6.0,
+  "reveal_width": 1.4,
+  "engraving": 0.6,
+  "mark_z": 65.5,
+  "mark_scale": 1.0
+ },
+ "parts": {
+  "weather_station_case_top": {
+   "stl": "parts/weather_station_case_top.stl",
+   "step": "parts/weather_station_case_top.step",
+   "color": "#EBE4D4"
+  },
+  "weather_station_case_bottom": {
+   "stl": "parts/weather_station_case_bottom.stl",
+   "step": "parts/weather_station_case_bottom.step",
+   "color": "#27525A"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "parts": [
+   {
+    "name": "weather_station_case_top",
+    "size_mm": [
+     120.0,
+     80.0,
+     27.8
+    ],
+    "watertight": true,
+    "triangles": 30076,
+    "volume_cm3": 41.619,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 2.0,
+     "median": 4.6,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 453.7,
+    "bed_contact_mm2": 7966.4,
+    "issues": []
+   },
+   {
+    "name": "weather_station_case_bottom",
+    "size_mm": [
+     120.0,
+     80.0,
+     24.0
+    ],
+    "watertight": true,
+    "triangles": 10644,
+    "volume_cm3": 49.161,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.8,
+     "p5": 2.0,
+     "median": 2.55,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 194.4,
+    "bed_contact_mm2": 9066.0,
+    "issues": []
+   }
+  ],
+  "fit": [
+   {
+    "a": "weather_station_case_top",
+    "b": "weather_station_case_bottom",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -59.1,
+     -1.5,
+     69.9
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

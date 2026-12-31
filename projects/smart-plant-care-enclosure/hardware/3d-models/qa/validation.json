@@ -1,0 +1,59 @@
+{
+  "lower_base": {
+    "step_mm3": 126031.45,
+    "stl_mm3": 126022.17,
+    "single_solid": true,
+    "mesh_is_volume": true
+  },
+  "tank_lid": {
+    "step_mm3": 9096.31,
+    "stl_mm3": 9096.39,
+    "single_solid": true,
+    "mesh_is_volume": true
+  },
+  "upper_cover": {
+    "step_mm3": 65529.44,
+    "stl_mm3": 65686.45,
+    "single_solid": true,
+    "mesh_is_volume": true
+  },
+  "capacity": {
+    "gross_to_lid_ml": 264.96,
+    "extra_displacement_allowance_ml": 3.0,
+    "estimated_net_to_lid_ml": 241.47,
+    "design_fill_ml": 200,
+    "waterline_z_mm": 43.85,
+    "air_height_mm": 7.95,
+    "pump_lead_lowest_z_mm": 46.1
+  },
+  "envelope_test": {
+    "checked": [
+      "pump",
+      "hose",
+      "pot",
+      "vented_plug",
+      "esp32_c3",
+      "oled",
+      "usb_body",
+      "usb_nose",
+      "probe_tail",
+      "pump_cable",
+      "front_lens",
+      "level_lens",
+      "head_0",
+      "shaft_0",
+      "head_1",
+      "shaft_1",
+      "head_2",
+      "shaft_2",
+      "head_3",
+      "shaft_3",
+      "head_4",
+      "shaft_4",
+      "head_5",
+      "shaft_5"
+    ],
+    "positive_intersections_mm3": {},
+    "scope": "Static assumed envelopes only. Threads, bend radii, gaskets, wiring runs and variations in hardware are excluded."
+  }
+}

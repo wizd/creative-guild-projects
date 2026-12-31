@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "note": "Qualitative Blender Cloth+Pressure preview (trend-level only; physical stuffing test still required)",
+  "pressure": 0.55,
+  "frames": 24,
+  "target_dims_mm": [
+    144,
+    88,
+    148
+  ],
+  "inflated_dims_mm": [
+    148.86,
+    93.823,
+    152.756
+  ],
+  "delta_w_pct": 3.37,
+  "delta_d_pct": 6.62,
+  "delta_h_pct": 3.21,
+  "glb": "model_inflated.glb",
+  "scope": "Core only. Solver in metres. XYZ measured from glTF XZY bounds in mm."
+}

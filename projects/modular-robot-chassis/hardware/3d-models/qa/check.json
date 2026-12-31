@@ -1,0 +1,754 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-7bbf3f43/work/build",
+ "params": {
+  "diameter": 150.0,
+  "plate": 4.2,
+  "gap": 40.0,
+  "grid": 10.0,
+  "grid_r": 68.0,
+  "m3": 3.4,
+  "posts": [
+   [
+    30.0,
+    -50.0
+   ],
+   [
+    40.0,
+    50.0
+   ]
+  ],
+  "loom_x": 50.0,
+  "loom_y": 30.0,
+  "loom_len": 26.0,
+  "loom_w": 6.0,
+  "box_x": 77.0,
+  "box_y": 41.0,
+  "box_cy": 14.0,
+  "fence": 2.4,
+  "rise": 12.0,
+  "lead": 12.0,
+  "strap_x": 25.0,
+  "strap_len": 6.5,
+  "strap_w": 2.4,
+  "strap_gap": 2.0,
+  "motor_face": 74.0,
+  "axle_y": -10.0,
+  "motor_len": 25.0,
+  "motor_w": 12.0,
+  "motor_h": 10.0,
+  "motor_side": 0.2,
+  "motor_pad": 0.3,
+  "shoe_t": 2.8,
+  "shoe_w": 29.0,
+  "shoe_end": 2.5,
+  "shoe_stop": 2.6,
+  "shoe_bolts": [
+   53.0,
+   67.0
+  ],
+  "shoe_offset": 10.5,
+  "tire_od": 65.0,
+  "tire_w": 16.0,
+  "hub_x": 78.0,
+  "flange": 29.0,
+  "flange_t": 5.4,
+  "grub": 2.4,
+  "terminal": 7.2,
+  "back_lip": 3.0,
+  "tap_face": 1.0,
+  "pilot": 8.0,
+  "pilot_h": 4.0,
+  "shaft": 3.0,
+  "shaft_flat": 2.5,
+  "shaft_slack": 0.1,
+  "shaft_l": 10.0,
+  "pcd": 20.0,
+  "caster_y": 54.0,
+  "caster_h": 20.0,
+  "caster_pitch": 24.0,
+  "caster_w": 36.0,
+  "caster_d": 21.0,
+  "line_y": -57.0,
+  "line_pitch": 32.0,
+  "line_d": 9.0,
+  "line_drop": 5.0,
+  "line_gap": 5.0,
+  "radius_face": 68.5,
+  "fascia_t": 6.6,
+  "sensor_tip": 2.4,
+  "sensor_depth": 10.0,
+  "sonar_w": 52.0,
+  "sonar_h": 39.0,
+  "sonar_pitch": 26.0,
+  "sonar_d": 16.9,
+  "sonar_z": 20.0,
+  "sonar_clamp": 5.0,
+  "sonar_slot_z": [
+   6.0,
+   34.0
+  ],
+  "sonar_fix": 9.0,
+  "ir_w": 28.0,
+  "ir_h": 32.0,
+  "ir_angle": 53.13010235,
+  "ir_fix": 8.0,
+  "ir_open": 19.0,
+  "ir_open_h": 12.0,
+  "shelf": 28.5,
+  "shelf_w": 23.0,
+  "shelf_z": 14.0,
+  "shelf_t": 2.6,
+  "ir_strap": 9.0,
+  "ir_tie_y": 18.0,
+  "corner": 2.0,
+  "face_r": 3.0,
+  "bevel": 0.4,
+  "lip": 0.8,
+  "arrow": 61.0,
+  "arrow_w": 8.0,
+  "front_mark": -45.0,
+  "web": 2.0,
+  "front_wire": -31.0,
+  "rear_wire": 67.0,
+  "wire_len": 22.0,
+  "caster_core": 13.0
+ },
+ "parts": {
+  "deck_lower": {
+   "stl": "parts/deck_lower.stl",
+   "step": "parts/deck_lower.step",
+   "color": "#24435A"
+  },
+  "deck_upper": {
+   "stl": "parts/deck_upper.stl",
+   "step": "parts/deck_upper.step",
+   "color": "#168781"
+  },
+  "caster_block": {
+   "stl": "parts/caster_block.stl",
+   "step": "parts/caster_block.step",
+   "color": "#ED9B38"
+  },
+  "sonar": {
+   "stl": "parts/sonar.stl",
+   "step": "parts/sonar.step",
+   "color": "#F5AD45"
+  },
+  "motor_L": {
+   "stl": "parts/motor_L.stl",
+   "step": "parts/motor_L.step",
+   "color": "#F1A03D"
+  },
+  "hub_L": {
+   "stl": "parts/hub_L.stl",
+   "step": "parts/hub_L.step",
+   "color": "#ED762F"
+  },
+  "line_L": {
+   "stl": "parts/line_L.stl",
+   "step": "parts/line_L.step",
+   "color": "#168781"
+  },
+  "ir_L": {
+   "stl": "parts/ir_L.stl",
+   "step": "parts/ir_L.step",
+   "color": "#F5AD45"
+  },
+  "motor_R": {
+   "stl": "parts/motor_R.stl",
+   "step": "parts/motor_R.step",
+   "color": "#F1A03D"
+  },
+  "hub_R": {
+   "stl": "parts/hub_R.stl",
+   "step": "parts/hub_R.step",
+   "color": "#ED762F"
+  },
+  "line_R": {
+   "stl": "parts/line_R.stl",
+   "step": "parts/line_R.step",
+   "color": "#168781"
+  },
+  "ir_R": {
+   "stl": "parts/ir_R.stl",
+   "step": "parts/ir_R.step",
+   "color": "#F5AD45"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "parts": [
+   {
+    "name": "deck_lower",
+    "size_mm": [
+     150.0,
+     149.95,
+     16.2
+    ],
+    "watertight": true,
+    "triangles": 16372,
+    "volume_cm3": 78.539,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.4,
+     "p5": 2.4,
+     "median": 4.2,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 16946.6,
+    "issues": []
+   },
+   {
+    "name": "deck_upper",
+    "size_mm": [
+     150.0,
+     149.95,
+     4.2
+    ],
+    "watertight": true,
+    "triangles": 70140,
+    "volume_cm3": 66.491,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 4.2,
+     "p5": 4.2,
+     "median": 4.2,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 15661.2,
+    "issues": []
+   },
+   {
+    "name": "caster_block",
+    "size_mm": [
+     36.0,
+     21.0,
+     17.65
+    ],
+    "watertight": true,
+    "triangles": 2816,
+    "volume_cm3": 10.527,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 3.8,
+     "p5": 4.08,
+     "median": 12.84,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 32.1,
+    "bed_contact_mm2": 554.4,
+    "issues": []
+   },
+   {
+    "name": "sonar",
+    "size_mm": [
+     52.0,
+     39.0,
+     6.6
+    ],
+    "watertight": true,
+    "triangles": 3284,
+    "volume_cm3": 10.102,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.02,
+     "p5": 4.8,
+     "median": 6.6,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 70.2,
+    "bed_contact_mm2": 1391.6,
+    "issues": []
+   },
+   {
+    "name": "motor_L",
+    "size_mm": [
+     25.1,
+     29.0,
+     13.1
+    ],
+    "watertight": true,
+    "triangles": 3100,
+    "volume_cm3": 5.841,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.05,
+     "p5": 2.6,
+     "median": 8.3,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 21.2,
+    "bed_contact_mm2": 646.8,
+    "issues": []
+   },
+   {
+    "name": "hub_L",
+    "size_mm": [
+     28.0,
+     29.0,
+     9.4
+    ],
+    "watertight": true,
+    "triangles": 4008,
+    "volume_cm3": 3.445,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.63,
+     "p5": 2.59,
+     "median": 5.4,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 23.0,
+    "bed_contact_mm2": 586.6,
+    "issues": []
+   },
+   {
+    "name": "line_L",
+    "size_mm": [
+     9.0,
+     9.0,
+     27.65
+    ],
+    "watertight": true,
+    "triangles": 1008,
+    "volume_cm3": 1.507,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.8,
+     "p5": 2.8,
+     "median": 2.8,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 54.5,
+    "issues": []
+   },
+   {
+    "name": "ir_L",
+    "size_mm": [
+     28.0,
+     32.0,
+     28.5
+    ],
+    "watertight": true,
+    "triangles": 2796,
+    "volume_cm3": 5.514,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.3,
+     "p5": 2.6,
+     "median": 6.6,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 47.9,
+    "bed_contact_mm2": 617.7,
+    "issues": []
+   },
+   {
+    "name": "motor_R",
+    "size_mm": [
+     25.1,
+     29.0,
+     13.1
+    ],
+    "watertight": true,
+    "triangles": 3100,
+    "volume_cm3": 5.841,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.3,
+     "p5": 2.6,
+     "median": 8.3,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 21.2,
+    "bed_contact_mm2": 646.8,
+    "issues": []
+   },
+   {
+    "name": "hub_R",
+    "size_mm": [
+     28.0,
+     29.0,
+     9.4
+    ],
+    "watertight": true,
+    "triangles": 4008,
+    "volume_cm3": 3.445,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.63,
+     "p5": 2.59,
+     "median": 5.4,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 23.0,
+    "bed_contact_mm2": 586.6,
+    "issues": []
+   },
+   {
+    "name": "line_R",
+    "size_mm": [
+     9.0,
+     9.0,
+     27.65
+    ],
+    "watertight": true,
+    "triangles": 1008,
+    "volume_cm3": 1.507,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.8,
+     "p5": 2.8,
+     "median": 2.8,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 54.5,
+    "issues": []
+   },
+   {
+    "name": "ir_R",
+    "size_mm": [
+     28.0,
+     32.0,
+     28.5
+    ],
+    "watertight": true,
+    "triangles": 2796,
+    "volume_cm3": 5.514,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.3,
+     "p5": 2.6,
+     "median": 6.6,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 47.9,
+    "bed_contact_mm2": 617.7,
+    "issues": []
+   }
+  ],
+  "fit": [
+   {
+    "a": "deck_lower",
+    "b": "caster_block",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     9.8,
+     54.0,
+     0.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck_lower",
+    "b": "sonar",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -20.4,
+     -66.8,
+     4.2
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck_lower",
+    "b": "motor_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -46.8,
+     -2.2,
+     0.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck_lower",
+    "b": "hub_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.006,
+    "closest_at": [
+     -75.0,
+     -0.3,
+     2.9
+    ]
+   },
+   {
+    "a": "deck_lower",
+    "b": "line_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -19.3,
+     -55.6,
+     0.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck_lower",
+    "b": "ir_L",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -58.4,
+     -26.7,
+     4.2
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck_lower",
+    "b": "motor_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     46.9,
+     2.2,
+     0.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck_lower",
+    "b": "hub_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.016,
+    "closest_at": [
+     75.0,
+     0.7,
+     2.8
+    ]
+   },
+   {
+    "a": "deck_lower",
+    "b": "line_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     15.8,
+     -53.1,
+     0.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck_lower",
+    "b": "ir_R",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     54.3,
+     -31.2,
+     4.2
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck_upper",
+    "b": "sonar",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     -14.3,
+     -62.6,
+     44.2
+    ]
+   },
+   {
+    "a": "deck_upper",
+    "b": "ir_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.0,
+    "closest_at": [
+     -55.2,
+     -33.7,
+     44.2
+    ]
+   },
+   {
+    "a": "deck_upper",
+    "b": "ir_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.0,
+    "closest_at": [
+     58.0,
+     -34.6,
+     44.2
+    ]
+   },
+   {
+    "a": "sonar",
+    "b": "line_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.256,
+    "closest_at": [
+     -15.2,
+     -62.1,
+     4.2
+    ]
+   },
+   {
+    "a": "sonar",
+    "b": "ir_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 20.316,
+    "closest_at": [
+     -26.0,
+     -61.9,
+     23.8
+    ]
+   },
+   {
+    "a": "sonar",
+    "b": "line_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.274,
+    "closest_at": [
+     17.0,
+     -62.2,
+     4.2
+    ]
+   },
+   {
+    "a": "sonar",
+    "b": "ir_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 20.34,
+    "closest_at": [
+     26.0,
+     -61.9,
+     13.5
+    ]
+   },
+   {
+    "a": "motor_L",
+    "b": "hub_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.5,
+    "closest_at": [
+     -71.5,
+     -2.6,
+     -10.8
+    ]
+   },
+   {
+    "a": "motor_L",
+    "b": "ir_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.628,
+    "closest_at": [
+     -58.4,
+     -24.1,
+     0.0
+    ]
+   },
+   {
+    "a": "line_L",
+    "b": "ir_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 22.516,
+    "closest_at": [
+     -20.1,
+     -55.2,
+     -0.2
+    ]
+   },
+   {
+    "a": "motor_R",
+    "b": "hub_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.5,
+    "closest_at": [
+     71.5,
+     -15.9,
+     -11.7
+    ]
+   },
+   {
+    "a": "motor_R",
+    "b": "ir_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.555,
+    "closest_at": [
+     57.7,
+     -24.2,
+     0.0
+    ]
+   },
+   {
+    "a": "line_R",
+    "b": "ir_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 22.482,
+    "closest_at": [
+     20.3,
+     -55.7,
+     0.0
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

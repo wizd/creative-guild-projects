@@ -1,0 +1,58 @@
+{
+  "module": {
+    "plate_size": [
+      233.50085052558245,
+      60.0,
+      34.0
+    ],
+    "front_cover": {
+      "STEP_volume_mm3": 11216.66710933612,
+      "STL_volume_mm3": 11216.054642542602,
+      "3MF_volume_mm3": 11216.055170143094,
+      "GLB_volume_mm3": 11216.05467729928,
+      "valid": true
+    },
+    "rear_shell": {
+      "STEP_volume_mm3": 18043.942934198036,
+      "STL_volume_mm3": 18043.385114058023,
+      "3MF_volume_mm3": 18043.38686670848,
+      "GLB_volume_mm3": 18043.384784490463,
+      "valid": true
+    },
+    "stand": {
+      "STEP_volume_mm3": 8432.46134984917,
+      "STL_volume_mm3": 8432.38979337956,
+      "3MF_volume_mm3": 8432.39031520039,
+      "GLB_volume_mm3": 8432.390386628338,
+      "valid": true
+    }
+  },
+  "raw-panel": {
+    "plate_size": [
+      223.12572165617888,
+      60.0,
+      34.0
+    ],
+    "front_cover": {
+      "STEP_volume_mm3": 10577.482453908618,
+      "STL_volume_mm3": 10576.867501883387,
+      "3MF_volume_mm3": 10576.86786557269,
+      "GLB_volume_mm3": 10576.867352808747,
+      "valid": true
+    },
+    "rear_shell": {
+      "STEP_volume_mm3": 16326.599097765904,
+      "STL_volume_mm3": 16326.147972863837,
+      "3MF_volume_mm3": 16326.149234623845,
+      "GLB_volume_mm3": 16326.151889474148,
+      "valid": true
+    },
+    "stand": {
+      "STEP_volume_mm3": 8099.621064608797,
+      "STL_volume_mm3": 8099.549991644307,
+      "3MF_volume_mm3": 8099.550029960541,
+      "GLB_volume_mm3": 8099.549779262856,
+      "valid": true
+    }
+  }
+}

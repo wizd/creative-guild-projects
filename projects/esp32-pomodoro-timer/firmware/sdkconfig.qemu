@@ -1,0 +1,6 @@
+# idf.py -B build-qemu -D SDKCONFIG=build-qemu/sdkconfig -D SDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.qemu" build
+CONFIG_POMO_QEMU=y
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+CONFIG_POMO_MINUTE_MS=400
+CONFIG_POMO_IDLE_SLEEP_S=20
+CONFIG_ESP_TASK_WDT_EN=n

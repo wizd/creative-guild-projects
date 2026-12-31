@@ -1,0 +1,142 @@
+{
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "parts": [
+    {
+      "name": "bin",
+      "size_mm": [
+        70.0,
+        50.0,
+        41.6
+      ],
+      "watertight": true,
+      "triangles": 1842,
+      "volume_cm3": 41.288,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.14,
+        "p5": 1.6,
+        "median": 8.4,
+        "thin_share": 0.004
+      },
+      "overhang_mm2": 0.3,
+      "bed_contact_mm2": 3278.6,
+      "issues": []
+    },
+    {
+      "name": "key_left",
+      "size_mm": [
+        4.6,
+        12.0,
+        4.8
+      ],
+      "watertight": true,
+      "triangles": 36,
+      "volume_cm3": 0.221,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.72,
+        "p5": 2.12,
+        "median": 4.6,
+        "thin_share": 0.006
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 55.2,
+      "issues": []
+    },
+    {
+      "name": "key_side",
+      "size_mm": [
+        4.6,
+        12.0,
+        4.8
+      ],
+      "watertight": true,
+      "triangles": 36,
+      "volume_cm3": 0.221,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.72,
+        "p5": 2.12,
+        "median": 4.6,
+        "thin_share": 0.006
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 55.2,
+      "issues": []
+    },
+    {
+      "name": "key_right",
+      "size_mm": [
+        4.6,
+        12.0,
+        4.8
+      ],
+      "watertight": true,
+      "triangles": 36,
+      "volume_cm3": 0.221,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.72,
+        "p5": 2.12,
+        "median": 4.6,
+        "thin_share": 0.006
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 55.2,
+      "issues": []
+    }
+  ],
+  "fit": [
+    {
+      "a": "bin",
+      "b": "key_left",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -32.0,
+        22.7,
+        27.6
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "bin",
+      "b": "key_side",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.25,
+      "closest_at": [
+        34.7,
+        1.8,
+        33.7
+      ]
+    },
+    {
+      "a": "bin",
+      "b": "key_right",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        31.5,
+        24.4,
+        27.6
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    }
+  ]
+}

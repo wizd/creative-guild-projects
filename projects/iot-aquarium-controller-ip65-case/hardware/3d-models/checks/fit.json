@@ -1,0 +1,138 @@
+{
+  "base": {
+    "step_mm3": 107837.184,
+    "stl_mm3": 107841.722
+  },
+  "lid": {
+    "step_mm3": 46092.662,
+    "stl_mm3": 46092.238
+  },
+  "gasket": {
+    "step_mm3": 1723.289,
+    "stl_mm3": 1722.476
+  },
+  "parts.3mf": [
+    [
+      4.0,
+      35.0,
+      -0.0
+    ],
+    [
+      252.7,
+      221.0,
+      36.0
+    ]
+  ],
+  "base.3mf": [
+    [
+      63.0,
+      83.0,
+      -0.0
+    ],
+    [
+      193.0,
+      173.0,
+      36.0
+    ]
+  ],
+  "gasket.3mf": [
+    [
+      71.15,
+      91.15,
+      0.0
+    ],
+    [
+      184.85,
+      164.85,
+      2.4992
+    ]
+  ],
+  "lid.3mf": [
+    [
+      63.0,
+      83.0,
+      0.0
+    ],
+    [
+      193.0,
+      173.0,
+      4.0
+    ]
+  ],
+  "dxf_holes": 8,
+  "closed_height_mm": 40.0,
+  "compressed_proxy_mm3": 1723.289,
+  "closed_intersection_mm3": [
+    0,
+    0,
+    0
+  ],
+  "pcb_swept_intersection_mm3": 0,
+  "glands": [
+    {
+      "x": -37.5,
+      "side": -1,
+      "intersections_mm3": [
+        0,
+        0,
+        0
+      ],
+      "board_gap": 5.8
+    },
+    {
+      "x": -12.5,
+      "side": -1,
+      "intersections_mm3": [
+        0,
+        0,
+        0
+      ],
+      "board_gap": 5.8
+    },
+    {
+      "x": 12.5,
+      "side": -1,
+      "intersections_mm3": [
+        0,
+        0,
+        0
+      ],
+      "board_gap": 5.8
+    },
+    {
+      "x": 37.5,
+      "side": -1,
+      "intersections_mm3": [
+        0,
+        0,
+        0
+      ],
+      "board_gap": 5.8
+    },
+    {
+      "x": -32.0,
+      "side": 1,
+      "intersections_mm3": [
+        0,
+        0,
+        0
+      ],
+      "board_gap": 5.8
+    },
+    {
+      "x": 32.0,
+      "side": 1,
+      "intersections_mm3": [
+        0,
+        0,
+        0
+      ],
+      "board_gap": 5.8
+    }
+  ],
+  "glb_metres": [
+    0.13,
+    0.04,
+    0.09
+  ]
+}

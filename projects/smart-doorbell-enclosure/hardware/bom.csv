@@ -1,0 +1,4 @@
+item,qty,unit,est_cost_cny,notes
+"PETG/ASA 耗材 (前壳/后壳/透光按钮盖, ~73g)",1,set,8.01,0 错误 0 警告水密三件
+M3×18 沉头自攻螺钉 + 0.5mm 硅胶泡棉密封条,1,set,3.00,附 template.pdf 与 masks.svg
+ESP32-CAM + 按钮微动 + 小喇叭 (另配),1,kit,40.00,Phase 2 电子件

@@ -1,0 +1,5 @@
+item,qty,unit,est_cost_cny,notes
+"PLA/PETG 3D 打印耗材 (~250g, 3 件)",1,set,10.00,上盖盆托、干湿下座、水箱内盖
+M3×12 塑料自攻螺钉 + 密封垫圈,6,pcs,2.00,锁紧壳体
+硅胶密封垫片 / Silicone Gasket (附 DXF),1,pcs,3.00,templates/gasket.dxf
+ESP32-C3 + OLED + 微型潜水泵 (Phase 2 电子件),1,kit,35.00,另配电子套件

@@ -1,0 +1,19 @@
+menu "Pomodoro"
+    config POMO_MINUTE_MS
+        int "Length of one minute (ms)"
+        default 60000
+        help
+            Lower this to walk through whole cycles quickly while testing.
+    config POMO_IDLE_SLEEP_S
+        int "Deep sleep after this many idle seconds"
+        default 300
+    config POMO_ENCODER_REVERSE
+        bool "Swap knob direction"
+        default n
+        help
+            Some EC11 clones have A and B swapped.
+    config POMO_QEMU
+        bool "Build for Espressif's QEMU (emulated Ethernet instead of Wi-Fi)"
+        default n
+        select ETH_USE_OPENETH
+endmenu

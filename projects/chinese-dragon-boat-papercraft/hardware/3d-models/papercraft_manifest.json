@@ -1,0 +1,541 @@
+{
+  "title": "锦鳞龙舟 | Dragon Boat",
+  "license": "MIT",
+  "paper": "A4",
+  "paper_mm": [
+    210,
+    297
+  ],
+  "alternate_paper_mm": [
+    215.9,
+    279.4
+  ],
+  "dpi": 300,
+  "difficulty": "hard",
+  "difficulty_label": "中等偏上",
+  "target_height_mm": 102,
+  "finished_mm": {
+    "length": 300,
+    "width": 60.64,
+    "height": 102
+  },
+  "face_count": 302,
+  "face_count_unit": "triangles in the Blender reference mesh",
+  "island_count": 28,
+  "page_count": 5,
+  "guide_pages": 4,
+  "guide_steps": 18,
+  "glue_tab_pairs": 81,
+  "folded_tab_pairs": 68,
+  "surface_pairs": 13,
+  "folds": {
+    "M": 91,
+    "V": 11
+  },
+  "recommended_paper_gsm": "160–200",
+  "estimated_build_minutes": 210,
+  "estimated_range_minutes": [
+    180,
+    240
+  ],
+  "qa": {
+    "zero_overlap": true,
+    "min_clearance_mm": 8.191,
+    "all_fit_paper": true,
+    "paired_labels": 81,
+    "profiles_match": true,
+    "letter_same_scale": true,
+    "ruler_mm_range": [
+      49.953,
+      49.96
+    ],
+    "physical_prototype": false,
+    "status": "PASS (digital)"
+  },
+  "method": "Custom functional panel nets and Blender geometry share the same measurements. CLI automatic triangulated unfold supplied the baseline only.",
+  "baseline": {
+    "face_count": 302,
+    "glue_tab_pairs": 0,
+    "page_count": 5,
+    "island_count": 67
+  },
+  "islands": [
+    {
+      "id": "P1",
+      "page": 1,
+      "face_count": 5,
+      "glue_tabs": 4,
+      "fold_lines": 8,
+      "bounds_mm": [
+        45.0,
+        16.898,
+        165.0,
+        262.502
+      ]
+    },
+    {
+      "id": "P2A",
+      "page": 2,
+      "face_count": 1,
+      "glue_tabs": 3,
+      "fold_lines": 3,
+      "bounds_mm": [
+        16.0,
+        29.0,
+        103.0,
+        99.0
+      ]
+    },
+    {
+      "id": "P2B",
+      "page": 2,
+      "face_count": 1,
+      "glue_tabs": 3,
+      "fold_lines": 3,
+      "bounds_mm": [
+        138.0,
+        29.0,
+        177.0,
+        99.0
+      ]
+    },
+    {
+      "id": "P3",
+      "page": 2,
+      "face_count": 3,
+      "glue_tabs": 0,
+      "fold_lines": 2,
+      "bounds_mm": [
+        17.0,
+        117.0,
+        125.0,
+        195.0
+      ]
+    },
+    {
+      "id": "P3H",
+      "page": 2,
+      "face_count": 5,
+      "glue_tabs": 2,
+      "fold_lines": 4,
+      "bounds_mm": [
+        152.0,
+        127.0,
+        160.0,
+        179.0
+      ]
+    },
+    {
+      "id": "P4S",
+      "page": 2,
+      "face_count": 4,
+      "glue_tabs": 5,
+      "fold_lines": 8,
+      "bounds_mm": [
+        30.0,
+        221.5,
+        101.0,
+        240.0
+      ]
+    },
+    {
+      "id": "P4C",
+      "page": 3,
+      "face_count": 9,
+      "glue_tabs": 19,
+      "fold_lines": 27,
+      "bounds_mm": [
+        22.5,
+        24.0,
+        65.5,
+        244.364
+      ]
+    },
+    {
+      "id": "P4A",
+      "page": 3,
+      "face_count": 1,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bounds_mm": [
+        100.0,
+        32.0,
+        167.0,
+        84.0
+      ]
+    },
+    {
+      "id": "P4B",
+      "page": 3,
+      "face_count": 1,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bounds_mm": [
+        101.0,
+        109.0,
+        168.0,
+        161.0
+      ]
+    },
+    {
+      "id": "P5A",
+      "page": 3,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 0,
+      "bounds_mm": [
+        82.0,
+        177.0,
+        120.0,
+        233.0
+      ]
+    },
+    {
+      "id": "P5B",
+      "page": 3,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 0,
+      "bounds_mm": [
+        138.0,
+        177.0,
+        176.0,
+        233.0
+      ]
+    },
+    {
+      "id": "P6C",
+      "page": 4,
+      "face_count": 9,
+      "glue_tabs": 20,
+      "fold_lines": 27,
+      "bounds_mm": [
+        22.5,
+        21.5,
+        53.5,
+        250.169
+      ]
+    },
+    {
+      "id": "P6A",
+      "page": 4,
+      "face_count": 1,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bounds_mm": [
+        93.0,
+        37.0,
+        171.0,
+        94.0
+      ]
+    },
+    {
+      "id": "P6B",
+      "page": 4,
+      "face_count": 1,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bounds_mm": [
+        93.0,
+        123.0,
+        171.0,
+        180.0
+      ]
+    },
+    {
+      "id": "P8A1",
+      "page": 5,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 0,
+      "bounds_mm": [
+        21.8,
+        29.0,
+        32.2,
+        81.0
+      ]
+    },
+    {
+      "id": "P8A2",
+      "page": 5,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 0,
+      "bounds_mm": [
+        59.8,
+        29.0,
+        70.2,
+        81.0
+      ]
+    },
+    {
+      "id": "P8A3",
+      "page": 5,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 0,
+      "bounds_mm": [
+        97.8,
+        29.0,
+        108.2,
+        81.0
+      ]
+    },
+    {
+      "id": "P8A4",
+      "page": 5,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 0,
+      "bounds_mm": [
+        135.8,
+        29.0,
+        146.2,
+        81.0
+      ]
+    },
+    {
+      "id": "P8A5",
+      "page": 5,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 0,
+      "bounds_mm": [
+        173.8,
+        29.0,
+        184.2,
+        81.0
+      ]
+    },
+    {
+      "id": "P8B1",
+      "page": 5,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 0,
+      "bounds_mm": [
+        21.8,
+        98.0,
+        32.2,
+        150.0
+      ]
+    },
+    {
+      "id": "P8B2",
+      "page": 5,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 0,
+      "bounds_mm": [
+        59.8,
+        98.0,
+        70.2,
+        150.0
+      ]
+    },
+    {
+      "id": "P8B3",
+      "page": 5,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 0,
+      "bounds_mm": [
+        97.8,
+        98.0,
+        108.2,
+        150.0
+      ]
+    },
+    {
+      "id": "P8B4",
+      "page": 5,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 0,
+      "bounds_mm": [
+        135.8,
+        98.0,
+        146.2,
+        150.0
+      ]
+    },
+    {
+      "id": "P8B5",
+      "page": 5,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 0,
+      "bounds_mm": [
+        173.8,
+        98.0,
+        184.2,
+        150.0
+      ]
+    },
+    {
+      "id": "P7A",
+      "page": 5,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 1,
+      "bounds_mm": [
+        20.0,
+        190.0,
+        46.0,
+        238.0
+      ]
+    },
+    {
+      "id": "P7B",
+      "page": 5,
+      "face_count": 1,
+      "glue_tabs": 1,
+      "fold_lines": 1,
+      "bounds_mm": [
+        64.0,
+        190.0,
+        90.0,
+        238.0
+      ]
+    },
+    {
+      "id": "P7C",
+      "page": 5,
+      "face_count": 8,
+      "glue_tabs": 11,
+      "fold_lines": 18,
+      "bounds_mm": [
+        104.0,
+        196.0,
+        180.638,
+        223.0
+      ]
+    },
+    {
+      "id": "P7D",
+      "page": 5,
+      "face_count": 1,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bounds_mm": [
+        108.191,
+        231.191,
+        129.809,
+        252.809
+      ]
+    }
+  ],
+  "island_notes": "face_count per island counts designed paper panels. glue_tabs includes surface matches. P4S is the removable socket post.",
+  "files": {
+    "color_pdf": "papercraft_a4_color.pdf",
+    "coloring_pdf": "papercraft_a4_coloring.pdf",
+    "preview_sheet": "preview_sheet.png",
+    "assembly_guide": "assembly_guide.png",
+    "guide_pdf": "assembly_guide.pdf",
+    "model": "dragon_boat.glb"
+  },
+  "print_files": {
+    "dragon_boat_color.pdf": {
+      "pages": 5,
+      "mm": [
+        210,
+        297
+      ],
+      "px": [
+        2480,
+        3508
+      ],
+      "rulers_mm": [
+        49.96,
+        49.96,
+        49.96,
+        49.96,
+        49.96
+      ],
+      "sha256": "fdeed9fd1dc30a2336877991856a43c336ed72ce3a5c72c391624352a56042c0"
+    },
+    "dragon_boat_color_letter.pdf": {
+      "pages": 5,
+      "mm": [
+        215.9,
+        279.4
+      ],
+      "px": [
+        2550,
+        3300
+      ],
+      "rulers_mm": [
+        49.953,
+        49.953,
+        49.953,
+        49.953,
+        49.953
+      ],
+      "sha256": "2648a4c85aaeff2e9809e574c442976ff6b35cf44394536dc51bb9877c334978"
+    },
+    "dragon_boat_coloring.pdf": {
+      "pages": 5,
+      "mm": [
+        210,
+        297
+      ],
+      "px": [
+        2480,
+        3508
+      ],
+      "rulers_mm": [
+        49.96,
+        49.96,
+        49.96,
+        49.96,
+        49.96
+      ],
+      "sha256": "78f02a1a2d661d7ce20343a1d87f3f502f29d1797542297c3932c9572362dafd"
+    },
+    "dragon_boat_coloring_letter.pdf": {
+      "pages": 5,
+      "mm": [
+        215.9,
+        279.4
+      ],
+      "px": [
+        2550,
+        3300
+      ],
+      "rulers_mm": [
+        49.953,
+        49.953,
+        49.953,
+        49.953,
+        49.953
+      ],
+      "sha256": "f346141c4318d243a31d99baf57fe1e0207415bb63f078a7783d3e10329fc4d1"
+    },
+    "assembly_guide.pdf": {
+      "pages": 4,
+      "mm": [
+        210,
+        297
+      ],
+      "px": [
+        2480,
+        3508
+      ],
+      "rulers_mm": [],
+      "sha256": "d679bad20315ec51813a04ab40bb28e06e350c6c8ae56a97494757f461468213"
+    },
+    "assembly_guide_letter.pdf": {
+      "pages": 4,
+      "mm": [
+        215.9,
+        279.4
+      ],
+      "px": [
+        2550,
+        3300
+      ],
+      "rulers_mm": [],
+      "sha256": "3df4124b30d708bb6de480be8a81e913f3b7a67c10c073074619a2d28a0d5be8"
+    }
+  }
+}

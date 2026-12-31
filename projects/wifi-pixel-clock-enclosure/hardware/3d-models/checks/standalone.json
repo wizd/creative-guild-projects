@@ -1,0 +1,11 @@
+{
+  "default_build": true,
+  "stl_relative_volume_difference_percent": {
+    "diffuser": 1e-07,
+    "diffuser_frame": 0.000119,
+    "front_frame": 2.07e-05,
+    "rear_shell": 8.7e-06,
+    "stand_left": 1.27e-05,
+    "stand_right": 1.27e-05
+  }
+}

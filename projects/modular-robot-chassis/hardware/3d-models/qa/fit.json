@@ -1,0 +1,9 @@
+{
+  "reference_only": true,
+  "printed_step_files": 12,
+  "free_grid_holes": 128,
+  "narrow_pairs": 58,
+  "overlaps_mm3": [],
+  "track_mm": 182.8,
+  "nominal_ground_z": -37.65
+}

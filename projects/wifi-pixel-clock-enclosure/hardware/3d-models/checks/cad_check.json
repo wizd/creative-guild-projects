@@ -1,0 +1,337 @@
+{
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "parts": [
+    {
+      "name": "front_frame",
+      "size_mm": [
+        180.0,
+        180.0,
+        14.0
+      ],
+      "watertight": true,
+      "triangles": 5544,
+      "volume_cm3": 61.561,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 2.33,
+        "p5": 5.2,
+        "median": 7.7,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 15.6,
+      "bed_contact_mm2": 6187.8,
+      "issues": []
+    },
+    {
+      "name": "diffuser",
+      "size_mm": [
+        164.0,
+        164.0,
+        1.6
+      ],
+      "watertight": true,
+      "triangles": 524,
+      "volume_cm3": 42.984,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 4.97,
+        "p5": 34.78,
+        "median": 111.58,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 26865.1,
+      "issues": []
+    },
+    {
+      "name": "diffuser_frame",
+      "size_mm": [
+        164.0,
+        164.0,
+        7.0
+      ],
+      "watertight": true,
+      "triangles": 136716,
+      "volume_cm3": 57.926,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.4,
+        "p5": 1.4,
+        "median": 1.4,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 8275.2,
+      "issues": []
+    },
+    {
+      "name": "rear_shell",
+      "size_mm": [
+        180.0,
+        180.0,
+        24.8
+      ],
+      "watertight": true,
+      "triangles": 56064,
+      "volume_cm3": 141.52,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.5,
+        "p5": 2.2,
+        "median": 36.56,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 335.8,
+      "bed_contact_mm2": 31507.6,
+      "issues": []
+    },
+    {
+      "name": "stand_left",
+      "size_mm": [
+        46.31,
+        82.0,
+        16.0
+      ],
+      "watertight": true,
+      "triangles": 3596,
+      "volume_cm3": 15.823,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 4.74,
+        "p5": 4.92,
+        "median": 9.25,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 62.9,
+      "bed_contact_mm2": 886.3,
+      "issues": []
+    },
+    {
+      "name": "stand_right",
+      "size_mm": [
+        46.31,
+        82.0,
+        16.0
+      ],
+      "watertight": true,
+      "triangles": 3596,
+      "volume_cm3": 15.823,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 4.74,
+        "p5": 4.92,
+        "median": 9.25,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 62.9,
+      "bed_contact_mm2": 886.3,
+      "issues": []
+    }
+  ],
+  "fit": [
+    {
+      "a": "front_frame",
+      "b": "diffuser",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        16.0,
+        -13.0,
+        -81.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "front_frame",
+      "b": "diffuser_frame",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.3,
+      "closest_at": [
+        81.7,
+        -8.2,
+        -78.7
+      ]
+    },
+    {
+      "a": "front_frame",
+      "b": "rear_shell",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        49.2,
+        -9.8,
+        -88.5
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "front_frame",
+      "b": "stand_left",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -49.8,
+        -12.9,
+        -90.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "front_frame",
+      "b": "stand_right",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        57.2,
+        -14.2,
+        -90.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "diffuser",
+      "b": "diffuser_frame",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -30.9,
+        -11.4,
+        9.9
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "diffuser",
+      "b": "rear_shell",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 6.124,
+      "closest_at": [
+        82.0,
+        -11.4,
+        -25.6
+      ]
+    },
+    {
+      "a": "diffuser",
+      "b": "stand_left",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 2.901,
+      "closest_at": [
+        -61.7,
+        -13.0,
+        -81.9
+      ]
+    },
+    {
+      "a": "diffuser",
+      "b": "stand_right",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 2.878,
+      "closest_at": [
+        53.0,
+        -13.0,
+        -82.0
+      ]
+    },
+    {
+      "a": "diffuser_frame",
+      "b": "rear_shell",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.6,
+      "closest_at": [
+        80.6,
+        -4.4,
+        -67.6
+      ]
+    },
+    {
+      "a": "diffuser_frame",
+      "b": "stand_left",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 4.33,
+      "closest_at": [
+        -62.8,
+        -11.4,
+        -82.0
+      ]
+    },
+    {
+      "a": "diffuser_frame",
+      "b": "stand_right",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 4.366,
+      "closest_at": [
+        58.3,
+        -11.4,
+        -81.9
+      ]
+    },
+    {
+      "a": "rear_shell",
+      "b": "stand_left",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -52.6,
+        5.9,
+        -90.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "rear_shell",
+      "b": "stand_right",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        49.8,
+        0.8,
+        -90.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    }
+  ]
+}

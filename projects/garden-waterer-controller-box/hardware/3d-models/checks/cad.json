@@ -1,0 +1,109 @@
+{
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "parts": [
+    {
+      "name": "base",
+      "size_mm": [
+        120.0,
+        80.0,
+        46.0
+      ],
+      "watertight": true,
+      "triangles": 36732,
+      "volume_cm3": 97.337,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.99,
+        "p5": 2.0,
+        "median": 3.6,
+        "thin_share": 0.001
+      },
+      "overhang_mm2": 592.9,
+      "bed_contact_mm2": 9364.2,
+      "issues": []
+    },
+    {
+      "name": "clear_lid",
+      "size_mm": [
+        120.0,
+        80.0,
+        4.0
+      ],
+      "watertight": true,
+      "triangles": 17016,
+      "volume_cm3": 32.504,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 3.86,
+        "p5": 5.98,
+        "median": 53.2,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 8134.7,
+      "issues": []
+    },
+    {
+      "name": "din_clip",
+      "size_mm": [
+        7.45,
+        66.0,
+        26.0
+      ],
+      "watertight": true,
+      "triangles": 1588,
+      "volume_cm3": 7.002,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 2.4,
+        "p5": 2.4,
+        "median": 3.6,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 34.5,
+      "bed_contact_mm2": 254.8,
+      "issues": []
+    }
+  ],
+  "fit": [
+    {
+      "a": "base",
+      "b": "clear_lid",
+      "interference_mm3": -0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        56.1,
+        38.0,
+        46.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "base",
+      "b": "din_clip",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        21.0,
+        -2.4,
+        0.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    }
+  ]
+}

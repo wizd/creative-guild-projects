@@ -1,0 +1,233 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-4b4044b5/work/build",
+ "params": {
+  "width": 100.0,
+  "depth": 100.0,
+  "height": 120.0,
+  "corner": 12.5,
+  "base_h": 54.0,
+  "wall": 3.0,
+  "floor": 2.4,
+  "gasket": 0.75,
+  "deck": 3.0,
+  "pot_id": 80.0,
+  "pot_wall": 2.0,
+  "pot_gap": 1.0,
+  "collar_wall": 1.6,
+  "wet_front": -14.0,
+  "partition": 4.6,
+  "dry_r": 6.5,
+  "ledge": 2.0,
+  "ledge_h": 1.6,
+  "lid_thick": 1.8,
+  "lid_drop": 0.4,
+  "lid_gap": 0.35,
+  "corner_fix": 41.5,
+  "front_x": 39.5,
+  "front_y": -44.5,
+  "side_fix_x": 45.0,
+  "side_fix_y": -20.5,
+  "boss_r": 4.5,
+  "flute_count": 36,
+  "flute_depth": 0.85,
+  "rim_bevel": 0.18,
+  "deck_round": 0.7,
+  "bottom_bevel": 1.25,
+  "seam_bevel": 0.4,
+  "panel_y": -31.7,
+  "ticks": 6,
+  "tick_spacing": 6.0,
+  "tick_first": 14.0,
+  "tick_y": 28.0,
+  "tick_length": 6.0,
+  "engraving": 0.55,
+  "tick_thick": 1.0,
+  "logo_z": 45.0,
+  "logo_scale": 1.0,
+  "pilot": 2.4,
+  "pilot_depth": 12.0,
+  "bolt_clear": 3.5,
+  "head_r": 3.25,
+  "screen_w": 24.0,
+  "screen_h": 14.0,
+  "screen_z": 26.0,
+  "screen_r": 2.0,
+  "lens_w": 34.0,
+  "lens_h": 23.0,
+  "lens_r": 3.0,
+  "recess": 1.0,
+  "gauge_w": 9.0,
+  "gauge_h": 39.0,
+  "gauge_z": 27.0,
+  "gauge_r": 4.0,
+  "glass_w": 18.0,
+  "glass_h": 47.0,
+  "glass_r": 4.5,
+  "usb_w": 11.8,
+  "usb_h": 6.2,
+  "usb_z": 17.0,
+  "usb_r": 2.6,
+  "probe_d": 8.4,
+  "probe_z": 36.0,
+  "pump_lead": 4.2,
+  "lead_x": 26.0,
+  "lead_z": 48.2,
+  "min_skin": 1.2,
+  "pcb_x": 24.5,
+  "pcb_w": 18.0,
+  "pcb_d": 24.0,
+  "pcb_lift": 3.0,
+  "pcb_stop": 2.0,
+  "pump_w": 23.0,
+  "pump_d": 32.0,
+  "outlet_offset": 8.0,
+  "pump_y": 0.0,
+  "pump_x": 0.0,
+  "guide": 1.8,
+  "guide_h": 4.0,
+  "guide_len": 10.0,
+  "fit": 0.6,
+  "hose_bore": 7.2,
+  "fill_y": 26.0,
+  "fill_bore": 16.0,
+  "foot_x": 21.0,
+  "foot_y": 17.0,
+  "foot_w": 9.0,
+  "foot_d": 17.0,
+  "foot_r": 3.0,
+  "foot_h": 4.0
+ },
+ "parts": {
+  "lower_base": {
+   "stl": "parts/lower_base.stl",
+   "step": "parts/lower_base.step",
+   "color": "#EADFC9"
+  },
+  "upper_cover": {
+   "stl": "parts/upper_cover.stl",
+   "step": "parts/upper_cover.step",
+   "color": "#659889"
+  },
+  "tank_lid": {
+   "stl": "parts/tank_lid.stl",
+   "step": "parts/tank_lid.step",
+   "color": "#F0AD5F"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "parts": [
+   {
+    "name": "lower_base",
+    "size_mm": [
+     100.0,
+     100.0,
+     54.0
+    ],
+    "watertight": true,
+    "triangles": 17486,
+    "volume_cm3": 126.022,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.75,
+     "p5": 2.6,
+     "median": 4.66,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 289.3,
+    "bed_contact_mm2": 9397.4,
+    "issues": []
+   },
+   {
+    "name": "upper_cover",
+    "size_mm": [
+     100.0,
+     100.0,
+     65.25
+    ],
+    "watertight": true,
+    "triangles": 23728,
+    "volume_cm3": 65.686,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 1.63,
+     "median": 2.41,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 9415.4,
+    "issues": []
+   },
+   {
+    "name": "tank_lid",
+    "size_mm": [
+     93.3,
+     60.3,
+     1.8
+    ],
+    "watertight": true,
+    "triangles": 1548,
+    "volume_cm3": 9.096,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.88,
+     "p5": 12.54,
+     "median": 34.28,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 5053.6,
+    "issues": []
+   }
+  ],
+  "fit": [
+   {
+    "a": "lower_base",
+    "b": "upper_cover",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.75,
+    "closest_at": [
+     -48.2,
+     -23.9,
+     54.0
+    ]
+   },
+   {
+    "a": "lower_base",
+    "b": "tank_lid",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -45.7,
+     28.4,
+     51.8
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "upper_cover",
+    "b": "tank_lid",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.15,
+    "closest_at": [
+     31.4,
+     44.7,
+     54.8
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

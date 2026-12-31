@@ -1,0 +1,251 @@
+{
+  "ok": true,
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": [],
+  "max_seam_delta_mm": 0.0,
+  "total_cut_pieces": 12,
+  "dxf_check": {
+    "exists": true,
+    "polylines": 825,
+    "lines": 0,
+    "splines": 0,
+    "layers_found": [
+      "0",
+      "1",
+      "11",
+      "15",
+      "16",
+      "17",
+      "18",
+      "4",
+      "7",
+      "8"
+    ]
+  },
+  "sim_summary": {
+    "ok": true,
+    "note": "Qualitative Blender Cloth+Pressure preview (trend-level only; physical stuffing test still required)",
+    "pressure": 0.22,
+    "frames": 20,
+    "target_dims_mm": [
+      272.7,
+      272.7,
+      300.0
+    ],
+    "inflated_dims_mm": [
+      267.8,
+      267.8,
+      306.8
+    ],
+    "delta_w_pct": -1.79,
+    "delta_d_pct": -1.79,
+    "delta_h_pct": 2.26,
+    "glb": "../model_inflated.glb"
+  },
+  "pieces": [
+    {
+      "id": "P01",
+      "name": "Smile",
+      "min_channel_width_mm": 80.5,
+      "min_inner_radius_mm": 104.9,
+      "distortion": {
+        "min_stretch": 0.955,
+        "max_stretch": 1.079,
+        "max_angle_deg": 4.5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P02",
+      "name": "Side A",
+      "min_channel_width_mm": 80.5,
+      "min_inner_radius_mm": 104.9,
+      "distortion": {
+        "min_stretch": 0.955,
+        "max_stretch": 1.08,
+        "max_angle_deg": 4.5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P03",
+      "name": "Back A",
+      "min_channel_width_mm": 80.5,
+      "min_inner_radius_mm": 104.9,
+      "distortion": {
+        "min_stretch": 0.955,
+        "max_stretch": 1.079,
+        "max_angle_deg": 4.5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P04",
+      "name": "Side A",
+      "min_channel_width_mm": 80.5,
+      "min_inner_radius_mm": 104.9,
+      "distortion": {
+        "min_stretch": 0.955,
+        "max_stretch": 1.08,
+        "max_angle_deg": 4.5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P05",
+      "name": "Front 4A",
+      "min_channel_width_mm": 31.84,
+      "min_inner_radius_mm": 12.3,
+      "distortion": {
+        "min_stretch": 0.989,
+        "max_stretch": 1.031,
+        "max_angle_deg": 0.8
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P06",
+      "name": "Rear 4A",
+      "min_channel_width_mm": 31.84,
+      "min_inner_radius_mm": 12.3,
+      "distortion": {
+        "min_stretch": 0.989,
+        "max_stretch": 1.031,
+        "max_angle_deg": 0.8
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P07",
+      "name": "Frown",
+      "min_channel_width_mm": 80.5,
+      "min_inner_radius_mm": 104.9,
+      "distortion": {
+        "min_stretch": 0.955,
+        "max_stretch": 1.079,
+        "max_angle_deg": 4.5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P08",
+      "name": "Side B",
+      "min_channel_width_mm": 80.5,
+      "min_inner_radius_mm": 104.9,
+      "distortion": {
+        "min_stretch": 0.955,
+        "max_stretch": 1.079,
+        "max_angle_deg": 4.5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P09",
+      "name": "Back B",
+      "min_channel_width_mm": 80.5,
+      "min_inner_radius_mm": 104.9,
+      "distortion": {
+        "min_stretch": 0.955,
+        "max_stretch": 1.079,
+        "max_angle_deg": 4.5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P10",
+      "name": "Side B",
+      "min_channel_width_mm": 80.5,
+      "min_inner_radius_mm": 104.9,
+      "distortion": {
+        "min_stretch": 0.955,
+        "max_stretch": 1.079,
+        "max_angle_deg": 4.5
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P11",
+      "name": "Front 4B",
+      "min_channel_width_mm": 31.84,
+      "min_inner_radius_mm": 12.3,
+      "distortion": {
+        "min_stretch": 0.989,
+        "max_stretch": 1.031,
+        "max_angle_deg": 0.8
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P12",
+      "name": "Rear 4B",
+      "min_channel_width_mm": 31.84,
+      "min_inner_radius_mm": 12.3,
+      "distortion": {
+        "min_stretch": 0.989,
+        "max_stretch": 1.031,
+        "max_angle_deg": 0.8
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "comparison_only": {
+    "ok": true,
+    "note": "Qualitative Blender Cloth+Pressure preview (trend-level only; physical stuffing test still required)",
+    "pressure": 0.45,
+    "frames": 20,
+    "target_dims_mm": [
+      272.7,
+      272.7,
+      300.0
+    ],
+    "inflated_dims_mm": [
+      290.0,
+      290.0,
+      327.0
+    ],
+    "delta_w_pct": 6.37,
+    "delta_d_pct": 6.37,
+    "delta_h_pct": 9.01,
+    "glb": null
+  },
+  "independent_readback": [
+    {
+      "layout": "patterns",
+      "contours": 12,
+      "min_gap_mm": 5.9976,
+      "min_allowance_mm": 6.99991,
+      "max_plt_vertex_difference_mm": 0.01747,
+      "max_remeasured_dxf_pair_error_mm": 4.1e-05
+    },
+    {
+      "layout": "A_pink",
+      "contours": 6,
+      "min_gap_mm": 5.9976,
+      "min_allowance_mm": 6.99991,
+      "max_plt_vertex_difference_mm": 0.01747
+    },
+    {
+      "layout": "B_violet",
+      "contours": 6,
+      "min_gap_mm": 5.9976,
+      "min_allowance_mm": 6.99991,
+      "max_plt_vertex_difference_mm": 0.01747
+    }
+  ],
+  "A4_pages_verified": 12,
+  "100mm_vector_bars_verified": 12
+}

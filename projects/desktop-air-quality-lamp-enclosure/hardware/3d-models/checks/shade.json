@@ -1,0 +1,29 @@
+{
+ "ok": true,
+ "errors": 0,
+ "warnings": 0,
+ "parts": [
+  {
+   "name": "shade",
+   "size_mm": [
+    105.99,
+    105.96,
+    64.6
+   ],
+   "watertight": true,
+   "triangles": 36032,
+   "volume_cm3": 16.149,
+   "bodies": 1,
+   "wall_mm": {
+    "min": 0.6,
+    "p5": 0.6,
+    "median": 0.6,
+    "thin_share": 0.0
+   },
+   "overhang_mm2": 125.7,
+   "bed_contact_mm2": 3149.7,
+   "issues": []
+  }
+ ],
+ "fit": []
+}

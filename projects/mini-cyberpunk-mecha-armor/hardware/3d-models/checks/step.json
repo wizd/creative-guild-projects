@@ -1,0 +1,110 @@
+{
+  "chest": {
+    "volume_mm3": 20474.834,
+    "rel_error": 8e-06
+  },
+  "back": {
+    "volume_mm3": 18233.483,
+    "rel_error": 2.8e-05
+  },
+  "shield": {
+    "volume_mm3": 2656.798,
+    "rel_error": 7.6e-05
+  },
+  "reactor": {
+    "volume_mm3": 781.688,
+    "rel_error": 0.000399
+  },
+  "helmet": {
+    "volume_mm3": 9464.866,
+    "rel_error": 1.4e-05
+  },
+  "mask": {
+    "volume_mm3": 1821.853,
+    "rel_error": 8e-05
+  },
+  "antenna": {
+    "volume_mm3": 142.756,
+    "rel_error": 0.001711
+  },
+  "P_yoke": {
+    "volume_mm3": 4694.846,
+    "rel_error": 3.3e-05
+  },
+  "N_yoke": {
+    "volume_mm3": 4694.882,
+    "rel_error": 2.5e-05
+  },
+  "P_upper": {
+    "volume_mm3": 3836.011,
+    "rel_error": 3e-06
+  },
+  "N_upper": {
+    "volume_mm3": 3836.011,
+    "rel_error": 3e-06
+  },
+  "P_gauntlet": {
+    "volume_mm3": 6868.146,
+    "rel_error": 2.1e-05
+  },
+  "N_gauntlet": {
+    "volume_mm3": 6868.146,
+    "rel_error": 2.1e-05
+  },
+  "P_thigh": {
+    "volume_mm3": 6731.744,
+    "rel_error": 3.8e-05
+  },
+  "N_thigh": {
+    "volume_mm3": 6731.744,
+    "rel_error": 3.8e-05
+  },
+  "P_shin": {
+    "volume_mm3": 8402.792,
+    "rel_error": 2.5e-05
+  },
+  "N_shin": {
+    "volume_mm3": 8402.792,
+    "rel_error": 2.5e-05
+  },
+  "P_claw": {
+    "volume_mm3": 1503.573,
+    "rel_error": 0.000284
+  },
+  "N_claw": {
+    "volume_mm3": 1503.573,
+    "rel_error": 0.000284
+  },
+  "P_greave": {
+    "volume_mm3": 780.712,
+    "rel_error": 0.000368
+  },
+  "N_greave": {
+    "volume_mm3": 780.712,
+    "rel_error": 0.000368
+  },
+  "P_boot": {
+    "volume_mm3": 8650.292,
+    "rel_error": 3.4e-05
+  },
+  "N_boot": {
+    "volume_mm3": 8650.292,
+    "rel_error": 3.4e-05
+  },
+  "P_dummy_drive": {
+    "volume_mm3": 4093.011,
+    "rel_error": 0.000247
+  },
+  "N_dummy_drive": {
+    "volume_mm3": 4093.011,
+    "rel_error": 0.000247
+  },
+  "P_dummy_eye": {
+    "volume_mm3": 153.293,
+    "rel_error": 0.001909
+  },
+  "N_dummy_eye": {
+    "volume_mm3": 153.293,
+    "rel_error": 0.001909
+  }
+}

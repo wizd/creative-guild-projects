@@ -1,0 +1,50 @@
+{
+  "caster_block": {
+    "volume_diff_mm3": 0.0,
+    "size_diff_mm": 0.0
+  },
+  "deck_lower": {
+    "volume_diff_mm3": 0.0,
+    "size_diff_mm": 0.0
+  },
+  "deck_upper": {
+    "volume_diff_mm3": 0.0,
+    "size_diff_mm": 0.0
+  },
+  "hub_L": {
+    "volume_diff_mm3": 0.0,
+    "size_diff_mm": 0.0
+  },
+  "hub_R": {
+    "volume_diff_mm3": 0.0,
+    "size_diff_mm": 0.0
+  },
+  "ir_L": {
+    "volume_diff_mm3": 0.0,
+    "size_diff_mm": 0.0
+  },
+  "ir_R": {
+    "volume_diff_mm3": 0.0,
+    "size_diff_mm": 0.0
+  },
+  "line_L": {
+    "volume_diff_mm3": 0.0,
+    "size_diff_mm": 0.0
+  },
+  "line_R": {
+    "volume_diff_mm3": 0.0,
+    "size_diff_mm": 0.0
+  },
+  "motor_L": {
+    "volume_diff_mm3": 0.0,
+    "size_diff_mm": 0.0
+  },
+  "motor_R": {
+    "volume_diff_mm3": 0.0,
+    "size_diff_mm": 0.0
+  },
+  "sonar": {
+    "volume_diff_mm3": 0.0,
+    "size_diff_mm": 0.0
+  }
+}

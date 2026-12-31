@@ -1,0 +1,58 @@
+{
+  "drawer | 0..50 mm": {
+    "samples": 51,
+    "max_mm3": 0.0
+  },
+  "lid | 0..100 degrees": {
+    "samples": 101,
+    "max_mm3": 0.0
+  },
+  "axle": {
+    "samples": 1,
+    "max_mm3": 0.0
+  },
+  "grid (70, 0, 0)": {
+    "samples": 9,
+    "max_mm3": 0.0
+  },
+  "key_side insertion": {
+    "samples": 42,
+    "max_mm3": 0.0
+  },
+  "grid (0, 50, 0)": {
+    "samples": 9,
+    "max_mm3": 0.0
+  },
+  "key_left insertion": {
+    "samples": 42,
+    "max_mm3": 0.0
+  },
+  "key_right insertion": {
+    "samples": 42,
+    "max_mm3": 0.0
+  },
+  "grid (0, 0, 40)": {
+    "samples": 9,
+    "max_mm3": 0.0
+  },
+  "paper | fitted, 20 mm drawer extension or open lid": {
+    "samples": 78,
+    "max_mm3": 0.0
+  },
+  "16 mm gauge | all cells": {
+    "samples": 7,
+    "max_mm3": 0.0
+  },
+  "drawer | 76x54x44, n=2": {
+    "samples": 15,
+    "max_mm3": 0.0
+  },
+  "flip | 76x54x44, n=2": {
+    "samples": 10,
+    "max_mm3": 0.0
+  },
+  "none | 76x54x44, n=2": {
+    "samples": 6,
+    "max_mm3": 0.0
+  }
+}

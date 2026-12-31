@@ -1,0 +1,214 @@
+{
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "parts": [
+    {
+      "name": "bin",
+      "size_mm": [
+        70.0,
+        50.0,
+        41.6
+      ],
+      "watertight": true,
+      "triangles": 2682,
+      "volume_cm3": 45.561,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.15,
+        "p5": 1.4,
+        "median": 4.7,
+        "thin_share": 0.006
+      },
+      "overhang_mm2": 0.3,
+      "bed_contact_mm2": 3278.6,
+      "issues": []
+    },
+    {
+      "name": "lid",
+      "size_mm": [
+        52.4,
+        45.8,
+        6.6
+      ],
+      "watertight": true,
+      "triangles": 988,
+      "volume_cm3": 5.512,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.37,
+        "p5": 2.84,
+        "median": 32.86,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 2395.5,
+      "issues": []
+    },
+    {
+      "name": "key_left",
+      "size_mm": [
+        4.6,
+        12.0,
+        4.8
+      ],
+      "watertight": true,
+      "triangles": 36,
+      "volume_cm3": 0.221,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.72,
+        "p5": 2.12,
+        "median": 4.6,
+        "thin_share": 0.006
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 55.2,
+      "issues": []
+    },
+    {
+      "name": "key_side",
+      "size_mm": [
+        4.6,
+        12.0,
+        4.8
+      ],
+      "watertight": true,
+      "triangles": 36,
+      "volume_cm3": 0.221,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.72,
+        "p5": 2.12,
+        "median": 4.6,
+        "thin_share": 0.006
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 55.2,
+      "issues": []
+    },
+    {
+      "name": "key_right",
+      "size_mm": [
+        4.6,
+        12.0,
+        4.8
+      ],
+      "watertight": true,
+      "triangles": 36,
+      "volume_cm3": 0.221,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.72,
+        "p5": 2.12,
+        "median": 4.6,
+        "thin_share": 0.006
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 55.2,
+      "issues": []
+    }
+  ],
+  "fit": [
+    {
+      "a": "bin",
+      "b": "lid",
+      "interference_mm3": -0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -16.3,
+        -18.4,
+        37.8
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "bin",
+      "b": "key_left",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -32.3,
+        23.2,
+        27.6
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "bin",
+      "b": "key_side",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        34.0,
+        1.0,
+        27.6
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "bin",
+      "b": "key_right",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.146,
+      "closest_at": [
+        33.2,
+        22.6,
+        27.6
+      ]
+    },
+    {
+      "a": "lid",
+      "b": "key_left",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 2.607,
+      "closest_at": [
+        -26.2,
+        21.4,
+        38.7
+      ]
+    },
+    {
+      "a": "lid",
+      "b": "key_side",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 6.4,
+      "closest_at": [
+        26.2,
+        0.7,
+        39.0
+      ]
+    },
+    {
+      "a": "lid",
+      "b": "key_right",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 2.619,
+      "closest_at": [
+        26.2,
+        21.4,
+        38.4
+      ]
+    }
+  ]
+}

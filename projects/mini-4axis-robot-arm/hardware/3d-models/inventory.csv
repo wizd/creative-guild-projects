@@ -1,0 +1,224 @@
+﻿Part,Type,Parent,LocalX_mm,LocalY_mm,LocalZ_mm,Faces,Triangles,Material
+A_Deck_M3_0,H,K04,5.7,5.7,13.995,1002,2108,06 Steel   /   turned
+A_Deck_M3_1,H,K04,5.7,5.7,13.995,1002,2108,06 Steel   /   turned
+A_Deck_M3_2,H,K04,5.7,5.7,13.995,1002,2108,06 Steel   /   turned
+A_Deck_M3_3,H,K04,5.7,5.7,13.995,1002,2108,06 Steel   /   turned
+A_Drive_-7,H,J1_Yaw,3.7,3.7,8.095,930,1964,06 Steel   /   turned
+A_Drive_0,H,J1_Yaw,3.7,3.7,9.295,930,1964,06 Steel   /   turned
+A_Drive_7,H,J1_Yaw,3.7,3.7,8.095,930,1964,06 Steel   /   turned
+A_PivotAnchor_-19,H,J1_Yaw,5.7,5.7,15.995,1002,2108,06 Steel   /   turned
+A_PivotAnchor_14,H,J1_Yaw,5.7,5.7,15.995,1002,2108,06 Steel   /   turned
+B_Center2,H,J2_Lift,4.72,10.452,4.72,1002,2108,06 Steel   /   turned
+B_Center3,H,J2_Lift,4.72,10.452,4.72,1002,2108,06 Steel   /   turned
+B_Horn2_-7,H,J2_Lift,3.7,11.895,3.7,930,1964,06 Steel   /   turned
+B_Horn2_7,H,J2_Lift,3.7,11.895,3.7,930,1964,06 Steel   /   turned
+B_Horn3_103,H,J2_Lift,3.7,11.895,3.7,930,1964,06 Steel   /   turned
+B_Horn3_89,H,J2_Lift,3.7,11.895,3.7,930,1964,06 Steel   /   turned
+B_IdlerM3_2,H,J2_Lift,5.7,15.995,5.7,1002,2108,06 Steel   /   turned
+B_IdlerM3_3,H,J2_Lift,5.7,15.995,5.7,1002,2108,06 Steel   /   turned
+B_Tie_28_-1,H,J2_Lift,5.7,17.995,5.7,1002,2108,06 Steel   /   turned
+B_Tie_28_1,H,J2_Lift,5.7,17.995,5.7,1002,2108,06 Steel   /   turned
+B_Tie_70_-1,H,J2_Lift,5.7,17.995,5.7,1002,2108,06 Steel   /   turned
+B_Tie_70_1,H,J2_Lift,5.7,17.995,5.7,1002,2108,06 Steel   /   turned
+Base_Code,A,K04,11.815,0.98,4.397,349,740,09 Polar   /   print
+Base_Index,A,K04,1.293,0.166,3.733,6,12,08 Traffic   /   enamel
+Base_Signature,A,K04,21.055,7.806,1.987,952,2076,09 Polar   /   print
+C_Cuff_M3_0,H,J3_Flex,17.995,5.7,5.7,1002,2108,06 Steel   /   turned
+C_Cuff_M3_1,H,J3_Flex,17.995,5.7,5.7,1002,2108,06 Steel   /   turned
+C_Cuff_M3_2,H,J3_Flex,17.995,5.7,5.7,1002,2108,06 Steel   /   turned
+C_Cuff_M3_3,H,J3_Flex,17.995,5.7,5.7,1002,2108,06 Steel   /   turned
+Chevrons_0,A,J2_Lift,7.0,0.05,3.3,6,12,02 Ultramarine   /   PLA
+Chevrons_1,A,J2_Lift,7.0,0.05,3.3,6,12,02 Ultramarine   /   PLA
+Chevrons_2,A,J2_Lift,7.0,0.05,3.3,6,12,08 Traffic   /   enamel
+D_Clamp_0_-5.9,H,Slide_A,15.995,5.7,5.7,1002,2108,06 Steel   /   turned
+D_Clamp_0_5.9,H,Slide_A,15.995,5.7,5.7,1002,2108,06 Steel   /   turned
+D_Clamp_1_-5.9,H,Slide_B,15.995,5.7,5.7,1002,2108,06 Steel   /   turned
+D_Clamp_1_5.9,H,Slide_B,15.995,5.7,5.7,1002,2108,06 Steel   /   turned
+D_Horn_-7,H,J4_Roll,10.135,4.1,4.1,930,1964,06 Steel   /   turned
+D_Horn_0,H,J4_Roll,11.435,4.1,4.1,930,1964,06 Steel   /   turned
+D_Horn_7,H,J4_Roll,10.135,4.1,4.1,930,1964,06 Steel   /   turned
+Datum,A,J1_Yaw,4.0,5.0,0.06,5,8,08 Traffic   /   enamel
+Dial_01,A,K04,0.541,2.568,0.05,6,12,05 Frost   /   silver PLA
+Dial_02,A,K04,0.758,2.567,0.05,6,12,05 Frost   /   silver PLA
+Dial_03,A,K04,2.025,5.384,0.05,6,12,09 Polar   /   print
+Dial_04,A,K04,1.173,2.506,0.05,6,12,05 Frost   /   silver PLA
+Dial_05,A,K04,1.368,2.446,0.05,6,12,05 Frost   /   silver PLA
+Dial_06,A,K04,3.263,5.002,0.05,6,12,09 Polar   /   print
+Dial_07,A,K04,1.725,2.272,0.05,6,12,05 Frost   /   silver PLA
+Dial_08,A,K04,1.884,2.159,0.05,6,12,05 Frost   /   silver PLA
+Dial_09,A,K04,4.278,4.278,0.05,6,12,09 Polar   /   print
+Dial_10,A,K04,2.159,1.884,0.05,6,12,05 Frost   /   silver PLA
+Dial_11,A,K04,2.272,1.725,0.05,6,12,05 Frost   /   silver PLA
+Dial_12,A,K04,5.002,3.263,0.05,6,12,09 Polar   /   print
+Dial_13,A,K04,2.446,1.368,0.05,6,12,05 Frost   /   silver PLA
+Dial_14,A,K04,2.506,1.173,0.05,6,12,05 Frost   /   silver PLA
+Dial_15,A,K04,5.384,2.025,0.05,6,12,09 Polar   /   print
+Dial_16,A,K04,2.567,0.758,0.05,6,12,05 Frost   /   silver PLA
+Dial_17,A,K04,2.568,0.541,0.05,6,12,05 Frost   /   silver PLA
+Dial_19,A,K04,2.568,0.541,0.05,6,12,05 Frost   /   silver PLA
+Dial_20,A,K04,2.567,0.758,0.05,6,12,05 Frost   /   silver PLA
+Dial_21,A,K04,5.384,2.025,0.05,6,12,09 Polar   /   print
+Dial_22,A,K04,2.506,1.173,0.05,6,12,05 Frost   /   silver PLA
+Dial_23,A,K04,2.446,1.368,0.05,6,12,05 Frost   /   silver PLA
+Dial_24,A,K04,5.002,3.263,0.05,6,12,09 Polar   /   print
+Dial_25,A,K04,2.272,1.725,0.05,6,12,05 Frost   /   silver PLA
+Dial_26,A,K04,2.159,1.884,0.05,6,12,05 Frost   /   silver PLA
+Dial_27,A,K04,4.278,4.278,0.05,6,12,09 Polar   /   print
+Dial_28,A,K04,1.884,2.159,0.05,6,12,05 Frost   /   silver PLA
+Dial_29,A,K04,1.725,2.272,0.05,6,12,05 Frost   /   silver PLA
+Dial_30,A,K04,3.263,5.002,0.05,6,12,09 Polar   /   print
+Dial_31,A,K04,1.368,2.446,0.05,6,12,05 Frost   /   silver PLA
+Dial_32,A,K04,1.173,2.506,0.05,6,12,05 Frost   /   silver PLA
+Dial_33,A,K04,2.025,5.384,0.05,6,12,09 Polar   /   print
+Dial_34,A,K04,0.758,2.567,0.05,6,12,05 Frost   /   silver PLA
+Dial_35,A,K04,0.541,2.568,0.05,6,12,05 Frost   /   silver PLA
+Dial_37,A,K04,0.541,2.568,0.05,6,12,05 Frost   /   silver PLA
+Dial_38,A,K04,0.758,2.567,0.05,6,12,05 Frost   /   silver PLA
+Dial_39,A,K04,2.025,5.384,0.05,6,12,09 Polar   /   print
+Dial_40,A,K04,1.173,2.506,0.05,6,12,05 Frost   /   silver PLA
+Dial_41,A,K04,1.368,2.446,0.05,6,12,05 Frost   /   silver PLA
+Dial_42,A,K04,3.263,5.002,0.05,6,12,09 Polar   /   print
+Dial_43,A,K04,1.725,2.272,0.05,6,12,05 Frost   /   silver PLA
+Dial_44,A,K04,1.884,2.159,0.05,6,12,05 Frost   /   silver PLA
+Dial_45,A,K04,4.278,4.278,0.05,6,12,09 Polar   /   print
+Dial_46,A,K04,2.159,1.884,0.05,6,12,05 Frost   /   silver PLA
+Dial_47,A,K04,2.272,1.725,0.05,6,12,05 Frost   /   silver PLA
+Dial_48,A,K04,5.002,3.263,0.05,6,12,09 Polar   /   print
+Dial_49,A,K04,2.446,1.368,0.05,6,12,05 Frost   /   silver PLA
+Dial_50,A,K04,2.506,1.173,0.05,6,12,05 Frost   /   silver PLA
+Dial_51,A,K04,5.384,2.025,0.05,6,12,09 Polar   /   print
+Dial_52,A,K04,2.567,0.758,0.05,6,12,05 Frost   /   silver PLA
+Dial_53,A,K04,2.568,0.541,0.05,6,12,05 Frost   /   silver PLA
+Dial_55,A,K04,2.568,0.541,0.05,6,12,05 Frost   /   silver PLA
+Dial_56,A,K04,2.567,0.758,0.05,6,12,05 Frost   /   silver PLA
+Dial_57,A,K04,5.384,2.025,0.05,6,12,09 Polar   /   print
+Dial_58,A,K04,2.506,1.173,0.05,6,12,05 Frost   /   silver PLA
+Dial_59,A,K04,2.446,1.368,0.05,6,12,05 Frost   /   silver PLA
+Dial_60,A,K04,5.002,3.263,0.05,6,12,09 Polar   /   print
+Dial_61,A,K04,2.272,1.725,0.05,6,12,05 Frost   /   silver PLA
+Dial_62,A,K04,2.159,1.884,0.05,6,12,05 Frost   /   silver PLA
+Dial_63,A,K04,4.278,4.278,0.05,6,12,09 Polar   /   print
+Dial_64,A,K04,1.884,2.159,0.05,6,12,05 Frost   /   silver PLA
+Dial_65,A,K04,1.725,2.272,0.05,6,12,05 Frost   /   silver PLA
+Dial_66,A,K04,3.263,5.002,0.05,6,12,09 Polar   /   print
+Dial_67,A,K04,1.368,2.446,0.05,6,12,05 Frost   /   silver PLA
+Dial_68,A,K04,1.173,2.506,0.05,6,12,05 Frost   /   silver PLA
+Dial_69,A,K04,2.025,5.384,0.05,6,12,09 Polar   /   print
+Dial_70,A,K04,0.758,2.567,0.05,6,12,05 Frost   /   silver PLA
+Dial_71,A,K04,0.541,2.568,0.05,6,12,05 Frost   /   silver PLA
+Drive_Foil_0,A,J2_Lift,22.8,0.07,22.8,164,640,05 Frost   /   silver PLA
+Drive_Foil_96,A,J2_Lift,22.8,0.07,22.8,164,640,05 Frost   /   silver PLA
+Drive_ID_0,A,J2_Lift,3.173,0.036,1.987,284,644,09 Polar   /   print
+Drive_ID_96,A,J2_Lift,3.183,0.036,1.991,410,936,09 Polar   /   print
+Drive_Index_0,A,J2_Lift,3.0,0.06,2.1,5,8,08 Traffic   /   enamel
+Drive_Index_96,A,J2_Lift,3.0,0.06,2.1,5,8,08 Traffic   /   enamel
+FingerStripe_0,A,Slide_A,8.0,0.04,3.7,6,12,02 Ultramarine   /   PLA
+FingerStripe_1,A,Slide_B,8.0,0.04,3.7,6,12,02 Ultramarine   /   PLA
+Forearm ID,A,J3_Flex,10.286,0.036,3.814,329,740,03 Basalt   /   PLA
+Forearm Micro,A,J3_Flex,6.709,0.036,1.218,355,820,02 Ultramarine   /   PLA
+J2_Div_0,A,J2_Lift,1.25,0.05,2.3,6,12,08 Traffic   /   enamel
+J2_Div_105,A,J2_Lift,1.525,0.05,0.839,6,12,10 Ice   /   print
+J2_Div_120,A,J2_Lift,1.496,0.05,1.141,6,12,10 Ice   /   print
+J2_Div_135,A,J2_Lift,1.365,0.05,1.365,6,12,10 Ice   /   print
+J2_Div_15,A,J2_Lift,0.839,0.05,1.525,6,12,10 Ice   /   print
+J2_Div_150,A,J2_Lift,1.141,0.05,1.496,6,12,10 Ice   /   print
+J2_Div_165,A,J2_Lift,0.839,0.05,1.525,6,12,10 Ice   /   print
+J2_Div_180,A,J2_Lift,0.48,0.05,1.45,6,12,10 Ice   /   print
+J2_Div_195,A,J2_Lift,0.839,0.05,1.525,6,12,10 Ice   /   print
+J2_Div_210,A,J2_Lift,1.141,0.05,1.496,6,12,10 Ice   /   print
+J2_Div_225,A,J2_Lift,1.365,0.05,1.365,6,12,10 Ice   /   print
+J2_Div_240,A,J2_Lift,1.496,0.05,1.141,6,12,10 Ice   /   print
+J2_Div_255,A,J2_Lift,1.525,0.05,0.839,6,12,10 Ice   /   print
+J2_Div_270,A,J2_Lift,1.45,0.05,0.48,6,12,10 Ice   /   print
+J2_Div_285,A,J2_Lift,1.525,0.05,0.839,6,12,10 Ice   /   print
+J2_Div_30,A,J2_Lift,1.141,0.05,1.496,6,12,10 Ice   /   print
+J2_Div_300,A,J2_Lift,1.496,0.05,1.141,6,12,10 Ice   /   print
+J2_Div_315,A,J2_Lift,1.365,0.05,1.365,6,12,10 Ice   /   print
+J2_Div_330,A,J2_Lift,1.141,0.05,1.496,6,12,10 Ice   /   print
+J2_Div_345,A,J2_Lift,0.839,0.05,1.525,6,12,10 Ice   /   print
+J2_Div_45,A,J2_Lift,1.365,0.05,1.365,6,12,10 Ice   /   print
+J2_Div_60,A,J2_Lift,1.496,0.05,1.141,6,12,10 Ice   /   print
+J2_Div_75,A,J2_Lift,1.525,0.05,0.839,6,12,10 Ice   /   print
+J2_Div_90,A,J2_Lift,1.45,0.05,0.48,6,12,10 Ice   /   print
+J3_Div_0,A,J2_Lift,1.25,0.05,2.3,6,12,08 Traffic   /   enamel
+J3_Div_105,A,J2_Lift,1.525,0.05,0.839,6,12,10 Ice   /   print
+J3_Div_120,A,J2_Lift,1.496,0.05,1.141,6,12,10 Ice   /   print
+J3_Div_135,A,J2_Lift,1.365,0.05,1.365,6,12,10 Ice   /   print
+J3_Div_15,A,J2_Lift,0.839,0.05,1.525,6,12,10 Ice   /   print
+J3_Div_150,A,J2_Lift,1.141,0.05,1.496,6,12,10 Ice   /   print
+J3_Div_165,A,J2_Lift,0.839,0.05,1.525,6,12,10 Ice   /   print
+J3_Div_180,A,J2_Lift,0.48,0.05,1.45,6,12,10 Ice   /   print
+J3_Div_195,A,J2_Lift,0.839,0.05,1.525,6,12,10 Ice   /   print
+J3_Div_210,A,J2_Lift,1.141,0.05,1.496,6,12,10 Ice   /   print
+J3_Div_225,A,J2_Lift,1.365,0.05,1.365,6,12,10 Ice   /   print
+J3_Div_240,A,J2_Lift,1.496,0.05,1.141,6,12,10 Ice   /   print
+J3_Div_255,A,J2_Lift,1.525,0.05,0.839,6,12,10 Ice   /   print
+J3_Div_270,A,J2_Lift,1.45,0.05,0.48,6,12,10 Ice   /   print
+J3_Div_285,A,J2_Lift,1.525,0.05,0.839,6,12,10 Ice   /   print
+J3_Div_30,A,J2_Lift,1.141,0.05,1.496,6,12,10 Ice   /   print
+J3_Div_300,A,J2_Lift,1.496,0.05,1.141,6,12,10 Ice   /   print
+J3_Div_315,A,J2_Lift,1.365,0.05,1.365,6,12,10 Ice   /   print
+J3_Div_330,A,J2_Lift,1.141,0.05,1.496,6,12,10 Ice   /   print
+J3_Div_345,A,J2_Lift,0.839,0.05,1.525,6,12,10 Ice   /   print
+J3_Div_45,A,J2_Lift,1.365,0.05,1.365,6,12,10 Ice   /   print
+J3_Div_60,A,J2_Lift,1.496,0.05,1.141,6,12,10 Ice   /   print
+J3_Div_75,A,J2_Lift,1.525,0.05,0.839,6,12,10 Ice   /   print
+J3_Div_90,A,J2_Lift,1.45,0.05,0.48,6,12,10 Ice   /   print
+Link ID,A,J2_Lift,29.312,0.036,2.619,1087,2552,03 Basalt   /   PLA
+P01_BallastPan,P,K04,124.0,124.0,16.0,4328,10342,03 Basalt   /   PLA
+P02_BlueBelt,P,K04,122.0,122.0,3.0,2020,4608,02 Ultramarine   /   PLA
+P03_AzimuthDeck,P,K04,121.0,121.0,5.0,2745,6128,03 Basalt   /   PLA
+P04_ThrustRing,P,K04,68.0,68.0,12.0,3867,8192,02 Ultramarine   /   PLA
+P05_Turntable,P,J1_Yaw,75.0,75.0,7.0,4197,9324,05 Frost   /   silver PLA
+P06_ShoulderPod,P,J1_Yaw,46.0,23.0,50.5,866,2374,02 Ultramarine   /   PLA
+P07_DriveBezel_J2,P,J2_Lift,34.0,4.2,34.0,1065,2700,02 Ultramarine   /   PLA
+P08_DriveBezel_J3,P,J2_Lift,31.6,4.2,31.6,1065,2704,02 Ultramarine   /   PLA
+P09_Idler_J2,P,J2_Lift,16.0,3.0,16.0,1012,2304,05 Frost   /   silver PLA
+P10_Idler_J3,P,J2_Lift,16.0,3.0,16.0,1012,2304,05 Frost   /   silver PLA
+P11_Link_Drive,P,J2_Lift,134.1,6.0,39.6,1585,4032,01 Chalk   /   satin PLA
+P12_Link_Free,P,J2_Lift,134.1,6.0,39.6,1452,3488,01 Chalk   /   satin PLA
+P13_Standoff,P,J2_Lift,10.7,38.0,10.7,1012,2304,05 Frost   /   silver PLA
+P14_Standoff,P,J2_Lift,10.7,38.0,10.7,1012,2304,05 Frost   /   silver PLA
+P15_Forearm,P,J3_Flex,79.6,39.0,33.2,1034,2998,01 Chalk   /   satin PLA
+P16_RollCuff,P,J3_Flex,9.0,39.0,28.0,1541,3500,02 Ultramarine   /   PLA
+P17_SlottedPalm,P,J4_Roll,7.0,23.6,49.0,1967,4494,05 Frost   /   silver PLA
+P18_Finger_A,P,Slide_A,29.0,19.0,10.6,705,1546,01 Chalk   /   satin PLA
+P19_Finger_B,P,Slide_B,29.0,19.0,10.6,705,1546,01 Chalk   /   satin PLA
+P20_GripLiner_A,P,Slide_A,14.55,18.0,3.6,527,1044,04 Carbon   /   PLA
+P21_GripLiner_B,P,Slide_B,14.55,18.0,3.6,527,1044,04 Carbon   /   PLA
+SG1_Case,H,K04,32.4,12.0,23.0,178,484,07 Servo   /   indigo
+SG1_Disc,H,J1_Yaw,20.0,20.0,2.0,214,842,01 Chalk   /   satin PLA
+SG1_EarHead0,H,K04,3.72,3.72,1.4,170,380,06 Steel   /   turned
+SG1_EarHead1,H,K04,3.72,3.72,1.4,170,380,06 Steel   /   turned
+SG1_EarPin0,H,K04,1.6,1.6,6.0,142,316,06 Steel   /   turned
+SG1_EarPin1,H,K04,1.6,1.6,6.0,142,316,06 Steel   /   turned
+SG1_Gearbox,H,K04,11.5,11.5,2.1,394,892,07 Servo   /   indigo
+SG1_Spline,H,K04,5.0,5.0,1.9,564,1280,06 Steel   /   turned
+SG2_Case,H,J1_Yaw,32.4,23.0,12.0,178,484,07 Servo   /   indigo
+SG2_Disc,H,J2_Lift,20.0,2.0,20.0,215,840,01 Chalk   /   satin PLA
+SG2_EarHead0,H,J1_Yaw,3.72,1.4,3.72,170,380,06 Steel   /   turned
+SG2_EarHead1,H,J1_Yaw,3.72,1.4,3.72,170,380,06 Steel   /   turned
+SG2_EarPin0,H,J1_Yaw,1.6,6.0,1.6,142,316,06 Steel   /   turned
+SG2_EarPin1,H,J1_Yaw,1.6,6.0,1.6,142,316,06 Steel   /   turned
+SG2_Gearbox,H,J1_Yaw,11.5,2.1,11.5,394,892,07 Servo   /   indigo
+SG2_Spline,H,J1_Yaw,5.0,1.9,5.0,564,1280,06 Steel   /   turned
+SG3_Case,H,J3_Flex,32.4,23.0,12.0,178,484,07 Servo   /   indigo
+SG3_Disc,H,J2_Lift,20.0,2.0,20.0,215,842,01 Chalk   /   satin PLA
+SG3_EarHead0,H,J3_Flex,3.72,1.4,3.72,170,380,06 Steel   /   turned
+SG3_EarHead1,H,J3_Flex,3.72,1.4,3.72,170,380,06 Steel   /   turned
+SG3_EarPin0,H,J3_Flex,1.6,6.0,1.6,142,316,06 Steel   /   turned
+SG3_EarPin1,H,J3_Flex,1.6,6.0,1.6,142,316,06 Steel   /   turned
+SG3_Gearbox,H,J3_Flex,11.5,2.1,11.5,394,892,07 Servo   /   indigo
+SG3_Spline,H,J3_Flex,5.0,1.9,5.0,564,1280,06 Steel   /   turned
+SG4_Case,H,J3_Flex,23.0,32.4,12.0,178,484,07 Servo   /   indigo
+SG4_Disc,H,J4_Roll,2.0,20.0,20.0,215,840,01 Chalk   /   satin PLA
+SG4_EarHead0,H,J3_Flex,1.4,3.72,3.72,170,380,06 Steel   /   turned
+SG4_EarHead1,H,J3_Flex,1.4,3.72,3.72,170,380,06 Steel   /   turned
+SG4_EarPin0,H,J3_Flex,6.0,1.6,1.6,142,316,06 Steel   /   turned
+SG4_EarPin1,H,J3_Flex,6.0,1.6,1.6,142,316,06 Steel   /   turned
+SG4_Gearbox,H,J3_Flex,2.1,11.5,11.5,394,892,07 Servo   /   indigo
+SG4_Spline,H,J3_Flex,1.9,5.0,5.0,564,1280,06 Steel   /   turned
+Scale_-30,A,K04,2.593,2.253,0.036,546,1204,09 Polar   /   print
+Scale_-60,A,K04,2.23,2.5,0.036,474,1092,09 Polar   /   print
+Scale_30,A,K04,2.566,2.271,0.036,550,1204,09 Polar   /   print
+Scale_60,A,K04,2.217,2.52,0.036,482,1092,09 Polar   /   print

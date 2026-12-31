@@ -1,0 +1,84 @@
+{
+  "front_frame": {
+    "near_45deg": {
+      "area_mm2": 1290.385,
+      "height_mm": [
+        0.0,
+        0.7
+      ]
+    },
+    "steeper_than_45_05": {
+      "area_mm2": 15.555,
+      "height_mm": [
+        0.0,
+        0.7
+      ]
+    }
+  },
+  "rear_shell": {
+    "near_45deg": {
+      "area_mm2": 671.743,
+      "height_mm": [
+        0.0,
+        0.7
+      ]
+    },
+    "steeper_than_45_05": {
+      "area_mm2": 335.825,
+      "height_mm": [
+        0.35,
+        16.9
+      ]
+    }
+  },
+  "stand_left": {
+    "near_45deg": {
+      "area_mm2": 139.591,
+      "height_mm": [
+        0.0,
+        0.35
+      ]
+    },
+    "steeper_than_45_05": {
+      "area_mm2": 4.43,
+      "height_mm": [
+        0.0,
+        0.35
+      ]
+    }
+  },
+  "stand_right": {
+    "near_45deg": {
+      "area_mm2": 139.591,
+      "height_mm": [
+        0.0,
+        0.35
+      ]
+    },
+    "steeper_than_45_05": {
+      "area_mm2": 4.43,
+      "height_mm": [
+        0.0,
+        0.35
+      ]
+    }
+  },
+  "front_STEP_chamfer_degrees": [
+    45.0,
+    45.0,
+    45.0,
+    45.0,
+    45.0,
+    45.0,
+    45.0,
+    45.0,
+    45.0,
+    45.0,
+    45.0,
+    45.0,
+    45.0,
+    45.0,
+    45.0,
+    45.0
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "ok": true,
+  "errors": 0,
+  "warnings": 1,
+  "parts": [
+    {
+      "name": "base",
+      "size_mm": [
+        83.0,
+        83.0,
+        53.0
+      ],
+      "watertight": true,
+      "triangles": 19488,
+      "volume_cm3": 41.618,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.0,
+        "p5": 1.8,
+        "median": 2.05,
+        "thin_share": 0.01
+      },
+      "overhang_mm2": 409.8,
+      "bed_contact_mm2": 4900.6,
+      "issues": []
+    },
+    {
+      "name": "deck",
+      "size_mm": [
+        76.0,
+        75.98,
+        8.4
+      ],
+      "watertight": true,
+      "triangles": 4868,
+      "volume_cm3": 13.119,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.34,
+        "p5": 1.4,
+        "median": 18.35,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 53.6,
+      "bed_contact_mm2": 4223.6,
+      "issues": []
+    },
+    {
+      "name": "shade",
+      "size_mm": [
+        105.99,
+        105.96,
+        64.6
+      ],
+      "watertight": true,
+      "triangles": 36032,
+      "volume_cm3": 16.149,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.6,
+        "p5": 0.6,
+        "median": 0.6,
+        "thin_share": 0.801,
+        "thin_at": [
+          [
+            39.7,
+            -13.2,
+            10.2
+          ],
+          [
+            -1.0,
+            51.1,
+            21.0
+          ],
+          [
+            7.6,
+            47.0,
+            41.8
+          ],
+          [
+            -39.2,
+            -10.2,
+            9.7
+          ],
+          [
+            -38.9,
+            28.1,
+            41.5
+          ]
+        ]
+      },
+      "overhang_mm2": 125.7,
+      "bed_contact_mm2": 3149.7,
+      "issues": [
+        {
+          "level": "warn",
+          "msg": "80% of sampled surface is thinner than 1.2 mm (min 0.60); see thin_at, in bed coordinates"
+        }
+      ]
+    }
+  ],
+  "fit": [
+    {
+      "a": "base",
+      "b": "deck",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        20.6,
+        -30.9,
+        53.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "base",
+      "b": "shade",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 2.4,
+      "closest_at": [
+        -35.3,
+        -3.3,
+        53.0
+      ]
+    },
+    {
+      "a": "deck",
+      "b": "shade",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -7.7,
+        34.2,
+        55.4
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    }
+  ]
+}

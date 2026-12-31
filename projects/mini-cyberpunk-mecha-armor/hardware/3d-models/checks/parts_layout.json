@@ -1,0 +1,53 @@
+{
+  "rows": [
+    [
+      "N_thigh",
+      "P_thigh",
+      "back",
+      "chest",
+      "N_shin",
+      "P_shin"
+    ],
+    [
+      "N_upper",
+      "P_upper",
+      "N_boot",
+      "P_boot",
+      "N_gauntlet",
+      "P_gauntlet",
+      "shield"
+    ],
+    [
+      "helmet",
+      "N_dummy_drive",
+      "P_dummy_drive",
+      "N_yoke",
+      "P_yoke",
+      "N_greave"
+    ],
+    [
+      "P_greave",
+      "reactor",
+      "mask",
+      "antenna",
+      "N_claw",
+      "P_claw",
+      "N_dummy_eye",
+      "P_dummy_eye"
+    ]
+  ],
+  "bed_mm": 256,
+  "box_spacing_mm": 11.0,
+  "bounds": [
+    [
+      15.5,
+      46.228,
+      0.0
+    ],
+    [
+      240.5,
+      209.772,
+      23.5
+    ]
+  ]
+}

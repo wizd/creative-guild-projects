@@ -1,0 +1,112 @@
+{
+  "module": {
+    "body_mm": [
+      95.0,
+      60.0,
+      17.0
+    ],
+    "gaps_mm": {
+      "front_cover / rear_shell": 0.0,
+      "front_cover / stand": 0.3,
+      "front_cover / module": 0.2,
+      "front_cover / cell": 4.4505,
+      "front_cover / c3": 2.7577,
+      "front_cover / charger": 3.45,
+      "front_cover / switch": 4.45,
+      "rear_shell / stand": 0.0,
+      "rear_shell / module": 0.95,
+      "rear_shell / cell": 0.25,
+      "rear_shell / c3": 0.25,
+      "rear_shell / charger": 0.0,
+      "rear_shell / switch": 0.0,
+      "stand / module": 8.6,
+      "stand / cell": 2.8012,
+      "stand / c3": 19.9258,
+      "stand / charger": 3.6459,
+      "stand / switch": 34.5194,
+      "module / cell": 0.65,
+      "module / c3": 0.65,
+      "module / charger": 0.65,
+      "module / switch": 1.65,
+      "cell / c3": 3.5,
+      "cell / charger": 14.7,
+      "cell / switch": 36.2,
+      "c3 / charger": 4.6,
+      "c3 / switch": 9.7,
+      "charger / switch": 9.35
+    },
+    "clashes_mm3": {},
+    "path_collisions": [],
+    "tilt_deg": 15.0,
+    "support_depth_mm": 36.338,
+    "sole_z_mm": -7.587,
+    "support_Y": [
+      1.045,
+      37.384
+    ],
+    "case_bottom_above_desk_mm": 3.343,
+    "solid_empty_centre_xy_mm": [
+      -0.383,
+      17.542
+    ]
+  },
+  "raw": {
+    "body_mm": [
+      90.0,
+      60.0,
+      15.6
+    ],
+    "gaps_mm": {
+      "front_cover / rear_shell": 0.0,
+      "front_cover / stand": 0.3,
+      "front_cover / glass": 0.2,
+      "front_cover / driver": 1.5,
+      "front_cover / cell": 3.35,
+      "front_cover / c3": 1.9039,
+      "front_cover / charger": 2.05,
+      "front_cover / switch": 3.05,
+      "rear_shell / stand": 0.0,
+      "rear_shell / glass": 4.2793,
+      "rear_shell / driver": 2.9833,
+      "rear_shell / cell": 0.25,
+      "rear_shell / c3": 0.25,
+      "rear_shell / charger": 0.0,
+      "rear_shell / switch": 0.0,
+      "stand / glass": 10.95,
+      "stand / driver": 9.2925,
+      "stand / cell": 2.8012,
+      "stand / c3": 19.9258,
+      "stand / charger": 2.4581,
+      "stand / switch": 32.8152,
+      "glass / driver": 0.25,
+      "glass / cell": 4.2,
+      "glass / c3": 4.2,
+      "glass / charger": 4.2,
+      "glass / switch": 5.2,
+      "driver / cell": 0.95,
+      "driver / c3": 10.045,
+      "driver / charger": 18.7241,
+      "driver / switch": 40.2543,
+      "cell / c3": 3.5,
+      "cell / charger": 12.2,
+      "cell / switch": 33.7,
+      "c3 / charger": 4.6,
+      "c3 / switch": 7.2,
+      "charger / switch": 9.35
+    },
+    "clashes_mm3": {},
+    "path_collisions": [],
+    "tilt_deg": 15.0,
+    "support_depth_mm": 34.889,
+    "sole_z_mm": -7.225,
+    "support_Y": [
+      1.142,
+      36.031
+    ],
+    "case_bottom_above_desk_mm": 3.343,
+    "solid_empty_centre_xy_mm": [
+      -0.449,
+      16.876
+    ]
+  }
+}

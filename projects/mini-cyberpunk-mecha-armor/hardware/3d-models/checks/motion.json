@@ -1,0 +1,102 @@
+{
+  "size_mm": [
+    107.0,
+    37.0,
+    151.0
+  ],
+  "display": {
+    "centroid_mm": [
+      0.008,
+      -1.179,
+      72.339
+    ],
+    "margin_mm": 13.179
+  },
+  "powered_plastic": {
+    "centroid_mm": [
+      0.009,
+      -1.228,
+      70.514
+    ],
+    "margin_mm": 13.228
+  },
+  "pose_overlaps": {},
+  "hardware": {
+    "P_case": 0.0,
+    "P_led": 0.0,
+    "P_yoke_pin": 0.0,
+    "P_gauntlet_pin": 0.0,
+    "P_shin_pin": 0.0,
+    "N_case": 0.0,
+    "N_led": 0.0,
+    "N_yoke_pin": 0.0,
+    "N_gauntlet_pin": 0.0,
+    "N_shin_pin": 0.0
+  },
+  "motion": {
+    "P_abduction": {
+      "range_deg": [
+        0,
+        70
+      ],
+      "step_deg": 5,
+      "collisions": []
+    },
+    "P_elbow": {
+      "range_deg": [
+        0,
+        90
+      ],
+      "step_deg": 5,
+      "collisions": []
+    },
+    "P_knee": {
+      "range_deg": [
+        0,
+        90
+      ],
+      "step_deg": 5,
+      "collisions": []
+    },
+    "P_servo": {
+      "range_deg": [
+        -60,
+        60
+      ],
+      "step_deg": 5,
+      "collisions": []
+    },
+    "N_abduction": {
+      "range_deg": [
+        0,
+        70
+      ],
+      "step_deg": 5,
+      "collisions": []
+    },
+    "N_elbow": {
+      "range_deg": [
+        0,
+        90
+      ],
+      "step_deg": 5,
+      "collisions": []
+    },
+    "N_knee": {
+      "range_deg": [
+        0,
+        90
+      ],
+      "step_deg": 5,
+      "collisions": []
+    },
+    "N_servo": {
+      "range_deg": [
+        -60,
+        60
+      ],
+      "step_deg": 5,
+      "collisions": []
+    }
+  }
+}

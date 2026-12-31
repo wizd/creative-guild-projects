@@ -1,0 +1,772 @@
+{
+  "STL": {
+    "pass": true,
+    "errors": [],
+    "floating": [],
+    "zfighting": [],
+    "back_to_back": [
+      {
+        "where": "G01_Pinion_A_10T<->J_A0_Sleeve",
+        "tri_pairs": 478
+      },
+      {
+        "where": "G01_Pinion_A_10T<->J_A1_Sleeve",
+        "tri_pairs": 478
+      },
+      {
+        "where": "G03_Pinion_B_10T<->J_B1_Sleeve",
+        "tri_pairs": 476
+      },
+      {
+        "where": "G03_Pinion_B_10T<->J_B0_Sleeve",
+        "tri_pairs": 476
+      },
+      {
+        "where": "G09_Pinion_E_10T<->J_E1_Sleeve",
+        "tri_pairs": 475
+      },
+      {
+        "where": "J_F1_Sleeve<->P02_Pendulum",
+        "tri_pairs": 472
+      },
+      {
+        "where": "G05_Pinion_C_10T<->J_C1_Sleeve",
+        "tri_pairs": 471
+      },
+      {
+        "where": "G05_Pinion_C_10T<->J_C0_Sleeve",
+        "tri_pairs": 471
+      },
+      {
+        "where": "J_F0_Sleeve<->P02_Pendulum",
+        "tri_pairs": 454
+      },
+      {
+        "where": "J_D3_Sleeve<->H01_Hour",
+        "tri_pairs": 446
+      },
+      {
+        "where": "G07_Pinion_D_12T<->J_D2_Sleeve",
+        "tri_pairs": 440
+      },
+      {
+        "where": "G07_Pinion_D_12T<->J_D1_Sleeve",
+        "tri_pairs": 440
+      },
+      {
+        "where": "G10_Hour_D_40T<->J_D3_Sleeve",
+        "tri_pairs": 438
+      },
+      {
+        "where": "J_F1_Sleeve<->P01_Anchor",
+        "tri_pairs": 416
+      },
+      {
+        "where": "J_D4_Sleeve<->H01_Hour",
+        "tri_pairs": 405
+      },
+      {
+        "where": "J_D4_Sleeve<->H02_Minute",
+        "tri_pairs": 394
+      },
+      {
+        "where": "G06_MinuteBarrel_D_52T<->J_D1_Sleeve",
+        "tri_pairs": 380
+      },
+      {
+        "where": "P02_Pendulum<->P06_Lentil",
+        "tri_pairs": 370
+      },
+      {
+        "where": "G08_Reduction_E_36T<->J_E1_Sleeve",
+        "tri_pairs": 361
+      },
+      {
+        "where": "G08_Reduction_E_36T<->J_E0_Sleeve",
+        "tri_pairs": 359
+      }
+    ],
+    "objects_checked": 36,
+    "qa_scale": 100
+  },
+  "all": {
+    "pass": true,
+    "errors": [],
+    "floating": [],
+    "zfighting": [],
+    "back_to_back": [
+      {
+        "where": "G06_MinuteBarrel_D_52T<->G06_MinuteBarrel_D_52T_chase",
+        "tri_pairs": 800
+      },
+      {
+        "where": "G04_Second_C_52T<->G04_Second_C_52T_chase",
+        "tri_pairs": 794
+      },
+      {
+        "where": "G02_First_B_50T<->G02_First_B_50T_chase",
+        "tri_pairs": 791
+      },
+      {
+        "where": "G06_MinuteBarrel_D_52T<->G06_MinuteBarrel_D_52T_light",
+        "tri_pairs": 752
+      },
+      {
+        "where": "G00_Escape_A_42T<->G00_Escape_A_42T_chase",
+        "tri_pairs": 746
+      },
+      {
+        "where": "P06_Lentil<->P08_Recess",
+        "tri_pairs": 740
+      },
+      {
+        "where": "G10_Hour_D_40T<->G10_Hour_D_40T_chase",
+        "tri_pairs": 736
+      },
+      {
+        "where": "G08_Reduction_E_36T<->G08_Reduction_E_36T_chase",
+        "tri_pairs": 719
+      },
+      {
+        "where": "G02_First_B_50T<->G02_First_B_50T_light",
+        "tri_pairs": 718
+      },
+      {
+        "where": "G04_Second_C_52T<->G04_Second_C_52T_light",
+        "tri_pairs": 702
+      },
+      {
+        "where": "G00_Escape_A_42T<->G00_Escape_A_42T_light",
+        "tri_pairs": 698
+      },
+      {
+        "where": "G10_Hour_D_40T<->G10_Hour_D_40T_light",
+        "tri_pairs": 692
+      },
+      {
+        "where": "G08_Reduction_E_36T<->G08_Reduction_E_36T_light",
+        "tri_pairs": 651
+      },
+      {
+        "where": "G09_Pinion_E_10T<->J_E_Bearing",
+        "tri_pairs": 557
+      },
+      {
+        "where": "J_F_Bearing<->P01_Anchor",
+        "tri_pairs": 541
+      },
+      {
+        "where": "G02_First_B_50T<->J_B_Bearing",
+        "tri_pairs": 533
+      },
+      {
+        "where": "G00_Escape_A_42T<->J_A_Bearing",
+        "tri_pairs": 520
+      },
+      {
+        "where": "G04_Second_C_52T<->J_C_Bearing",
+        "tri_pairs": 517
+      },
+      {
+        "where": "H03_Chapter_ring<->H04_Rail_1",
+        "tri_pairs": 512
+      },
+      {
+        "where": "H03_Chapter_ring<->H04_Rail_0",
+        "tri_pairs": 512
+      }
+    ],
+    "objects_checked": 283,
+    "qa_scale": 100
+  },
+  "sweep": [
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "ratio": 5.0,
+      "centers": 45.0,
+      "overlaps": 0,
+      "gap": 0.10764079540967941,
+      "contact": 1.199741949162555
+    },
+    {
+      "pair": [
+        3,
+        4
+      ],
+      "ratio": 5.2,
+      "centers": 46.5,
+      "overlaps": 0,
+      "gap": 0.10761561989784241,
+      "contact": 1.2010567212418788
+    },
+    {
+      "pair": [
+        5,
+        6
+      ],
+      "ratio": 5.2,
+      "centers": 46.50000000000001,
+      "overlaps": 0,
+      "gap": 0.1076149046421051,
+      "contact": 1.2010567212418788
+    },
+    {
+      "pair": [
+        7,
+        8
+      ],
+      "ratio": 3.0,
+      "centers": 45.0,
+      "overlaps": 0,
+      "gap": 0.10738475620746613,
+      "contact": 1.2009100413974836
+    },
+    {
+      "pair": [
+        9,
+        10
+      ],
+      "ratio": 4.0,
+      "centers": 45.0,
+      "overlaps": 0,
+      "gap": 0.10764040052890778,
+      "contact": 1.1915133024103255
+    }
+  ],
+  "stl_checks": [
+    {
+      "id": "G00_Escape_A_42T",
+      "triangles": 12280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 6611.021,
+      "bore_mm": 3.0
+    },
+    {
+      "id": "G01_Pinion_A_10T",
+      "triangles": 3540,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 587.222,
+      "bore_mm": 3.0
+    },
+    {
+      "id": "G02_First_B_50T",
+      "triangles": 14396,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 8841.573,
+      "bore_mm": 3.0
+    },
+    {
+      "id": "G03_Pinion_B_10T",
+      "triangles": 3540,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 587.222,
+      "bore_mm": 3.0
+    },
+    {
+      "id": "G04_Second_C_52T",
+      "triangles": 14040,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 8804.032,
+      "bore_mm": 3.0
+    },
+    {
+      "id": "G05_Pinion_C_10T",
+      "triangles": 3540,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 587.222,
+      "bore_mm": 3.0
+    },
+    {
+      "id": "G06_MinuteBarrel_D_52T",
+      "triangles": 15456,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 9871.935,
+      "bore_mm": 3.0
+    },
+    {
+      "id": "G07_Pinion_D_12T",
+      "triangles": 3924,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 1439.985,
+      "bore_mm": 3.0
+    },
+    {
+      "id": "G08_Reduction_E_36T",
+      "triangles": 10516,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 7078.223,
+      "bore_mm": 3.0
+    },
+    {
+      "id": "G09_Pinion_E_10T",
+      "triangles": 3540,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 882.15,
+      "bore_mm": 3.0
+    },
+    {
+      "id": "G10_Hour_D_40T",
+      "triangles": 11928,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 8091.878,
+      "bore_mm": 3.0
+    },
+    {
+      "id": "H01_Hour",
+      "triangles": 768,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 294.141,
+      "bore_mm": null
+    },
+    {
+      "id": "H02_Minute",
+      "triangles": 768,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 295.091,
+      "bore_mm": null
+    },
+    {
+      "id": "H03_Chapter_ring",
+      "triangles": 4096,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 7123.831,
+      "bore_mm": null
+    },
+    {
+      "id": "H05_Column_1",
+      "triangles": 572,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 1224.211,
+      "bore_mm": null
+    },
+    {
+      "id": "H05_Column_2",
+      "triangles": 572,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 1224.211,
+      "bore_mm": null
+    },
+    {
+      "id": "H05_Column_3",
+      "triangles": 572,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 1224.211,
+      "bore_mm": null
+    },
+    {
+      "id": "J_A0_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 550.376,
+      "bore_mm": null
+    },
+    {
+      "id": "J_A1_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 126.697,
+      "bore_mm": null
+    },
+    {
+      "id": "J_B0_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 402.088,
+      "bore_mm": null
+    },
+    {
+      "id": "J_B1_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 63.145,
+      "bore_mm": null
+    },
+    {
+      "id": "J_C0_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 253.8,
+      "bore_mm": null
+    },
+    {
+      "id": "J_C1_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 63.145,
+      "bore_mm": null
+    },
+    {
+      "id": "J_D0_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 253.8,
+      "bore_mm": null
+    },
+    {
+      "id": "J_D1_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 211.433,
+      "bore_mm": null
+    },
+    {
+      "id": "J_D2_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 63.145,
+      "bore_mm": null
+    },
+    {
+      "id": "J_D3_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 341.085,
+      "bore_mm": null
+    },
+    {
+      "id": "J_D4_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 20.777,
+      "bore_mm": null
+    },
+    {
+      "id": "J_E0_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 550.376,
+      "bore_mm": null
+    },
+    {
+      "id": "J_E1_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 63.145,
+      "bore_mm": null
+    },
+    {
+      "id": "J_F0_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 63.145,
+      "bore_mm": null
+    },
+    {
+      "id": "J_F1_Sleeve",
+      "triangles": 1280,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 635.112,
+      "bore_mm": null
+    },
+    {
+      "id": "P01_Anchor",
+      "triangles": 2488,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 1548.271,
+      "bore_mm": null
+    },
+    {
+      "id": "P02_Pendulum",
+      "triangles": 3976,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 2049.897,
+      "bore_mm": null
+    },
+    {
+      "id": "P06_Lentil",
+      "triangles": 2496,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 5718.132,
+      "bore_mm": null
+    },
+    {
+      "id": "S01_Walnut_backplate",
+      "triangles": 4596,
+      "watertight": true,
+      "positive": true,
+      "vol_mm3": 237128.751,
+      "bore_mm": null
+    }
+  ],
+  "overlap": [
+    {
+      "ok": true,
+      "overlap": 0.008,
+      "min_overlap": 0.005,
+      "axis": "y",
+      "a": "S01_Walnut_backplate",
+      "b": "J_A_03mm"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "J_A_03mm",
+      "b": "G00_Escape_A_42T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "J_A_03mm",
+      "b": "G01_Pinion_A_10T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.008,
+      "min_overlap": 0.005,
+      "axis": "y",
+      "a": "S01_Walnut_backplate",
+      "b": "J_B_03mm"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "J_B_03mm",
+      "b": "G02_First_B_50T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "J_B_03mm",
+      "b": "G03_Pinion_B_10T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.008,
+      "min_overlap": 0.005,
+      "axis": "y",
+      "a": "S01_Walnut_backplate",
+      "b": "J_C_03mm"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "J_C_03mm",
+      "b": "G04_Second_C_52T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "J_C_03mm",
+      "b": "G05_Pinion_C_10T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.008,
+      "min_overlap": 0.005,
+      "axis": "y",
+      "a": "S01_Walnut_backplate",
+      "b": "J_D_03mm"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "J_D_03mm",
+      "b": "G06_MinuteBarrel_D_52T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "J_D_03mm",
+      "b": "G07_Pinion_D_12T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "J_D_03mm",
+      "b": "G10_Hour_D_40T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.008,
+      "min_overlap": 0.005,
+      "axis": "y",
+      "a": "S01_Walnut_backplate",
+      "b": "J_E_03mm"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "J_E_03mm",
+      "b": "G08_Reduction_E_36T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "J_E_03mm",
+      "b": "G09_Pinion_E_10T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.008,
+      "min_overlap": 0.005,
+      "axis": "y",
+      "a": "S01_Walnut_backplate",
+      "b": "J_F_03mm"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "G01_Pinion_A_10T",
+      "b": "G02_First_B_50T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "G03_Pinion_B_10T",
+      "b": "G04_Second_C_52T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "G05_Pinion_C_10T",
+      "b": "G06_MinuteBarrel_D_52T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "G07_Pinion_D_12T",
+      "b": "G08_Reduction_E_36T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.00399,
+      "axis": "y",
+      "a": "G09_Pinion_E_10T",
+      "b": "G10_Hour_D_40T"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-06,
+      "axis": "y",
+      "a": "H05_Column_1",
+      "b": "S01_Walnut_backplate"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-06,
+      "axis": "y",
+      "a": "H05_Column_1",
+      "b": "H03_Chapter_ring"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-06,
+      "axis": "y",
+      "a": "H05_Column_2",
+      "b": "S01_Walnut_backplate"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-06,
+      "axis": "y",
+      "a": "H05_Column_2",
+      "b": "H03_Chapter_ring"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-06,
+      "axis": "y",
+      "a": "H05_Column_3",
+      "b": "S01_Walnut_backplate"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-06,
+      "axis": "y",
+      "a": "H05_Column_3",
+      "b": "H03_Chapter_ring"
+    }
+  ],
+  "sweep_samples_per_pitch": 100,
+  "unit": "mm",
+  "overlap_unit": "m",
+  "static_intersection_test": {
+    "pair_count": 39903,
+    "threshold_mm": 0.008,
+    "detected": 0
+  },
+  "glb_reimport": {
+    "meshes": 283,
+    "triangles": 308070,
+    "size_mm": [
+      200,
+      150,
+      62.01
+    ]
+  }
+}

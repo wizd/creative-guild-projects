@@ -1,0 +1,260 @@
+{
+  "front_frame": {
+    "step_mm3": 61561.71,
+    "solid": true,
+    "stl_mm": [
+      180.0,
+      180.0,
+      14.0
+    ],
+    "3mf_valid": true,
+    "volume_difference_percent": 0.000555
+  },
+  "diffuser": {
+    "step_mm3": 42984.16,
+    "solid": true,
+    "stl_mm": [
+      164.0,
+      164.0,
+      1.6
+    ],
+    "3mf_valid": true,
+    "volume_difference_percent": 0.000168
+  },
+  "diffuser_frame": {
+    "step_mm3": 57922.9,
+    "solid": true,
+    "stl_mm": [
+      164.0,
+      164.0,
+      7.0
+    ],
+    "3mf_valid": true,
+    "volume_difference_percent": 0.005544
+  },
+  "rear_shell": {
+    "step_mm3": 141523.12,
+    "solid": true,
+    "stl_mm": [
+      180.0,
+      180.0,
+      24.8
+    ],
+    "3mf_valid": true,
+    "volume_difference_percent": 0.002009
+  },
+  "stand_left": {
+    "step_mm3": 15822.65,
+    "solid": true,
+    "stl_mm": [
+      46.306,
+      82.0,
+      16.0
+    ],
+    "3mf_valid": true,
+    "volume_difference_percent": 0.000317,
+    "foot_contact_mm": 79.91,
+    "floor": -96.028,
+    "support": [
+      -44.41,
+      35.5
+    ]
+  },
+  "stand_right": {
+    "step_mm3": 15822.65,
+    "solid": true,
+    "stl_mm": [
+      46.306,
+      82.0,
+      16.0
+    ],
+    "3mf_valid": true,
+    "volume_difference_percent": 0.000317,
+    "foot_contact_mm": 79.91,
+    "floor": -96.028,
+    "support": [
+      -44.41,
+      35.5
+    ]
+  },
+  "parts.3mf": [
+    6,
+    [
+      830.612,
+      180.0,
+      24.8
+    ]
+  ],
+  "01_front_frame.3mf": [
+    1,
+    [
+      180.0,
+      180.0,
+      14.0
+    ]
+  ],
+  "02_diffuser.3mf": [
+    1,
+    [
+      164.0,
+      164.0,
+      1.6
+    ]
+  ],
+  "03_diffuser_frame.3mf": [
+    1,
+    [
+      164.0,
+      164.0,
+      7.0
+    ]
+  ],
+  "04_rear_shell.3mf": [
+    1,
+    [
+      180.0,
+      180.0,
+      24.8
+    ]
+  ],
+  "05_stands.3mf": [
+    2,
+    [
+      106.306,
+      82.0,
+      16.0
+    ]
+  ],
+  "intersections_mm3": {
+    "front_frame / diffuser": 0.0,
+    "front_frame / diffuser_frame": 0.0,
+    "front_frame / rear_shell": 0.0,
+    "front_frame / stand_left": 0.0,
+    "front_frame / stand_right": 0.0,
+    "front_frame / pcb": 0.0,
+    "front_frame / esp": 0.0,
+    "front_frame / power": 0.0,
+    "front_frame / jack_body": 0.0,
+    "front_frame / jack_thread": 0.0,
+    "front_frame / LEDs": 0.0,
+    "front_frame / screw_-82.95_-82.95": 0.0,
+    "front_frame / screw_-82.95_82.95": 0.0,
+    "front_frame / screw_82.95_-82.95": 0.0,
+    "front_frame / screw_82.95_82.95": 0.0,
+    "diffuser / diffuser_frame": 0.0,
+    "diffuser / rear_shell": 0.0,
+    "diffuser / stand_left": 0.0,
+    "diffuser / stand_right": 0.0,
+    "diffuser / pcb": 0.0,
+    "diffuser / esp": 0.0,
+    "diffuser / power": 0.0,
+    "diffuser / jack_body": 0.0,
+    "diffuser / jack_thread": 0.0,
+    "diffuser / LEDs": 0.0,
+    "diffuser / screw_-82.95_-82.95": 0.0,
+    "diffuser / screw_-82.95_82.95": 0.0,
+    "diffuser / screw_82.95_-82.95": 0.0,
+    "diffuser / screw_82.95_82.95": 0.0,
+    "diffuser_frame / rear_shell": 0.0,
+    "diffuser_frame / stand_left": 0.0,
+    "diffuser_frame / stand_right": 0.0,
+    "diffuser_frame / pcb": 0.0,
+    "diffuser_frame / esp": 0.0,
+    "diffuser_frame / power": 0.0,
+    "diffuser_frame / jack_body": 0.0,
+    "diffuser_frame / jack_thread": 0.0,
+    "diffuser_frame / LEDs": 0.0,
+    "diffuser_frame / screw_-82.95_-82.95": 0.0,
+    "diffuser_frame / screw_-82.95_82.95": 0.0,
+    "diffuser_frame / screw_82.95_-82.95": 0.0,
+    "diffuser_frame / screw_82.95_82.95": 0.0,
+    "rear_shell / stand_left": 0.0,
+    "rear_shell / stand_right": 0.0,
+    "rear_shell / pcb": 0.0,
+    "rear_shell / esp": 0.0,
+    "rear_shell / power": 0.0,
+    "rear_shell / jack_body": 0.0,
+    "rear_shell / jack_thread": 0.0,
+    "rear_shell / LEDs": 0.0,
+    "rear_shell / screw_-82.95_-82.95": 1e-06,
+    "rear_shell / screw_-82.95_82.95": 1e-06,
+    "rear_shell / screw_82.95_-82.95": 1e-06,
+    "rear_shell / screw_82.95_82.95": 1e-06,
+    "stand_left / stand_right": 0.0,
+    "stand_left / pcb": 0.0,
+    "stand_left / esp": 0.0,
+    "stand_left / power": 0.0,
+    "stand_left / jack_body": 0.0,
+    "stand_left / jack_thread": 0.0,
+    "stand_left / LEDs": 0.0,
+    "stand_left / screw_-82.95_-82.95": 0.0,
+    "stand_left / screw_-82.95_82.95": 0.0,
+    "stand_left / screw_82.95_-82.95": 0.0,
+    "stand_left / screw_82.95_82.95": 0.0,
+    "stand_right / pcb": 0.0,
+    "stand_right / esp": 0.0,
+    "stand_right / power": 0.0,
+    "stand_right / jack_body": 0.0,
+    "stand_right / jack_thread": 0.0,
+    "stand_right / LEDs": 0.0,
+    "stand_right / screw_-82.95_-82.95": 0.0,
+    "stand_right / screw_-82.95_82.95": 0.0,
+    "stand_right / screw_82.95_-82.95": 0.0,
+    "stand_right / screw_82.95_82.95": 0.0,
+    "pcb / esp": 0.0,
+    "pcb / power": 0.0,
+    "pcb / jack_body": 0.0,
+    "pcb / jack_thread": 0.0,
+    "pcb / LEDs": 0.0,
+    "pcb / screw_-82.95_-82.95": 0.0,
+    "pcb / screw_-82.95_82.95": 0.0,
+    "pcb / screw_82.95_-82.95": 0.0,
+    "pcb / screw_82.95_82.95": 0.0,
+    "esp / power": 0.0,
+    "esp / jack_body": 0.0,
+    "esp / jack_thread": 0.0,
+    "esp / LEDs": 0.0,
+    "esp / screw_-82.95_-82.95": 0.0,
+    "esp / screw_-82.95_82.95": 0.0,
+    "esp / screw_82.95_-82.95": 0.0,
+    "esp / screw_82.95_82.95": 0.0,
+    "power / jack_body": 0.0,
+    "power / jack_thread": 0.0,
+    "power / LEDs": 0.0,
+    "power / screw_-82.95_-82.95": 0.0,
+    "power / screw_-82.95_82.95": 0.0,
+    "power / screw_82.95_-82.95": 0.0,
+    "power / screw_82.95_82.95": 0.0,
+    "jack_body / jack_thread": 0.0,
+    "jack_body / LEDs": 0.0,
+    "jack_body / screw_-82.95_-82.95": 0.0,
+    "jack_body / screw_-82.95_82.95": 0.0,
+    "jack_body / screw_82.95_-82.95": 0.0,
+    "jack_body / screw_82.95_82.95": 0.0,
+    "jack_thread / LEDs": 0.0,
+    "jack_thread / screw_-82.95_-82.95": 0.0,
+    "jack_thread / screw_-82.95_82.95": 0.0,
+    "jack_thread / screw_82.95_-82.95": 0.0,
+    "jack_thread / screw_82.95_82.95": 0.0,
+    "LEDs / screw_-82.95_-82.95": 0.0,
+    "LEDs / screw_-82.95_82.95": 0.0,
+    "LEDs / screw_82.95_-82.95": 0.0,
+    "LEDs / screw_82.95_82.95": 0.0,
+    "screw_-82.95_-82.95 / screw_-82.95_82.95": 0.0,
+    "screw_-82.95_-82.95 / screw_82.95_-82.95": 0.0,
+    "screw_-82.95_-82.95 / screw_82.95_82.95": 0.0,
+    "screw_-82.95_82.95 / screw_82.95_-82.95": 0.0,
+    "screw_-82.95_82.95 / screw_82.95_82.95": 0.0,
+    "screw_82.95_-82.95 / screw_82.95_82.95": 0.0
+  },
+  "case_w_h_d_mm": [
+    180.0,
+    180.0,
+    30.0
+  ],
+  "desk_w_h_d_mm": [
+    180.0,
+    187.144,
+    83.534
+  ]
+}

@@ -1,0 +1,613 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-1f755cd8/work/build",
+ "params": {
+  "board": 3.0,
+  "ball": 16.0,
+  "lane": 20.0,
+  "rail": 15.0,
+  "layers": 5,
+  "rad": 46.0,
+  "x0": 65.0,
+  "y0": 74.0,
+  "long": 270.0,
+  "short": 167.0,
+  "top": 332.0,
+  "dz_long": 38.0,
+  "dz_short": 25.0,
+  "seam": 0.58,
+  "step": 0.16,
+  "tower": 14.0,
+  "skin": 1.6,
+  "tall": 150.0,
+  "mid": 100.0,
+  "low": 50.0,
+  "play": 0.25,
+  "sole": 2.0,
+  "foot": 42.0,
+  "boot": 13.0,
+  "pin": 24.0,
+  "shelf": 30.0,
+  "pad": 5.0,
+  "sleeve": 7.0,
+  "notch": 7.6,
+  "launch": 34.0,
+  "stem": 13.0,
+  "gate": 16.0,
+  "wall": 2.2,
+  "shoe": 10.0,
+  "wing": 6.0,
+  "base": 2.4,
+  "rock_left": 56.0,
+  "rock_right": 46.0,
+  "axis_x": 122.0,
+  "axis_z": 64.3,
+  "ax_drop": 9.5,
+  "axle": 3.0,
+  "ax_play": 0.45,
+  "arm": 39.0,
+  "cheek": 4.0,
+  "stand": 92.0,
+  "post_w": 18.0,
+  "jaw": 14.0,
+  "boss": 7.0,
+  "angle_min": 3.0,
+  "angle_max": 6.0,
+  "bowl_x": 198.0,
+  "bowl_r": 28.0,
+  "throat": 24.0,
+  "ring_step": 5.0,
+  "lip_n": 7,
+  "mouth": 24.0,
+  "tray_h": 54.0,
+  "tray_l": 88.0,
+  "tray_w": 49.0,
+  "tray_shift": 16.0,
+  "tray_wall": 1.6,
+  "tray_rad": 7.0,
+  "fillet": 0.8,
+  "stop_width": 14.0,
+  "tab_setback": 1.0,
+  "finish": true,
+  "sheet_x": 420.0,
+  "sheet_y": 297.0,
+  "arc_pitch": 5.62,
+  "nest_gap": 1.0,
+  "segments": 48
+ },
+ "parts": {
+  "Foot": {
+   "stl": "parts/Foot.stl",
+   "step": "parts/Foot.step",
+   "color": "#174452"
+  },
+  "Post150": {
+   "stl": "parts/Post150.stl",
+   "step": "parts/Post150.step",
+   "color": "#147574"
+  },
+  "Post100": {
+   "stl": "parts/Post100.stl",
+   "step": "parts/Post100.step",
+   "color": "#147574"
+  },
+  "Post050": {
+   "stl": "parts/Post050.stl",
+   "step": "parts/Post050.step",
+   "color": "#147574"
+  },
+  "Splice": {
+   "stl": "parts/Splice.stl",
+   "step": "parts/Splice.step",
+   "color": "#EFA435"
+  },
+  "Crown": {
+   "stl": "parts/Crown.stl",
+   "step": "parts/Crown.step",
+   "color": "#DD582C"
+  },
+  "Gate": {
+   "stl": "parts/Gate.stl",
+   "step": "parts/Gate.step",
+   "color": "#DD582C"
+  },
+  "Perch": {
+   "stl": "parts/Perch.stl",
+   "step": "parts/Perch.step",
+   "color": "#EFA435"
+  },
+  "Start_L": {
+   "stl": "parts/Start_L.stl",
+   "step": "parts/Start_L.step",
+   "color": "#DD582C"
+  },
+  "End_L": {
+   "stl": "parts/End_L.stl",
+   "step": "parts/End_L.step",
+   "color": "#EFA435"
+  },
+  "Start_S": {
+   "stl": "parts/Start_S.stl",
+   "step": "parts/Start_S.step",
+   "color": "#DD582C"
+  },
+  "End_S": {
+   "stl": "parts/End_S.stl",
+   "step": "parts/End_S.step",
+   "color": "#EFA435"
+  },
+  "Pivot": {
+   "stl": "parts/Pivot.stl",
+   "step": "parts/Pivot.step",
+   "color": "#147574"
+  },
+  "Tray": {
+   "stl": "parts/Tray.stl",
+   "step": "parts/Tray.step",
+   "color": "#147574"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "parts": [
+   {
+    "name": "Foot",
+    "size_mm": [
+     42.0,
+     42.0,
+     15.0
+    ],
+    "watertight": true,
+    "triangles": 1068,
+    "volume_cm3": 5.398,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.0,
+     "p5": 2.2,
+     "median": 18.92,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 1747.4,
+    "issues": []
+   },
+   {
+    "name": "Post150",
+    "size_mm": [
+     14.0,
+     14.0,
+     150.0
+    ],
+    "watertight": true,
+    "triangles": 544,
+    "volume_cm3": 11.821,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 1.6,
+     "median": 1.6,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 78.8,
+    "issues": []
+   },
+   {
+    "name": "Post100",
+    "size_mm": [
+     14.0,
+     14.0,
+     100.0
+    ],
+    "watertight": true,
+    "triangles": 544,
+    "volume_cm3": 7.881,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 1.6,
+     "median": 1.6,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 78.8,
+    "issues": []
+   },
+   {
+    "name": "Post050",
+    "size_mm": [
+     14.0,
+     14.0,
+     50.0
+    ],
+    "watertight": true,
+    "triangles": 544,
+    "volume_cm3": 3.94,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 1.6,
+     "median": 1.6,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 78.8,
+    "issues": []
+   },
+   {
+    "name": "Splice",
+    "size_mm": [
+     10.3,
+     10.3,
+     24.0
+    ],
+    "watertight": true,
+    "triangles": 544,
+    "volume_cm3": 1.698,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.2,
+     "p5": 2.2,
+     "median": 2.2,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 70.7,
+    "issues": []
+   },
+   {
+    "name": "Crown",
+    "size_mm": [
+     26.0,
+     26.0,
+     39.0
+    ],
+    "watertight": true,
+    "triangles": 1596,
+    "volume_cm3": 6.413,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.2,
+     "p5": 2.2,
+     "median": 10.3,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 671.8,
+    "issues": []
+   },
+   {
+    "name": "Gate",
+    "size_mm": [
+     34.0,
+     26.0,
+     16.0
+    ],
+    "watertight": true,
+    "triangles": 540,
+    "volume_cm3": 4.157,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.27,
+     "p5": 3.0,
+     "median": 3.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 259.8,
+    "issues": []
+   },
+   {
+    "name": "Perch",
+    "size_mm": [
+     30.0,
+     30.0,
+     7.0
+    ],
+    "watertight": true,
+    "triangles": 2140,
+    "volume_cm3": 3.422,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.2,
+     "p5": 2.2,
+     "median": 5.92,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 488.9,
+    "issues": []
+   },
+   {
+    "name": "Start_L",
+    "size_mm": [
+     20.0,
+     30.9,
+     9.91
+    ],
+    "watertight": true,
+    "triangles": 1128,
+    "volume_cm3": 2.233,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.27,
+     "p5": 2.2,
+     "median": 10.0,
+     "thin_share": 0.003
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 569.3,
+    "issues": []
+   },
+   {
+    "name": "End_L",
+    "size_mm": [
+     20.0,
+     30.9,
+     8.4
+    ],
+    "watertight": true,
+    "triangles": 1132,
+    "volume_cm3": 1.786,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.4,
+     "p5": 2.2,
+     "median": 10.0,
+     "thin_share": 0.003
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 569.3,
+    "issues": []
+   },
+   {
+    "name": "Start_S",
+    "size_mm": [
+     20.0,
+     30.9,
+     9.99
+    ],
+    "watertight": true,
+    "triangles": 1128,
+    "volume_cm3": 2.182,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.05,
+     "p5": 2.2,
+     "median": 10.0,
+     "thin_share": 0.004
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 560.5,
+    "issues": []
+   },
+   {
+    "name": "End_S",
+    "size_mm": [
+     20.0,
+     30.9,
+     8.4
+    ],
+    "watertight": true,
+    "triangles": 1132,
+    "volume_cm3": 1.722,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.03,
+     "p5": 2.2,
+     "median": 10.0,
+     "thin_share": 0.004
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 560.5,
+    "issues": []
+   },
+   {
+    "name": "Pivot",
+    "size_mm": [
+     92.0,
+     36.0,
+     72.85
+    ],
+    "watertight": true,
+    "triangles": 2628,
+    "volume_cm3": 25.237,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.4,
+     "p5": 4.0,
+     "median": 5.99,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 24.1,
+    "bed_contact_mm2": 3307.8,
+    "issues": []
+   },
+   {
+    "name": "Tray",
+    "size_mm": [
+     88.0,
+     49.0,
+     54.0
+    ],
+    "watertight": true,
+    "triangles": 1052,
+    "volume_cm3": 28.374,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 1.6,
+     "median": 1.6,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 4269.9,
+    "issues": []
+   }
+  ],
+  "fit": [
+   {
+    "a": "Foot",
+    "b": "Post150",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     69.3,
+     80.4,
+     2.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "Foot",
+    "b": "Pivot",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.0,
+    "closest_at": [
+     80.7,
+     53.0,
+     0.6
+    ]
+   },
+   {
+    "a": "Post150",
+    "b": "Post100",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     70.1,
+     67.8,
+     152.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "Post150",
+    "b": "Splice",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     59.6,
+     77.4,
+     150.2
+    ]
+   },
+   {
+    "a": "Post150",
+    "b": "Perch",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     66.1,
+     67.0,
+     71.2
+    ]
+   },
+   {
+    "a": "Post100",
+    "b": "Post050",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     70.5,
+     71.1,
+     252.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "Post100",
+    "b": "Splice",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     62.9,
+     79.4,
+     162.4
+    ]
+   },
+   {
+    "a": "Post050",
+    "b": "Crown",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     71.0,
+     69.2,
+     302.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "Gate",
+    "b": "Start_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.161,
+    "closest_at": [
+     64.4,
+     40.3,
+     333.1
+    ]
+   },
+   {
+    "a": "Perch",
+    "b": "Pivot",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 19.888,
+    "closest_at": [
+     73.4,
+     54.1,
+     72.9
+    ]
+   },
+   {
+    "a": "Pivot",
+    "b": "Tray",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.0,
+    "closest_at": [
+     168.0,
+     14.0,
+     0.3
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

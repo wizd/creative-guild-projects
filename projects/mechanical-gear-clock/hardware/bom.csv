@@ -1,0 +1,4 @@
+item,qty,unit,est_cost_cny,notes
+"PLA 打印件 (35 件齿轮/结构/轴套, ~96.4g)",1,set,4.82,见 hardware/3d-models/STL/
+Ø3 mm 不锈钢光轴 / Stainless Steel Shafts (总长 ~277mm),6,pcs,3.00,六轴主传动轴
+木质背板 / Walnut Backplate (可选木工或打印 S01),1,pcs,2.18,附 1:1 A4 钻孔纸样 Drill_1to1_A4.pdf

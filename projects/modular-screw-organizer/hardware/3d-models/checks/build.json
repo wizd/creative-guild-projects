@@ -1,0 +1,303 @@
+{
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "parts": [
+    {
+      "name": "frame",
+      "size_mm": [
+        70.0,
+        50.0,
+        41.6
+      ],
+      "watertight": true,
+      "triangles": 2048,
+      "volume_cm3": 33.657,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.04,
+        "p5": 1.6,
+        "median": 8.4,
+        "thin_share": 0.009
+      },
+      "overhang_mm2": 0.3,
+      "bed_contact_mm2": 1721.8,
+      "issues": []
+    },
+    {
+      "name": "drawer",
+      "size_mm": [
+        52.4,
+        48.0,
+        35.4
+      ],
+      "watertight": true,
+      "triangles": 1914,
+      "volume_cm3": 17.716,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.37,
+        "p5": 1.4,
+        "median": 1.6,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 14.7,
+      "bed_contact_mm2": 2163.4,
+      "issues": []
+    },
+    {
+      "name": "deck",
+      "size_mm": [
+        55.8,
+        47.8,
+        2.2
+      ],
+      "watertight": true,
+      "triangles": 1372,
+      "volume_cm3": 5.761,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 2.2,
+        "p5": 8.59,
+        "median": 24.0,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 2639.8,
+      "issues": []
+    },
+    {
+      "name": "key_left",
+      "size_mm": [
+        4.6,
+        12.0,
+        4.8
+      ],
+      "watertight": true,
+      "triangles": 36,
+      "volume_cm3": 0.221,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.72,
+        "p5": 2.12,
+        "median": 4.6,
+        "thin_share": 0.006
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 55.2,
+      "issues": []
+    },
+    {
+      "name": "key_side",
+      "size_mm": [
+        4.6,
+        12.0,
+        4.8
+      ],
+      "watertight": true,
+      "triangles": 36,
+      "volume_cm3": 0.221,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.72,
+        "p5": 2.12,
+        "median": 4.6,
+        "thin_share": 0.006
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 55.2,
+      "issues": []
+    },
+    {
+      "name": "key_right",
+      "size_mm": [
+        4.6,
+        12.0,
+        4.8
+      ],
+      "watertight": true,
+      "triangles": 36,
+      "volume_cm3": 0.221,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.72,
+        "p5": 2.12,
+        "median": 4.6,
+        "thin_share": 0.006
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 55.2,
+      "issues": []
+    }
+  ],
+  "fit": [
+    {
+      "a": "frame",
+      "b": "drawer",
+      "interference_mm3": -0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -0.9,
+        23.4,
+        8.6
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "frame",
+      "b": "deck",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        26.8,
+        15.6,
+        37.8
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "frame",
+      "b": "key_left",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -31.2,
+        23.7,
+        27.6
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "frame",
+      "b": "key_side",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        32.9,
+        -0.2,
+        27.6
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "frame",
+      "b": "key_right",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        32.2,
+        24.5,
+        27.6
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "drawer",
+      "b": "deck",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.6,
+      "closest_at": [
+        0.2,
+        18.3,
+        37.2
+      ]
+    },
+    {
+      "a": "drawer",
+      "b": "key_left",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 2.595,
+      "closest_at": [
+        -26.1,
+        21.7,
+        35.7
+      ]
+    },
+    {
+      "a": "drawer",
+      "b": "key_side",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 6.4,
+      "closest_at": [
+        26.2,
+        0.4,
+        28.9
+      ]
+    },
+    {
+      "a": "drawer",
+      "b": "key_right",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 2.611,
+      "closest_at": [
+        26.1,
+        21.5,
+        28.7
+      ]
+    },
+    {
+      "a": "deck",
+      "b": "key_left",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 2.378,
+      "closest_at": [
+        -26.3,
+        21.7,
+        39.0
+      ]
+    },
+    {
+      "a": "deck",
+      "b": "key_side",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 4.7,
+      "closest_at": [
+        27.9,
+        -0.2,
+        39.0
+      ]
+    },
+    {
+      "a": "deck",
+      "b": "key_right",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 2.224,
+      "closest_at": [
+        26.3,
+        22.8,
+        39.9
+      ]
+    }
+  ]
+}

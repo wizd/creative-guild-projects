@@ -1,0 +1,42 @@
+{
+  "formats": {
+    "front_shell": {
+      "step_mm3": 28645.504,
+      "mesh_mm3": 28644.72,
+      "single_3mf_mm3": 28644.717
+    },
+    "rear_shell": {
+      "step_mm3": 27283.151,
+      "mesh_mm3": 27281.739,
+      "single_3mf_mm3": 27281.74
+    },
+    "button_cap": {
+      "step_mm3": 2780.043,
+      "mesh_mm3": 2778.186,
+      "single_3mf_mm3": 2778.186
+    }
+  },
+  "plate_mm": [
+    174.0,
+    90.0,
+    16.45
+  ],
+  "envelope_pairs": 120,
+  "interference_mm3": {},
+  "press_overlap_mm3": {
+    "0": 0,
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 0,
+    "0.4": 0
+  },
+  "selected_distances_mm": {
+    "front_shell/rear_shell": 0.35,
+    "front_shell/button_cap": 0.2534,
+    "rear_shell/cam_rear": 0.8,
+    "front_shell/speaker": 0.3,
+    "front_shell/usb_c": 2.9,
+    "optic/cover": 0.4,
+    "button_cap/led_zone": 4.1773
+  }
+}

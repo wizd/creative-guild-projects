@@ -1,0 +1,67 @@
+{
+  "21_pairs_max_overlap_mm3": 0.0,
+  "gate_sweep_degrees": [
+    0,
+    80,
+    1
+  ],
+  "gate_max_overlap_mm3": 0,
+  "min_to_shroud_mm": 3.418,
+  "free_aperture_percent": {
+    "0": 0.0,
+    "10": 1.03,
+    "20": 21.43,
+    "30": 43.01,
+    "40": 63.77,
+    "50": 81.46,
+    "60": 94.12,
+    "70": 100.0,
+    "80": 100.0
+  },
+  "closed_overlap_margin_mm": 3.55,
+  "vertical_gate_gap_mm": 0.6,
+  "chute_gate_gap_mm": 3.6,
+  "brim_ml": 532.205,
+  "marks_below_lip_mm": {
+    "300": 31.675,
+    "400": 18.034,
+    "500": 4.393
+  },
+  "component_overlap_mm3": {
+    "SG90_body": 0.0,
+    "ESP32_adhesive": 0.0,
+    "USB_socket": 0.0,
+    "bowl_90x34_lift_7": 0.0,
+    "bowl_90x34": 0.0
+  },
+  "bowl_lifted_clearance_mm": 1.847,
+  "part_volumes_cm3": {
+    "bowl_seat": 48.899,
+    "base": 94.055,
+    "collar": 49.494,
+    "servo_gate": 4.507,
+    "chute": 12.351,
+    "hopper": 62.188,
+    "lid": 24.824
+  },
+  "sum_cm3": 296.318,
+  "mass_g_at_1.24": 367.43,
+  "mass_g_at_1.27": 376.32,
+  "plate_sizes_mm": {
+    "01_teal.3mf": [
+      218.8,
+      186.8,
+      72.2
+    ],
+    "02_light.3mf": [
+      218.0,
+      84.0,
+      103.0
+    ],
+    "03_amber.3mf": [
+      127.5,
+      66.59,
+      30.78
+    ]
+  }
+}

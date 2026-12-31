@@ -1,0 +1,9 @@
+title = "Creative Guild Projects gitleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Plush fabric material identifier field (fabric_key) in pattern_manifest.json"
+paths = ['''projects/.*/hardware/3d-models/patterns/pattern_manifest\.json$''']
+regexes = ['''"fabric_key":\s*"[a-z0-9_-]+"''']

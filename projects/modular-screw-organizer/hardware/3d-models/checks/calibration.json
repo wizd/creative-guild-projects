@@ -1,0 +1,190 @@
+{
+  "ok": true,
+  "errors": 0,
+  "warnings": 2,
+  "parts": [
+    {
+      "name": "coupon_A",
+      "size_mm": [
+        8.0,
+        14.0,
+        15.0
+      ],
+      "watertight": true,
+      "triangles": 548,
+      "volume_cm3": 1.523,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.01,
+        "p5": 1.9,
+        "median": 8.0,
+        "thin_share": 0.032,
+        "thin_at": [
+          [
+            -4.0,
+            -1.6,
+            8.7
+          ],
+          [
+            -3.7,
+            -1.7,
+            14.4
+          ],
+          [
+            -3.8,
+            -1.7,
+            12.0
+          ],
+          [
+            -3.8,
+            1.7,
+            12.7
+          ],
+          [
+            -3.6,
+            -1.8,
+            7.1
+          ]
+        ]
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 111.3,
+      "issues": [
+        {
+          "level": "warn",
+          "msg": "3% of sampled surface is thinner than 1.2 mm (min 0.01); see thin_at, in bed coordinates"
+        }
+      ]
+    },
+    {
+      "name": "coupon_B",
+      "size_mm": [
+        8.0,
+        14.0,
+        15.0
+      ],
+      "watertight": true,
+      "triangles": 548,
+      "volume_cm3": 1.523,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.01,
+        "p5": 1.48,
+        "median": 8.0,
+        "thin_share": 0.038,
+        "thin_at": [
+          [
+            3.9,
+            1.6,
+            13.5
+          ],
+          [
+            4.0,
+            -1.6,
+            8.9
+          ],
+          [
+            3.8,
+            -1.7,
+            3.9
+          ],
+          [
+            4.0,
+            1.6,
+            13.0
+          ],
+          [
+            4.0,
+            1.7,
+            11.6
+          ]
+        ]
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 111.3,
+      "issues": [
+        {
+          "level": "warn",
+          "msg": "4% of sampled surface is thinner than 1.2 mm (min 0.01); see thin_at, in bed coordinates"
+        }
+      ]
+    },
+    {
+      "name": "key",
+      "size_mm": [
+        4.6,
+        12.0,
+        4.8
+      ],
+      "watertight": true,
+      "triangles": 36,
+      "volume_cm3": 0.221,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.72,
+        "p5": 2.12,
+        "median": 4.6,
+        "thin_share": 0.006
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 55.2,
+      "issues": []
+    }
+  ],
+  "fit": [
+    {
+      "a": "coupon_A",
+      "b": "coupon_B",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -0.0,
+        1.6,
+        9.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "coupon_A",
+      "b": "key",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        1.0,
+        0.6,
+        2.6
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "coupon_B",
+      "b": "key",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -0.9,
+        1.4,
+        2.6
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    }
+  ]
+}

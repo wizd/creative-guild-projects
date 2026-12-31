@@ -1,0 +1,45 @@
+{
+  "patterns_aama": {
+    "cut_count": 17,
+    "entities": 562,
+    "min_gap_mm": 5.993,
+    "PLT_max_mm": 0.0137
+  },
+  "orange": {
+    "cut_count": 14,
+    "entities": 14,
+    "min_gap_mm": 5.993,
+    "PLT_max_mm": 0.0137
+  },
+  "white": {
+    "cut_count": 1,
+    "entities": 1,
+    "min_gap_mm": null,
+    "PLT_max_mm": 0.0
+  },
+  "black": {
+    "cut_count": 2,
+    "entities": 2,
+    "min_gap_mm": 7.0,
+    "PLT_max_mm": 0.0
+  },
+  "design": [
+    180.0,
+    109.4,
+    200.0
+  ],
+  "model_inflated": [
+    148.86,
+    93.823,
+    152.756
+  ],
+  "ABF_panels": 6,
+  "pairs": 16,
+  "pages_A4": 5,
+  "scales_100mm": 5,
+  "allowance_verified_mm": 7,
+  "overlaps": 0,
+  "svg_contours": 17,
+  "units": "mm",
+  "physical_prototype": false
+}

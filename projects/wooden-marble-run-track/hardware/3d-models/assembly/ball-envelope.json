@@ -1,0 +1,24 @@
+{
+  "rail_sides": {
+    "samples": 2404,
+    "net_clearance_mm": 1.9927,
+    "nearest": "W06_13"
+  },
+  "rocker_sides": [
+    {
+      "samples": 103,
+      "net_clearance_mm": 2.0,
+      "nearest": "W10_01"
+    },
+    {
+      "samples": 103,
+      "net_clearance_mm": 2.0,
+      "nearest": "W10_01"
+    }
+  ],
+  "vertical_throat": {
+    "samples": 58,
+    "net_clearance_mm": 3.9984,
+    "nearest": "W11_01"
+  }
+}

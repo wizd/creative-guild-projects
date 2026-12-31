@@ -1,0 +1,165 @@
+{
+  "ok": true,
+  "params": {
+    "hex_inner_radius": 30.0,
+    "depth": 50.0,
+    "wall_thickness": 2.0,
+    "snap_clearance": 0.25,
+    "divider_count": 0,
+    "layout": "trio",
+    "back": 2.0,
+    "rail_height": 2.9,
+    "rail_length": 21.0,
+    "rail_offset": 6.85,
+    "rail_half_neck": 2.0,
+    "rail_round": 0.52,
+    "lead": 0.34,
+    "corner": 3.8,
+    "rim": 0.65,
+    "foot_chamfer": 0.28,
+    "foot_height": 0.4,
+    "pad_chamfer": 0.85,
+    "scoop_blend": 4.0,
+    "shelf_round": 0.62,
+    "rail_slope": 0.55,
+    "rail_half_pad": 6.5,
+    "hole_pitch": 24.0,
+    "hole_diameter": 4.5,
+    "countersink_diameter": 9.2,
+    "mount_height": 2.6,
+    "pad_radius": 7.0,
+    "hole_level": 0.68,
+    "shelf_thickness": 2.0,
+    "shelf_recess": 3.0,
+    "scoop_half_width": 15.0,
+    "scoop_depth": 6.0,
+    "coupon_width": 28.0,
+    "coupon_length": 9.0,
+    "overlap": 0.65
+  },
+  "parts": {
+    "cell_1": {
+      "stl": "parts/cell_1.stl",
+      "step": "parts/cell_1.step",
+      "color": "#247B78"
+    },
+    "cell_2": {
+      "stl": "parts/cell_2.stl",
+      "step": "parts/cell_2.step",
+      "color": "#E6AB53"
+    },
+    "cell_3": {
+      "stl": "parts/cell_3.stl",
+      "step": "parts/cell_3.step",
+      "color": "#99CABB"
+    }
+  },
+  "check": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "parts": [
+      {
+        "name": "cell_1",
+        "size_mm": [
+          73.42,
+          69.8,
+          52.0
+        ],
+        "watertight": true,
+        "triangles": 47164,
+        "volume_cm3": 33.026,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.64,
+          "p5": 2.0,
+          "median": 2.0,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 0.0,
+        "bed_contact_mm2": 3611.5,
+        "issues": []
+      },
+      {
+        "name": "cell_2",
+        "size_mm": [
+          73.42,
+          69.8,
+          52.0
+        ],
+        "watertight": true,
+        "triangles": 54968,
+        "volume_cm3": 39.16,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.62,
+          "p5": 2.0,
+          "median": 2.0,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 0.0,
+        "bed_contact_mm2": 3611.5,
+        "issues": []
+      },
+      {
+        "name": "cell_3",
+        "size_mm": [
+          73.42,
+          69.8,
+          52.0
+        ],
+        "watertight": true,
+        "triangles": 62916,
+        "volume_cm3": 43.291,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.6,
+          "p5": 2.0,
+          "median": 2.0,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 0.0,
+        "bed_contact_mm2": 3611.5,
+        "issues": []
+      }
+    ],
+    "fit": [
+      {
+        "a": "cell_1",
+        "b": "cell_2",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.25,
+        "closest_at": [
+          12.2,
+          -11.9,
+          1.6
+        ]
+      },
+      {
+        "a": "cell_1",
+        "b": "cell_3",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.25,
+        "closest_at": [
+          27.0,
+          -20.2,
+          13.9
+        ]
+      },
+      {
+        "a": "cell_2",
+        "b": "cell_3",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.25,
+        "closest_at": [
+          36.3,
+          -13.9,
+          -26.7
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>番茄钟</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f1ec;--card:#fff;--ink:#22201d;--mute:#6f6860;--line:#ddd6cc;--accent:#c8391f;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#171513;--card:#211e1b;--ink:#eee8e0;--mute:#a49b90;--line:#3a352f;--accent:#e5573a;--on:#171513}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:30rem;margin:0 auto;padding:1rem}
+h1{font-size:1.25rem;margin:.25rem 0 1rem}
+h2{font-size:1rem;margin:0 0 .75rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem;margin-bottom:1rem}
+canvas{display:block;width:100%;image-rendering:pixelated;background:#06080b;border-radius:8px;border:8px solid #06080b}
+.row{display:flex;gap:.5rem;margin-top:.75rem}
+button{flex:1;min-height:44px;font:inherit;font-weight:600;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;cursor:pointer}
+button.main{background:var(--accent);border-color:var(--accent);color:var(--on)}
+button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+button:disabled{opacity:.5}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+label{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:44px;border-top:1px solid var(--line)}
+input{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:6px;padding:.4rem .5rem;width:12rem;max-width:58%}
+input[type=number]{width:5rem;text-align:right;font-variant-numeric:tabular-nums}
+input[type=checkbox]{width:1.25rem;height:1.25rem;accent-color:var(--accent)}
+input[type=range]{padding:0;border:0;accent-color:var(--accent)}
+input:invalid{border-color:var(--accent)}
+p{margin:.5rem 0 0;color:var(--mute);font-size:.875rem}
+#msg{min-height:1.5em;color:var(--ink)}
+</style>
+<main>
+<h1>番茄钟</h1>
+<section aria-label="当前状态">
+  <canvas id="oled" width="128" height="64" role="img" aria-label="设备屏幕"></canvas>
+  <div class="row">
+    <button data-do="left" aria-label="减少一分钟">−1 分</button>
+    <button data-do="press" class="main" id="go">开始</button>
+    <button data-do="right" aria-label="增加一分钟">+1 分</button>
+  </div>
+  <div class="row"><button data-do="switch">切换模式</button></div>
+  <p id="info">正在连接设备…</p>
+</section>
+<form id="form">
+<section>
+  <h2>时间段</h2>
+  <div class="row" id="presets" style="margin:0 0 .75rem">
+    <button type="button" data-p="25,5,15,4">25 / 5</button>
+    <button type="button" data-p="50,10,30,2">50 / 10</button>
+    <button type="button" data-p="90,20,30,2">90 / 20</button>
+  </div>
+  <label>工作（分钟）<input type="number" name="work" min="1" max="99" required></label>
+  <label>短休息（分钟）<input type="number" name="short" min="1" max="99" required></label>
+  <label>长休息（分钟）<input type="number" name="long" min="1" max="99" required></label>
+  <label>几轮后长休息<input type="number" name="rounds" min="1" max="8" required></label>
+  <label>自动开始下一段<input type="checkbox" name="auto_start"></label>
+</section>
+<section>
+  <h2>灯光与声音</h2>
+  <label>灯环亮度<input type="range" name="brightness" min="0" max="100" step="5"></label>
+  <label>提示音量<input type="range" name="volume" min="0" max="100" step="5"></label>
+</section>
+<section>
+  <h2>网络与时间</h2>
+  <label>WiFi 名称<input name="ssid" maxlength="32" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+  <label>WiFi 密码<input type="password" name="password" maxlength="64" autocomplete="new-password"></label>
+  <label>时区<input name="tz" maxlength="47" required spellcheck="false"></label>
+  <label>NTP 服务器<input name="ntp" maxlength="63" required spellcheck="false"></label>
+  <p>仅支持 2.4 GHz WiFi。时区使用 POSIX 写法，北京时间为 CST-8。改动网络后设备会自动重启。</p>
+</section>
+<button class="main" style="width:100%" id="save">保存设置</button>
+<p id="msg" role="status"></p>
+</form>
+</main>
+<script>
+const $ = s => document.querySelector(s), form = $('#form'), msg = $('#msg');
+const names = {work: '工作时长', short: '短休息', long: '长休息', rounds: '轮数', brightness: '亮度', volume: '音量',
+  ssid: 'WiFi 名称', password: 'WiFi 密码（至少 8 位）', tz: '时区', ntp: 'NTP 服务器'};
+const phases = {work: '工作', short: '短休息', long: '长休息'};
+const headers = {'X-Pomodoro': '1'};
+
+async function api(path, options) {
+  const r = await fetch(path, {...options, signal: AbortSignal.timeout(4000)});
+  if (!r.ok && r.status !== 400) throw new Error(r.status);
+  return r;
+}
+
+function draw(bytes) {
+  const ctx = $('#oled').getContext('2d'), img = ctx.createImageData(128, 64);
+  for (let y = 0; y < 64; y++) for (let x = 0; x < 128; x++) {
+    const on = bytes[(y >> 3) * 128 + x] >> (y & 7) & 1;
+    img.data.set(on ? [150, 215, 255, 255] : [6, 8, 11, 255], (y * 128 + x) * 4);
+  }
+  ctx.putImageData(img, 0, 0);
+}
+
+async function refresh() {
+  if (!document.hidden) try {
+    const s = await (await api('/api/state')).json();
+    draw(new Uint8Array(await (await api('/api/screen')).arrayBuffer()));
+    const left = Math.ceil(s.remaining_ms / 1000);
+    $('#oled').ariaLabel = `${phases[s.phase]}，剩余 ${Math.floor(left / 60)} 分 ${left % 60} 秒，第 ${s.round} 轮，共 ${s.rounds} 轮`;
+    $('#go').textContent = {ready: '开始', running: '暂停', paused: '继续'}[s.run];
+    document.querySelectorAll('[data-do=left],[data-do=right]').forEach(b => b.disabled = s.run === 'running');
+    $('#info').textContent = [phases[s.phase], s.ip, s.battery_mv > 0 ? `电量 ${s.battery_pct}%` : '', `固件 ${s.version}`].filter(Boolean).join(' · ');
+  } catch { $('#info').textContent = '设备没有响应，可能已休眠。按一下旋钮唤醒。'; }
+  setTimeout(refresh, 500);
+}
+
+function markPreset() {
+  const now = ['work', 'short', 'long', 'rounds'].map(k => form[k].value).join();
+  document.querySelectorAll('[data-p]').forEach(b => b.ariaPressed = b.dataset.p === now);
+}
+
+async function load() {
+  try {
+    const c = await (await api('/api/config')).json();
+    for (const [k, v] of Object.entries(c)) if (form[k]) form[k].type === 'checkbox' ? form[k].checked = v : form[k].value = v;
+    form.password.placeholder = c.has_password ? '已保存，留空则不变' : '';
+    markPreset();
+  } catch { msg.textContent = '读取设置失败，请刷新页面重试。'; }
+}
+
+document.querySelectorAll('[data-do]').forEach(b => b.onclick = () =>
+  api('/api/action?do=' + b.dataset.do, {method: 'POST', headers}).catch(() => {}));
+document.querySelectorAll('[data-p]').forEach(b => b.onclick = () => {
+  b.dataset.p.split(',').forEach((v, i) => form[['work', 'short', 'long', 'rounds'][i]].value = v);
+  markPreset();
+});
+form.oninput = markPreset;
+form.onsubmit = async e => {
+  e.preventDefault();
+  const body = new URLSearchParams(new FormData(form));
+  body.set('auto_start', form.auto_start.checked ? 1 : 0);
+  if (!form.ssid.value) body.set('forget_wifi', 1);
+  $('#save').disabled = true;
+  try {
+    const r = await (await api('/api/config', {method: 'POST', headers, body})).json();
+    msg.textContent = !r.ok ? `请检查：${names[r.field] || r.field}` : r.restart ? '已保存，设备正在重启并连接新网络。' : '已保存。';
+    if (r.ok) form.password.value = '';
+  } catch { msg.textContent = '保存失败，请确认手机仍连着设备所在的网络。'; }
+  $('#save').disabled = false;
+};
+load();
+refresh();
+</script>
+</html>

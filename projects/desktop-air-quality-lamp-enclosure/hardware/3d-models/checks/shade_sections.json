@@ -1,0 +1,9 @@
+{
+  "method": "Horizontal STL intersections at 0.20 mm pitch, layer midpoints. Not toolpaths.",
+  "sections": 323,
+  "unclosed_z_mm": [],
+  "min_radial_span_mm": 0.6002,
+  "max_outer_growth_per_layer_mm": 0.3144,
+  "max_outer_growth_after_z_0_9_mm": 0.1931,
+  "max_inner_contraction_per_layer_mm": 0.2053
+}

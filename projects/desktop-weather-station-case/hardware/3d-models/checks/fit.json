@@ -1,0 +1,180 @@
+{
+  "weather_station_case_bottom": {
+    "step_valid": true,
+    "solids": 1,
+    "step_mm3": 42428.6522,
+    "stl_mm3": 42426.3852,
+    "single_3mf_mm3": 42426.3852,
+    "standalone_3mf_mm3": 42425.4797
+  },
+  "weather_station_case_top": {
+    "step_valid": true,
+    "solids": 1,
+    "step_mm3": 35915.3037,
+    "stl_mm3": 35913.278,
+    "single_3mf_mm3": 35913.278,
+    "standalone_3mf_mm3": 35912.4691
+  },
+  "case_overlap_mm3": 0.0,
+  "tray_mm": [
+    250.0,
+    80.0,
+    27.800000000000015
+  ],
+  "preview_mm": [
+    120.0,
+    80.0,
+    45.0
+  ],
+  "assumed_envelopes": {
+    "oled_carrier": {
+      "center_mm": [
+        -0.0,
+        -15.7,
+        42.0
+      ],
+      "xyz_mm": [
+        45.0,
+        1.6,
+        29.0
+      ],
+      "case_overlap_mm3": 0.0
+    },
+    "oled_glass": {
+      "center_mm": [
+        -0.0,
+        -18.25,
+        42.0
+      ],
+      "xyz_mm": [
+        35.0,
+        3.5,
+        18.0
+      ],
+      "case_overlap_mm3": 0.0
+    },
+    "devkit_carrier": {
+      "center_mm": [
+        29.9,
+        15.7,
+        42.0
+      ],
+      "xyz_mm": [
+        55.0,
+        1.6,
+        28.0
+      ],
+      "case_overlap_mm3": 0.0
+    },
+    "devkit_components": {
+      "center_mm": [
+        26.0,
+        9.9,
+        42.0
+      ],
+      "xyz_mm": [
+        45.0,
+        10.0,
+        23.0
+      ],
+      "case_overlap_mm3": 0.0
+    },
+    "socket": {
+      "center_mm": [
+        55.9,
+        13.2,
+        42.0
+      ],
+      "xyz_mm": [
+        7.8,
+        3.4,
+        9.2
+      ],
+      "case_overlap_mm3": 0.0
+    },
+    "plug_test": {
+      "center_mm": [
+        62.8,
+        13.2,
+        42.0
+      ],
+      "xyz_mm": [
+        6.0,
+        5.6,
+        11.4
+      ],
+      "case_overlap_mm3": 0.0
+    },
+    "bme": {
+      "center_mm": [
+        -28.2,
+        -11.5,
+        72.8
+      ],
+      "xyz_mm": [
+        16.0,
+        13.0,
+        1.6
+      ],
+      "case_overlap_mm3": 0.0
+    },
+    "bh": {
+      "center_mm": [
+        31.0,
+        -11.5,
+        72.8
+      ],
+      "xyz_mm": [
+        20.0,
+        15.0,
+        1.6
+      ],
+      "case_overlap_mm3": 0.0
+    },
+    "bme_chip": {
+      "center_mm": [
+        -28.2,
+        -11.5,
+        74.6
+      ],
+      "xyz_mm": [
+        5.0,
+        5.0,
+        2.0
+      ],
+      "case_overlap_mm3": 0.0
+    },
+    "bh_chip": {
+      "center_mm": [
+        31.0,
+        -11.5,
+        74.6
+      ],
+      "xyz_mm": [
+        5.0,
+        5.0,
+        2.0
+      ],
+      "case_overlap_mm3": 0.0
+    },
+    "holder": {
+      "center_mm": [
+        -0.0,
+        9.75,
+        12.75
+      ],
+      "xyz_mm": [
+        77.5,
+        20.6,
+        20.6
+      ],
+      "case_overlap_mm3": 0.0
+    }
+  },
+  "max_pairwise_component_overlap_mm3": 0,
+  "open_passages": {
+    "grille": 15,
+    "intake": 15,
+    "light": 1
+  }
+}

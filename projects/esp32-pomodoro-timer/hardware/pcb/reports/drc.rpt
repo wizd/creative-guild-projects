@@ -1,0 +1,155 @@
+** Drc report for pomodoro.kicad_pcb **
+** Created on 2026-12-31T01:03:13+0000 **
+
+** Found 37 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 119.0000 mm): Segment on Edge.Cuts
+    @(101.6500 mm, 92.8000 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 119.0000 mm): Segment on Edge.Cuts
+    @(101.6500 mm, 102.2000 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(149.0000 mm, 120.0000 mm): Segment on Edge.Cuts
+    @(132.9000 mm, 112.6500 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(149.0000 mm, 120.0000 mm): Segment on Edge.Cuts
+    @(127.4000 mm, 112.6500 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(149.0000 mm, 120.0000 mm): Segment on Edge.Cuts
+    @(127.4000 mm, 119.9500 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(149.0000 mm, 120.0000 mm): Segment on Edge.Cuts
+    @(144.5000 mm, 119.9500 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 81.0000 mm): Segment on Edge.Cuts
+    @(150.0000 mm, 119.9500 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 81.0000 mm): Segment on Edge.Cuts
+    @(150.0000 mm, 112.6500 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 81.0000 mm): Segment on Edge.Cuts
+    @(150.0000 mm, 82.0000 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 81.0000 mm): Segment on Edge.Cuts
+    @(133.4000 mm, 82.0000 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 81.0000 mm): Segment on Edge.Cuts
+    @(150.0000 mm, 95.2000 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 81.0000 mm): Segment on Edge.Cuts
+    @(150.2000 mm, 95.4000 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 81.0000 mm): Segment on Edge.Cuts
+    @(150.0000 mm, 102.5500 mm): Segment on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 81.0000 mm): Segment on Edge.Cuts
+    @(150.0000 mm, 95.2500 mm): Segment on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(131.7500 mm, 112.1500 mm): Footprint Text '1' of D7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(138.5000 mm, 90.5000 mm): Reference 'U1'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(131.7500 mm, 94.7500 mm): Footprint Text '1' of D8
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(144.6000 mm, 109.6000 mm): Segment on F.Silkscreen
+    @(144.5000 mm, 119.9500 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(138.7000 mm, 107.6000 mm): Reference 'SW1'
+    @(138.7000 mm, 108.1000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(138.7000 mm, 107.6000 mm): Reference 'SW1'
+    @(138.2000 mm, 107.6000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(132.8000 mm, 105.6000 mm): Segment on F.Silkscreen
+    @(132.9000 mm, 95.2500 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(132.8000 mm, 101.5000 mm): Segment on F.Silkscreen
+    @(132.9000 mm, 95.2500 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(132.8000 mm, 113.7000 mm): Segment on F.Silkscreen
+    @(132.9000 mm, 112.6500 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(132.8000 mm, 113.7000 mm): Segment on F.Silkscreen
+    @(144.5000 mm, 119.9500 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(132.8000 mm, 109.6000 mm): Segment on F.Silkscreen
+    @(132.9000 mm, 112.6500 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(144.6000 mm, 101.5000 mm): Segment on F.Silkscreen
+    @(144.5000 mm, 102.5500 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(108.2000 mm, 111.2000 mm): PCB Text '+' on F.Silkscreen
+    @(108.6000 mm, 110.9600 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(110.5000 mm, 116.5000 mm): Reference 'J2'
+    @(110.0000 mm, 119.8600 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(110.5000 mm, 116.5000 mm): Reference 'J2'
+    @(111.0000 mm, 115.5000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(142.2000 mm, 101.5000 mm): Segment on F.Silkscreen
+    @(144.5000 mm, 102.5500 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(144.5000 mm, 102.5500 mm): Segment on F.Silkscreen
+    @(150.0000 mm, 95.2000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(144.5000 mm, 102.5500 mm): Segment on F.Silkscreen
+    @(144.6000 mm, 82.0000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 102.5500 mm): Segment on F.Silkscreen
+    @(150.0000 mm, 82.0000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 102.5500 mm): Segment on F.Silkscreen
+    @(150.0000 mm, 95.2000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 102.5500 mm): Segment on F.Silkscreen
+    @(150.2000 mm, 95.4000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 95.2500 mm): Segment on F.Silkscreen
+    @(150.0000 mm, 82.0000 mm): Segment on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 95.2500 mm): Segment on F.Silkscreen
+    @(150.0000 mm, 95.2000 mm): Segment on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

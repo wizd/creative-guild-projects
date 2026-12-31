@@ -1,0 +1,2183 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-de08dc98/work/build",
+ "params": {
+  "knee": 43.0,
+  "elbow": 75.0,
+  "shoulder": 103.0,
+  "hip": 76.0,
+  "roof": 118.0,
+  "crown": 140.0,
+  "tip": 151.0,
+  "leg_x": 12.5,
+  "arm_x": 42.5,
+  "chest_half": 24.5,
+  "depth": 15.0,
+  "boot_w": 23.0,
+  "ankle": 14.0,
+  "eye_pitch": 12.4,
+  "led_d": 5.0,
+  "eye_clear": 0.15,
+  "eye_z": 130.0,
+  "pin": 3.0,
+  "bore_extra": 0.4,
+  "fork_gap": 0.4,
+  "fork_half": 8.0,
+  "slot_half": 4.0,
+  "pivot_r": 5.4,
+  "root": 9.0,
+  "pilot": 1.6,
+  "through": 2.4,
+  "screw_head": 4.5,
+  "seat_y": 11.0,
+  "post_fit": 0.25,
+  "servo_long": 23.0,
+  "servo_width": 12.2,
+  "servo_clear": 0.4,
+  "servo_zero": 1.25,
+  "shaft_offset": 5.5,
+  "ear_in": 16.5,
+  "ear_out": 20.2,
+  "ear_span": 33.5,
+  "pad_x": 30.0,
+  "plate": 4.0,
+  "horn_pitch": 16.0,
+  "horn_hole": 1.85,
+  "hub_access": 6.0,
+  "hip_key_x": 11.0,
+  "hip_key_w": 7.5,
+  "key_half_y": 5.0,
+  "hip_rise": 7.6,
+  "neck_w": 16.0,
+  "neck_low": 111.25,
+  "neck_bolt_x": 5.5,
+  "neck_bolt_z": 114.0,
+  "hip_bolt_z": 80.0,
+  "helmet_half": 16.5,
+  "chin": 121.0,
+  "mask_back": -9.0,
+  "mask_front": -14.0,
+  "helmet_back": 12.0,
+  "mask_bolt": 12.65,
+  "antenna_x": 9.5,
+  "antenna_y": 9.0,
+  "socket": 3.0,
+  "foot_key": 10.0,
+  "core_z": 100.0,
+  "core_r": 6.6,
+  "core_fit": 0.22,
+  "core_lip": 1.6,
+  "shield_t": 4.0,
+  "grille_z": 91.0,
+  "cuff_z": 47.0,
+  "claw_low": 36.0,
+  "guard_z": 29.0,
+  "guard_t": 3.6,
+  "shoulder_span": 11.0,
+  "shoulder_cap": 13.5,
+  "show_blanks": true,
+  "body_color": "#263445",
+  "ivory": "#D4DFE3",
+  "orange": "#FC581F",
+  "blue": "#16ECD6",
+  "steel": "#50697C",
+  "black": "#142336"
+ },
+ "parts": {
+  "chest": {
+   "stl": "parts/chest.stl",
+   "step": "parts/chest.step",
+   "color": "#263445"
+  },
+  "back": {
+   "stl": "parts/back.stl",
+   "step": "parts/back.step",
+   "color": "#50697C"
+  },
+  "shield": {
+   "stl": "parts/shield.stl",
+   "step": "parts/shield.step",
+   "color": "#FC581F"
+  },
+  "reactor": {
+   "stl": "parts/reactor.stl",
+   "step": "parts/reactor.step",
+   "color": "#16ECD6"
+  },
+  "helmet": {
+   "stl": "parts/helmet.stl",
+   "step": "parts/helmet.step",
+   "color": "#D4DFE3"
+  },
+  "mask": {
+   "stl": "parts/mask.stl",
+   "step": "parts/mask.step",
+   "color": "#142336"
+  },
+  "antenna": {
+   "stl": "parts/antenna.stl",
+   "step": "parts/antenna.step",
+   "color": "#FC581F"
+  },
+  "P_yoke": {
+   "stl": "parts/P_yoke.stl",
+   "step": "parts/P_yoke.step",
+   "color": "#FC581F"
+  },
+  "N_yoke": {
+   "stl": "parts/N_yoke.stl",
+   "step": "parts/N_yoke.step",
+   "color": "#FC581F"
+  },
+  "P_upper": {
+   "stl": "parts/P_upper.stl",
+   "step": "parts/P_upper.step",
+   "color": "#50697C"
+  },
+  "N_upper": {
+   "stl": "parts/N_upper.stl",
+   "step": "parts/N_upper.step",
+   "color": "#50697C"
+  },
+  "P_gauntlet": {
+   "stl": "parts/P_gauntlet.stl",
+   "step": "parts/P_gauntlet.step",
+   "color": "#D4DFE3"
+  },
+  "N_gauntlet": {
+   "stl": "parts/N_gauntlet.stl",
+   "step": "parts/N_gauntlet.step",
+   "color": "#D4DFE3"
+  },
+  "P_thigh": {
+   "stl": "parts/P_thigh.stl",
+   "step": "parts/P_thigh.step",
+   "color": "#50697C"
+  },
+  "N_thigh": {
+   "stl": "parts/N_thigh.stl",
+   "step": "parts/N_thigh.step",
+   "color": "#50697C"
+  },
+  "P_shin": {
+   "stl": "parts/P_shin.stl",
+   "step": "parts/P_shin.step",
+   "color": "#D4DFE3"
+  },
+  "N_shin": {
+   "stl": "parts/N_shin.stl",
+   "step": "parts/N_shin.step",
+   "color": "#D4DFE3"
+  },
+  "P_claw": {
+   "stl": "parts/P_claw.stl",
+   "step": "parts/P_claw.step",
+   "color": "#142336"
+  },
+  "N_claw": {
+   "stl": "parts/N_claw.stl",
+   "step": "parts/N_claw.step",
+   "color": "#142336"
+  },
+  "P_greave": {
+   "stl": "parts/P_greave.stl",
+   "step": "parts/P_greave.step",
+   "color": "#FC581F"
+  },
+  "N_greave": {
+   "stl": "parts/N_greave.stl",
+   "step": "parts/N_greave.step",
+   "color": "#FC581F"
+  },
+  "P_boot": {
+   "stl": "parts/P_boot.stl",
+   "step": "parts/P_boot.step",
+   "color": "#263445"
+  },
+  "N_boot": {
+   "stl": "parts/N_boot.stl",
+   "step": "parts/N_boot.step",
+   "color": "#263445"
+  },
+  "P_dummy_drive": {
+   "stl": "parts/P_dummy_drive.stl",
+   "step": "parts/P_dummy_drive.step",
+   "color": "#142336"
+  },
+  "N_dummy_drive": {
+   "stl": "parts/N_dummy_drive.stl",
+   "step": "parts/N_dummy_drive.step",
+   "color": "#142336"
+  },
+  "P_dummy_eye": {
+   "stl": "parts/P_dummy_eye.stl",
+   "step": "parts/P_dummy_eye.step",
+   "color": "#16ECD6"
+  },
+  "N_dummy_eye": {
+   "stl": "parts/N_dummy_eye.stl",
+   "step": "parts/N_dummy_eye.step",
+   "color": "#16ECD6"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 22,
+  "parts": [
+   {
+    "name": "chest",
+    "size_mm": [
+     49.0,
+     42.0,
+     15.0
+    ],
+    "watertight": true,
+    "triangles": 3484,
+    "volume_cm3": 20.475,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.5,
+     "p5": 2.3,
+     "median": 8.5,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 213.8,
+    "bed_contact_mm2": 1642.5,
+    "overhang_z_mm": [
+     0.7,
+     5.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "213.8 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "back",
+    "size_mm": [
+     49.0,
+     42.0,
+     15.0
+    ],
+    "watertight": true,
+    "triangles": 4712,
+    "volume_cm3": 18.234,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.5,
+     "p5": 1.75,
+     "median": 8.5,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 162.5,
+    "bed_contact_mm2": 1554.9,
+    "issues": []
+   },
+   {
+    "name": "shield",
+    "size_mm": [
+     42.0,
+     30.0,
+     4.0
+    ],
+    "watertight": true,
+    "triangles": 1378,
+    "volume_cm3": 2.657,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.91,
+     "p5": 1.48,
+     "median": 4.0,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 82.8,
+    "bed_contact_mm2": 635.3,
+    "overhang_z_mm": [
+     1.8,
+     1.8
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "82.8 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "reactor",
+    "size_mm": [
+     16.4,
+     16.4,
+     5.0
+    ],
+    "watertight": true,
+    "triangles": 92,
+    "volume_cm3": 0.782,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 3.8,
+     "median": 5.02,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 214.1,
+    "issues": []
+   },
+   {
+    "name": "helmet",
+    "size_mm": [
+     37.2,
+     28.75,
+     21.0
+    ],
+    "watertight": true,
+    "triangles": 6824,
+    "volume_cm3": 9.465,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.3,
+     "p5": 2.0,
+     "median": 6.9,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 368.1,
+    "bed_contact_mm2": 335.7,
+    "overhang_z_mm": [
+     0.7,
+     18.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "368.1 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "mask",
+    "size_mm": [
+     30.0,
+     15.0,
+     7.0
+    ],
+    "watertight": true,
+    "triangles": 2156,
+    "volume_cm3": 1.822,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.36,
+     "p5": 1.61,
+     "median": 5.0,
+     "thin_share": 0.005
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 342.9,
+    "issues": []
+   },
+   {
+    "name": "antenna",
+    "size_mm": [
+     4.4,
+     14.0,
+     3.4
+    ],
+    "watertight": true,
+    "triangles": 516,
+    "volume_cm3": 0.143,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.04,
+     "p5": 2.34,
+     "median": 3.4,
+     "thin_share": 0.007
+    },
+    "overhang_mm2": 7.0,
+    "bed_contact_mm2": 35.8,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "only 35.8 mm² flat on the bed: poor adhesion, consider a flat base or brim"
+     }
+    ]
+   },
+   {
+    "name": "P_yoke",
+    "size_mm": [
+     24.5,
+     21.0,
+     23.5
+    ],
+    "watertight": true,
+    "triangles": 3284,
+    "volume_cm3": 4.695,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.06,
+     "p5": 1.77,
+     "median": 5.07,
+     "thin_share": 0.006
+    },
+    "overhang_mm2": 104.6,
+    "bed_contact_mm2": 318.4,
+    "overhang_z_mm": [
+     0.6,
+     18.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "104.6 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "N_yoke",
+    "size_mm": [
+     24.5,
+     21.0,
+     23.5
+    ],
+    "watertight": true,
+    "triangles": 3284,
+    "volume_cm3": 4.695,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.07,
+     "p5": 1.77,
+     "median": 5.13,
+     "thin_share": 0.004
+    },
+    "overhang_mm2": 104.6,
+    "bed_contact_mm2": 318.4,
+    "overhang_z_mm": [
+     0.6,
+     18.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "104.6 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "P_upper",
+    "size_mm": [
+     16.0,
+     38.8,
+     14.0
+    ],
+    "watertight": true,
+    "triangles": 2376,
+    "volume_cm3": 3.836,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.5,
+     "p5": 3.7,
+     "median": 7.2,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 326.2,
+    "bed_contact_mm2": 76.2,
+    "overhang_z_mm": [
+     0.5,
+     8.7
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "326.2 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "N_upper",
+    "size_mm": [
+     16.0,
+     38.8,
+     14.0
+    ],
+    "watertight": true,
+    "triangles": 2376,
+    "volume_cm3": 3.836,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.5,
+     "p5": 3.7,
+     "median": 7.2,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 326.2,
+    "bed_contact_mm2": 76.2,
+    "overhang_z_mm": [
+     0.5,
+     8.7
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "326.2 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "P_gauntlet",
+    "size_mm": [
+     18.0,
+     33.4,
+     20.0
+    ],
+    "watertight": true,
+    "triangles": 1908,
+    "volume_cm3": 6.868,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.24,
+     "p5": 3.08,
+     "median": 17.4,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 278.8,
+    "bed_contact_mm2": 198.7,
+    "overhang_z_mm": [
+     0.7,
+     15.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "278.8 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "N_gauntlet",
+    "size_mm": [
+     18.0,
+     33.4,
+     20.0
+    ],
+    "watertight": true,
+    "triangles": 1908,
+    "volume_cm3": 6.868,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.96,
+     "p5": 2.83,
+     "median": 17.4,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 278.8,
+    "bed_contact_mm2": 198.7,
+    "overhang_z_mm": [
+     0.7,
+     15.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "278.8 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "P_thigh",
+    "size_mm": [
+     16.0,
+     46.0,
+     14.95
+    ],
+    "watertight": true,
+    "triangles": 3056,
+    "volume_cm3": 6.732,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.8,
+     "p5": 2.7,
+     "median": 10.8,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 282.0,
+    "bed_contact_mm2": 253.1,
+    "overhang_z_mm": [
+     0.5,
+     12.6
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "282.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "N_thigh",
+    "size_mm": [
+     16.0,
+     46.0,
+     14.95
+    ],
+    "watertight": true,
+    "triangles": 3056,
+    "volume_cm3": 6.732,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.04,
+     "p5": 2.7,
+     "median": 10.8,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 282.0,
+    "bed_contact_mm2": 253.1,
+    "overhang_z_mm": [
+     0.5,
+     12.6
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "282.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "P_shin",
+    "size_mm": [
+     20.0,
+     41.4,
+     20.0
+    ],
+    "watertight": true,
+    "triangles": 1904,
+    "volume_cm3": 8.403,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.1,
+     "p5": 2.0,
+     "median": 16.35,
+     "thin_share": 0.004
+    },
+    "overhang_mm2": 364.0,
+    "bed_contact_mm2": 235.9,
+    "overhang_z_mm": [
+     0.6,
+     15.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "364.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "N_shin",
+    "size_mm": [
+     20.0,
+     41.4,
+     20.0
+    ],
+    "watertight": true,
+    "triangles": 1904,
+    "volume_cm3": 8.403,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.1,
+     "p5": 2.0,
+     "median": 16.58,
+     "thin_share": 0.005
+    },
+    "overhang_mm2": 364.0,
+    "bed_contact_mm2": 235.9,
+    "overhang_z_mm": [
+     0.6,
+     15.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "364.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "P_claw",
+    "size_mm": [
+     13.6,
+     13.6,
+     15.0
+    ],
+    "watertight": true,
+    "triangles": 632,
+    "volume_cm3": 1.504,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.7,
+     "p5": 2.27,
+     "median": 6.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 91.0,
+    "bed_contact_mm2": 98.9,
+    "overhang_z_mm": [
+     3.8,
+     7.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "91.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "N_claw",
+    "size_mm": [
+     13.6,
+     13.6,
+     15.0
+    ],
+    "watertight": true,
+    "triangles": 632,
+    "volume_cm3": 1.504,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.7,
+     "p5": 2.26,
+     "median": 6.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 91.0,
+    "bed_contact_mm2": 98.9,
+    "overhang_z_mm": [
+     3.8,
+     7.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "91.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "P_greave",
+    "size_mm": [
+     16.0,
+     17.0,
+     3.6
+    ],
+    "watertight": true,
+    "triangles": 580,
+    "volume_cm3": 0.781,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.21,
+     "p5": 3.03,
+     "median": 4.88,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 222.5,
+    "issues": []
+   },
+   {
+    "name": "N_greave",
+    "size_mm": [
+     16.0,
+     17.0,
+     3.6
+    ],
+    "watertight": true,
+    "triangles": 580,
+    "volume_cm3": 0.781,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.21,
+     "p5": 3.03,
+     "median": 4.82,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 222.5,
+    "issues": []
+   },
+   {
+    "name": "P_boot",
+    "size_mm": [
+     23.0,
+     34.0,
+     14.0
+    ],
+    "watertight": true,
+    "triangles": 1160,
+    "volume_cm3": 8.65,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.32,
+     "p5": 6.25,
+     "median": 13.57,
+     "thin_share": 0.003
+    },
+    "overhang_mm2": 69.9,
+    "bed_contact_mm2": 745.6,
+    "overhang_z_mm": [
+     3.0,
+     5.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "69.9 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "N_boot",
+    "size_mm": [
+     23.0,
+     34.0,
+     14.0
+    ],
+    "watertight": true,
+    "triangles": 1160,
+    "volume_cm3": 8.65,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.16,
+     "p5": 6.25,
+     "median": 13.01,
+     "thin_share": 0.003
+    },
+    "overhang_mm2": 69.9,
+    "bed_contact_mm2": 745.6,
+    "overhang_z_mm": [
+     3.0,
+     5.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "69.9 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "P_dummy_drive",
+    "size_mm": [
+     32.5,
+     22.0,
+     13.25
+    ],
+    "watertight": true,
+    "triangles": 1464,
+    "volume_cm3": 4.092,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.35,
+     "p5": 4.9,
+     "median": 12.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 193.5,
+    "bed_contact_mm2": 384.0,
+    "overhang_z_mm": [
+     8.4,
+     8.4
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "193.5 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "N_dummy_drive",
+    "size_mm": [
+     32.5,
+     22.0,
+     13.25
+    ],
+    "watertight": true,
+    "triangles": 1464,
+    "volume_cm3": 4.092,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.35,
+     "p5": 4.9,
+     "median": 12.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 193.5,
+    "bed_contact_mm2": 384.0,
+    "overhang_z_mm": [
+     8.4,
+     8.4
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "193.5 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "P_dummy_eye",
+    "size_mm": [
+     6.1,
+     6.1,
+     7.6
+    ],
+    "watertight": true,
+    "triangles": 9068,
+    "volume_cm3": 0.153,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 2.59,
+     "median": 4.84,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 29.2,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "only 29.2 mm² flat on the bed: poor adhesion, consider a flat base or brim"
+     }
+    ]
+   },
+   {
+    "name": "N_dummy_eye",
+    "size_mm": [
+     6.1,
+     6.1,
+     7.6
+    ],
+    "watertight": true,
+    "triangles": 9068,
+    "volume_cm3": 0.153,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 2.5,
+     "median": 4.84,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 29.2,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "only 29.2 mm² flat on the bed: poor adhesion, consider a flat base or brim"
+     }
+    ]
+   }
+  ],
+  "fit": [
+   {
+    "a": "chest",
+    "b": "back",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -18.4,
+     0.0,
+     77.1
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "shield",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     7.2,
+     -15.0,
+     105.8
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "reactor",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     5.5,
+     -15.0,
+     101.2
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "helmet",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     -2.5,
+     -4.3,
+     111.0
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "mask",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.0,
+    "closest_at": [
+     -1.2,
+     -13.0,
+     118.0
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "P_yoke",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.5,
+    "closest_at": [
+     24.5,
+     -4.4,
+     111.7
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "N_yoke",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.5,
+    "closest_at": [
+     -24.5,
+     -7.2,
+     113.7
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "P_upper",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.0,
+    "closest_at": [
+     24.5,
+     -1.0,
+     85.1
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "N_upper",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.0,
+    "closest_at": [
+     -24.5,
+     -1.1,
+     81.0
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "P_gauntlet",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 14.525,
+    "closest_at": [
+     24.5,
+     -4.0,
+     81.1
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "N_gauntlet",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 14.419,
+    "closest_at": [
+     -24.5,
+     -1.1,
+     81.0
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "P_thigh",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     19.4,
+     -5.7,
+     76.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "N_thigh",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -17.4,
+     -4.2,
+     76.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "P_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     20.2,
+     -5.4,
+     110.1
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "N_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     -20.2,
+     -5.7,
+     112.0
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "P_dummy_eye",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.954,
+    "closest_at": [
+     5.9,
+     -7.9,
+     118.0
+    ]
+   },
+   {
+    "a": "chest",
+    "b": "N_dummy_eye",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.959,
+    "closest_at": [
+     -5.7,
+     -8.6,
+     118.0
+    ]
+   },
+   {
+    "a": "back",
+    "b": "helmet",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     5.8,
+     4.0,
+     111.0
+    ]
+   },
+   {
+    "a": "back",
+    "b": "mask",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.329,
+    "closest_at": [
+     9.2,
+     0.0,
+     118.0
+    ]
+   },
+   {
+    "a": "back",
+    "b": "P_yoke",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.5,
+    "closest_at": [
+     24.5,
+     3.8,
+     109.5
+    ]
+   },
+   {
+    "a": "back",
+    "b": "N_yoke",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.5,
+    "closest_at": [
+     -24.5,
+     5.6,
+     113.3
+    ]
+   },
+   {
+    "a": "back",
+    "b": "P_upper",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.0,
+    "closest_at": [
+     24.5,
+     5.3,
+     81.9
+    ]
+   },
+   {
+    "a": "back",
+    "b": "N_upper",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.0,
+    "closest_at": [
+     -24.5,
+     2.6,
+     81.9
+    ]
+   },
+   {
+    "a": "back",
+    "b": "P_gauntlet",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 14.448,
+    "closest_at": [
+     24.5,
+     1.6,
+     81.4
+    ]
+   },
+   {
+    "a": "back",
+    "b": "N_gauntlet",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 14.536,
+    "closest_at": [
+     -24.5,
+     2.6,
+     81.9
+    ]
+   },
+   {
+    "a": "back",
+    "b": "P_thigh",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     14.0,
+     6.9,
+     76.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "back",
+    "b": "N_thigh",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -15.5,
+     5.7,
+     76.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "back",
+    "b": "P_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     20.2,
+     3.8,
+     85.6
+    ]
+   },
+   {
+    "a": "back",
+    "b": "N_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     -20.2,
+     3.5,
+     113.3
+    ]
+   },
+   {
+    "a": "back",
+    "b": "P_dummy_eye",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 11.907,
+    "closest_at": [
+     9.2,
+     0.0,
+     118.0
+    ]
+   },
+   {
+    "a": "back",
+    "b": "N_dummy_eye",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 12.265,
+    "closest_at": [
+     -10.2,
+     0.0,
+     117.8
+    ]
+   },
+   {
+    "a": "shield",
+    "b": "reactor",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.2,
+    "closest_at": [
+     7.6,
+     -16.8,
+     101.2
+    ]
+   },
+   {
+    "a": "shield",
+    "b": "helmet",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.017,
+    "closest_at": [
+     8.6,
+     -15.0,
+     111.5
+    ]
+   },
+   {
+    "a": "shield",
+    "b": "mask",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.109,
+    "closest_at": [
+     -10.2,
+     -15.2,
+     113.0
+    ]
+   },
+   {
+    "a": "shield",
+    "b": "P_yoke",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.914,
+    "closest_at": [
+     21.0,
+     -15.1,
+     108.8
+    ]
+   },
+   {
+    "a": "shield",
+    "b": "N_yoke",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 11.094,
+    "closest_at": [
+     -20.9,
+     -15.0,
+     108.1
+    ]
+   },
+   {
+    "a": "shield",
+    "b": "P_thigh",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.252,
+    "closest_at": [
+     7.3,
+     -15.1,
+     85.5
+    ]
+   },
+   {
+    "a": "shield",
+    "b": "N_thigh",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.233,
+    "closest_at": [
+     -6.0,
+     -15.0,
+     85.4
+    ]
+   },
+   {
+    "a": "shield",
+    "b": "P_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.812,
+    "closest_at": [
+     21.0,
+     -15.0,
+     101.5
+    ]
+   },
+   {
+    "a": "shield",
+    "b": "N_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.812,
+    "closest_at": [
+     -20.9,
+     -15.0,
+     103.5
+    ]
+   },
+   {
+    "a": "reactor",
+    "b": "helmet",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.461,
+    "closest_at": [
+     2.1,
+     -15.0,
+     108.2
+    ]
+   },
+   {
+    "a": "reactor",
+    "b": "P_thigh",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 13.662,
+    "closest_at": [
+     4.2,
+     -15.1,
+     92.3
+    ]
+   },
+   {
+    "a": "reactor",
+    "b": "N_thigh",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 13.473,
+    "closest_at": [
+     -3.8,
+     -15.0,
+     91.9
+    ]
+   },
+   {
+    "a": "reactor",
+    "b": "P_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 12.421,
+    "closest_at": [
+     8.2,
+     -15.0,
+     99.4
+    ]
+   },
+   {
+    "a": "reactor",
+    "b": "N_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 12.414,
+    "closest_at": [
+     -8.2,
+     -15.0,
+     98.1
+    ]
+   },
+   {
+    "a": "helmet",
+    "b": "mask",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -10.0,
+     -9.0,
+     133.1
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "helmet",
+    "b": "antenna",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     11.7,
+     7.8,
+     140.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "helmet",
+    "b": "P_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.75,
+    "closest_at": [
+     8.0,
+     -3.9,
+     113.4
+    ]
+   },
+   {
+    "a": "helmet",
+    "b": "N_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.75,
+    "closest_at": [
+     -8.0,
+     3.3,
+     113.2
+    ]
+   },
+   {
+    "a": "helmet",
+    "b": "P_dummy_eye",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.361,
+    "closest_at": [
+     9.6,
+     -8.3,
+     130.3
+    ]
+   },
+   {
+    "a": "helmet",
+    "b": "N_dummy_eye",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.355,
+    "closest_at": [
+     -9.6,
+     -7.9,
+     130.2
+    ]
+   },
+   {
+    "a": "mask",
+    "b": "P_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 13.055,
+    "closest_at": [
+     10.5,
+     -9.2,
+     124.5
+    ]
+   },
+   {
+    "a": "mask",
+    "b": "N_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 13.023,
+    "closest_at": [
+     -10.1,
+     -9.0,
+     124.3
+    ]
+   },
+   {
+    "a": "mask",
+    "b": "P_dummy_eye",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     6.3,
+     -9.0,
+     132.9
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "mask",
+    "b": "N_dummy_eye",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -3.5,
+     -9.0,
+     131.4
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "P_yoke",
+    "b": "P_upper",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     46.0,
+     -4.0,
+     101.6
+    ]
+   },
+   {
+    "a": "P_yoke",
+    "b": "P_thigh",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 17.471,
+    "closest_at": [
+     30.0,
+     -3.2,
+     92.1
+    ]
+   },
+   {
+    "a": "P_yoke",
+    "b": "P_dummy_drive",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     30.0,
+     3.1,
+     101.7
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "N_yoke",
+    "b": "N_upper",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     -41.9,
+     -4.0,
+     108.3
+    ]
+   },
+   {
+    "a": "N_yoke",
+    "b": "N_thigh",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 17.498,
+    "closest_at": [
+     -30.0,
+     -3.6,
+     92.2
+    ]
+   },
+   {
+    "a": "N_yoke",
+    "b": "N_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -30.0,
+     4.8,
+     100.3
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "P_upper",
+    "b": "P_gauntlet",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     46.5,
+     4.6,
+     73.0
+    ]
+   },
+   {
+    "a": "P_upper",
+    "b": "P_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.53,
+    "closest_at": [
+     34.5,
+     4.5,
+     91.5
+    ]
+   },
+   {
+    "a": "N_upper",
+    "b": "N_gauntlet",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     -38.5,
+     -2.1,
+     72.2
+    ]
+   },
+   {
+    "a": "N_upper",
+    "b": "N_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.534,
+    "closest_at": [
+     -34.5,
+     -0.1,
+     91.4
+    ]
+   },
+   {
+    "a": "P_gauntlet",
+    "b": "P_claw",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     39.8,
+     -5.5,
+     47.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "P_gauntlet",
+    "b": "P_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 14.862,
+    "closest_at": [
+     39.3,
+     -0.3,
+     80.4
+    ]
+   },
+   {
+    "a": "N_gauntlet",
+    "b": "N_claw",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -39.8,
+     -4.1,
+     47.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "N_gauntlet",
+    "b": "N_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 14.667,
+    "closest_at": [
+     -38.9,
+     -0.8,
+     80.3
+    ]
+   },
+   {
+    "a": "P_thigh",
+    "b": "N_thigh",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 9.0,
+    "closest_at": [
+     4.5,
+     -1.3,
+     44.9
+    ]
+   },
+   {
+    "a": "P_thigh",
+    "b": "P_shin",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     16.5,
+     -1.5,
+     44.2
+    ]
+   },
+   {
+    "a": "P_thigh",
+    "b": "N_shin",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.99,
+    "closest_at": [
+     4.6,
+     -0.6,
+     37.6
+    ]
+   },
+   {
+    "a": "P_thigh",
+    "b": "P_greave",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.8,
+    "closest_at": [
+     7.7,
+     -5.3,
+     42.0
+    ]
+   },
+   {
+    "a": "P_thigh",
+    "b": "N_greave",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.806,
+    "closest_at": [
+     4.5,
+     -4.9,
+     41.1
+    ]
+   },
+   {
+    "a": "P_thigh",
+    "b": "P_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.0,
+    "closest_at": [
+     14.8,
+     -0.5,
+     82.8
+    ]
+   },
+   {
+    "a": "N_thigh",
+    "b": "P_shin",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.941,
+    "closest_at": [
+     -4.5,
+     -1.2,
+     37.7
+    ]
+   },
+   {
+    "a": "N_thigh",
+    "b": "N_shin",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     -16.5,
+     3.3,
+     43.0
+    ]
+   },
+   {
+    "a": "N_thigh",
+    "b": "P_greave",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 11.096,
+    "closest_at": [
+     -4.5,
+     -4.4,
+     41.3
+    ]
+   },
+   {
+    "a": "N_thigh",
+    "b": "N_greave",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.8,
+    "closest_at": [
+     -7.8,
+     -5.3,
+     42.0
+    ]
+   },
+   {
+    "a": "N_thigh",
+    "b": "N_dummy_drive",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.0,
+    "closest_at": [
+     -14.8,
+     -1.1,
+     83.1
+    ]
+   },
+   {
+    "a": "P_shin",
+    "b": "N_shin",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.008,
+    "closest_at": [
+     2.5,
+     4.1,
+     33.9
+    ]
+   },
+   {
+    "a": "P_shin",
+    "b": "P_greave",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     10.6,
+     -10.0,
+     27.9
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "P_shin",
+    "b": "N_greave",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.318,
+    "closest_at": [
+     2.6,
+     -8.3,
+     33.6
+    ]
+   },
+   {
+    "a": "P_shin",
+    "b": "P_boot",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     5.5,
+     4.4,
+     14.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "P_shin",
+    "b": "N_boot",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.473,
+    "closest_at": [
+     4.4,
+     -0.2,
+     14.6
+    ]
+   },
+   {
+    "a": "N_shin",
+    "b": "P_greave",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.44,
+    "closest_at": [
+     -2.6,
+     -7.8,
+     32.9
+    ]
+   },
+   {
+    "a": "N_shin",
+    "b": "N_greave",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -17.3,
+     -10.0,
+     29.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "N_shin",
+    "b": "P_boot",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.473,
+    "closest_at": [
+     -4.4,
+     7.2,
+     14.5
+    ]
+   },
+   {
+    "a": "N_shin",
+    "b": "N_boot",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -18.2,
+     -7.6,
+     14.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "P_greave",
+    "b": "N_greave",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 9.0,
+    "closest_at": [
+     4.5,
+     -12.6,
+     37.5
+    ]
+   },
+   {
+    "a": "P_greave",
+    "b": "P_boot",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.0,
+    "closest_at": [
+     15.8,
+     -10.0,
+     24.0
+    ]
+   },
+   {
+    "a": "P_greave",
+    "b": "N_boot",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 13.82,
+    "closest_at": [
+     8.2,
+     -10.6,
+     24.3
+    ]
+   },
+   {
+    "a": "N_greave",
+    "b": "P_boot",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 13.813,
+    "closest_at": [
+     -8.5,
+     -10.7,
+     24.0
+    ]
+   },
+   {
+    "a": "N_greave",
+    "b": "N_boot",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.0,
+    "closest_at": [
+     -15.1,
+     -10.0,
+     24.0
+    ]
+   },
+   {
+    "a": "P_boot",
+    "b": "N_boot",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.0,
+    "closest_at": [
+     1.0,
+     8.8,
+     0.6
+    ]
+   },
+   {
+    "a": "P_dummy_eye",
+    "b": "N_dummy_eye",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.3,
+    "closest_at": [
+     3.2,
+     -7.9,
+     130.0
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

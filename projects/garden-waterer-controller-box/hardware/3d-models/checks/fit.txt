@@ -1,0 +1,16 @@
+base volume STEP / STL mm3 97346.042 97337.419
+clear_lid volume STEP / STL mm3 32504.196 32504.019
+din_clip volume STEP / STL mm3 7001.581 7001.57
+seal centreline mm 365.6371639267188
+cover hole centres [(-52.8, 32.8), (8.0, 32.8), (41.5, 32.8), (50.65, -32.8), (-0.7999999999999998, -32.8), (-0.7999999999999998, -21.0), (-52.8, -6.8)] board mounts [(-44.0, -3.0), (-44.0, 27.0), (0.0, -3.0), (0.0, 27.0), (13.0, -20.5), (13.0, 24.5), (35.0, -20.5), (35.0, 24.5)]
+straight insertion above relay mm3 0.0
+straight insertion above esp mm3 0.0
+straight insertion above term mm3 0.0
+water1 nominal hole, shank, collar OD, inboard depth mm 14.4 14.0 20.0 18.0
+water2 nominal hole, shank, collar OD, inboard depth mm 14.4 14.0 20.0 18.0
+PG1 nominal hole, shank, collar OD, inboard depth mm 12.8 12.5 19.4 8.0
+PG2 nominal hole, shank, collar OD, inboard depth mm 12.8 12.5 19.4 8.0
+dc nominal hole, shank, collar OD, inboard depth mm 8.4 8.0 15.0 10.0
+PG3 nominal hole, shank, collar OD, inboard depth mm 12.8 12.5 19.4 8.0
+usb nominal hole, shank, collar OD, inboard depth mm 16.4 16.0 23.0 10.0
+positive overlaps mm3 []
