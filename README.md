@@ -2,28 +2,28 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Live Platform](https://img.shields.io/badge/Platform-guild.vcorp.ai-brightgreen)](https://guild.vcorp.ai) [![Website Repo](https://img.shields.io/badge/Website-wizd%2Fcreative--guild-blue)](https://github.com/wizd/creative-guild)
 
-欢迎来到 **创客公会（Creative Guild）** 开源创客项目总仓库！本仓库完整收录创客公会首期全部 **32 个独立 MIT 开源创客项目**，覆盖 3D 打印、工业毛绒打版、3D 立体纸模、电子硬件、机械结构、跨界组合与联网服务 7 大品类——包含完整 CAD/Blender 3D 模型、DXF-AAMA/PLT 工业纸格、300 DPI 双版纸模 PDF、ESP32 固件、KiCad 原理图/PCB/嘉立创 Gerber 生产包、BOM 清单与分步组装指南。
+欢迎来到 **创客公会（Creative Guild）** 开源创客项目总仓库！本仓库完整收录创客公会 Batch 1 + Batch 2 全部 **64 个独立 MIT 开源创客项目（`#01–#64`）**，覆盖 3D 打印、工业毛绒打版、3D 立体纸模、电子硬件、机械结构、跨界组合与联网服务 7 大品类——包含完整 CAD/Blender 3D 模型、DXF-AAMA/PLT 工业纸格、300 DPI 双版纸模 PDF、ESP32/RP2040 固件、KiCad 原理图/PCB/嘉立创 Gerber 生产包、BOM 清单与分步组装指南。
 
-Welcome to the **Creative Guild** open-source maker projects monorepo! All **32 standalone MIT-licensed projects** across 7 maker categories are published here with complete source CAD/Blender/KiCad/firmware files, standardized BOMs, and illustrated assembly guides—and dynamically synced to [guild.vcorp.ai](https://guild.vcorp.ai) via the credentialed MCP publishing API (`scripts/mcp-ingest.mjs`).
+Welcome to the **Creative Guild** open-source maker projects monorepo! All **64 standalone MIT-licensed projects (`#01–#64`)** across 7 maker categories are published here with complete source CAD/Blender/KiCad/firmware/web files, standardized BOMs, and illustrated assembly guides—and dynamically synced to [guild.vcorp.ai](https://guild.vcorp.ai) via the credentialed MCP publishing API (`scripts/mcp-ingest.mjs`).
 
 - 线上平台 / Live Platform: https://guild.vcorp.ai
 - 网站源码仓库 / Website Source: https://github.com/wizd/creative-guild
-- 已收录完整开源项目 / Completed Open-Source Projects: **32 / 32**
+- 已收录完整开源项目 / Completed Open-Source Projects: **64 / 64**（Batch 1 `#01–#32` + Batch 2 `#33–#64`）
 
 ## 分类统计 / Category Breakdown
 
 | 类别 / Category | 数量 / Count |
 |---|---:|
-| 3D 打印 / 3D Print (`3d-print`) | 6 |
-| 毛绒打版 / Plush (`plush`) | 4 |
-| 立体纸模 / Papercraft (`papercraft`) | 4 |
-| 电子硬件 / Electronics (`electronics`) | 4 |
-| 机械结构 / Mechanical (`mechanical`) | 2 |
-| 跨界组合 / Hybrid (`hybrid`) | 8 |
-| 联网服务 / Online Service (`online-service`) | 4 |
-| **合计 / Total** | **32** |
+| 3D 打印 / 3D Print (`3d-print`) | 12 |
+| 毛绒打版 / Plush (`plush`) | 8 |
+| 立体纸模 / Papercraft (`papercraft`) | 8 |
+| 电子硬件 / Electronics (`electronics`) | 8 |
+| 机械结构 / Mechanical (`mechanical`) | 6 |
+| 跨界组合 / Hybrid (`hybrid`) | 14 |
+| 联网服务 / Online Service (`online-service`) | 8 |
+| **合计 / Total** | **64** |
 
-## 项目总目录 / Project Catalog (32 Projects)
+## 项目总目录 / Project Catalog (64 Projects)
 
 | # | 缩略图 / Preview | 项目名称 / Project | 类别 / Category | 难度 / Difficulty | 估算成本 / Est. Cost | 项目链接 / Links |
 |---:|:---:|---|---|:---:|---|---|
@@ -31,7 +31,7 @@ Welcome to the **Creative Guild** open-source maker projects monorepo! All **32 
 | #02 | <img src="projects/modular-screw-organizer/docs/images/thumb.jpg" width="120" alt="Modular Screw Organizer Box" /> | **模块化螺丝收纳盒**<br/><sub>Modular Screw Organizer Box</sub> | 3D 打印 / 3D Print | ★☆☆☆☆ | ¥3 | [项目主页](projects/modular-screw-organizer/README.md) · [指南](projects/modular-screw-organizer/docs/assembly-guide.md) · [BOM](projects/modular-screw-organizer/hardware/bom.csv) |
 | #03 | <img src="projects/mechanical-gear-clock/docs/images/thumb.jpg" width="120" alt="Mechanical Gear Clock Mechanism" /> | **齿轮时钟机构**<br/><sub>Mechanical Gear Clock Mechanism</sub> | 3D 打印 / 3D Print | ★★★★☆ | ¥10 | [项目主页](projects/mechanical-gear-clock/README.md) · [指南](projects/mechanical-gear-clock/docs/assembly-guide.md) · [BOM](projects/mechanical-gear-clock/hardware/bom.csv) |
 | #04 | <img src="projects/mini-4axis-robot-arm/docs/images/thumb.jpg" width="120" alt="4-Axis Mini Robotic Arm" /> | **迷你机械臂**<br/><sub>4-Axis Mini Robotic Arm</sub> | 3D 打印 / 3D Print | ★★★☆☆ | ¥29 | [项目主页](projects/mini-4axis-robot-arm/README.md) · [指南](projects/mini-4axis-robot-arm/docs/assembly-guide.md) · [BOM](projects/mini-4axis-robot-arm/hardware/bom.csv) |
-| #05 | <img src="projects/honeycomb-wall-organizer/docs/images/thumb.jpg" width="120" alt="Parametric Honeycomb Storage Wall" /> | **蜂巢储物墙挂**<br/><sub>Parametric Honeycomb Storage Wall</sub> | 3D 打印 / 3D Print | ★☆☆☆☆ | ¥2 | [项目主页](projects/honeycomb-wall-organizer/README.md) · [指南](projects/honeycomb-wall-organizer/docs/assembly-guide.md) · [BOM](projects/honeycomb-wall-organizer/hardware/bom.csv) |
+| #05 | <img src="projects/honeycomb-wall-organizer/docs/images/thumb.jpg" width="120" alt="Parametric Honeycomb Storage Wall" /> | **蜂巢储物墙挂**<br/><sub>Parametric Honeycomb Storage Wall</sub> | 3D 打印 / 3D Print | ★☆☆☆☆ | ¥7 | [项目主页](projects/honeycomb-wall-organizer/README.md) · [指南](projects/honeycomb-wall-organizer/docs/assembly-guide.md) · [BOM](projects/honeycomb-wall-organizer/hardware/bom.csv) |
 | #06 | <img src="projects/hand-crank-generator/docs/images/thumb.jpg" width="120" alt="Hand-Crank Generator Educational Model" /> | **手摇发电机教学模型**<br/><sub>Hand-Crank Generator Educational Model</sub> | 3D 打印 / 3D Print | ★★★☆☆ | ¥18 | [项目主页](projects/hand-crank-generator/README.md) · [指南](projects/hand-crank-generator/docs/assembly-guide.md) · [BOM](projects/hand-crank-generator/hardware/bom.csv) |
 | #07 | <img src="projects/pixel-cat-plush/docs/images/thumb.jpg" width="120" alt="Pixel Cat Plush Toy" /> | **像素猫毛绒玩具**<br/><sub>Pixel Cat Plush Toy</sub> | 毛绒打版 / Plush | ★★☆☆☆ | ¥18 | [项目主页](projects/pixel-cat-plush/README.md) · [指南](projects/pixel-cat-plush/docs/assembly-guide.md) · [BOM](projects/pixel-cat-plush/hardware/bom.csv) |
 | #08 | <img src="projects/reversible-mood-octopus-plush/docs/images/thumb.jpg" width="120" alt="Reversible Mood Octopus Plush" /> | **章鱼情绪翻转毛绒**<br/><sub>Reversible Mood Octopus Plush</sub> | 毛绒打版 / Plush | ★★★☆☆ | ¥15 | [项目主页](projects/reversible-mood-octopus-plush/README.md) · [指南](projects/reversible-mood-octopus-plush/docs/assembly-guide.md) · [BOM](projects/reversible-mood-octopus-plush/hardware/bom.csv) |
@@ -43,7 +43,7 @@ Welcome to the **Creative Guild** open-source maker projects monorepo! All **32 
 | #14 | <img src="projects/mini-garden-cottage-papercraft/docs/images/thumb.jpg" width="120" alt="Miniature Garden Cottage 3D Papercraft" /> | **微缩花园小屋纸模**<br/><sub>Miniature Garden Cottage 3D Papercraft</sub> | 立体纸模 / Papercraft | ★★★☆☆ | ¥6 | [项目主页](projects/mini-garden-cottage-papercraft/README.md) · [指南](projects/mini-garden-cottage-papercraft/docs/assembly-guide.md) · [BOM](projects/mini-garden-cottage-papercraft/hardware/bom.csv) |
 | #15 | <img src="projects/esp32-pomodoro-timer/docs/images/thumb.jpg" width="120" alt="ESP32 Desktop Pomodoro Timer" /> | **ESP32 桌面番茄钟**<br/><sub>ESP32 Desktop Pomodoro Timer</sub> | 电子硬件 / Electronics | ★★★☆☆ | ¥45 | [项目主页](projects/esp32-pomodoro-timer/README.md) · [指南](projects/esp32-pomodoro-timer/docs/assembly-guide.md) · [BOM](projects/esp32-pomodoro-timer/hardware/bom.csv) |
 | #16 | <img src="projects/esp32-env-monitor/docs/images/thumb.jpg" width="120" alt="ESP32 Environmental Monitor" /> | **ESP32 环境监测仪**<br/><sub>ESP32 Environmental Monitor</sub> | 电子硬件 / Electronics | ★★★☆☆ | ¥85 | [项目主页](projects/esp32-env-monitor/README.md) · [指南](projects/esp32-env-monitor/docs/assembly-guide.md) · [BOM](projects/esp32-env-monitor/hardware/bom.csv) |
-| #17 | <img src="projects/led-matrix-badge/docs/images/thumb.jpg" width="120" alt="8x8 WS2812B LED Matrix Badge" /> | **LED 矩阵徽章**<br/><sub>8x8 WS2812B LED Matrix Badge</sub> | 电子硬件 / Electronics | ★★★★☆ | ¥75–¥216 | [项目主页](projects/led-matrix-badge/README.md) · [指南](projects/led-matrix-badge/docs/assembly-guide.md) · [BOM](projects/led-matrix-badge/hardware/bom.csv) |
+| #17 | <img src="projects/led-matrix-badge/docs/images/thumb.jpg" width="120" alt="8x8 WS2812B LED Matrix Badge" /> | **LED 矩阵徽章**<br/><sub>8x8 WS2812B LED Matrix Badge</sub> | 电子硬件 / Electronics | ★★★★☆ | ¥75 | [项目主页](projects/led-matrix-badge/README.md) · [指南](projects/led-matrix-badge/docs/assembly-guide.md) · [BOM](projects/led-matrix-badge/hardware/bom.csv) |
 | #18 | <img src="projects/esp32-bluetooth-speaker/docs/images/thumb.jpg" width="120" alt="ESP32 Bluetooth Stereo Speaker" /> | **ESP32 蓝牙音箱**<br/><sub>ESP32 Bluetooth Stereo Speaker</sub> | 电子硬件 / Electronics | ★★★★☆ | ¥91 | [项目主页](projects/esp32-bluetooth-speaker/README.md) · [指南](projects/esp32-bluetooth-speaker/docs/assembly-guide.md) · [BOM](projects/esp32-bluetooth-speaker/hardware/bom.csv) |
 | #19 | <img src="projects/smart-companion-hardware/docs/images/thumb.jpg" width="120" alt="Action Hero V1 Desktop Companion" /> | **执行力小达人 V1**<br/><sub>Action Hero V1 Desktop Companion</sub> | 跨界组合 / Hybrid | ★★★★★ | ¥176 | [项目主页](projects/smart-companion-hardware/README.md) · [指南](projects/smart-companion-hardware/docs/assembly-guide.md) · [BOM](projects/smart-companion-hardware/hardware/bom.csv) |
 | #20 | <img src="projects/smart-plant-care-enclosure/docs/images/thumb.jpg" width="120" alt="Smart Plant Watering & Care Station" /> | **智能植物养护器**<br/><sub>Smart Plant Watering & Care Station</sub> | 跨界组合 / Hybrid | ★★★☆☆ | ¥50 | [项目主页](projects/smart-plant-care-enclosure/README.md) · [指南](projects/smart-plant-care-enclosure/docs/assembly-guide.md) · [BOM](projects/smart-plant-care-enclosure/hardware/bom.csv) |
@@ -59,42 +59,87 @@ Welcome to the **Creative Guild** open-source maker projects monorepo! All **32 
 | #30 | <img src="projects/desktop-cam-automata/docs/images/thumb.jpg" width="120" alt="TIDE Desktop Cam Automata (Whale & Waves)" /> | **桌面机械凸轮自动机**<br/><sub>TIDE Desktop Cam Automata (Whale & Waves)</sub> | 机械结构 / Mechanical | ★★★☆☆ | ¥12 | [项目主页](projects/desktop-cam-automata/README.md) · [指南](projects/desktop-cam-automata/docs/assembly-guide.md) · [BOM](projects/desktop-cam-automata/hardware/bom.csv) |
 | #31 | <img src="projects/iot-aquarium-controller-ip65-case/docs/images/thumb.jpg" width="120" alt="IoT Smart Aquarium Controller" /> | **物联网鱼缸控制器**<br/><sub>IoT Smart Aquarium Controller</sub> | 跨界组合 / Hybrid | ★★★★☆ | ¥110 | [项目主页](projects/iot-aquarium-controller-ip65-case/README.md) · [指南](projects/iot-aquarium-controller-ip65-case/docs/assembly-guide.md) · [BOM](projects/iot-aquarium-controller-ip65-case/hardware/bom.csv) |
 | #32 | <img src="projects/modular-robot-chassis/docs/images/thumb.jpg" width="120" alt="Modular Dual-Layer Robot Chassis & Controller" /> | **模块化机器人底盘**<br/><sub>Modular Dual-Layer Robot Chassis & Controller</sub> | 跨界组合 / Hybrid | ★★★★☆ | ¥145 | [项目主页](projects/modular-robot-chassis/README.md) · [指南](projects/modular-robot-chassis/docs/assembly-guide.md) · [BOM](projects/modular-robot-chassis/hardware/bom.csv) |
+| #33 | <img src="projects/magnetic-grid-desk-dock/docs/images/thumb.jpg" width="120" alt="GridDock: Magnetic Modular Desk Rail & Accessory Dock" /> | **磁吸模块化桌面坞站系统（GridDock）**<br/><sub>GridDock: Magnetic Modular Desk Rail & Accessory Dock</sub> | 3D 打印 / 3D Print | ★★☆☆☆ | ¥130 | [项目主页](projects/magnetic-grid-desk-dock/README.md) · [指南](projects/magnetic-grid-desk-dock/docs/assembly-guide.md) · [BOM](projects/magnetic-grid-desk-dock/hardware/bom.csv) |
+| #34 | <img src="projects/foldable-pour-over-coffee-dripper/docs/images/thumb.jpg" width="120" alt="PocketBrew: Collapsible Travel Pour-Over Coffee Stand" /> | **便携折叠手冲咖啡滤杯支架（PocketBrew）**<br/><sub>PocketBrew: Collapsible Travel Pour-Over Coffee Stand</sub> | 3D 打印 / 3D Print | ★★☆☆☆ | ¥84 | [项目主页](projects/foldable-pour-over-coffee-dripper/README.md) · [指南](projects/foldable-pour-over-coffee-dripper/docs/assembly-guide.md) · [BOM](projects/foldable-pour-over-coffee-dripper/hardware/bom.csv) |
+| #35 | <img src="projects/mini-cyclone-workbench-dust-extractor/docs/images/thumb.jpg" width="120" alt="CycloneBench: Desktop Mini Cyclone Dust & Solder Fume Extractor" /> | **桌面迷你旋风吸尘与焊烟净化器（CycloneBench）**<br/><sub>CycloneBench: Desktop Mini Cyclone Dust & Solder Fume Extractor</sub> | 3D 打印 / 3D Print | ★★★☆☆ | ¥291 | [项目主页](projects/mini-cyclone-workbench-dust-extractor/README.md) · [指南](projects/mini-cyclone-workbench-dust-extractor/docs/assembly-guide.md) · [BOM](projects/mini-cyclone-workbench-dust-extractor/hardware/bom.csv) |
+| #36 | <img src="projects/cyberpunk-ramen-alley-booknook/docs/images/thumb.jpg" width="120" alt="NeoRamen Nook: Cyberpunk Ramen Alley 3D-Printable Book Nook" /> | **赛博拉面微缩书立 Diorama（NeoRamen Nook）**<br/><sub>NeoRamen Nook: Cyberpunk Ramen Alley 3D-Printable Book Nook</sub> | 3D 打印 / 3D Print | ★★★☆☆ | ¥177 | [项目主页](projects/cyberpunk-ramen-alley-booknook/README.md) · [指南](projects/cyberpunk-ramen-alley-booknook/docs/assembly-guide.md) · [BOM](projects/cyberpunk-ramen-alley-booknook/hardware/bom.csv) |
+| #37 | <img src="projects/telescopic-camping-lantern-shell/docs/images/thumb.jpg" width="120" alt="CampMast: Telescopic Outdoor Camping Lantern & Tripod Kit" /> | **伸缩折叠户外露营灯与三脚架套件（CampMast）**<br/><sub>CampMast: Telescopic Outdoor Camping Lantern & Tripod Kit</sub> | 3D 打印 / 3D Print | ★★★☆☆ | ¥137 | [项目主页](projects/telescopic-camping-lantern-shell/README.md) · [指南](projects/telescopic-camping-lantern-shell/docs/assembly-guide.md) · [BOM](projects/telescopic-camping-lantern-shell/hardware/bom.csv) |
+| #38 | <img src="projects/pocket-precision-camera-slider/docs/images/thumb.jpg" width="120" alt="MacroRail: Pocket Geared Macro Photography Slider & Phone Rig" /> | **口袋级齿轮微距摄影滑轨与手机云台（MacroRail）**<br/><sub>MacroRail: Pocket Geared Macro Photography Slider & Phone Rig</sub> | 3D 打印 / 3D Print | ★★★☆☆ | ¥47 | [项目主页](projects/pocket-precision-camera-slider/README.md) · [指南](projects/pocket-precision-camera-slider/docs/assembly-guide.md) · [BOM](projects/pocket-precision-camera-slider/hardware/bom.csv) |
+| #39 | <img src="projects/weighted-calming-capybara-plush/docs/images/thumb.jpg" width="120" alt="CalmCapy: Weighted Calming Capybara Comfort Plush with Removable Warm Pack" /> | **重力安抚水豚毛绒抱枕（含可拆热敷内胆）**<br/><sub>CalmCapy: Weighted Calming Capybara Comfort Plush with Removable Warm Pack</sub> | 毛绒打版 / Plush | ★★☆☆☆ | ¥93 | [项目主页](projects/weighted-calming-capybara-plush/README.md) · [指南](projects/weighted-calming-capybara-plush/docs/assembly-guide.md) · [BOM](projects/weighted-calming-capybara-plush/hardware/bom.csv) |
+| #40 | <img src="projects/sprout-plant-pal-plush-set/docs/images/thumb.jpg" width="120" alt="SproutPal: Removable Potted Succulent & Sprout Plush Set" /> | **可脱盆微笑多肉盆栽毛绒玩偶（SproutPal）**<br/><sub>SproutPal: Removable Potted Succulent & Sprout Plush Set</sub> | 毛绒打版 / Plush | ★★☆☆☆ | ¥40 | [项目主页](projects/sprout-plant-pal-plush-set/README.md) · [指南](projects/sprout-plant-pal-plush-set/docs/assembly-guide.md) · [BOM](projects/sprout-plant-pal-plush-set/hardware/bom.csv) |
+| #41 | <img src="projects/convertible-travel-neck-pillow-shiba/docs/images/thumb.jpg" width="120" alt="ShibaFlip: Convertible Zip-Up Shiba Inu Travel Neck Pillow Plush" /> | **柴犬拉链变形旅行护颈枕（ShibaFlip）**<br/><sub>ShibaFlip: Convertible Zip-Up Shiba Inu Travel Neck Pillow Plush</sub> | 毛绒打版 / Plush | ★★★☆☆ | ¥100 | [项目主页](projects/convertible-travel-neck-pillow-shiba/README.md) · [指南](projects/convertible-travel-neck-pillow-shiba/docs/assembly-guide.md) · [BOM](projects/convertible-travel-neck-pillow-shiba/hardware/bom.csv) |
+| #42 | <img src="projects/pet-utility-raincoat-harness/docs/images/thumb.jpg" width="120" alt="RainPaws: Technical Waterproof Pet Raincoat & Harness Vest (S/M Sizes)" /> | **中小型犬机能反光雨衣背带套装（RainPaws S/M）**<br/><sub>RainPaws: Technical Waterproof Pet Raincoat & Harness Vest (S/M Sizes)</sub> | 毛绒打版 / Plush | ★★★☆☆ | ¥209 | [项目主页](projects/pet-utility-raincoat-harness/README.md) · [指南](projects/pet-utility-raincoat-harness/docs/assembly-guide.md) · [BOM](projects/pet-utility-raincoat-harness/hardware/bom.csv) |
+| #43 | <img src="projects/alchemist-library-paper-booknook/docs/images/thumb.jpg" width="120" alt="Alchemist's Library: Layered Shadow-Box 3D Papercraft Book Nook" /> | **炼金术士古书房立体纸艺书立（Alchemist Nook）**<br/><sub>Alchemist's Library: Layered Shadow-Box 3D Papercraft Book Nook</sub> | 立体纸模 / Papercraft | ★★★☆☆ | ¥25 | [项目主页](projects/alchemist-library-paper-booknook/README.md) · [指南](projects/alchemist-library-paper-booknook/docs/assembly-guide.md) · [BOM](projects/alchemist-library-paper-booknook/hardware/bom.csv) |
+| #44 | <img src="projects/origami-solar-space-telescope/docs/images/thumb.jpg" width="120" alt="OrigamiScope: Deployable Hex-Mirror Space Telescope 3D Papercraft" /> | **折纸展开式深空望远镜纸模（OrigamiScope）**<br/><sub>OrigamiScope: Deployable Hex-Mirror Space Telescope 3D Papercraft</sub> | 立体纸模 / Papercraft | ★★☆☆☆ | ¥20 | [项目主页](projects/origami-solar-space-telescope/README.md) · [指南](projects/origami-solar-space-telescope/docs/assembly-guide.md) · [BOM](projects/origami-solar-space-telescope/hardware/bom.csv) |
+| #45 | <img src="projects/kyoto-lantern-tea-house-papercraft/docs/images/thumb.jpg" width="120" alt="MachiyaGlow: Kyoto Lantern Tea House Illuminated 3D Papercraft" /> | **京都町家灯笼茶屋发光纸模（MachiyaGlow）**<br/><sub>MachiyaGlow: Kyoto Lantern Tea House Illuminated 3D Papercraft</sub> | 立体纸模 / Papercraft | ★★★☆☆ | ¥13 | [项目主页](projects/kyoto-lantern-tea-house-papercraft/README.md) · [指南](projects/kyoto-lantern-tea-house-papercraft/docs/assembly-guide.md) · [BOM](projects/kyoto-lantern-tea-house-papercraft/hardware/bom.csv) |
+| #46 | <img src="projects/mechanical-owl-automaton-papercraft/docs/images/thumb.jpg" width="120" alt="Clockwork Owl: Low-Poly Geometric Articulated Owl 3D Papercraft" /> | **几何机械发条猫头鹰立体纸模（Clockwork Owl）**<br/><sub>Clockwork Owl: Low-Poly Geometric Articulated Owl 3D Papercraft</sub> | 立体纸模 / Papercraft | ★★★☆☆ | ¥11 | [项目主页](projects/mechanical-owl-automaton-papercraft/README.md) · [指南](projects/mechanical-owl-automaton-papercraft/docs/assembly-guide.md) · [BOM](projects/mechanical-owl-automaton-papercraft/hardware/bom.csv) |
+| #47 | <img src="projects/desk-planetarium-solar-orrery/docs/images/thumb.jpg" width="120" alt="HelioOrrery: Hand-Crank Sun-Earth-Moon Mechanical Orrery" /> | **手摇日地月三球仪精密行星齿轮模型（HelioOrrery）**<br/><sub>HelioOrrery: Hand-Crank Sun-Earth-Moon Mechanical Orrery</sub> | 机械结构 / Mechanical | ★★★★☆ | ¥73 | [项目主页](projects/desk-planetarium-solar-orrery/README.md) · [指南](projects/desk-planetarium-solar-orrery/docs/assembly-guide.md) · [BOM](projects/desk-planetarium-solar-orrery/hardware/bom.csv) |
+| #48 | <img src="projects/sequential-escape-puzzle-box/docs/images/thumb.jpg" width="120" alt="ArcanaBox: 7-Step Sequential Discovery Mechanical Puzzle Box" /> | **七步机关密室解谜魔盒（ArcanaBox）**<br/><sub>ArcanaBox: 7-Step Sequential Discovery Mechanical Puzzle Box</sub> | 机械结构 / Mechanical | ★★★★☆ | ¥29 | [项目主页](projects/sequential-escape-puzzle-box/README.md) · [指南](projects/sequential-escape-puzzle-box/docs/assembly-guide.md) · [BOM](projects/sequential-escape-puzzle-box/hardware/bom.csv) |
+| #49 | <img src="projects/kinetic-helix-optical-illusion-spinner/docs/images/thumb.jpg" width="120" alt="HelixWave: Kinetic Helix Optical Illusion Desktop Sculpture" /> | **桌面螺旋视错觉动能雕塑（HelixWave）**<br/><sub>HelixWave: Kinetic Helix Optical Illusion Desktop Sculpture</sub> | 机械结构 / Mechanical | ★★★☆☆ | ¥74 | [项目主页](projects/kinetic-helix-optical-illusion-spinner/README.md) · [指南](projects/kinetic-helix-optical-illusion-spinner/docs/assembly-guide.md) · [BOM](projects/kinetic-helix-optical-illusion-spinner/hardware/bom.csv) |
+| #50 | <img src="projects/micro-mechanical-split-flap-counter/docs/images/thumb.jpg" width="120" alt="SplitFlap Counter: 3-Digit Mechanical Split-Flap Desk Counter" /> | **纯机械手拨翻页计数牌（SplitFlap Counter）**<br/><sub>SplitFlap Counter: 3-Digit Mechanical Split-Flap Desk Counter</sub> | 机械结构 / Mechanical | ★★★★☆ | ¥39 | [项目主页](projects/micro-mechanical-split-flap-counter/README.md) · [指南](projects/micro-mechanical-split-flap-counter/docs/assembly-guide.md) · [BOM](projects/micro-mechanical-split-flap-counter/hardware/bom.csv) |
+| #51 | <img src="projects/rp2040-macro-pad-rotary-studio/docs/images/thumb.jpg" width="120" alt="MacroDeck: RP2040 12-Key Hot-Swap Dual-Encoder Macro Pad" /> | **RP2040 12键热插拔双旋钮宏键盘（MacroDeck）**<br/><sub>MacroDeck: RP2040 12-Key Hot-Swap Dual-Encoder Macro Pad</sub> | 电子硬件 / Electronics | ★★★☆☆ | ¥108 | [项目主页](projects/rp2040-macro-pad-rotary-studio/README.md) · [指南](projects/rp2040-macro-pad-rotary-studio/docs/assembly-guide.md) · [BOM](projects/rp2040-macro-pad-rotary-studio/hardware/bom.csv) |
+| #52 | <img src="projects/pocket-midi-groovebox-synth/docs/images/thumb.jpg" width="120" alt="PocketSynth: Open-Source 4-Track Pocket Groovebox & MIDI Synth" /> | **口袋级开源复音电子合成器（PocketSynth）**<br/><sub>PocketSynth: Open-Source 4-Track Pocket Groovebox & MIDI Synth</sub> | 电子硬件 / Electronics | ★★★★☆ | ¥117 | [项目主页](projects/pocket-midi-groovebox-synth/README.md) · [指南](projects/pocket-midi-groovebox-synth/docs/assembly-guide.md) · [BOM](projects/pocket-midi-groovebox-synth/hardware/bom.csv) |
+| #53 | <img src="projects/offline-usb-password-vault-key/docs/images/thumb.jpg" width="120" alt="ZeroVault USB: Air-Gapped Hardware Password Vault & TOTP Key" /> | **离线硬件密码与双因素密钥管家（ZeroVault USB）**<br/><sub>ZeroVault USB: Air-Gapped Hardware Password Vault & TOTP Key</sub> | 电子硬件 / Electronics | ★★★☆☆ | ¥50 | [项目主页](projects/offline-usb-password-vault-key/README.md) · [指南](projects/offline-usb-password-vault-key/docs/assembly-guide.md) · [BOM](projects/offline-usb-password-vault-key/hardware/bom.csv) |
+| #54 | <img src="projects/pocket-usb-pd-bench-power-supply/docs/images/thumb.jpg" width="120" alt="MiniPSU: Pocket USB-PD Programmable Lab Power Supply (1–20V / 3A)" /> | **口袋 USB-PD 数控可调实验电源（MiniPSU）**<br/><sub>MiniPSU: Pocket USB-PD Programmable Lab Power Supply (1–20V / 3A)</sub> | 电子硬件 / Electronics | ★★★★☆ | ¥118 | [项目主页](projects/pocket-usb-pd-bench-power-supply/README.md) · [指南](projects/pocket-usb-pd-bench-power-supply/docs/assembly-guide.md) · [BOM](projects/pocket-usb-pd-bench-power-supply/hardware/bom.csv) |
+| #55 | <img src="projects/lora-meshtastic-pocket-communicator/docs/images/thumb.jpg" width="120" alt="MeshDeck: Off-Grid LoRa Mesh Pocket Communicator (QWERTY + E-Ink)" /> | **离网 LoRa 口袋加密对讲机（MeshDeck）**<br/><sub>MeshDeck: Off-Grid LoRa Mesh Pocket Communicator (QWERTY + E-Ink)</sub> | 跨界组合 / Hybrid | ★★★★★ | ¥210 | [项目主页](projects/lora-meshtastic-pocket-communicator/README.md) · [指南](projects/lora-meshtastic-pocket-communicator/docs/assembly-guide.md) · [BOM](projects/lora-meshtastic-pocket-communicator/hardware/bom.csv) |
+| #56 | <img src="projects/literary-quote-epaper-desk-clock/docs/images/thumb.jpg" width="120" alt="QuoteClock: Literary Quote E-Paper Desk Clock" /> | **文学名句水墨屏桌面时钟（QuoteClock）**<br/><sub>QuoteClock: Literary Quote E-Paper Desk Clock</sub> | 跨界组合 / Hybrid | ★★★★☆ | ¥202 | [项目主页](projects/literary-quote-epaper-desk-clock/README.md) · [指南](projects/literary-quote-epaper-desk-clock/docs/assembly-guide.md) · [BOM](projects/literary-quote-epaper-desk-clock/hardware/bom.csv) |
+| #57 | <img src="projects/kinetic-morse-flipdot-notifier/docs/images/thumb.jpg" width="120" alt="MorseDot: Kinetic Mechanical Flip-Dot & Morse Code Desk Notifier" /> | **翻片莫尔斯电码桌面提示器（MorseDot）**<br/><sub>MorseDot: Kinetic Mechanical Flip-Dot & Morse Code Desk Notifier</sub> | 跨界组合 / Hybrid | ★★★★☆ | ¥196 | [项目主页](projects/kinetic-morse-flipdot-notifier/README.md) · [指南](projects/kinetic-morse-flipdot-notifier/docs/assembly-guide.md) · [BOM](projects/kinetic-morse-flipdot-notifier/hardware/bom.csv) |
+| #58 | <img src="projects/contactless-mmwave-sleep-lamp/docs/images/thumb.jpg" width="120" alt="SleepHalo: Contactless mmWave Sleep & Circadian Bedside Lamp" /> | **毫米波无接触助眠呼吸台灯（SleepHalo）**<br/><sub>SleepHalo: Contactless mmWave Sleep & Circadian Bedside Lamp</sub> | 跨界组合 / Hybrid | ★★★★☆ | ¥197 | [项目主页](projects/contactless-mmwave-sleep-lamp/README.md) · [指南](projects/contactless-mmwave-sleep-lamp/docs/assembly-guide.md) · [BOM](projects/contactless-mmwave-sleep-lamp/hardware/bom.csv) |
+| #59 | <img src="projects/wireless-midi-gesture-cube/docs/images/thumb.jpg" width="120" alt="PipoCube: Wireless IMU Gesture & Motion MIDI/OSC Controller" /> | **无线姿态感应音乐魔方控制器（PipoCube）**<br/><sub>PipoCube: Wireless IMU Gesture & Motion MIDI/OSC Controller</sub> | 跨界组合 / Hybrid | ★★★★☆ | ¥103 | [项目主页](projects/wireless-midi-gesture-cube/README.md) · [指南](projects/wireless-midi-gesture-cube/docs/assembly-guide.md) · [BOM](projects/wireless-midi-gesture-cube/hardware/bom.csv) |
+| #60 | <img src="projects/desktop-2axis-kinetic-sand-table/docs/images/thumb.jpg" width="120" alt="ZenSand Mini: Desktop 2-Axis Polar Kinetic Sand Art Table" /> | **桌面迷你双轴磁力沙画禅意茶几（ZenSand Mini）**<br/><sub>ZenSand Mini: Desktop 2-Axis Polar Kinetic Sand Art Table</sub> | 跨界组合 / Hybrid | ★★★★★ | ¥293 | [项目主页](projects/desktop-2axis-kinetic-sand-table/README.md) · [指南](projects/desktop-2axis-kinetic-sand-table/docs/assembly-guide.md) · [BOM](projects/desktop-2axis-kinetic-sand-table/hardware/bom.csv) |
+| #61 | <img src="projects/ai-voice-canvas-epaper-frame/docs/images/thumb.jpg" width="120" alt="VoiceCanvas: Voice-to-Art 6-Color E-Paper Smart Wall Canvas" /> | **语音生成 6 色水墨艺术画框（VoiceCanvas）**<br/><sub>VoiceCanvas: Voice-to-Art 6-Color E-Paper Smart Wall Canvas</sub> | 联网服务 / Online Service | ★★★★☆ | ¥547 | [项目主页](projects/ai-voice-canvas-epaper-frame/README.md) · [指南](projects/ai-voice-canvas-epaper-frame/docs/assembly-guide.md) · [BOM](projects/ai-voice-canvas-epaper-frame/hardware/bom.csv) |
+| #62 | <img src="projects/pocket-wifi-jtag-logic-analyzer/docs/images/thumb.jpg" width="120" alt="AirProbe: Wireless WiFi JTAG/SWD Debugger & Browser Logic Analyzer" /> | **WiFi 无线调试器与浏览器逻辑分析仪（AirProbe）**<br/><sub>AirProbe: Wireless WiFi JTAG/SWD Debugger & Browser Logic Analyzer</sub> | 联网服务 / Online Service | ★★★★☆ | ¥40 | [项目主页](projects/pocket-wifi-jtag-logic-analyzer/README.md) · [指南](projects/pocket-wifi-jtag-logic-analyzer/docs/assembly-guide.md) · [BOM](projects/pocket-wifi-jtag-logic-analyzer/hardware/bom.csv) |
+| #63 | <img src="projects/smart-coffee-roast-brew-scale/docs/images/thumb.jpg" width="120" alt="BrewFlow: Connected Pour-Over Coffee Flow Scale & Brew Journal" /> | **联网手冲咖啡流速称与云端风味日志（BrewFlow）**<br/><sub>BrewFlow: Connected Pour-Over Coffee Flow Scale & Brew Journal</sub> | 联网服务 / Online Service | ★★★★☆ | ¥283 | [项目主页](projects/smart-coffee-roast-brew-scale/README.md) · [指南](projects/smart-coffee-roast-brew-scale/docs/assembly-guide.md) · [BOM](projects/smart-coffee-roast-brew-scale/hardware/bom.csv) |
+| #64 | <img src="projects/selfhosted-smart-mailbox-package-guard/docs/images/thumb.jpg" width="120" alt="MailGuard: Self-Hosted Smart Mailbox Sensor & Parcel Alert Hub" /> | **自托管智能信箱与快递传感枢纽（MailGuard）**<br/><sub>MailGuard: Self-Hosted Smart Mailbox Sensor & Parcel Alert Hub</sub> | 联网服务 / Online Service | ★★★★☆ | ¥165 | [项目主页](projects/selfhosted-smart-mailbox-package-guard/README.md) · [指南](projects/selfhosted-smart-mailbox-package-guard/docs/assembly-guide.md) · [BOM](projects/selfhosted-smart-mailbox-package-guard/hardware/bom.csv) |
 
 ## 统一目录结构 / Standard Project Structure
 
 ```text
 creative-guild-projects/
-├── README.md                  # 32 项目总目录与 7 大分类统计
+├── README.md                  # 64 项目总目录与 7 大分类统计
 ├── LICENSE                    # MIT License
 ├── SPEC.md                    # 仓库规格与 MCP 灌库契约
 ├── scripts/
-│   └── mcp-ingest.mjs         # 幂等 MCP 发布与 /api/assets 素材上传脚本
+│   └── mcp-ingest.mjs         # 幂等 MCP 发布与 /api/assets 素材上传脚本（支持 --batch 1|2）
 └── projects/
     └── <slug>/
         ├── README.md          # 中英双语项目介绍、BOM、成本、难度、文件入口
         ├── LICENSE            # MIT License
         ├── hardware/
-        │   ├── 3d-models/     # GLB / STL / STEP / 3MF / DXF / PLT / A4 PDF / 源码
+        │   ├── 3d-models/     # GLB (≤ 15 MB) / STL / STEP / 3MF / DXF / PLT / A4 PDF / 源码
         │   ├── pcb/           # KiCad 原理图/PCB、Gerber、CPL、DRC/ERC 报告
         │   └── bom.csv        # 标准化物料清单（CSV）
-        ├── firmware/          # ESP-IDF / PlatformIO 固件源码与测试（如有）
-        ├── software/          # 配套 Web 应用 / 模拟器 / 脚本（如有）
+        ├── firmware/          # ESP-IDF / RP2040 / PlatformIO 固件源码与测试（如有）
+        ├── software/          # 配套 Web 应用 / CLI / 模拟器 / 自托管后端（如有）
         └── docs/
             ├── assembly-guide.md
+            ├── firmware-pcb-guide.md
             └── images/
                 └── thumb.jpg  # 优化缩略图（≤ 350 KB）
 ```
 
 ## 动态发布至创客公会平台 / Dynamic Publishing via MCP
 
-本仓库内置幂等发布脚本 [`scripts/mcp-ingest.mjs`](scripts/mcp-ingest.mjs)，通过凭据认证调用 `POST https://guild.vcorp.ai/mcp` 与 `POST https://guild.vcorp.ai/api/assets`，将全部 32 个真实项目的缩略图、3D 模型、附件与元数据动态灌入平台持久卷：
+本仓库内置幂等发布脚本 [`scripts/mcp-ingest.mjs`](scripts/mcp-ingest.mjs)，通过凭据认证调用 `POST https://guild.vcorp.ai/mcp` 与 `POST https://guild.vcorp.ai/api/assets`，将全部 64 个真实项目的缩略图、3D 模型、附件与元数据动态灌入平台持久卷：
 
 ```bash
+# 本地离线校验 64 个项目载荷
+node scripts/mcp-ingest.mjs --dry-run
+
+# 仅增量灌入 Batch 2 (#33–#64)
+GUILD_API_URL=https://guild.vcorp.ai \
+GUILD_API_TOKEN="<publisher_token>" \
+node scripts/mcp-ingest.mjs --batch 2
+
+# 全量幂等同步全部 64 个项目
 GUILD_API_URL=https://guild.vcorp.ai \
 GUILD_API_TOKEN="<publisher_token>" \
 node scripts/mcp-ingest.mjs
+
+# 公开核验线上 64/64 完整性
+node scripts/mcp-ingest.mjs --verify
 ```
 
 ## 开源协议 / License
 
-本仓库及收录的全部 32 个原创项目均采用 [MIT License](LICENSE) 开源。
+本仓库及收录的全部 64 个原创项目均采用 [MIT License](LICENSE) 开源。

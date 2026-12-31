@@ -2,7 +2,7 @@
 /**
  * Creative Guild — Idempotent MCP & Asset Ingestion CLI
  *
- * Publishes all 32 open-source MIT maker projects from this repository to
+ * Publishes all 64 open-source MIT maker projects (#01-#64) from this repository to
  * https://guild.vcorp.ai strictly through:
  *   - POST /mcp        (whoami, upload_asset, upsert_project, list_projects, delete_project)
  *   - POST /api/assets (multipart/form-data for 3D models and deliverable files <= 50 MB)
@@ -12,8 +12,8 @@
  *   GUILD_API_TOKEN (required for live ingestion or --cleanup-samples)
  *
  * Usage:
- *   node scripts/mcp-ingest.mjs --dry-run
- *   GUILD_API_TOKEN=... node scripts/mcp-ingest.mjs [--only slug1,slug2] [--report ingest.json]
+ *   node scripts/mcp-ingest.mjs --dry-run [--batch 2]
+ *   GUILD_API_TOKEN=... node scripts/mcp-ingest.mjs [--batch 1|2] [--only slug1,slug2] [--report ingest.json]
  *   GUILD_API_TOKEN=<admin> node scripts/mcp-ingest.mjs --cleanup-samples
  *   node scripts/mcp-ingest.mjs --verify
  */
@@ -47,40 +47,74 @@ const ALLOWED_FILE_EXTS = new Set([
   '.pdf', '.zip', '.dxf', '.csv', '.md',
 ]);
 
-// Canonical 32-project metadata aligned 1:1 with projects_32_manifest.json
+// Canonical 64-project metadata aligned 1:1 with Batch 1 (#01-#32) + Batch 2 (#33-#64) manifests
 const CATALOG = [
-  { number: 1, slug: 'desktop-weather-station-case', title_zh: '参数化桌面气象站外壳', title_en: 'Parametric Desktop Weather Station Enclosure', category: '3d-print', difficulty: 2, cost_estimate: 45 },
-  { number: 2, slug: 'modular-screw-organizer', title_zh: '模块化螺丝收纳盒', title_en: 'Modular Screw Organizer Box', category: '3d-print', difficulty: 1, cost_estimate: 3 },
-  { number: 3, slug: 'mechanical-gear-clock', title_zh: '齿轮时钟机构', title_en: 'Mechanical Gear Clock Mechanism', category: '3d-print', difficulty: 4, cost_estimate: 10 },
-  { number: 4, slug: 'mini-4axis-robot-arm', title_zh: '迷你机械臂', title_en: '4-Axis Mini Robotic Arm', category: '3d-print', difficulty: 3, cost_estimate: 29 },
-  { number: 5, slug: 'honeycomb-wall-organizer', title_zh: '蜂巢储物墙挂', title_en: 'Parametric Honeycomb Storage Wall', category: '3d-print', difficulty: 1, cost_estimate: 7 },
-  { number: 6, slug: 'hand-crank-generator', title_zh: '手摇发电机教学模型', title_en: 'Hand-Crank Generator Educational Model', category: '3d-print', difficulty: 3, cost_estimate: 18 },
-  { number: 7, slug: 'pixel-cat-plush', title_zh: '像素猫毛绒玩具', title_en: 'Pixel Cat Plush Toy', category: 'plush', difficulty: 2, cost_estimate: 18 },
-  { number: 8, slug: 'reversible-mood-octopus-plush', title_zh: '章鱼情绪翻转毛绒', title_en: 'Reversible Mood Octopus Plush', category: 'plush', difficulty: 3, cost_estimate: 15 },
-  { number: 9, slug: 'mini-dino-doll-outfit', title_zh: '迷你恐龙娃衣套装', title_en: '20cm Mini Dino Doll Outfit Set', category: 'plush', difficulty: 2, cost_estimate: 12 },
-  { number: 10, slug: 'pet-christmas-cape', title_zh: '宠物圣诞小披风', title_en: 'Pet Christmas Cape (Cat & Small Dog)', category: 'plush', difficulty: 2, cost_estimate: 15 },
-  { number: 11, slug: 'rocket-launchpad-papercraft', title_zh: '火箭发射台纸模', title_en: 'Rocket Launch Pad 3D Papercraft', category: 'papercraft', difficulty: 2, cost_estimate: 6 },
-  { number: 12, slug: 'chinese-dragon-boat-papercraft', title_zh: '中国龙船纸模', title_en: 'Chinese Dragon Boat 3D Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 8 },
-  { number: 13, slug: 'steampunk-airship-papercraft', title_zh: '蒸汽朋克飞艇纸模', title_en: 'Steampunk Airship AETHER Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 6 },
-  { number: 14, slug: 'mini-garden-cottage-papercraft', title_zh: '微缩花园小屋纸模', title_en: 'Miniature Garden Cottage 3D Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 6 },
-  { number: 15, slug: 'esp32-pomodoro-timer', title_zh: 'ESP32 桌面番茄钟', title_en: 'ESP32 Desktop Pomodoro Timer', category: 'electronics', difficulty: 3, cost_estimate: 45 },
-  { number: 16, slug: 'esp32-env-monitor', title_zh: 'ESP32 环境监测仪', title_en: 'ESP32 Environmental Monitor', category: 'electronics', difficulty: 3, cost_estimate: 85 },
-  { number: 17, slug: 'led-matrix-badge', title_zh: 'LED 矩阵徽章', title_en: '8x8 WS2812B LED Matrix Badge', category: 'electronics', difficulty: 4, cost_estimate: 75 },
-  { number: 18, slug: 'esp32-bluetooth-speaker', title_zh: 'ESP32 蓝牙音箱', title_en: 'ESP32 Bluetooth Stereo Speaker', category: 'electronics', difficulty: 4, cost_estimate: 91 },
-  { number: 19, slug: 'smart-companion-hardware', title_zh: '执行力小达人 V1', title_en: 'Action Hero V1 Desktop Companion', category: 'hybrid', difficulty: 5, cost_estimate: 176 },
-  { number: 20, slug: 'smart-plant-care-enclosure', title_zh: '智能植物养护器', title_en: 'Smart Plant Watering & Care Station', category: 'hybrid', difficulty: 3, cost_estimate: 50 },
-  { number: 21, slug: 'desktop-air-quality-lamp-enclosure', title_zh: '桌面空气质量灯', title_en: 'Desktop Air Quality Ambient Lamp', category: 'hybrid', difficulty: 3, cost_estimate: 85 },
-  { number: 22, slug: 'eink-weather-frame-enclosure', title_zh: '电子墨水天气屏', title_en: 'E-Ink Weather Display Frame', category: 'hybrid', difficulty: 3, cost_estimate: 95 },
-  { number: 23, slug: 'wifi-pixel-clock-enclosure', title_zh: 'WiFi 像素时钟', title_en: 'WiFi 16x16 Pixel Clock', category: 'hybrid', difficulty: 3, cost_estimate: 115 },
-  { number: 24, slug: 'mini-cyberpunk-mecha-armor', title_zh: '迷你赛博朋克机甲', title_en: 'Articulated Mini Cyberpunk Mech', category: 'hybrid', difficulty: 4, cost_estimate: 24 },
-  { number: 25, slug: 'family-task-board', title_zh: '家庭任务看板', title_en: 'Family Task Board (Next.js + ESP32-S3)', category: 'online-service', difficulty: 4, cost_estimate: 78 },
-  { number: 26, slug: 'pet-auto-feeder-enclosure', title_zh: '宠物自动喂食器', title_en: 'Smart Automatic Pet Feeder', category: 'online-service', difficulty: 3, cost_estimate: 80 },
-  { number: 27, slug: 'smart-doorbell-enclosure', title_zh: '智能门铃', title_en: 'ESP32-CAM Smart Video Doorbell', category: 'online-service', difficulty: 3, cost_estimate: 90 },
-  { number: 28, slug: 'garden-waterer-controller-box', title_zh: '远程花园浇水器', title_en: 'Remote 4-Zone Smart Garden Irrigator', category: 'online-service', difficulty: 3, cost_estimate: 120 },
-  { number: 29, slug: 'wooden-marble-run-track', title_zh: '木质弹珠轨道', title_en: 'Laser-Cut Wooden Marble Run Track', category: 'mechanical', difficulty: 3, cost_estimate: 20 },
-  { number: 30, slug: 'desktop-cam-automata', title_zh: '桌面机械凸轮自动机', title_en: 'TIDE Desktop Cam Automata (Whale & Waves)', category: 'mechanical', difficulty: 3, cost_estimate: 12 },
-  { number: 31, slug: 'iot-aquarium-controller-ip65-case', title_zh: '物联网鱼缸控制器', title_en: 'IoT Smart Aquarium Controller', category: 'hybrid', difficulty: 4, cost_estimate: 110 },
-  { number: 32, slug: 'modular-robot-chassis', title_zh: '模块化机器人底盘', title_en: 'Modular Dual-Layer Robot Chassis & Controller', category: 'hybrid', difficulty: 4, cost_estimate: 145 },
+  // Batch 1 (#01-#32)
+  { number: 1, batch: 1, slug: 'desktop-weather-station-case', title_zh: '参数化桌面气象站外壳', title_en: 'Parametric Desktop Weather Station Enclosure', category: '3d-print', difficulty: 2, cost_estimate: 45 },
+  { number: 2, batch: 1, slug: 'modular-screw-organizer', title_zh: '模块化螺丝收纳盒', title_en: 'Modular Screw Organizer Box', category: '3d-print', difficulty: 1, cost_estimate: 3 },
+  { number: 3, batch: 1, slug: 'mechanical-gear-clock', title_zh: '齿轮时钟机构', title_en: 'Mechanical Gear Clock Mechanism', category: '3d-print', difficulty: 4, cost_estimate: 10 },
+  { number: 4, batch: 1, slug: 'mini-4axis-robot-arm', title_zh: '迷你机械臂', title_en: '4-Axis Mini Robotic Arm', category: '3d-print', difficulty: 3, cost_estimate: 29 },
+  { number: 5, batch: 1, slug: 'honeycomb-wall-organizer', title_zh: '蜂巢储物墙挂', title_en: 'Parametric Honeycomb Storage Wall', category: '3d-print', difficulty: 1, cost_estimate: 7 },
+  { number: 6, batch: 1, slug: 'hand-crank-generator', title_zh: '手摇发电机教学模型', title_en: 'Hand-Crank Generator Educational Model', category: '3d-print', difficulty: 3, cost_estimate: 18 },
+  { number: 7, batch: 1, slug: 'pixel-cat-plush', title_zh: '像素猫毛绒玩具', title_en: 'Pixel Cat Plush Toy', category: 'plush', difficulty: 2, cost_estimate: 18 },
+  { number: 8, batch: 1, slug: 'reversible-mood-octopus-plush', title_zh: '章鱼情绪翻转毛绒', title_en: 'Reversible Mood Octopus Plush', category: 'plush', difficulty: 3, cost_estimate: 15 },
+  { number: 9, batch: 1, slug: 'mini-dino-doll-outfit', title_zh: '迷你恐龙娃衣套装', title_en: '20cm Mini Dino Doll Outfit Set', category: 'plush', difficulty: 2, cost_estimate: 12 },
+  { number: 10, batch: 1, slug: 'pet-christmas-cape', title_zh: '宠物圣诞小披风', title_en: 'Pet Christmas Cape (Cat & Small Dog)', category: 'plush', difficulty: 2, cost_estimate: 15 },
+  { number: 11, batch: 1, slug: 'rocket-launchpad-papercraft', title_zh: '火箭发射台纸模', title_en: 'Rocket Launch Pad 3D Papercraft', category: 'papercraft', difficulty: 2, cost_estimate: 6 },
+  { number: 12, batch: 1, slug: 'chinese-dragon-boat-papercraft', title_zh: '中国龙船纸模', title_en: 'Chinese Dragon Boat 3D Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 8 },
+  { number: 13, batch: 1, slug: 'steampunk-airship-papercraft', title_zh: '蒸汽朋克飞艇纸模', title_en: 'Steampunk Airship AETHER Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 6 },
+  { number: 14, batch: 1, slug: 'mini-garden-cottage-papercraft', title_zh: '微缩花园小屋纸模', title_en: 'Miniature Garden Cottage 3D Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 6 },
+  { number: 15, batch: 1, slug: 'esp32-pomodoro-timer', title_zh: 'ESP32 桌面番茄钟', title_en: 'ESP32 Desktop Pomodoro Timer', category: 'electronics', difficulty: 3, cost_estimate: 45 },
+  { number: 16, batch: 1, slug: 'esp32-env-monitor', title_zh: 'ESP32 环境监测仪', title_en: 'ESP32 Environmental Monitor', category: 'electronics', difficulty: 3, cost_estimate: 85 },
+  { number: 17, batch: 1, slug: 'led-matrix-badge', title_zh: 'LED 矩阵徽章', title_en: '8x8 WS2812B LED Matrix Badge', category: 'electronics', difficulty: 4, cost_estimate: 75 },
+  { number: 18, batch: 1, slug: 'esp32-bluetooth-speaker', title_zh: 'ESP32 蓝牙音箱', title_en: 'ESP32 Bluetooth Stereo Speaker', category: 'electronics', difficulty: 4, cost_estimate: 91 },
+  { number: 19, batch: 1, slug: 'smart-companion-hardware', title_zh: '执行力小达人 V1', title_en: 'Action Hero V1 Desktop Companion', category: 'hybrid', difficulty: 5, cost_estimate: 176 },
+  { number: 20, batch: 1, slug: 'smart-plant-care-enclosure', title_zh: '智能植物养护器', title_en: 'Smart Plant Watering & Care Station', category: 'hybrid', difficulty: 3, cost_estimate: 50 },
+  { number: 21, batch: 1, slug: 'desktop-air-quality-lamp-enclosure', title_zh: '桌面空气质量灯', title_en: 'Desktop Air Quality Ambient Lamp', category: 'hybrid', difficulty: 3, cost_estimate: 85 },
+  { number: 22, batch: 1, slug: 'eink-weather-frame-enclosure', title_zh: '电子墨水天气屏', title_en: 'E-Ink Weather Display Frame', category: 'hybrid', difficulty: 3, cost_estimate: 95 },
+  { number: 23, batch: 1, slug: 'wifi-pixel-clock-enclosure', title_zh: 'WiFi 像素时钟', title_en: 'WiFi 16x16 Pixel Clock', category: 'hybrid', difficulty: 3, cost_estimate: 115 },
+  { number: 24, batch: 1, slug: 'mini-cyberpunk-mecha-armor', title_zh: '迷你赛博朋克机甲', title_en: 'Articulated Mini Cyberpunk Mech', category: 'hybrid', difficulty: 4, cost_estimate: 24 },
+  { number: 25, batch: 1, slug: 'family-task-board', title_zh: '家庭任务看板', title_en: 'Family Task Board (Next.js + ESP32-S3)', category: 'online-service', difficulty: 4, cost_estimate: 78 },
+  { number: 26, batch: 1, slug: 'pet-auto-feeder-enclosure', title_zh: '宠物自动喂食器', title_en: 'Smart Automatic Pet Feeder', category: 'online-service', difficulty: 3, cost_estimate: 80 },
+  { number: 27, batch: 1, slug: 'smart-doorbell-enclosure', title_zh: '智能门铃', title_en: 'ESP32-CAM Smart Video Doorbell', category: 'online-service', difficulty: 3, cost_estimate: 90 },
+  { number: 28, batch: 1, slug: 'garden-waterer-controller-box', title_zh: '远程花园浇水器', title_en: 'Remote 4-Zone Smart Garden Irrigator', category: 'online-service', difficulty: 3, cost_estimate: 120 },
+  { number: 29, batch: 1, slug: 'wooden-marble-run-track', title_zh: '木质弹珠轨道', title_en: 'Laser-Cut Wooden Marble Run Track', category: 'mechanical', difficulty: 3, cost_estimate: 20 },
+  { number: 30, batch: 1, slug: 'desktop-cam-automata', title_zh: '桌面机械凸轮自动机', title_en: 'TIDE Desktop Cam Automata (Whale & Waves)', category: 'mechanical', difficulty: 3, cost_estimate: 12 },
+  { number: 31, batch: 1, slug: 'iot-aquarium-controller-ip65-case', title_zh: '物联网鱼缸控制器', title_en: 'IoT Smart Aquarium Controller', category: 'hybrid', difficulty: 4, cost_estimate: 110 },
+  { number: 32, batch: 1, slug: 'modular-robot-chassis', title_zh: '模块化机器人底盘', title_en: 'Modular Dual-Layer Robot Chassis & Controller', category: 'hybrid', difficulty: 4, cost_estimate: 145 },
+  // Batch 2 (#33-#64)
+  { number: 33, batch: 2, slug: 'magnetic-grid-desk-dock', title_zh: '磁吸模块化桌面坞站系统（GridDock）', title_en: 'GridDock: Magnetic Modular Desk Rail & Accessory Dock', category: '3d-print', difficulty: 2, cost_estimate: 130 },
+  { number: 34, batch: 2, slug: 'foldable-pour-over-coffee-dripper', title_zh: '便携折叠手冲咖啡滤杯支架（PocketBrew）', title_en: 'PocketBrew: Collapsible Travel Pour-Over Coffee Stand', category: '3d-print', difficulty: 2, cost_estimate: 84 },
+  { number: 35, batch: 2, slug: 'mini-cyclone-workbench-dust-extractor', title_zh: '桌面迷你旋风吸尘与焊烟净化器（CycloneBench）', title_en: 'CycloneBench: Desktop Mini Cyclone Dust & Solder Fume Extractor', category: '3d-print', difficulty: 3, cost_estimate: 291 },
+  { number: 36, batch: 2, slug: 'cyberpunk-ramen-alley-booknook', title_zh: '赛博拉面微缩书立 Diorama（NeoRamen Nook）', title_en: 'NeoRamen Nook: Cyberpunk Ramen Alley 3D-Printable Book Nook', category: '3d-print', difficulty: 3, cost_estimate: 177 },
+  { number: 37, batch: 2, slug: 'telescopic-camping-lantern-shell', title_zh: '伸缩折叠户外露营灯与三脚架套件（CampMast）', title_en: 'CampMast: Telescopic Outdoor Camping Lantern & Tripod Kit', category: '3d-print', difficulty: 3, cost_estimate: 137 },
+  { number: 38, batch: 2, slug: 'pocket-precision-camera-slider', title_zh: '口袋级齿轮微距摄影滑轨与手机云台（MacroRail）', title_en: 'MacroRail: Pocket Geared Macro Photography Slider & Phone Rig', category: '3d-print', difficulty: 3, cost_estimate: 47 },
+  { number: 39, batch: 2, slug: 'weighted-calming-capybara-plush', title_zh: '重力安抚水豚毛绒抱枕（含可拆热敷内胆）', title_en: 'CalmCapy: Weighted Calming Capybara Comfort Plush with Removable Warm Pack', category: 'plush', difficulty: 2, cost_estimate: 93 },
+  { number: 40, batch: 2, slug: 'sprout-plant-pal-plush-set', title_zh: '可脱盆微笑多肉盆栽毛绒玩偶（SproutPal）', title_en: 'SproutPal: Removable Potted Succulent & Sprout Plush Set', category: 'plush', difficulty: 2, cost_estimate: 40 },
+  { number: 41, batch: 2, slug: 'convertible-travel-neck-pillow-shiba', title_zh: '柴犬拉链变形旅行护颈枕（ShibaFlip）', title_en: 'ShibaFlip: Convertible Zip-Up Shiba Inu Travel Neck Pillow Plush', category: 'plush', difficulty: 3, cost_estimate: 100 },
+  { number: 42, batch: 2, slug: 'pet-utility-raincoat-harness', title_zh: '中小型犬机能反光雨衣背带套装（RainPaws S/M）', title_en: 'RainPaws: Technical Waterproof Pet Raincoat & Harness Vest (S/M Sizes)', category: 'plush', difficulty: 3, cost_estimate: 209 },
+  { number: 43, batch: 2, slug: 'alchemist-library-paper-booknook', title_zh: '炼金术士古书房立体纸艺书立（Alchemist Nook）', title_en: "Alchemist's Library: Layered Shadow-Box 3D Papercraft Book Nook", category: 'papercraft', difficulty: 3, cost_estimate: 25 },
+  { number: 44, batch: 2, slug: 'origami-solar-space-telescope', title_zh: '折纸展开式深空望远镜纸模（OrigamiScope）', title_en: 'OrigamiScope: Deployable Hex-Mirror Space Telescope 3D Papercraft', category: 'papercraft', difficulty: 2, cost_estimate: 20 },
+  { number: 45, batch: 2, slug: 'kyoto-lantern-tea-house-papercraft', title_zh: '京都町家灯笼茶屋发光纸模（MachiyaGlow）', title_en: 'MachiyaGlow: Kyoto Lantern Tea House Illuminated 3D Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 13 },
+  { number: 46, batch: 2, slug: 'mechanical-owl-automaton-papercraft', title_zh: '几何机械发条猫头鹰立体纸模（Clockwork Owl）', title_en: 'Clockwork Owl: Low-Poly Geometric Articulated Owl 3D Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 11 },
+  { number: 47, batch: 2, slug: 'desk-planetarium-solar-orrery', title_zh: '手摇日地月三球仪精密行星齿轮模型（HelioOrrery）', title_en: 'HelioOrrery: Hand-Crank Sun-Earth-Moon Mechanical Orrery', category: 'mechanical', difficulty: 4, cost_estimate: 73 },
+  { number: 48, batch: 2, slug: 'sequential-escape-puzzle-box', title_zh: '七步机关密室解谜魔盒（ArcanaBox）', title_en: 'ArcanaBox: 7-Step Sequential Discovery Mechanical Puzzle Box', category: 'mechanical', difficulty: 4, cost_estimate: 29 },
+  { number: 49, batch: 2, slug: 'kinetic-helix-optical-illusion-spinner', title_zh: '桌面螺旋视错觉动能雕塑（HelixWave）', title_en: 'HelixWave: Kinetic Helix Optical Illusion Desktop Sculpture', category: 'mechanical', difficulty: 3, cost_estimate: 74 },
+  { number: 50, batch: 2, slug: 'micro-mechanical-split-flap-counter', title_zh: '纯机械手拨翻页计数牌（SplitFlap Counter）', title_en: 'SplitFlap Counter: 3-Digit Mechanical Split-Flap Desk Counter', category: 'mechanical', difficulty: 4, cost_estimate: 39 },
+  { number: 51, batch: 2, slug: 'rp2040-macro-pad-rotary-studio', title_zh: 'RP2040 12键热插拔双旋钮宏键盘（MacroDeck）', title_en: 'MacroDeck: RP2040 12-Key Hot-Swap Dual-Encoder Macro Pad', category: 'electronics', difficulty: 3, cost_estimate: 108 },
+  { number: 52, batch: 2, slug: 'pocket-midi-groovebox-synth', title_zh: '口袋级开源复音电子合成器（PocketSynth）', title_en: 'PocketSynth: Open-Source 4-Track Pocket Groovebox & MIDI Synth', category: 'electronics', difficulty: 4, cost_estimate: 117 },
+  { number: 53, batch: 2, slug: 'offline-usb-password-vault-key', title_zh: '离线硬件密码与双因素密钥管家（ZeroVault USB）', title_en: 'ZeroVault USB: Air-Gapped Hardware Password Vault & TOTP Key', category: 'electronics', difficulty: 3, cost_estimate: 50 },
+  { number: 54, batch: 2, slug: 'pocket-usb-pd-bench-power-supply', title_zh: '口袋 USB-PD 数控可调实验电源（MiniPSU）', title_en: 'MiniPSU: Pocket USB-PD Programmable Lab Power Supply (1–20V / 3A)', category: 'electronics', difficulty: 4, cost_estimate: 118 },
+  { number: 55, batch: 2, slug: 'lora-meshtastic-pocket-communicator', title_zh: '离网 LoRa 口袋加密对讲机（MeshDeck）', title_en: 'MeshDeck: Off-Grid LoRa Mesh Pocket Communicator (QWERTY + E-Ink)', category: 'hybrid', difficulty: 5, cost_estimate: 210 },
+  { number: 56, batch: 2, slug: 'literary-quote-epaper-desk-clock', title_zh: '文学名句水墨屏桌面时钟（QuoteClock）', title_en: 'QuoteClock: Literary Quote E-Paper Desk Clock', category: 'hybrid', difficulty: 4, cost_estimate: 202 },
+  { number: 57, batch: 2, slug: 'kinetic-morse-flipdot-notifier', title_zh: '翻片莫尔斯电码桌面提示器（MorseDot）', title_en: 'MorseDot: Kinetic Mechanical Flip-Dot & Morse Code Desk Notifier', category: 'hybrid', difficulty: 4, cost_estimate: 196 },
+  { number: 58, batch: 2, slug: 'contactless-mmwave-sleep-lamp', title_zh: '毫米波无接触助眠呼吸台灯（SleepHalo）', title_en: 'SleepHalo: Contactless mmWave Sleep & Circadian Bedside Lamp', category: 'hybrid', difficulty: 4, cost_estimate: 197 },
+  { number: 59, batch: 2, slug: 'wireless-midi-gesture-cube', title_zh: '无线姿态感应音乐魔方控制器（PipoCube）', title_en: 'PipoCube: Wireless IMU Gesture & Motion MIDI/OSC Controller', category: 'hybrid', difficulty: 4, cost_estimate: 103 },
+  { number: 60, batch: 2, slug: 'desktop-2axis-kinetic-sand-table', title_zh: '桌面迷你双轴磁力沙画禅意茶几（ZenSand Mini）', title_en: 'ZenSand Mini: Desktop 2-Axis Polar Kinetic Sand Art Table', category: 'hybrid', difficulty: 5, cost_estimate: 293 },
+  { number: 61, batch: 2, slug: 'ai-voice-canvas-epaper-frame', title_zh: '语音生成 6 色水墨艺术画框（VoiceCanvas）', title_en: 'VoiceCanvas: Voice-to-Art 6-Color E-Paper Smart Wall Canvas', category: 'online-service', difficulty: 4, cost_estimate: 547 },
+  { number: 62, batch: 2, slug: 'pocket-wifi-jtag-logic-analyzer', title_zh: 'WiFi 无线调试器与浏览器逻辑分析仪（AirProbe）', title_en: 'AirProbe: Wireless WiFi JTAG/SWD Debugger & Browser Logic Analyzer', category: 'online-service', difficulty: 4, cost_estimate: 40 },
+  { number: 63, batch: 2, slug: 'smart-coffee-roast-brew-scale', title_zh: '联网手冲咖啡流速称与云端风味日志（BrewFlow）', title_en: 'BrewFlow: Connected Pour-Over Coffee Flow Scale & Brew Journal', category: 'online-service', difficulty: 4, cost_estimate: 283 },
+  { number: 64, batch: 2, slug: 'selfhosted-smart-mailbox-package-guard', title_zh: '自托管智能信箱与快递传感枢纽（MailGuard）', title_en: 'MailGuard: Self-Hosted Smart Mailbox Sensor & Parcel Alert Hub', category: 'online-service', difficulty: 4, cost_estimate: 165 },
 ];
 
 // Supplemental real-cost BOM breakdowns for JLCPCB/LCSC part-only BOMs (sourced from each project's REPORT.md)
@@ -199,7 +233,28 @@ function parseBomFromCsv(slug, csvPath) {
     const joined = r.join(' ');
     if (/总计|合计|total|自备工具|可选工具|选用/i.test(r[0] + ' ' + (r[1] || ''))) continue;
 
-    // Standard item,qty,unit,est_cost_cny,notes
+    // Batch 2 standardized BOM: item,spec,qty,unit,unit_price_cny,subtotal_cny,source_note
+    if (hdr[0] === 'item' && hdr[1] === 'spec') {
+      const rawName = (r[0] || '').trim();
+      const spec = (r[1] || '').trim();
+      if (!rawName) continue;
+      const qtyRaw = numVal(r[2], 1);
+      if (qtyRaw <= 0) continue; // skip optional mutually-exclusive qty=0 rows
+      const unit = (r[3] || 'pcs').slice(0, 20);
+      const up = Math.max(0, numVal(r[4], 0));
+      const sub = Math.max(0, numVal(r[5], up * qtyRaw));
+      const unit_price = up > 0 ? Number(up.toFixed(2)) : Number((sub / qtyRaw).toFixed(2));
+      const parts = rawName.split(/\s*\/\s*/);
+      const baseZh = parts[0];
+      const baseEn = parts[1] || parts[0];
+      const shortSpec = spec ? ` (${spec.slice(0, 55)})` : '';
+      const name_zh = `${baseZh}${shortSpec}`.slice(0, 115);
+      const name_en = `${baseEn}${shortSpec}`.slice(0, 115);
+      items.push({ name_zh, name_en, qty: qtyRaw, unit, unit_price });
+      continue;
+    }
+
+    // Standard Batch 1 item,qty,unit,est_cost_cny,notes
     if (hdr[0] === 'item') {
       const rawName = r[0] || '';
       const parts = rawName.split(/\s*\/\s*/);
@@ -328,10 +383,10 @@ function pickModels(projDir) {
   const modelsRoot = path.join(projDir, 'hardware', '3d-models');
   if (!fs.existsSync(modelsRoot)) return { glb: null, stl: null };
 
-  // Prefer top-level GLBs first
+  // Prefer top-level GLBs first (all Batch 2 GLBs are <= 15 MB; Batch 1 #03 is 17 MB)
   const topFiles = fs.readdirSync(modelsRoot)
     .map((n) => path.join(modelsRoot, n))
-    .filter((f) => fs.statSync(f).isFile());
+    .filter((f) => fs.statSync(f).isFile() && fs.statSync(f).size <= 25_000_000);
   const topGlbs = topFiles.filter((f) => f.toLowerCase().endsWith('.glb'));
   const preferredGlbOrder = ['assembly.glb', 'model.glb', 'draped.glb', 'model_inflated.glb', 'CG11.glb', 'dragon_boat.glb', 'Aether_13.glb', 'Creative_Guild_14.glb'];
   let glb = null;
@@ -339,19 +394,22 @@ function pickModels(projDir) {
     const hit = topGlbs.find((f) => path.basename(f) === pref);
     if (hit) { glb = hit; break; }
   }
-  if (!glb && topGlbs.length) glb = topGlbs[0];
+  if (!glb) {
+    const asmHit = topGlbs.find((f) => /assembly/i.test(path.basename(f)));
+    glb = asmHit || topGlbs[0] || null;
+  }
 
-  // Pick a clean representative printable STL (50 KB - 10 MB) for manufacturing preview
+  // Pick a clean representative printable STL (10 KB - 14.5 MB) for manufacturing preview
   const allStls = walkFiles(modelsRoot)
     .filter((f) => f.toLowerCase().endsWith('.stl'))
     .map((f) => ({ f, size: fs.statSync(f).size }))
-    .filter((x) => x.size > 10 * 1024 && x.size < 12 * 1024 * 1024)
+    .filter((x) => x.size > 10 * 1024 && x.size <= 14_500_000)
     .sort((a, b) => {
       // Prefer main body/case/base/wheel/frame/keel over tiny fit tests
       const score = (p) => {
         const bn = path.basename(p).toLowerCase();
         if (/fit|test|pin|spacer|clip|lock/.test(bn)) return 10;
-        if (/bottom|base|body|frame|keel|wheel|deck|lower|front|cell_1|humpback|assembly/.test(bn)) return 1;
+        if (/bottom|base|body|frame|keel|wheel|deck|lower|front|cell_1|humpback|assembly|chassis|rail|hood|case|cover|shell|plate|fascia/.test(bn)) return 1;
         return 5;
       };
       return score(a.f) - score(b.f) || b.size - a.size;
@@ -367,7 +425,7 @@ function pickDeliverableFiles(projDir, excludePaths) {
     .filter((f) => {
       const ext = path.extname(f).toLowerCase();
       const sz = fs.statSync(f).size;
-      return ALLOWED_FILE_EXTS.has(ext) && sz > 0 && sz < 18 * 1024 * 1024;
+      return ALLOWED_FILE_EXTS.has(ext) && sz > 0 && sz < 45 * 1024 * 1024;
     });
 
   const picked = [];
@@ -608,6 +666,8 @@ async function main() {
   const dryRun = args.includes('--dry-run');
   const cleanupSamples = args.includes('--cleanup-samples');
   const verifyOnly = args.includes('--verify');
+  const batchIdx = args.indexOf('--batch');
+  const batchFilter = batchIdx >= 0 && args[batchIdx + 1] ? Number(args[batchIdx + 1]) : null;
   const onlyIdx = args.indexOf('--only');
   const onlySet = onlyIdx >= 0 && args[onlyIdx + 1]
     ? new Set(args[onlyIdx + 1].split(',').map((s) => s.trim()).filter(Boolean))
@@ -624,7 +684,7 @@ async function main() {
     const samplesLeft = LEGACY_SAMPLE_SLUGS.filter((s) => slugs.has(s));
     const summary = { total: listed.total, expected: CATALOG.length, missing, extra, samplesLeft, counts: listed.counts };
     console.log(JSON.stringify(summary, null, 2));
-    if (listed.total !== 32 || missing.length || samplesLeft.length) process.exit(1);
+    if (listed.total !== CATALOG.length || missing.length || samplesLeft.length) process.exit(1);
     return;
   }
 
@@ -658,16 +718,18 @@ async function main() {
     throw new Error('GUILD_API_TOKEN environment variable is required (or pass --dry-run)');
   }
 
+  let targets = CATALOG;
+  if (batchFilter) targets = targets.filter((c) => c.batch === batchFilter);
+  if (onlySet) targets = targets.filter((c) => onlySet.has(c.slug));
+
   let who = null;
   if (!dryRun) {
     who = await mcpCall('whoami', {});
     console.log('whoami:', JSON.stringify(who));
     if (!who.authenticated) throw new Error('Authentication failed in whoami');
   } else {
-    console.log('[DRY RUN] Validating all 32 project payloads locally...');
+    console.log(`[DRY RUN] Validating ${targets.length} project payloads locally...`);
   }
-
-  const targets = onlySet ? CATALOG.filter((c) => onlySet.has(c.slug)) : CATALOG;
   const results = [];
 
   for (const entry of targets) {
