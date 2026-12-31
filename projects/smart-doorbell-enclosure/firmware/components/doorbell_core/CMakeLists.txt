@@ -1,0 +1,10 @@
+idf_component_register(
+    SRCS
+        "src/doorbell_fsm.c"
+        "src/visitor_log.c"
+        "src/audio_dsp.c"
+        "src/notify_codec.c"
+        "src/ring_led.c"
+    INCLUDE_DIRS
+        "include"
+)

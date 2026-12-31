@@ -1,0 +1,72 @@
+menu "GROW-02 Remote Garden Waterer Configuration"
+
+    config GROW02_VALVE_ACTIVE_HIGH
+        bool "Solenoid valve outputs are active-HIGH (MOSFET driver board)"
+        default y
+        help
+            Enable (y) for the GROW-02 4-channel low-side AOD4184A MOSFET driver board.
+            Disable (n) for standard opto-isolated active-LOW relay modules.
+
+    config GROW02_DEFAULT_ACTIVE_ZONES
+        int "Number of zones enabled by default (1-4)"
+        range 1 4
+        default 2
+        help
+            GROW-02 R1 enclosure ships with 2 bulkhead water ports (01, 02).
+            Zones 3 and 4 remain supported and can be enabled anytime via the Web UI.
+
+    config GROW02_MAX_CONCURRENT_VALVES
+        int "Maximum simultaneous open valves (1-4)"
+        range 1 4
+        default 1
+        help
+            1 = sequential queue (best for low water pressure & 12V solar batteries).
+
+    config GROW02_DEFAULT_TZ
+        string "Default POSIX Timezone string"
+        default "CST-8"
+        help
+            POSIX timezone string, e.g. CST-8 for Asia/Shanghai, UTC0 for UTC,
+            PST8PDT,M3.2.0,M11.1.0 for US Pacific.
+
+    config GROW02_NTP_SERVER_PRIMARY
+        string "Primary SNTP server"
+        default "ntp.aliyun.com"
+
+    config GROW02_NTP_SERVER_SECONDARY
+        string "Secondary SNTP server"
+        default "pool.ntp.org"
+
+    config GROW02_AP_SSID_PREFIX
+        string "Provisioning SoftAP SSID prefix"
+        default "GROW02-Setup"
+
+    config GROW02_MDNS_HOSTNAME
+        string "mDNS hostname (<name>.local)"
+        default "grow02"
+
+    config GROW02_DEEP_SLEEP_DEFAULT_ENABLE
+        bool "Enable solar deep-sleep scheduling by default"
+        default n
+        help
+            Keep disabled by default for initial bench setup over WiFi; toggle ON in
+            the Web UI Power tab once deployed on solar battery.
+
+    config GROW02_WAKE_INTERVAL_SEC
+        int "Default deep-sleep wake polling interval (seconds)"
+        range 60 86400
+        default 1800
+
+    config GROW02_WEB_WINDOW_SEC
+        int "Maintenance Web UI stay-awake window after button wake (seconds)"
+        range 60 3600
+        default 600
+
+    config GROW02_LOW_BAT_CUTOFF_MV
+        int "Low battery protection cutoff voltage (mV)"
+        range 9000 13000
+        default 11200
+        help
+            Prevents solenoid operation when 12V LiFePO4/SLA battery drops below threshold.
+
+endmenu

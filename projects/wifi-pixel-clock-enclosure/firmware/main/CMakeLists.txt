@@ -1,0 +1,29 @@
+idf_component_register(
+    SRCS
+        "app_main.c"
+        "app_state.c"
+        "wifi_manager.c"
+        "ntp_service.c"
+        "ota_service.c"
+        "web_server.c"
+        "display_task.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        clock_core
+        led_strip_rmt
+        nvs_flash
+        esp_wifi
+        esp_event
+        esp_netif
+        esp_http_server
+        esp_https_ota
+        esp_http_client
+        app_update
+        esp_timer
+        driver
+        lwip
+    EMBED_TXTFILES
+        "web/index.html"
+        "web/portal.html"
+)

@@ -1,0 +1,31 @@
+idf_component_register(
+    SRCS
+        "app_main.c"
+        "aw9523_io.c"
+        "camera_mgr.c"
+        "sd_storage.c"
+        "wifi_prov.c"
+        "audio_intercom.c"
+        "notify_mgr.c"
+        "web_server.c"
+    INCLUDE_DIRS
+        "."
+    EMBED_TXTFILES
+        "../../web/index.html"
+    REQUIRES
+        doorbell_core
+        driver
+        esp_http_server
+        esp_http_client
+        esp_wifi
+        esp_event
+        esp_netif
+        nvs_flash
+        fatfs
+        sdmmc
+        esp_timer
+        mbedtls
+        json
+        esp32-camera
+        mdns
+)

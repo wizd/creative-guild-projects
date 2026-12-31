@@ -1,0 +1,34 @@
+Category,Designators,Qty,Value,Description,Package / Footprint,MFR Part Number,LCSC Part,Notes
+PCB,U1,1,ESP32-S3-WROOM-1-N8R2,ESP32-S3 WiFi/BLE MCU Module 8MB Flash 2MB PSRAM,RF_Module:ESP32-S3-WROOM-1,ESP32-S3-WROOM-1-N8R2,C2913202,Compatible with N4/N8R2/N16R8; fits 55x29mm bay
+PCB,U2,1,AMS1117-3.3,3.3V 1A Low-Dropout Linear Regulator,Package_TO_SOT_SMD:SOT-223-3_TabPin2,AMS1117-3.3,C6186,Powers ESP32-S3 rail cleanly during WiFi TX bursts
+PCB,U3,1,SN74AHCT1G125,Single Bus Buffer Gate 3.3V-to-5V Level Shifter,Package_TO_SOT_SMD:SOT-23-5,SN74AHCT1G125DBVR,C9055,TTL input VIH>=2.0V ensures reliable 5V WS2812B DIN
+PCB,U4,1,USBLC6-2SC6,USB 2.0 Low-Capacitance ESD Protection Array,Package_TO_SOT_SMD:SOT-23-6,USBLC6-2SC6,C7519,Protects ESP32-S3 native USB D+/D-
+PCB,Q1,1,AO3407A,P-Channel MOSFET -30V -4.3A Reverse Polarity Protection,Package_TO_SOT_SMD:SOT-23,AO3407A,C15127,Low Rds(on) ~45mOhm (<0.1V drop at 2A)
+PCB,F1,1,3A_PTC_1812,3.0A Hold / 6V Resettable PTC Polyfuse,Fuse:Fuse_1812_4532Metric,SMD1812P300TF,C70080,Overcurrent safety aligned with 5V/3A shell budget
+PCB,D1,1,SMBJ5.0A,5V Unidirectional TVS Surge Suppressor 600W,Diode_SMD:D_SMB,SMBJ5.0A,C85364,Protects 5V rail from adapter hot-plug spikes
+PCB,D2,1,STATUS_GRN,Green Indicator LED 0603,LED_SMD:LED_0603_1608Metric,19-217/GHC-YR1S2/3T,C72043,Heartbeat / AP mode / OTA status indicator (GPIO2)
+PCB,"D3,D4",2,SS14,Schottky Barrier Diode 40V 1A Power ORing,Diode_SMD:D_SMA,SS14,C2480,Isolates USB-C VBUS from 16x16 LED matrix +5V rail
+PCB,C1,1,1000uF_10V,Aluminum Electrolytic Bulk Capacitor 1000uF 10V,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,ECA1AM102,C134789,Main 5V input reservoir for WS2812B PWM surges (low profile <=10mm)
+PCB,C11,1,470uF_10V,Aluminum Electrolytic Bulk Capacitor 470uF 10V,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,ECA1AM471,C176545,Local decoupling at WS2812B matrix output header J3
+PCB,C5,1,22uF,MLCC Ceramic Capacitor 22uF 10V X5R 0805,Capacitor_SMD:C_0805_2012Metric,CL21A226MAQNNNE,C45783,AMS1117-3.3 output stability capacitor
+PCB,"C3,C7",2,10uF,MLCC Ceramic Capacitor 10uF 10V X5R 0805,Capacitor_SMD:C_0805_2012Metric,CL21A106KAYNNNE,C15850,LDO input & ESP32-S3 3V3 bulk decoupling
+PCB,C9,1,1uF,MLCC Ceramic Capacitor 1uF 16V X5R 0603,Capacitor_SMD:C_0603_1608Metric,CL10A105KB8NNNC,C15849,ESP32-S3 EN power-on reset RC delay
+PCB,"C2,C4,C6,C8,C10,C12",6,100nF,MLCC Ceramic Capacitor 100nF 50V X7R 0603,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C14663,High-frequency power decoupling across ICs & rails
+PCB,"R1,R2,R8",3,10k,Chip Resistor 10k 1% 0603,Resistor_SMD:R_0603_1608Metric,RC0603FR-0710KL,C25804,EN pull-up / GPIO0 pull-up / GPIO4 LED data pull-down
+PCB,R3,1,1k,Chip Resistor 1k 1% 0603,Resistor_SMD:R_0603_1608Metric,RC0603FR-071KL,C21190,Status LED current limiting resistor
+PCB,"R4,R5",2,5.1k,Chip Resistor 5.1k 1% 0603,Resistor_SMD:R_0603_1608Metric,RC0603FR-075K1L,C23186,USB-C CC1/CC2 sink configuration pull-downs
+PCB,"R6,R7",2,22,Chip Resistor 22R 1% 0603,Resistor_SMD:R_0603_1608Metric,RC0603FR-0722RL,C23345,USB 2.0 D+/D- series termination
+PCB,"R9,R10",2,4.7k,Chip Resistor 4.7k 1% 0603,Resistor_SMD:R_0603_1608Metric,RC0603FR-074K7L,C23162,Optional I2C SDA/SCL pull-ups (J5 BH1750 expansion)
+PCB,R11,1,100k,Chip Resistor 100k 1% 0603,Resistor_SMD:R_0603_1608Metric,RC0603FR-07100KL,C25803,P-MOSFET Q1 gate pull-down
+PCB,R12,1,330,Chip Resistor 330R 1% 0603,Resistor_SMD:R_0603_1608Metric,RC0603FR-07330RL,C23138,WS2812B DIN series impedance/protection resistor
+PCB,"SW1,SW2",2,TS-1187A,SMD Tactile Push Button 5.1x5.1mm,Button_Switch_SMD:SW_SPST_TS-1187A,TS-1187A-B-A-B,C318884,SW1=BOOT/WiFi Reset (GPIO0); SW2=RESET (EN)
+PCB,J1,1,DC_5.5x2.1_5V3A,Panel-Mount DC Barrel Jack 5.5x2.1mm M8 + Wire Lead,Connector_BarrelJack:BarrelJack_PanelMount_M8_5.5x2.1,DC-022B-5.5x2.1-M8,C319134,Fits GUILD 16 right-side Ø8.4mm wall cutout (<=23mm depth)
+PCB,J2,1,USB-C_16P,USB Type-C 16-Pin Receptacle SMD,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,TYPE-C-31-M-12,C165948,Internal initial flashing port (closed after assembly)
+PCB,J3,1,WS2812B_16x16,JST-XH 3-Pin 2.50mm Header (+5V/DIN/GND),Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,B3B-XH-A,C158012,Connects to 16x16 WS2812B rigid LED matrix (20AWG for 5V/GND)
+PCB,"J4,J5",2,PH-1x4-2.54,4-Pin 2.54mm Low-Profile Header (Optional DNP),Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,PH-1x4-2.54,C124377,J4=UART0 Debug; J5=I2C Ambient Light Sensor (BH1750)
+PCB,J6,1,EXT_BTN,2-Pin 2.54mm Header (Optional DNP),Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,PH-1x2-2.54,C492401,Optional external tactile mode/reset button lead
+Module,MOD1,1,WS2812B_16x16_RIGID,16x16 WS2812B Rigid LED Matrix PCB 160x160x1.6mm 10mm pitch,160x160x1.6mm Rigid PCB,WS2812B-16x16-160MM-RIGID,N/A,Must match GUILD 16 shell: 10mm pitch; 5050 LEDs; rigid PCB
+Module,MOD2,1,PSU_5V3A_EXT,External Isolated 5V 3A (15W) DC Power Adapter (5.5x2.1mm center+),External Wall Adapter,5V3A-DC5521-UL/CCC,N/A,Keep AC-DC mains outside enclosure; optional 50x27mm DC-DC bay if using 12V->5V3A buck
+Mechanical,MECH1,4,M3x20_SCREW,M3 x 20mm Self-Tapping Pan Head Screw for Plastics,Head <=6mm H<=2.5mm,M3x20-PT-PAN,N/A,Secures GUILD 16 rear shell to front frame
+Mechanical,MECH2,1,FOAM_PADS,1mm Insulating Double-Sided Foam Tape + 16x 0.4mm Matrix Cushion Pads,3x12mm & Strip,3M-VHB-1MM,N/A,Mounts controller PCB in 55x29mm bay & cushions LED PCB on 16 ledges
+Mechanical,MECH3,1,WIRE_HARNESS,20AWG Silicone Wire (Red/Black) + 24AWG Signal Wire + JST-XH 3P Plug,Silicone UL3135,AWG20-SILICONE,N/A,High-current 5V/GND wiring from DC jack to matrix & controller

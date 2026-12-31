@@ -1,0 +1,23 @@
+Designator,Quantity,Category,Part / Value,Package / Dimensions,LCSC / Supplier Ref,Est. Unit Price (CNY),Est. Subtotal (CNY),Enclosure & Assembly Notes
+U1,1,MCU + Camera,AI-Thinker ESP32-CAM (OV2640 + 4MB PSRAM + MicroSD),40.5 x 27 x 1.6 mm module,LCSC / Taobao (AI-Thinker ESP32-CAM),32.00,32.00,Horizontal bay in front_shell; use board WITHOUT tall pin headers (back clearance <= 3.8 mm)
+U2,1,IO + LED Driver,AW9523B (16-ch I2C GPIO + 8-ch Constant-Current LED Driver),QFN-24 (4x4mm P0.5mm),C132753,2.40,2.40,Mounted on back of custom 46x32mm R7 button PCB; I2C addr 0x58 (AD0=AD1=GND)
+U3,1,Audio Amplifier,MAX98357AETE+T (3.2W Class-D I2S DAC + Amp),QFN-16 (3x3mm P0.5mm),C910544,6.50,6.50,Mounted on back of 46x32mm button PCB; 5V powered; R7=100k sets 6dB gain for 1W speaker safety
+U4,1,I2S Microphone,INMP441 Omnidirectional MEMS I2S Mic Module,14 x 14 mm breakout (or bare LGA-9),Taobao / LCSC INMP441 module,6.00,6.00,L/R tied to GND (Left channel); mount near acoustic baffle with foam isolation from speaker
+U5,1,Voltage Regulator,ME6211C33M5G (3.3V 500mA Low-Noise LDO),SOT-23-5,C82942,0.45,0.45,Dedicated clean 3.3V rail for AW9523B + INMP441 + AM312 PIR
+U6,1,PIR Motion Sensor,AM312 Mini Digital PIR Sensor Module (2.7-12V 15uA),Ø10mm Fresnel + 12x10mm PCB,Taobao AM312 Mini PIR,4.50,4.50,Connects to J3 on button PCB; requires optional Ø10.2mm front/bevel cutout or external bezel mount
+LS1,1,Speaker,1508 Micro Cavity Speaker (8 Ohm 1W),15 x 8 x 4 mm,Taobao 1508 8R 1W speaker,4.00,4.00,Fits exact 15.7mm front_shell speaker fence behind 15.4x8.4mm acoustic waterproof membrane
+SW1,1,Doorbell Switch,6x6x4.3mm SMD/THT Tactile Switch,6 x 6 x 4.3 mm,C318884,0.35,0.35,Centered at (0 0) on front face of 46x32mm button PCB; matches 4.3mm plunger clearance
+D1-D8,8,Ring LEDs,0603 High-Brightness LED (Ice Blue / Warm White),0603 (1.6x0.8x0.8mm),C72041,0.12,0.96,Equally spaced on Ø23mm circle on front face of 46x32mm button PCB (height 0.8mm <= 2.0mm limit)
+D9,1,ESD / Surge Protection,SMBJ5.0A 5V Unidirectional TVS Diode,SMB (DO-214AA),C85364,0.35,0.35,Protects 5V USB-C bus against hot-plug spikes and outdoor ESD
+J4,1,Power Input,USB-C 5V Breakout Board (with dual 5.1k CC resistors),12 x 15.5 x 1.2 mm (3.2mm nose),Taobao 12x15.5 USB-C 5V board,2.50,2.50,Slides into rear_shell bottom rail (12.7mm clear width)
+R1 R4 R6 R8,4,Resistors,10k Ohm 1% 1/10W,0603,C25804,0.02,0.08,R1=GPIO12 MTDI boot pulldown; R4=BTN pullup; R6=AW9523B RSTN; R8=AMP_SD pulldown
+R2,1,Resistors,470 Ohm 1% 1/10W,0603,C23179,0.02,0.02,GPIO1 (U0TXD) -> MAX98357A DIN UART flashing isolation
+R3,1,Resistors,1k Ohm 1% 1/10W,0603,C21190,0.02,0.02,GPIO3 (U0RXD) -> INMP441 SD UART flashing isolation
+R5 R7,2,Resistors,100k Ohm 1% 1/10W,0603,C25803,0.02,0.04,R5=PIR pulldown; R7=MAX98357A GAIN setting (6dB)
+C1,1,Capacitors,470uF 10V Low-ESR Tantalum/Polymer Cap,EIA-7343 / SMD,C16133,1.80,1.80,Prevents ESP32-CAM brownout during WiFi TX + Camera + Speaker peaks
+C2,1,Capacitors,100uF 10V Ceramic/Tantalum Cap,1206,C15008,0.45,0.45,Secondary 5V rail bulk decoupling
+C3,1,Capacitors,10uF 10V X5R Ceramic Cap,0603,C19702,0.08,0.08,ME6211C33 3.3V output filter
+C4 C5 C6 C7,4,Capacitors,100nF 16V X7R Ceramic Cap,0603,C14663,0.02,0.08,Local IC decoupling (MAX98357A / INMP441 / AW9523B) and SW1 hardware debounce
+PCB1,1,Custom PCB,46 x 32 x 1.6 mm R7 Custom Button & Audio Daughterboard (2-layer FR4),46 x 32 x 1.6 mm R7 41mm pitch,JLCPCB 2-layer prototype,5.00,5.00,Per upstream template.pdf mechanical contour; 2x Ø2.3mm mounting holes
+SD1,1,Storage,MicroSD Card (8GB-32GB Class 10 FAT32),MicroSD,SanDisk / Kioxia 16GB,18.00,18.00,Inserted into ESP32-CAM onboard slot (1-bit SDMMC mode)
+MECH1,1,Enclosure & Hardware,3D-Printed Shell + Ø20x1 PC Lens + Acoustic Membrane + Silicone Gasket + M2/M3 Screws,Per upstream 20261231-498eb507,Upstream CAD + Hardware Pack,16.00,16.00,Reference upstream REPORT.md Section 2 & Section 5

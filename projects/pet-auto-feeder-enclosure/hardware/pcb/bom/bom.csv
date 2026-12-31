@@ -1,0 +1,38 @@
+Reference,Category,Value,Description,Package / Spec,Qty,Populated,LCSC / Part No,Est Unit Price (CNY),Notes
+U1,Electronics,ESP32-WROOM-32D-30P,ESP32 Wi-Fi+BT DevKit 30-Pin (Narrow 28.5mm),51.5x28.5mm (No tall headers),1,Yes,C701342 / DevKit-30P,18.00,Fits 52x29x14mm base rail; onboard AMS1117-3.3
+J1,Electronics,USB-C_Power_Panel,USB-C Female Panel Mount Receptacle w/ 20mm M2 Ears,14x8mm panel / 20mm pitch,1,Yes,TYPE-C-6P-PANEL,4.50,Matches base.step rear panel cutout; 5V/2A rated
+J2,Electronics,Conn_SG90_3P,SG90 Servo 3-Pin Connector (GND/+5V/PWM),JST-XH-3P or 2.54mm 1x3,1,Yes,C158012,0.40,Pin1=GND Pin2=+5V_SERVO Pin3=SERVO_SIG
+J3,Electronics,Conn_IR_4P,IR Low-Food Sensor 4-Pin Connector (+3V3/GND/DO/AO),JST-XH-4P or 2.54mm 1x4,1,Yes,C158013,0.45,3.3V powered only for TCRT5000 / FC-51 module
+J4,Electronics,Conn_BTN_2P,External Panel Pushbutton Header (Optional),JST-XH-2P 2.54mm,1,Yes,C158011,0.35,Parallel to SW1 for enclosure-mounted feed button
+F1,Electronics,2A_PTC,Resettable Polyfuse 2.0A Hold / 4.0A Trip 16V,1812 SMD (MF-MSMF200),1,Yes,C369168,0.80,Protects USB-C 5V rail against servo stall short
+D1,Electronics,SMBJ5.0A,TVS Surge/ESD Protection Diode 5.0V Unidirectional,SMB (DO-214AA),1,Yes,C113517,0.50,Clamps +5V_BUS transients from power supply/servo
+D2,Electronics,LED_Teal,System Status Indicator LED (Teal/Green),0805 SMD or 3mm THT,1,Yes,C2297,0.10,GPIO25: AP slow blink / STA solid / Feed fast blink
+D3,Electronics,LED_Amber,Low-Food & Fault Alert LED (Amber/Red),0805 SMD or 3mm THT,1,Yes,C2296,0.10,GPIO26: Steady blink when hopper low food detected
+D4,Electronics,1N4148W,Buzzer Flyback Protection Diode,SOD-123,1,Optional,C81598,0.08,Required only when BZ1 active buzzer is populated
+Q1,Electronics,S8050,NPN Low-Side Driver Transistor (500mA),SOT-23,1,Optional,C2146,0.10,Drives optional 5V active buzzer BZ1 from GPIO19
+SW1,Electronics,Tact_6x6,Manual Feed / 5s Wi-Fi Reset Tactile Switch,6x6x5mm THT or SMD,1,Yes,C318884,0.25,Short press=feed 1 portion; 5s hold=SoftAP reset
+BZ1,Electronics,Buzzer_5V_Active,5V Active Piezo Buzzer 12mm (Optional),12x9.5mm THT,1,Optional,C95299,1.20,Optional dispense chime; leave DNP if silent preferred
+R1,Electronics,5.1k,USB-C CC1 Pull-Down Resistor 1%,0805 SMD,1,Yes,C27834,0.02,Enables 5V output from USB-C PD chargers
+R2,Electronics,5.1k,USB-C CC2 Pull-Down Resistor 1%,0805 SMD,1,Yes,C27834,0.02,Enables 5V output from USB-C PD chargers
+R3,Electronics,330,Servo PWM Series Protection Resistor 5%,0805 SMD,1,Yes,C17630,0.02,Current limit & ringing damping on GPIO18
+R4,Electronics,10k,Servo PWM Boot Pull-Down Resistor 5%,0805 SMD,1,Yes,C17414,0.02,Prevents SG90 twitch during ESP32 boot/reset
+R5,Electronics,10k,IR_DO External Pull-Up Resistor 5%,0805 SMD,1,Yes,C17414,0.02,Required: ESP32 GPIO35 has no internal pull-up
+R6,Electronics,1k,IR_AO Low-Pass Filter Series Resistor 5%,0805 SMD,1,Yes,C17513,0.02,With C6 forms ~1.6kHz RC filter for ADC1_CH6
+R7,Electronics,10k,BTN_FEED External Pull-Up Resistor 5%,0805 SMD,1,Yes,C17414,0.02,Pulls GPIO27 high when SW1 is open
+R8,Electronics,330,Status LED Current Limit Resistor 5%,0805 SMD,1,Yes,C17630,0.02,~4mA drive from 3.3V GPIO25
+R9,Electronics,330,Alert LED Current Limit Resistor 5%,0805 SMD,1,Yes,C17630,0.02,~4mA drive from 3.3V GPIO26
+R10,Electronics,1k,Buzzer NPN Base Resistor 5%,0805 SMD,1,Optional,C17513,0.02,Base current limit from GPIO19 to Q1
+R11,Electronics,10k,Buzzer NPN Base Pull-Down Resistor 5%,0805 SMD,1,Optional,C17414,0.02,Keeps Q1 off during ESP32 reset
+C1,Electronics,470uF_16V,Servo Bulk Decoupling Electrolytic Capacitor (Low-ESR),Radial 8x12mm,1,Yes,C72496,0.60,Absorbs SG90 startup/stall current spike
+C2,Electronics,100nF,Servo High-Freq Bypass Capacitor X7R,0805 SMD,1,Yes,C49678,0.03,Placed adjacent to J2 +5V_SERVO/GND
+C3,Electronics,100uF_16V,MCU 5V Input Bulk Electrolytic Capacitor,Radial 6.3x7.7mm,1,Yes,C134740,0.25,Stabilizes ESP32 VIN during Wi-Fi TX bursts
+C4,Electronics,100nF,MCU 5V Input Bypass Capacitor X7R,0805 SMD,1,Yes,C49678,0.03,Placed adjacent to U1 VIN/GND
+C5,Electronics,100nF,IR Sensor 3.3V Decoupling Capacitor X7R,0805 SMD,1,Yes,C49678,0.03,Placed adjacent to J3 +3V3/GND
+C6,Electronics,100nF,IR_AO RC Low-Pass Filter Capacitor X7R,0805 SMD,1,Yes,C49678,0.03,Filters ADC1_CH6 noise on GPIO34
+C7,Electronics,100nF,BTN_FEED Hardware Debounce Capacitor X7R,0805 SMD,1,Yes,C49678,0.03,Hardware debounce across SW1
+MOD1,Off-Board,SG90_Servo,SG90 180-deg Positional Micro Servo + Single-Arm Horn,22.8x12.2x28.5mm (Non-360),1,Yes,SG90-180,7.50,Matches base.step cutout; 0 deg closed / 80 deg open
+MOD2,Off-Board,TCRT5000_IR_Mod,3.3V-Compatible Reflective IR Sensor Module (DO+AO),LM393 TCRT5000 Module,1,Yes,TCRT5000-4P,3.00,Mount outside translucent hopper at ~120mL level
+PWR1,Off-Board,PSU_5V_2A_USBC,Regulated 5V >= 2A USB-C Power Adapter + Cable,5V 2A/3A USB-C,1,Yes,GENERIC-5V2A,15.00,Stable 5V 2A minimum for ESP32 + SG90 simultaneous load
+MECH1,Mechanical,PETG_Enclosure_7pc,Upstream Project #26 3D-Printed Enclosure (7 Parts),~368g PETG (Bambu A1 3 plates),1,Yes,Upstream-20261231-bc1aaf00,15.02,hopper/base/servo_gate/bowl_seat/chute/collar/lid
+MECH2,Mechanical,Fasteners_Kit,M3x10 CSK x4 + M3x10 Pan x6 + M2x8 x2 + M2 Bolt/Nut x2,Steel / Nylon locknut,1,Yes,M2-M3-KIT,3.50,Per upstream REPORT.md Section 5
+MECH3,Mechanical,Bowl_90mm,Food-Safe Shallow Straight-Wall Pet Bowl,OD <= 90mm / H <= 34mm,1,Yes,BOWL-90MM,8.00,Ceramic or 304 stainless steel recommended

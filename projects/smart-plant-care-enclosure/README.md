@@ -1,20 +1,20 @@
-# #20 青芽 80 智能植物养护器壳体 / Sprout 80 Smart Plant Care Enclosure
+# #20 青芽 80 智能植物养护器 / Sprout 80 Smart Plant Watering & Care Station
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Creative Guild](https://img.shields.io/badge/Creative%20Guild-guild.vcorp.ai-brightgreen)](https://guild.vcorp.ai)
 
-![Sprout 80 Smart Plant Care Enclosure](docs/images/overview.png)
+![Sprout 80 Smart Plant Watering & Care Station](docs/images/overview.png)
 
 ## 项目简介 / Overview
 
-- **中文**：100×100×120 mm 干湿分离智能花盆底座壳体：前仓放 ESP32-C3 + OLED，后仓为 200 mL 潜水泵水箱，附硅胶密封垫与视窗激光切割 DXF/SVG，0 几何错误。
-- **English**：100×100×120 mm dry/wet partitioned smart planter base (ESP32-C3 + OLED front bay, 200 mL pump reservoir rear bay) with gasket DXF/SVG templates; 0 CAD errors.
+- **中文**：100×100×120 mm 干湿分离智能花盆养护站：上盖盆托 + 200 mL 潜水泵水箱 + 硅胶密封垫 DXF，集成 ESP32-C3 自动浇水固件（89/89 单元测试通过）、KiCad 7 单层洞洞板电路与 mDNS 内置 Web 监控台。
+- **English**：Complete dry/wet partitioned smart plant care station (100×100×120 mm, 200 mL reservoir) combining CadQuery 3D-printed enclosure, gasket DXF, ESP32-C3 auto-watering firmware, KiCad 7 schematic/PCB, and embedded web dashboard.
 
 | 属性 / Field | 信息 / Details |
 |---|---|
 | 类别 / Category | 跨界组合 / Hybrid (`hybrid`) |
 | 难度 / Difficulty | ★★★☆☆ (3/5) |
-| 估算成本 / Est. Cost | ¥10 (壳体耗材) / 完整版待 Phase2 固件 |
-| 当前状态 / Status | Phase 1 壳体完成 (CadQuery 干湿分仓 + 200mL 水箱 + 密封垫 DXF) |
+| 估算成本 / Est. Cost | ¥50 (3D 打印壳体 ¥10 + ESP32-C3/OLED/泵与传感器约 ¥40) |
+| 当前状态 / Status | 完整交付 (CadQuery 干湿分仓壳体 + ESP32-C3 固件 + KiCad 7 电路 + 内置 Web 配置台) |
 | 组装指南 / Assembly Guide | [docs/assembly-guide.md](docs/assembly-guide.md) |
 | 物料清单 / BOM CSV | [hardware/bom.csv](hardware/bom.csv) |
 | 开源协议 / License | [MIT License](LICENSE) |
@@ -30,8 +30,10 @@
 
 ## 目录与交付文件 / Directory & Deliverables
 
-- `hardware/` — 23 个硬件/模型/纸样/PCB/BOM 文件（详见 [hardware/bom.csv](hardware/bom.csv)）
-- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 5 张高清渲染/图解图片
+- `hardware/` — 33 个硬件/模型/纸样/PCB/BOM 文件（详见 [hardware/bom.csv](hardware/bom.csv)）
+- `firmware/` — 24 个嵌入式固件源码与测试文件
+- `software/` — 4 个配套 Web 应用/模拟器/工具文件
+- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 [固件与 PCB 工程报告](docs/firmware-pcb-guide.md) 及 5 张高清渲染/图解图片
 
 ### 核心文件快速入口 / Quick File Links
 
@@ -51,6 +53,7 @@
 - [`hardware/3d-models/src/validate.py`](hardware/3d-models/src/validate.py)
 - [`hardware/3d-models/templates/gasket.dxf`](hardware/3d-models/templates/gasket.dxf)
 - [`hardware/3d-models/templates/windows.dxf`](hardware/3d-models/templates/windows.dxf)
+- [`docs/firmware-pcb-guide.md`](docs/firmware-pcb-guide.md)
 
 ## 预览图集 / Gallery
 

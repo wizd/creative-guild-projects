@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="720" viewBox="0 0 1220 720">
+<rect width="100%" height="100%" fill="#0b1120"/>
+<text x="28" y="34" fill="#f8fafc" font-family="monospace" font-size="17" font-weight="bold">R150 Motor Driver Board — Schematic Architecture &amp; Pinout (ESP32-WROOM-32E)</text>
+<rect x="24" y="60" width="368" height="175" rx="10" fill="#131c31" stroke="#f59e0b" stroke-width="2"/>
+<rect x="24" y="60" width="368" height="28" rx="8" fill="#f59e0b" fill-opacity="0.22"/>
+<text x="36" y="79" fill="#f8fafc" font-family="monospace" font-size="11.5" font-weight="bold">POWER TREE (2S 18650 -> 5V / 3.3V)</text>
+<text x="36" y="110" fill="#cbd5e1" font-family="monospace" font-size="10.5">J_BAT (6.0-8.4V) -> F1 3A PPTC -> SW_PWR</text>
+<text x="36" y="134" fill="#cbd5e1" font-family="monospace" font-size="10.5">Q1 AO3401A Reverse-Polarity P-MOSFET</text>
+<text x="36" y="158" fill="#cbd5e1" font-family="monospace" font-size="10.5">U3 MP1584EN Buck (L1 22uH, 43k/8.2k -> 5.00V)</text>
+<text x="36" y="182" fill="#cbd5e1" font-family="monospace" font-size="10.5">U4 AMS1117-3.3 LDO (5V -> 3.3V 1A)</text>
+<text x="36" y="206" fill="#cbd5e1" font-family="monospace" font-size="10.5">VBAT Sense: 100k/47k -> GPIO36 (ADC1_CH0)</text>
+<rect x="24" y="260" width="368" height="210" rx="10" fill="#131c31" stroke="#ef4444" stroke-width="2"/>
+<rect x="24" y="260" width="368" height="28" rx="8" fill="#ef4444" fill-opacity="0.22"/>
+<text x="36" y="279" fill="#f8fafc" font-family="monospace" font-size="11.5" font-weight="bold">DUAL H-BRIDGE & ENCODERS</text>
+<text x="36" y="310" fill="#cbd5e1" font-family="monospace" font-size="10.5">U2 DRV8833PWPR (1.5A RMS/ch, 20kHz PWM)</text>
+<text x="36" y="334" fill="#cbd5e1" font-family="monospace" font-size="10.5">Left:  GPIO25 (IN1), GPIO26 (IN2) -> J_MOT_L</text>
+<text x="36" y="358" fill="#cbd5e1" font-family="monospace" font-size="10.5">Right: GPIO27 (IN1), GPIO14 (IN2) -> J_MOT_R</text>
+<text x="36" y="382" fill="#cbd5e1" font-family="monospace" font-size="10.5">Control: GPIO13 (nSLEEP 10k PD), GPIO39 (nFAULT)</text>
+<text x="36" y="406" fill="#cbd5e1" font-family="monospace" font-size="10.5">Sense: R11/R12 0.2R (1.0A limit per channel)</text>
+<text x="36" y="430" fill="#cbd5e1" font-family="monospace" font-size="10.5">Enc L: GPIO32/33 (PCNT0) | Enc R: GPIO34/35 (PCNT1)</text>
+<rect x="24" y="495" width="368" height="185" rx="10" fill="#131c31" stroke="#6366f1" stroke-width="2"/>
+<rect x="24" y="495" width="368" height="28" rx="8" fill="#6366f1" fill-opacity="0.22"/>
+<text x="36" y="514" fill="#f8fafc" font-family="monospace" font-size="11.5" font-weight="bold">USB-C AUTO-FLASH & DEBUG</text>
+<text x="36" y="545" fill="#cbd5e1" font-family="monospace" font-size="10.5">J_USB Type-C (5.1k CC1/CC2 + SS34 isolation)</text>
+<text x="36" y="569" fill="#cbd5e1" font-family="monospace" font-size="10.5">U6 CH340C USB-UART Bridge (internal clock)</text>
+<text x="36" y="593" fill="#cbd5e1" font-family="monospace" font-size="10.5">TXD/RXD -> GPIO3 (RXD0) / GPIO1 (TXD0)</text>
+<text x="36" y="617" fill="#cbd5e1" font-family="monospace" font-size="10.5">Q2/Q3 S8050 DTR/RTS Auto-Reset (EN & GPIO0)</text>
+<text x="36" y="641" fill="#cbd5e1" font-family="monospace" font-size="10.5">SW1 (RST) & SW2 (BOOT) tactile switches</text>
+<rect x="424" y="60" width="368" height="410" rx="10" fill="#131c31" stroke="#38bdf8" stroke-width="2"/>
+<rect x="424" y="60" width="368" height="28" rx="8" fill="#38bdf8" fill-opacity="0.22"/>
+<text x="436" y="79" fill="#f8fafc" font-family="monospace" font-size="11.5" font-weight="bold">MCU CORE: U1 ESP32-WROOM-32E-N4</text>
+<text x="436" y="110" fill="#cbd5e1" font-family="monospace" font-size="10.5">Dual-Core Xtensa LX6 240MHz | 4MB Flash</text>
+<text x="436" y="134" fill="#cbd5e1" font-family="monospace" font-size="10.5">WiFi 802.11 b/g/n SoftAP + NimBLE BLE GATT</text>
+<text x="436" y="158" fill="#cbd5e1" font-family="monospace" font-size="10.5">---------------------------------------------</text>
+<text x="436" y="182" fill="#cbd5e1" font-family="monospace" font-size="10.5">GPIO25/26/27/14 : Motor PWM (LEDC 20kHz)</text>
+<text x="436" y="206" fill="#cbd5e1" font-family="monospace" font-size="10.5">GPIO13 / GPIO39 : nSLEEP (PD) / nFAULT (PU)</text>
+<text x="436" y="230" fill="#cbd5e1" font-family="monospace" font-size="10.5">GPIO32/33/34/35 : Quadrature Encoders (PCNT)</text>
+<text x="436" y="254" fill="#cbd5e1" font-family="monospace" font-size="10.5">GPIO36 (ADC1_0) : 2S Battery Voltage Monitor</text>
+<text x="436" y="278" fill="#cbd5e1" font-family="monospace" font-size="10.5">GPIO15 / GPIO4  : HC-SR04 TRIG / ECHO(3.3V)</text>
+<text x="436" y="302" fill="#cbd5e1" font-family="monospace" font-size="10.5">GPIO21 / GPIO22 : Shared I2C0 (400kHz, 4.7k)</text>
+<text x="436" y="326" fill="#cbd5e1" font-family="monospace" font-size="10.5">GPIO18/19/23/5  : Dedicated SPI3 Expansion</text>
+<text x="436" y="350" fill="#cbd5e1" font-family="monospace" font-size="10.5">GPIO17 / GPIO16 : Dedicated UART2 Expansion</text>
+<text x="436" y="374" fill="#cbd5e1" font-family="monospace" font-size="10.5">GPIO2 / GPIO12  : Status LED / NPN Buzzer</text>
+<text x="436" y="398" fill="#cbd5e1" font-family="monospace" font-size="10.5">---------------------------------------------</text>
+<text x="436" y="422" fill="#cbd5e1" font-family="monospace" font-size="10.5">Zero strapping/flash/ADC2-WiFi conflicts!</text>
+<rect x="824" y="60" width="372" height="290" rx="10" fill="#131c31" stroke="#10b981" stroke-width="2"/>
+<rect x="824" y="60" width="372" height="28" rx="8" fill="#10b981" fill-opacity="0.22"/>
+<text x="836" y="79" fill="#f8fafc" font-family="monospace" font-size="11.5" font-weight="bold">SENSORS & U5 PCF8574T I2C HUB (0x20)</text>
+<text x="836" y="110" fill="#cbd5e1" font-family="monospace" font-size="10.5">J_SONAR: HC-SR04 (5V, TRIG=G15, ECHO=10k/20k->G4)</text>
+<text x="836" y="134" fill="#cbd5e1" font-family="monospace" font-size="10.5">U5 PCF8574T (SOIC-16, I2C0 0x20, 50us read):</text>
+<text x="836" y="158" fill="#cbd5e1" font-family="monospace" font-size="10.5">  P0..P4 -> J_LINE (5-Ch TCRT5000 Line Array)</text>
+<text x="836" y="182" fill="#cbd5e1" font-family="monospace" font-size="10.5">  P5     -> J_OBS_L (R150 Left Side IR)</text>
+<text x="836" y="206" fill="#cbd5e1" font-family="monospace" font-size="10.5">  P6     -> J_OBS_R (R150 Right Side IR)</text>
+<text x="836" y="230" fill="#cbd5e1" font-family="monospace" font-size="10.5">  P7     -> SW_MODE (Tactile Mode Switch)</text>
+<text x="836" y="254" fill="#cbd5e1" font-family="monospace" font-size="10.5">BZ1 MLT-8530 Buzzer via Q4 S8050 (GPIO12)</text>
+<rect x="824" y="375" width="372" height="305" rx="10" fill="#131c31" stroke="#a855f7" stroke-width="2"/>
+<rect x="824" y="375" width="372" height="28" rx="8" fill="#a855f7" fill-opacity="0.22"/>
+<text x="836" y="394" fill="#f8fafc" font-family="monospace" font-size="11.5" font-weight="bold">MODULAR EXPANSION INTERFACES</text>
+<text x="836" y="425" fill="#cbd5e1" font-family="monospace" font-size="10.5">J_I2C (2.54mm 4P): 3V3, GND, SDA(21), SCL(22)</text>
+<text x="836" y="449" fill="#cbd5e1" font-family="monospace" font-size="10.5">J_QWIIC (JST-SH 4P): Qwiic/STEMMA QT 3.3V</text>
+<text x="836" y="473" fill="#cbd5e1" font-family="monospace" font-size="10.5">J_SPI (2.54mm 6P): 3V3, GND, SCK(18), MISO(19),</text>
+<text x="836" y="497" fill="#cbd5e1" font-family="monospace" font-size="10.5">                   MOSI(23), CS(5 w/ 10k PU)</text>
+<text x="836" y="521" fill="#cbd5e1" font-family="monospace" font-size="10.5">J_UART (2.54mm 4P): 5V, GND, TX2(17), RX2(16)</text>
+<text x="836" y="545" fill="#cbd5e1" font-family="monospace" font-size="10.5">---------------------------------------------</text>
+<text x="836" y="569" fill="#cbd5e1" font-family="monospace" font-size="10.5">Mounting: 4x M3 (H1-H4) @ 80.0 x 60.0 mm</text>
+<text x="836" y="593" fill="#cbd5e1" font-family="monospace" font-size="10.5">Fits R150 Upper Deck (+/-40, +/-30) directly!</text>
+<line x1="392" y1="150" x2="424" y2="150" stroke="#f59e0b" stroke-width="3"/>
+<line x1="392" y1="350" x2="424" y2="350" stroke="#ef4444" stroke-width="3"/>
+<line x1="392" y1="540" x2="424" y2="430" stroke="#6366f1" stroke-width="3"/>
+<line x1="792" y1="190" x2="824" y2="190" stroke="#10b981" stroke-width="3"/>
+<line x1="792" y1="420" x2="824" y2="480" stroke="#a855f7" stroke-width="3"/>
+</svg>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GUILD 16 · WiFi 配网</title>
+<style>
+:root{
+  --bg:#0e1720;--panel:#162432;--panel2:#1d3042;--border:#2b4358;
+  --text:#eaf2f8;--muted:#8fa8bd;--teal:#20968e;--cyan:#20e0ff;--amber:#ff9430;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;background:var(--bg);color:var(--text);min-height:100vh;display:grid;place-items:center;padding:16px}
+.card{width:100%;max-width:440px;background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:22px;box-shadow:0 16px 36px rgba(0,0,0,.4)}
+.head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.logo{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,#254257,#20968e);display:grid;place-items:center;font-weight:800;font-size:15px;border:1px solid #3c6985}
+h1{margin:0;font-size:18px}
+.sub{font-size:12px;color:var(--muted)}
+.scan-head{display:flex;justify-content:space-between;align-items:center;margin:14px 0 8px;font-size:13px;color:var(--muted)}
+.list{max-height:200px;overflow-y:auto;border:1px solid var(--border);border-radius:10px;background:#0e1822;margin-bottom:14px}
+.net{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-bottom:1px solid rgba(43,67,88,.45);cursor:pointer;font-size:14px}
+.net:last-child{border-bottom:none}
+.net:hover,.net.selected{background:#1c3549}
+.meta{font-size:12px;color:var(--muted)}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+label{font-size:12px;color:var(--muted)}
+input{background:#0e1822;color:var(--text);border:1px solid var(--border);border-radius:8px;padding:10px 12px;font-size:14px;width:100%}
+.pass-wrap{position:relative}
+.eye{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--cyan);cursor:pointer;font-size:12px}
+.btn{width:100%;background:var(--teal);color:#fff;border:none;border-radius:9px;padding:11px;font-size:14px;font-weight:700;cursor:pointer}
+.btn:hover{filter:brightness(1.1)}
+.btn.sm{width:auto;padding:5px 10px;font-size:12px;background:var(--panel2);border:1px solid var(--border)}
+.msg{margin-top:12px;padding:10px 12px;border-radius:9px;font-size:13px;display:none;background:#112c38;border:1px solid var(--cyan)}
+.msg.show{display:block}
+.foot{margin-top:14px;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted)}
+.foot a{color:var(--cyan);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="head">
+    <div class="logo">G16</div>
+    <div>
+      <h1>GUILD 16 · WiFi 配网</h1>
+      <div class="sub">创客公会 #23 像素时钟 · 仅支持 2.4 GHz WiFi</div>
+    </div>
+  </div>
+
+  <div class="scan-head">
+    <span>附近 2.4 GHz 网络</span>
+    <button class="btn sm" id="btn-scan">重新扫描</button>
+  </div>
+  <div class="list" id="net-list">
+    <div class="net"><span class="meta">正在扫描附近 WiFi...</span></div>
+  </div>
+
+  <form id="wifi-form">
+    <div class="field">
+      <label for="ssid">WiFi 名称 (SSID)</label>
+      <input id="ssid" name="ssid" required maxlength="32" placeholder="点击上方列表或手动输入">
+    </div>
+    <div class="field">
+      <label for="pass">WiFi 密码（开放网络可留空）</label>
+      <div class="pass-wrap">
+        <input id="pass" name="password" type="password" maxlength="64" placeholder="输入 WiFi 密码">
+        <button type="button" class="eye" id="btn-eye">显示</button>
+      </div>
+    </div>
+    <button type="submit" class="btn" id="btn-connect">保存并连接 WiFi</button>
+  </form>
+
+  <div class="msg" id="msg"></div>
+
+  <div class="foot">
+    <span>AP 地址: 192.168.4.1</span>
+    <a href="/control">先进入控制面板 →</a>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+
+function rssiLabel(r){
+  if(r >= -55) return '极强';
+  if(r >= -67) return '良好';
+  if(r >= -78) return '一般';
+  return '较弱';
+}
+
+async function scan(){
+  const list = $('#net-list');
+  list.innerHTML = '<div class="net"><span class="meta">正在扫描 WiFi...</span></div>';
+  try{
+    const r = await fetch('/api/wifi/scan');
+    const data = await r.json();
+    const nets = data.networks || [];
+    if(!nets.length){
+      list.innerHTML = '<div class="net"><span class="meta">未发现可用网络，请手动输入或重试</span></div>';
+      return;
+    }
+    list.innerHTML = '';
+    nets.forEach(n => {
+      const row = document.createElement('div');
+      row.className = 'net';
+      row.innerHTML = `<span>${n.ssid}</span><span class="meta">${n.open ? '开放' : '加密'} · ${rssiLabel(n.rssi)} (${n.rssi}dBm)</span>`;
+      row.onclick = () => {
+        list.querySelectorAll('.net').forEach(el => el.classList.remove('selected'));
+        row.classList.add('selected');
+        $('#ssid').value = n.ssid;
+        $('#pass').focus();
+      };
+      list.appendChild(row);
+    });
+  }catch(e){
+    list.innerHTML = '<div class="net"><span class="meta">扫描失败，请手动填写 SSID</span></div>';
+  }
+}
+
+$('#btn-scan').onclick = scan;
+$('#btn-eye').onclick = () => {
+  const p = $('#pass');
+  const show = p.type === 'password';
+  p.type = show ? 'text' : 'password';
+  $('#btn-eye').textContent = show ? '隐藏' : '显示';
+};
+
+$('#wifi-form').onsubmit = async e => {
+  e.preventDefault();
+  const ssid = $('#ssid').value.trim();
+  const password = $('#pass').value;
+  if(!ssid) return;
+  const msg = $('#msg');
+  msg.textContent = '正在保存凭据并重启连接...';
+  msg.classList.add('show');
+  try{
+    const r = await fetch('/api/wifi/connect', {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({ssid, password})
+    });
+    if(!r.ok) throw new Error(await r.text());
+    msg.textContent = `已保存 "${ssid}"！时钟正在重启并连接路由器。连上后请访问 http://guild16.local 或路由器分配的 IP。`;
+  }catch(err){
+    msg.textContent = '提交失败: ' + err.message;
+  }
+};
+
+scan();
+</script>
+</body>
+</html>

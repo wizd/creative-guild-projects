@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>创客公会 #27 智能门铃 · 实时控制台</title>
+<style>
+:root {
+  --bg: #0b1117;
+  --panel: #131c26;
+  --panel-2: #192431;
+  --border: #253445;
+  --text: #e6edf5;
+  --muted: #8fa3b8;
+  --accent: #38bcb7;
+  --accent-dim: rgba(56, 188, 183, 0.16);
+  --danger: #ef5350;
+  --warn: #f5a623;
+  --ok: #34d399;
+  --radius: 12px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+header {
+  background: rgba(19, 28, 38, 0.94);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(8px);
+}
+.brand { display: flex; align-items: center; gap: 10px; }
+.ring-icon {
+  width: 34px; height: 34px; border-radius: 50%;
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 12px rgba(56, 188, 183, 0.45);
+  display: grid; place-items: center; font-size: 16px;
+}
+.brand h1 { font-size: 16px; font-weight: 700; letter-spacing: 0.2px; }
+.brand small { display: block; color: var(--muted); font-size: 12px; }
+.status-strip { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pill {
+  font-size: 12px; padding: 4px 10px; border-radius: 999px;
+  background: var(--panel-2); border: 1px solid var(--border);
+  color: var(--muted); display: inline-flex; align-items: center; gap: 6px;
+}
+.pill strong { color: var(--text); font-weight: 600; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); }
+.dot.ok { background: var(--ok); box-shadow: 0 0 8px var(--ok); }
+.dot.warn { background: var(--warn); }
+.dot.err { background: var(--danger); }
+
+main {
+  max-width: 1380px; margin: 0 auto; padding: 18px;
+  display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(340px, 1fr); gap: 18px;
+}
+@media (max-width: 960px) {
+  main { grid-template-columns: 1fr; padding: 12px; }
+}
+.card {
+  background: var(--panel); border: 1px solid var(--border);
+  border-radius: var(--radius); overflow: hidden;
+}
+.card-head {
+  padding: 12px 16px; border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+}
+.card-head h2 { font-size: 14px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+.card-body { padding: 16px; }
+
+.video-wrap {
+  position: relative; width: 100%; aspect-ratio: 4 / 3;
+  background: #05080c; border-radius: 10px; overflow: hidden;
+  border: 1px solid var(--border);
+}
+.video-wrap img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+}
+.video-hud {
+  position: absolute; top: 10px; left: 10px; right: 10px;
+  display: flex; justify-content: space-between; align-items: center; pointer-events: none;
+}
+.badge-live {
+  background: rgba(11, 17, 23, 0.78); border: 1px solid rgba(56, 188, 183, 0.55);
+  color: var(--accent); font-size: 11px; font-weight: 700;
+  padding: 3px 9px; border-radius: 999px; display: inline-flex; align-items: center; gap: 6px;
+}
+.badge-meta {
+  background: rgba(11, 17, 23, 0.78); color: #cbd5e1;
+  font-size: 11px; padding: 3px 9px; border-radius: 999px; font-variant-numeric: tabular-nums;
+}
+
+.action-bar {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px; margin-top: 14px;
+}
+@media (max-width: 520px) {
+  .action-bar { grid-template-columns: 1fr; }
+}
+button, .btn {
+  appearance: none; border: 1px solid var(--border); background: var(--panel-2);
+  color: var(--text); font-size: 13px; font-weight: 600;
+  padding: 9px 14px; border-radius: 9px; cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, transform 0.08s;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+}
+button:hover { border-color: var(--accent); background: #203042; }
+button:active { transform: translateY(1px); }
+button.primary { background: var(--accent); color: #052023; border-color: var(--accent); }
+button.primary:hover { background: #49cfc9; }
+button.danger { border-color: rgba(239, 83, 80, 0.5); color: #fca5a5; }
+button.danger:hover { background: rgba(239, 83, 80, 0.18); border-color: var(--danger); }
+button.active-ptt { background: #f59e0b; color: #1c1102; border-color: #f59e0b; }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.intercom-box {
+  margin-top: 14px; padding: 14px; border-radius: 10px;
+  background: var(--panel-2); border: 1px solid var(--border);
+}
+.intercom-top {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+  margin-bottom: 10px;
+}
+.intercom-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.vu-track {
+  height: 8px; border-radius: 999px; background: #0d151d;
+  overflow: hidden; border: 1px solid var(--border); margin-top: 10px;
+}
+.vu-fill {
+  height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), #34d399, #f59e0b);
+  transition: width 0.08s linear;
+}
+.intercom-meta {
+  display: flex; justify-content: space-between; font-size: 11px; color: var(--muted);
+  margin-top: 6px; font-variant-numeric: tabular-nums;
+}
+
+.tabs { display: flex; border-bottom: 1px solid var(--border); background: var(--panel-2); }
+.tab-btn {
+  flex: 1; border: none; border-radius: 0; background: transparent;
+  padding: 12px 8px; font-size: 13px; color: var(--muted);
+  border-bottom: 2px solid transparent;
+}
+.tab-btn:hover { background: rgba(255,255,255,0.03); color: var(--text); }
+.tab-btn.active { color: var(--accent); border-bottom-color: var(--accent); background: var(--panel); }
+.tab-pane { display: none; padding: 16px; }
+.tab-pane.active { display: block; }
+
+.filter-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.chip {
+  font-size: 12px; padding: 4px 10px; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--panel-2); color: var(--muted);
+}
+.chip.active { background: var(--accent-dim); color: var(--accent); border-color: var(--accent); }
+
+.event-list {
+  display: flex; flex-direction: column; gap: 10px;
+  max-height: 540px; overflow-y: auto; padding-right: 2px;
+}
+.event-item {
+  display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; gap: 12px; align-items: center;
+  padding: 10px; border-radius: 10px; background: var(--panel-2); border: 1px solid var(--border);
+}
+.event-thumb {
+  width: 96px; height: 72px; border-radius: 7px; object-fit: cover;
+  background: #080d12; cursor: pointer; border: 1px solid var(--border);
+}
+.event-info { min-width: 0; }
+.event-title { font-size: 13px; font-weight: 600; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.tag {
+  font-size: 11px; padding: 1px 7px; border-radius: 6px; font-weight: 600;
+}
+.tag.button { background: rgba(56, 188, 183, 0.2); color: var(--accent); }
+.tag.pir { background: rgba(245, 166, 35, 0.2); color: var(--warn); }
+.tag.manual { background: rgba(148, 163, 184, 0.2); color: #cbd5e1; }
+.tag.pushed { background: rgba(52, 211, 153, 0.18); color: var(--ok); }
+.event-sub { font-size: 12px; color: var(--muted); margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.form-grid { display: grid; gap: 12px; }
+.field { display: flex; flex-direction: column; gap: 5px; }
+.field-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 8px 10px; background: var(--panel-2); border-radius: 8px; border: 1px solid var(--border);
+}
+label { font-size: 12px; color: var(--muted); font-weight: 600; }
+input[type="text"], input[type="password"], input[type="url"], input[type="number"], select {
+  width: 100%; background: #0e161f; border: 1px solid var(--border);
+  color: var(--text); border-radius: 8px; padding: 8px 10px; font-size: 13px;
+}
+input[type="range"] { width: 100%; accent-color: var(--accent); }
+.divider { height: 1px; background: var(--border); margin: 4px 0; }
+
+.wifi-list { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; max-height: 190px; overflow-y: auto; }
+.wifi-item {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 8px 10px; border-radius: 8px; background: var(--panel-2);
+  border: 1px solid var(--border); cursor: pointer; font-size: 13px;
+}
+.wifi-item:hover { border-color: var(--accent); }
+
+.toast {
+  position: fixed; bottom: 20px; right: 20px; z-index: 50;
+  background: #162533; border: 1px solid var(--accent); color: var(--text);
+  padding: 10px 16px; border-radius: 10px; font-size: 13px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  opacity: 0; transform: translateY(10px); pointer-events: none; transition: all 0.2s;
+}
+.toast.show { opacity: 1; transform: translateY(0); }
+
+.modal {
+  position: fixed; inset: 0; z-index: 60; background: rgba(4, 8, 12, 0.85);
+  display: none; align-items: center; justify-content: center; padding: 20px;
+}
+.modal.open { display: flex; }
+.modal-card {
+  max-width: 720px; width: 100%; background: var(--panel);
+  border: 1px solid var(--border); border-radius: 12px; overflow: hidden;
+}
+.modal-card img { width: 100%; display: block; background: #000; }
+.modal-foot {
+  padding: 12px 16px; display: flex; justify-content: space-between; align-items: center;
+  font-size: 13px; color: var(--muted);
+}
+.empty { text-align: center; padding: 28px 12px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="ring-icon" id="ringIndicator" title="Ø23mm 环灯状态">🔔</div>
+    <div>
+      <h1 id="devTitle">创客公会 #27 智能门铃</h1>
+      <small id="boardSubtitle">ESP32-CAM · OV2640 + AW9523B + Full-Duplex I2S</small>
+    </div>
+  </div>
+  <div class="status-strip">
+    <span class="pill"><span class="dot" id="wsDot"></span><strong id="wsLabel">连接中</strong></span>
+    <span class="pill">WiFi: <strong id="wifiStat">--</strong></span>
+    <span class="pill">SD 卡: <strong id="sdStat">--</strong></span>
+    <span class="pill">环灯: <strong id="ledStat">idle</strong></span>
+  </div>
+</header>
+
+<main>
+  <!-- Left Column: Live MJPEG + Controls + Two-Way Audio Intercom -->
+  <section class="card">
+    <div class="card-head">
+      <h2>实时视频流 (MJPEG over HTTP)</h2>
+      <span class="pill" id="heapStat">Heap: --</span>
+    </div>
+    <div class="card-body">
+      <div class="video-wrap">
+        <img id="liveStream" alt="门铃实时画面">
+        <div class="video-hud">
+          <span class="badge-live"><span class="dot ok"></span><span id="streamLabel">LIVE · OV2640 VGA</span></span>
+          <span class="badge-meta" id="clockHud">--:--:--</span>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <button class="primary" id="btnCapture">📷 立即拍照存入 SD</button>
+        <button id="btnChime">🔔 试响门铃 (Ding-Dong)</button>
+        <button id="btnToggleStream">⏸ 暂停画面</button>
+      </div>
+
+      <div class="intercom-box">
+        <div class="intercom-top">
+          <div>
+            <strong style="font-size:13px">双向语音对讲 (INMP441 麦克风 + MAX98357A 喇叭)</strong>
+            <div style="font-size:11px;color:var(--muted)">16 kHz / Mono / PCM16 · WebSocket <code>/ws/audio</code></div>
+          </div>
+          <span class="pill"><span class="dot" id="audioDot"></span><strong id="audioState">待机</strong></span>
+        </div>
+        <div class="intercom-controls">
+          <button id="btnIntercom">🎙 开启对讲</button>
+          <button id="btnPtt" disabled>📢 按住说话 (PTT)</button>
+          <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;color:var(--text)">
+            <input type="checkbox" id="chkFullDuplex"> 免提全双工
+          </label>
+        </div>
+        <div class="vu-track"><div class="vu-fill" id="vuBar"></div></div>
+        <div class="intercom-meta">
+          <span id="audioFrames">RX: 0 帧 · TX: 0 帧</span>
+          <span id="audioRms">电平: 0%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Right Column: Tabs (Visitor Log / Settings & Push / WiFi Provisioning) -->
+  <section class="card">
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="events" role="tab">访客记录 (<span id="evtCount">0</span>)</button>
+      <button class="tab-btn" data-tab="settings" role="tab">PIR 与推送</button>
+      <button class="tab-btn" data-tab="wifi" role="tab">WiFi 配网</button>
+    </div>
+
+    <!-- Tab 1: SD Card Visitor Log -->
+    <div class="tab-pane active" id="tab-events">
+      <div class="filter-row">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="button">门铃按压</button>
+        <button class="chip" data-filter="pir">PIR 感应</button>
+        <button class="chip" data-filter="manual">手动抓拍</button>
+        <button class="chip" id="btnRefreshEvents" style="margin-left:auto">↻ 刷新</button>
+      </div>
+      <div class="event-list" id="eventList">
+        <div class="empty">正在加载 SD 卡访客记录...</div>
+      </div>
+    </div>
+
+    <!-- Tab 2: PIR / Audio / LED / Push Notification Settings -->
+    <div class="tab-pane" id="tab-settings">
+      <form class="form-grid" id="settingsForm">
+        <div class="field-row">
+          <label for="setPirEn">启用 PIR 人体感应自动抓拍 (AM312)</label>
+          <input type="checkbox" id="setPirEn">
+        </div>
+        <div class="field">
+          <label>PIR 抓拍冷却时间: <strong id="lblPirCd">15</strong> 秒</label>
+          <input type="range" id="setPirCd" min="3" max="120" value="15">
+        </div>
+        <div class="field">
+          <label>喇叭音量 (MAX98357A): <strong id="lblVol">75</strong>%</label>
+          <input type="range" id="setVol" min="0" max="100" value="75">
+        </div>
+        <div class="field">
+          <label>按键环灯亮度 (AW9523B 8×LED): <strong id="lblLed">140</strong> / 255</label>
+          <input type="range" id="setLed" min="0" max="255" value="140">
+        </div>
+        <div class="field">
+          <label>抓拍补光灯亮度 (GPIO4 Flash): <strong id="lblFlash">0</strong>%</label>
+          <input type="range" id="setFlash" min="0" max="100" value="0">
+        </div>
+        <div class="field-row">
+          <label for="setHalfDuplex">半双工回声抑制 (PTT 发言时静音本地采集)</label>
+          <input type="checkbox" id="setHalfDuplex" checked>
+        </div>
+        <div class="divider"></div>
+        <div class="field">
+          <label for="setProvider">访客推送通道</label>
+          <select id="setProvider">
+            <option value="none">关闭推送</option>
+            <option value="webhook">通用 Webhook (JSON POST)</option>
+            <option value="bark">Bark (iOS 推送)</option>
+            <option value="telegram">Telegram Bot</option>
+            <option value="serverchan">Server酱 (微信推送)</option>
+            <option value="ntfy">ntfy.sh</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="setUrl">推送接口 URL</label>
+          <input type="url" id="setUrl" placeholder="https://api.day.app/your_key/ 或 Webhook 地址">
+        </div>
+        <div class="field">
+          <label for="setChatId">Chat ID / Topic (Telegram / ntfy 可选)</label>
+          <input type="text" id="setChatId" placeholder="例如 12345678">
+        </div>
+        <div class="field">
+          <label for="setToken">Auth Token / API Key (留空或保持 ******** 不改)</label>
+          <input type="password" id="setToken" placeholder="********">
+        </div>
+        <div class="field">
+          <label for="setDevName">门铃设备名称</label>
+          <input type="text" id="setDevName" value="Guild-Doorbell-27">
+        </div>
+        <div class="field-row">
+          <label for="setNotifBtn">门铃按压时推送通知</label>
+          <input type="checkbox" id="setNotifBtn" checked>
+        </div>
+        <div class="field-row">
+          <label for="setNotifPir">PIR 人体感应时推送通知</label>
+          <input type="checkbox" id="setNotifPir" checked>
+        </div>
+        <button type="submit" class="primary" id="btnSaveSettings">💾 保存所有配置</button>
+      </form>
+    </div>
+
+    <!-- Tab 3: WiFi Provisioning -->
+    <div class="tab-pane" id="tab-wifi">
+      <div class="form-grid">
+        <div class="field-row">
+          <span>当前网络模式</span>
+          <strong id="wifiDetail">--</strong>
+        </div>
+        <button type="button" id="btnWifiScan">📡 扫描周边 2.4GHz WiFi</button>
+        <div class="wifi-list" id="wifiList"></div>
+        <div class="divider"></div>
+        <form class="form-grid" id="wifiForm">
+          <div class="field">
+            <label for="wifiSsid">WiFi 名称 (SSID)</label>
+            <input type="text" id="wifiSsid" required placeholder="输入或点击上方扫描结果">
+          </div>
+          <div class="field">
+            <label for="wifiPass">WiFi 密码 (开放网络留空)</label>
+            <input type="password" id="wifiPass" placeholder="输入 WiFi 密码">
+          </div>
+          <button type="submit" class="primary" id="btnWifiSave">保存并连接 WiFi</button>
+        </form>
+        <button type="button" class="danger" id="btnWifiReset">重置配网并切回 SoftAP 热点</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="photoModal">
+  <div class="modal-card">
+    <img id="modalImg" alt="访客抓拍大图">
+    <div class="modal-foot">
+      <span id="modalCaption"></span>
+      <button type="button" id="btnCloseModal">关闭</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const state = {
+    streamPort: 81,
+    streamPaused: false,
+    events: [],
+    filter: 'all',
+    eventsWs: null,
+    audioWs: null,
+    audioCtx: null,
+    micStream: null,
+    micProc: null,
+    intercomOn: false,
+    pttActive: false,
+    nextPlayTime: 0,
+    rxFrames: 0,
+    txFrames: 0,
+  };
+
+  function toast(msg) {
+    const el = $('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => el.classList.remove('show'), 2800);
+  }
+
+  function fmtTime(ts) {
+    if (!ts) return '--';
+    const d = ts > 1e9 ? new Date(ts * 1000) : new Date(Date.now());
+    return d.toLocaleString('zh-CN', { hour12: false });
+  }
+
+  function typeLabel(t) {
+    if (t === 'button') return '门铃按压';
+    if (t === 'pir') return 'PIR 感应';
+    return '手动抓拍';
+  }
+
+  async function api(path, opts) {
+    const res = await fetch(path, opts);
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return res.json();
+  }
+
+  function setStreamUrl(port) {
+    state.streamPort = port || 81;
+    if (state.streamPaused) return;
+    const proto = location.protocol === 'https:' ? 'https:' : 'http:';
+    const host = location.hostname || '127.0.0.1';
+    $('liveStream').src = `${proto}//${host}:${state.streamPort}/stream?t=${Date.now()}`;
+  }
+
+  async function refreshStatus() {
+    try {
+      const s = await api('/api/status');
+      $('boardSubtitle').textContent = `${s.board || 'ESP32-CAM'} · 运行 ${s.uptime_s || 0}s`;
+      $('heapStat').textContent = `Heap: ${Math.round((s.free_heap || 0) / 1024)} KB`;
+      $('ledStat').textContent = s.led_pattern || 'idle';
+      if (s.wifi) {
+        const w = s.wifi;
+        $('wifiStat').textContent = w.mode === 'sta' ? `${w.ssid} (${w.rssi}dBm)` : `AP ${w.ap_ssid || ''}`;
+        $('wifiDetail').textContent = `${(w.mode || '').toUpperCase()} · ${w.ssid || w.ap_ssid || '--'} · ${w.ip || '--'}`;
+      }
+      if (s.sd) {
+        $('sdStat').textContent = s.sd.mounted ? `${s.sd.events} 条 / 剩 ${s.sd.free_mb}MB` : '未挂载';
+      }
+      if (s.stream_port && (!$('liveStream').src || s.stream_port !== state.streamPort)) {
+        setStreamUrl(s.stream_port);
+      }
+    } catch (_) {
+      $('wifiStat').textContent = '离线';
+    }
+  }
+
+  function renderEvents() {
+    const list = $('eventList');
+    const filtered = state.filter === 'all'
+      ? state.events
+      : state.events.filter((e) => e.type === state.filter);
+    $('evtCount').textContent = String(state.events.length);
+    if (!filtered.length) {
+      list.innerHTML = '<div class="empty">暂无符合条件的访客抓拍记录</div>';
+      return;
+    }
+    list.innerHTML = filtered.map((e) => `
+      <div class="event-item" data-id="${e.id}">
+        <img class="event-thumb" src="/api/events/${encodeURIComponent(e.id)}/photo" alt="${e.id}" loading="lazy">
+        <div class="event-info">
+          <div class="event-title">
+            <span class="tag ${e.type}">${typeLabel(e.type)}</span>
+            ${e.notified ? '<span class="tag pushed">已推送</span>' : ''}
+          </div>
+          <div class="event-sub">${fmtTime(e.ts)} · ${((e.bytes || 0) / 1024).toFixed(1)} KB</div>
+          <div class="event-sub">${e.note || e.file || e.id}</div>
+        </div>
+        <button type="button" class="danger btn-del" data-del="${e.id}" title="删除记录">删除</button>
+      </div>
+    `).join('');
+  }
+
+  async function refreshEvents() {
+    try {
+      const data = await api('/api/events');
+      state.events = Array.isArray(data.events) ? data.events : [];
+      renderEvents();
+    } catch (_) {
+      $('eventList').innerHTML = '<div class="empty">访客记录加载失败</div>';
+    }
+  }
+
+  async function loadSettings() {
+    try {
+      const s = await api('/api/settings');
+      $('setPirEn').checked = !!s.pir_enabled;
+      $('setPirCd').value = s.pir_cooldown_s ?? 15;
+      $('lblPirCd').textContent = $('setPirCd').value;
+      $('setVol').value = s.speaker_volume ?? 75;
+      $('lblVol').textContent = $('setVol').value;
+      $('setLed').value = s.led_brightness ?? 140;
+      $('lblLed').textContent = $('setLed').value;
+      $('setFlash').value = s.flash_pct ?? 0;
+      $('lblFlash').textContent = $('setFlash').value;
+      $('setHalfDuplex').checked = s.intercom_half_duplex !== false;
+      if (s.notify) {
+        $('setProvider').value = s.notify.provider || 'none';
+        $('setUrl').value = s.notify.endpoint_url || '';
+        $('setChatId').value = s.notify.chat_id || '';
+        $('setToken').value = s.notify.auth_token || '';
+        $('setDevName').value = s.notify.device_name || 'Guild-Doorbell-27';
+        $('setNotifBtn').checked = s.notify.notify_on_button !== false;
+        $('setNotifPir').checked = s.notify.notify_on_pir !== false;
+        $('devTitle').textContent = s.notify.device_name || '创客公会 #27 智能门铃';
+      }
+    } catch (_) { /* ignore */ }
+  }
+
+  function connectEventsWs() {
+    const wsProto = location.protocol === 'https:' ? 'wss:' : 'ws:';
+    const ws = new WebSocket(`${wsProto}//${location.host}/ws/events`);
+    state.eventsWs = ws;
+    ws.onopen = () => {
+      $('wsDot').className = 'dot ok';
+      $('wsLabel').textContent = '实时联动';
+    };
+    ws.onmessage = (ev) => {
+      try {
+        const msg = JSON.parse(ev.data);
+        if (msg && msg.id) {
+          state.events = [msg, ...state.events.filter((x) => x.id !== msg.id)];
+          renderEvents();
+          toast(`新访客事件: ${typeLabel(msg.type)} (${msg.id})`);
+          refreshStatus();
+        }
+      } catch (_) { /* ignore non-JSON */ }
+    };
+    ws.onclose = () => {
+      $('wsDot').className = 'dot warn';
+      $('wsLabel').textContent = '重连中';
+      setTimeout(connectEventsWs, 2500);
+    };
+  }
+
+  function playPcm16(buf) {
+    const pcm = new Int16Array(buf);
+    if (!pcm.length) return;
+    let sumSq = 0;
+    for (let i = 0; i < pcm.length; i++) sumSq += pcm[i] * pcm[i];
+    const rms = Math.sqrt(sumSq / pcm.length);
+    const pct = Math.min(100, Math.round((rms / 12000) * 100));
+    $('vuBar').style.width = pct + '%';
+    $('audioRms').textContent = `电平: ${pct}%`;
+    state.rxFrames++;
+    $('audioFrames').textContent = `RX: ${state.rxFrames} 帧 · TX: ${state.txFrames} 帧`;
+
+    if (!state.audioCtx) return;
+    const f32 = new Float32Array(pcm.length);
+    for (let i = 0; i < pcm.length; i++) f32[i] = pcm[i] / 32768;
+    const abuf = state.audioCtx.createBuffer(1, f32.length, 16000);
+    abuf.copyToChannel(f32, 0);
+    const src = state.audioCtx.createBufferSource();
+    src.buffer = abuf;
+    src.connect(state.audioCtx.destination);
+    const now = state.audioCtx.currentTime;
+    if (state.nextPlayTime < now) state.nextPlayTime = now + 0.04;
+    src.start(state.nextPlayTime);
+    state.nextPlayTime += abuf.duration;
+  }
+
+  function downsampleTo16kPcm(floatBuf, inRate) {
+    const ratio = inRate / 16000;
+    const outLen = Math.max(1, Math.floor(floatBuf.length / ratio));
+    const out = new Int16Array(outLen);
+    for (let i = 0; i < outLen; i++) {
+      const s = Math.max(-1, Math.min(1, floatBuf[Math.floor(i * ratio)] || 0));
+      out[i] = s < 0 ? s * 32768 : s * 32767;
+    }
+    return out;
+  }
+
+  async function startIntercom() {
+    const wsProto = location.protocol === 'https:' ? 'wss:' : 'ws:';
+    const ws = new WebSocket(`${wsProto}//${location.host}/ws/audio`);
+    ws.binaryType = 'arraybuffer';
+    state.audioWs = ws;
+    state.rxFrames = 0;
+    state.txFrames = 0;
+
+    try {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (Ctx) state.audioCtx = new Ctx({ sampleRate: 16000 });
+    } catch (_) { state.audioCtx = null; }
+
+    ws.onopen = async () => {
+      state.intercomOn = true;
+      $('audioDot').className = 'dot ok';
+      $('audioState').textContent = '对讲已连接';
+      $('btnIntercom').textContent = '⏹ 结束对讲';
+      $('btnIntercom').classList.add('danger');
+      $('btnPtt').disabled = false;
+      toast('双向对讲通道已建立 (/ws/audio)');
+
+      if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia && state.audioCtx) {
+        try {
+          state.micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          const src = state.audioCtx.createMediaStreamSource(state.micStream);
+          const proc = state.audioCtx.createScriptProcessor(1024, 1, 1);
+          proc.onaudioprocess = (e) => {
+            if (!state.intercomOn || !state.audioWs || state.audioWs.readyState !== 1) return;
+            if (!state.pttActive && !$('chkFullDuplex').checked) return;
+            const pcm = downsampleTo16kPcm(e.inputBuffer.getChannelData(0), state.audioCtx.sampleRate);
+            state.audioWs.send(pcm.buffer);
+            state.txFrames++;
+            $('audioFrames').textContent = `RX: ${state.rxFrames} 帧 · TX: ${state.txFrames} 帧`;
+          };
+          src.connect(proc);
+          proc.connect(state.audioCtx.destination);
+          state.micProc = proc;
+        } catch (_) {
+          toast('未获取浏览器麦克风权限，当前处于单向监听模式');
+        }
+      }
+    };
+
+    ws.onmessage = (ev) => {
+      if (ev.data instanceof ArrayBuffer) {
+        playPcm16(ev.data);
+      }
+    };
+
+    ws.onclose = () => stopIntercom(true);
+  }
+
+  function stopIntercom(fromClose) {
+    state.intercomOn = false;
+    state.pttActive = false;
+    if (state.micProc) { try { state.micProc.disconnect(); } catch (_) {} state.micProc = null; }
+    if (state.micStream) { state.micStream.getTracks().forEach((t) => t.stop()); state.micStream = null; }
+    if (state.audioCtx) { try { state.audioCtx.close(); } catch (_) {} state.audioCtx = null; }
+    if (!fromClose && state.audioWs) {
+      try {
+        if (state.audioWs.readyState === 1) state.audioWs.send(JSON.stringify({ cmd: 'stop' }));
+        state.audioWs.close();
+      } catch (_) {}
+    }
+    state.audioWs = null;
+    $('audioDot').className = 'dot';
+    $('audioState').textContent = '待机';
+    $('btnIntercom').textContent = '🎙 开启对讲';
+    $('btnIntercom').classList.remove('danger');
+    $('btnPtt').disabled = true;
+    $('btnPtt').classList.remove('active-ptt');
+    $('vuBar').style.width = '0%';
+  }
+
+  function setPtt(active) {
+    if (!state.intercomOn || !state.audioWs || state.audioWs.readyState !== 1) return;
+    state.pttActive = active;
+    $('btnPtt').classList.toggle('active-ptt', active);
+    $('audioState').textContent = active ? '正在向门外喊话' : '对讲已连接';
+    state.audioWs.send(JSON.stringify({ cmd: 'ptt', active }));
+  }
+
+  /* Event bindings */
+  document.querySelectorAll('.tab-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
+      document.querySelectorAll('.tab-pane').forEach((p) => p.classList.remove('active'));
+      btn.classList.add('active');
+      $('tab-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  document.querySelectorAll('.chip[data-filter]').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('.chip[data-filter]').forEach((c) => c.classList.remove('active'));
+      chip.classList.add('active');
+      state.filter = chip.dataset.filter;
+      renderEvents();
+    });
+  });
+
+  $('btnRefreshEvents').addEventListener('click', refreshEvents);
+
+  $('eventList').addEventListener('click', async (ev) => {
+    const delBtn = ev.target.closest('[data-del]');
+    if (delBtn) {
+      const id = delBtn.dataset.del;
+      try {
+        await api('/api/events/' + encodeURIComponent(id), { method: 'DELETE' });
+        state.events = state.events.filter((e) => e.id !== id);
+        renderEvents();
+        refreshStatus();
+        toast('已删除访客记录 ' + id);
+      } catch (_) { toast('删除失败'); }
+      return;
+    }
+    const thumb = ev.target.closest('.event-thumb');
+    if (thumb) {
+      const item = thumb.closest('.event-item');
+      const rec = state.events.find((e) => e.id === item.dataset.id);
+      $('modalImg').src = thumb.src;
+      $('modalCaption').textContent = rec ? `${typeLabel(rec.type)} · ${fmtTime(rec.ts)} · ${rec.note || rec.id}` : '';
+      $('photoModal').classList.add('open');
+    }
+  });
+
+  $('btnCloseModal').addEventListener('click', () => $('photoModal').classList.remove('open'));
+  $('photoModal').addEventListener('click', (e) => { if (e.target === $('photoModal')) $('photoModal').classList.remove('open'); });
+
+  $('btnCapture').addEventListener('click', async () => {
+    try {
+      const rec = await api('/api/capture', { method: 'POST' });
+      state.events = [rec, ...state.events.filter((x) => x.id !== rec.id)];
+      renderEvents();
+      refreshStatus();
+      toast('抓拍成功: ' + rec.id);
+    } catch (_) { toast('拍照失败，请检查摄像头状态'); }
+  });
+
+  $('btnChime').addEventListener('click', async () => {
+    try {
+      await api('/api/chime', { method: 'POST' });
+      toast('已触发门铃声 (Ding-Dong) 与环灯脉冲');
+      refreshStatus();
+    } catch (_) { toast('响铃触发失败'); }
+  });
+
+  $('btnToggleStream').addEventListener('click', () => {
+    state.streamPaused = !state.streamPaused;
+    if (state.streamPaused) {
+      $('liveStream').removeAttribute('src');
+      $('btnToggleStream').textContent = '▶ 恢复画面';
+      $('streamLabel').textContent = 'PAUSED';
+    } else {
+      setStreamUrl(state.streamPort);
+      $('btnToggleStream').textContent = '⏸ 暂停画面';
+      $('streamLabel').textContent = 'LIVE · OV2640 VGA';
+    }
+  });
+
+  $('btnIntercom').addEventListener('click', () => state.intercomOn ? stopIntercom(false) : startIntercom());
+  $('btnPtt').addEventListener('mousedown', () => setPtt(true));
+  $('btnPtt').addEventListener('mouseup', () => setPtt(false));
+  $('btnPtt').addEventListener('mouseleave', () => { if (state.pttActive) setPtt(false); });
+  $('btnPtt').addEventListener('touchstart', (e) => { e.preventDefault(); setPtt(true); });
+  $('btnPtt').addEventListener('touchend', () => setPtt(false));
+
+  [['setPirCd', 'lblPirCd'], ['setVol', 'lblVol'], ['setLed', 'lblLed'], ['setFlash', 'lblFlash']].forEach(([inp, lbl]) => {
+    $(inp).addEventListener('input', () => { $(lbl).textContent = $(inp).value; });
+  });
+
+  $('settingsForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const payload = {
+      pir_enabled: $('setPirEn').checked,
+      pir_cooldown_s: Number($('setPirCd').value),
+      speaker_volume: Number($('setVol').value),
+      led_brightness: Number($('setLed').value),
+      flash_pct: Number($('setFlash').value),
+      intercom_half_duplex: $('setHalfDuplex').checked,
+      notify: {
+        provider: $('setProvider').value,
+        endpoint_url: $('setUrl').value.trim(),
+        chat_id: $('setChatId').value.trim(),
+        auth_token: $('setToken').value,
+        device_name: $('setDevName').value.trim() || 'Guild-Doorbell-27',
+        notify_on_button: $('setNotifBtn').checked,
+        notify_on_pir: $('setNotifPir').checked,
+      },
+    };
+    try {
+      await api('/api/settings', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      $('devTitle').textContent = payload.notify.device_name;
+      toast('配置已保存至设备 NVS');
+    } catch (_) { toast('保存失败'); }
+  });
+
+  $('btnWifiScan').addEventListener('click', async () => {
+    $('wifiList').innerHTML = '<div class="empty">正在扫描附近 2.4GHz 热点...</div>';
+    try {
+      const data = await api('/api/wifi/scan');
+      const nets = data.networks || [];
+      if (!nets.length) {
+        $('wifiList').innerHTML = '<div class="empty">未发现可用热点</div>';
+        return;
+      }
+      $('wifiList').innerHTML = nets.map((n) => `
+        <div class="wifi-item" data-ssid="${n.ssid.replace(/"/g, '&quot;')}">
+          <strong>${n.ssid}</strong>
+          <span style="color:var(--muted)">${n.rssi} dBm · ${n.authmode ? '🔒 WPA2' : '开放'}</span>
+        </div>
+      `).join('');
+    } catch (_) {
+      $('wifiList').innerHTML = '<div class="empty">WiFi 扫描失败</div>';
+    }
+  });
+
+  $('wifiList').addEventListener('click', (e) => {
+    const row = e.target.closest('.wifi-item');
+    if (row) {
+      $('wifiSsid').value = row.dataset.ssid;
+      toast('已选中热点: ' + row.dataset.ssid);
+    }
+  });
+
+  $('wifiForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    try {
+      await api('/api/wifi/config', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ssid: $('wifiSsid').value.trim(), password: $('wifiPass').value }),
+      });
+      toast('WiFi 凭证已写入 NVS，正在切换连接...');
+      setTimeout(refreshStatus, 800);
+    } catch (_) { toast('WiFi 配置保存失败'); }
+  });
+
+  $('btnWifiReset').addEventListener('click', async () => {
+    try {
+      await api('/api/wifi/reset', { method: 'POST' });
+      toast('已重置凭证，设备切换至 SoftAP 配网模式');
+      setTimeout(refreshStatus, 500);
+    } catch (_) { toast('重置失败'); }
+  });
+
+  setInterval(() => {
+    $('clockHud').textContent = new Date().toLocaleTimeString('zh-CN', { hour12: false });
+  }, 1000);
+  $('clockHud').textContent = new Date().toLocaleTimeString('zh-CN', { hour12: false });
+
+  refreshStatus();
+  refreshEvents();
+  loadSettings();
+  connectEventsWs();
+  setInterval(refreshStatus, 5000);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%232a78d6'/%3E%3Cpath d='M7 18c3-3 6-3 9 0s6 3 9 0' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>创客公会 #31 · 物联网鱼缸控制器</title>
+<style>
+:root{
+  color-scheme:light;
+  --page-bg:#f9f9f7;
+  --surface:#fcfcfb;
+  --surface-subtle:#f2f2ee;
+  --ink:#0b0b0b;
+  --ink-2:#52514e;
+  --muted:#898781;
+  --grid:#e1e0d9;
+  --axis:#c3c2b7;
+  --border:rgba(11,11,11,0.10);
+  --series-temp:#2a78d6;
+  --series-ph:#1baf7a;
+  --series-heat:#eb6834;
+  --st-good:#0ca30c;
+  --st-good-ink:#006300;
+  --st-warn:#fab219;
+  --st-crit:#d03b3b;
+  --radius:10px;
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --page-bg:#0d0d0d;
+  --surface:#1a1a19;
+  --surface-subtle:#242422;
+  --ink:#f0efec;
+  --ink-2:#c3c2b7;
+  --muted:#898781;
+  --grid:#2c2c2a;
+  --axis:#383835;
+  --border:rgba(255,255,255,0.10);
+  --series-temp:#3987e5;
+  --series-ph:#199e70;
+  --series-heat:#d95926;
+  --st-good-ink:#0ca30c;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--page-bg);color:var(--ink);line-height:1.45}
+.wrap{max-width:1360px;margin:0 auto;padding:18px 20px 42px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--border);margin-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-dot{width:12px;height:12px;border-radius:50%;background:var(--series-temp);box-shadow:0 0 0 3px rgba(42,120,214,0.18)}
+h1{font-size:1.18rem;margin:0;font-weight:700;letter-spacing:-0.01em}
+.sub{font-size:0.82rem;color:var(--ink-2)}
+.hdr-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:0.78rem;background:var(--surface);border:1px solid var(--border);color:var(--ink-2);font-variant-numeric:tabular-nums}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.dot-good{background:var(--st-good)}.dot-warn{background:var(--st-warn)}.dot-crit{background:var(--st-crit)}.dot-off{background:var(--muted)}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--ink);padding:6px 12px;font-size:0.84rem;transition:background .15s}
+button:hover{background:var(--surface-subtle)}
+button.primary{background:var(--series-temp);color:#fff;border-color:transparent;font-weight:600}
+button.primary:hover{filter:brightness(1.06)}
+button.danger{background:var(--st-crit);color:#fff;border-color:transparent;font-weight:600}
+button.sm{padding:4px 9px;font-size:0.78rem}
+.alarm-bar{display:none;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-radius:var(--radius);background:rgba(208,59,59,0.11);border:1px solid var(--st-crit);margin-bottom:16px}
+.alarm-bar.show{display:flex;flex-wrap:wrap}
+.alarm-title{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--st-crit)}
+.kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px}
+.kpi-label{font-size:0.8rem;color:var(--ink-2);display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.kpi-val{font-size:1.85rem;font-weight:700;letter-spacing:-0.02em;line-height:1.15;color:var(--ink)}
+.kpi-meta{font-size:0.78rem;color:var(--ink-2);margin-top:6px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.badge{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:6px;font-size:0.74rem;font-weight:600;border:1px solid var(--border);background:var(--surface-subtle);color:var(--ink)}
+.badge.good{color:var(--st-good-ink);border-color:rgba(12,163,12,0.35)}
+.badge.crit{color:var(--st-crit);border-color:rgba(208,59,59,0.4)}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.seg{display:inline-flex;border:1px solid var(--border);border-radius:8px;overflow:hidden;background:var(--surface)}
+.seg button{border:0;border-radius:0;padding:5px 11px;font-size:0.78rem;background:transparent;color:var(--ink-2)}
+.seg button.active{background:var(--surface-subtle);color:var(--ink);font-weight:600}
+.charts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:16px}
+.chart-hdr{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.chart-title{font-size:0.95rem;font-weight:700;display:flex;align-items:center;gap:7px}
+.swatch{width:10px;height:10px;border-radius:2px;display:inline-block}
+.chart-unit{font-size:0.76rem;color:var(--ink-2)}
+.chart-box{position:relative;width:100%;height:230px}
+svg.chart-svg{width:100%;height:100%;display:block;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--border);box-shadow:0 6px 18px rgba(0,0,0,0.12);border-radius:8px;padding:7px 10px;font-size:0.76rem;color:var(--ink);display:none;z-index:5;min-width:130px;font-variant-numeric:tabular-nums}
+.data-table-wrap{display:none;max-height:230px;overflow:auto;border:1px solid var(--border);border-radius:8px}
+.data-table-wrap.show{display:block}
+table{width:100%;border-collapse:collapse;font-size:0.78rem;font-variant-numeric:tabular-nums}
+th,td{padding:6px 10px;border-bottom:1px solid var(--border);text-align:left}
+th{position:sticky;top:0;background:var(--surface-subtle);color:var(--ink-2);font-weight:600}
+.ctrl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card h2{font-size:0.95rem;margin:0 0 10px;font-weight:700;display:flex;align-items:center;justify-content:space-between}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+label.fld{display:flex;flex-direction:column;gap:3px;font-size:0.76rem;color:var(--ink-2)}
+input[type="number"],input[type="text"],input[type="password"],input[type="time"],select{
+  font:inherit;font-size:0.84rem;padding:6px 8px;border-radius:7px;border:1px solid var(--border);background:var(--page-bg);color:var(--ink);width:100%
+}
+.feed-slot{display:grid;grid-template-columns:auto 1fr 68px;gap:6px;align-items:center;padding:5px 0;border-bottom:1px dashed var(--border);font-size:0.8rem}
+.feed-slot:last-child{border-bottom:0}
+.led-strip{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;padding-top:8px;border-top:1px solid var(--border)}
+.led-item{display:inline-flex;align-items:center;gap:5px;font-size:0.72rem;color:var(--ink-2)}
+.log-list{max-height:155px;overflow:auto;font-size:0.76rem;display:flex;flex-direction:column;gap:5px}
+.log-item{padding:6px 8px;border-radius:6px;background:var(--surface-subtle);display:flex;justify-content:space-between;gap:8px}
+.toast{position:fixed;right:18px;bottom:18px;background:var(--ink);color:var(--surface);padding:9px 14px;border-radius:8px;font-size:0.82rem;opacity:0;transform:translateY(8px);transition:all .2s;pointer-events:none;z-index:20}
+.toast.show{opacity:1;transform:none}
+dialog{border:1px solid var(--border);border-radius:12px;background:var(--surface);color:var(--ink);padding:18px;max-width:380px;width:92%}
+dialog::backdrop{background:rgba(0,0,0,0.45)}
+@media (max-width:1024px){
+  .kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .charts-grid,.ctrl-grid{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .wrap{padding:12px 12px 32px}
+  .kpi-grid{grid-template-columns:1fr}
+  .kpi-val{font-size:1.55rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <div>
+        <h1>创客公会 #31 · 物联网鱼缸控制器</h1>
+        <div class="sub">ESP32-WROOM-32E · IP65 防水壳体主板 (80×60 mm) · v1.0.0</div>
+      </div>
+    </div>
+    <div class="hdr-actions">
+      <span class="pill" id="pill-wifi"><span class="dot dot-off" id="dot-wifi"></span><span id="txt-wifi">WiFi 加载中…</span></span>
+      <span class="pill" id="pill-time">--:--:--</span>
+      <button type="button" id="btn-wifi-modal">WiFi 配网</button>
+      <button type="button" id="btn-theme">深色模式</button>
+    </div>
+  </header>
+
+  <div class="alarm-bar" id="alarm-bar" role="alert">
+    <div>
+      <div class="alarm-title">▲ 检测到异常告警：<span id="alarm-codes"></span></div>
+      <div class="sub" id="alarm-hint">安全联锁已激活，请检查传感器与设备状态</div>
+    </div>
+    <button type="button" class="danger sm" id="btn-ack-alarm">确认并消音</button>
+  </div>
+
+  <section class="kpi-grid" aria-label="实时关键指标">
+    <div class="card">
+      <div class="kpi-label"><span>实时水温 (DS18B20)</span><span class="badge" id="badge-heater">加热棒待机</span></div>
+      <div class="kpi-val" id="val-temp">--.- °C</div>
+      <div class="kpi-meta"><span id="meta-temp-target">目标 25.0 ± 0.5 °C</span><span id="meta-temp-valid">探头正常</span></div>
+    </div>
+    <div class="card">
+      <div class="kpi-label"><span>实时水质酸碱度 (pH)</span><span class="badge" id="badge-ph">范围正常</span></div>
+      <div class="kpi-val" id="val-ph">-.-- pH</div>
+      <div class="kpi-meta"><span id="meta-ph-range">安全 6.20 ~ 8.20</span><span id="meta-ph-mv">1650 mV</span></div>
+    </div>
+    <div class="card">
+      <div class="kpi-label"><span>循环水泵 (R2 · INA180)</span><span class="badge" id="badge-pump">运行中</span></div>
+      <div class="kpi-val" id="val-pump">--- mA</div>
+      <div class="kpi-meta"><span id="meta-pump-fault">无故障</span><span id="meta-uptime">运行 0s</span></div>
+    </div>
+    <div class="card">
+      <div class="kpi-label"><span>LED 照明 (R3) / 喂食 (R4)</span><span class="badge" id="badge-light">0%</span></div>
+      <div class="kpi-val" id="val-feed">今日 0 次</div>
+      <div class="kpi-meta">
+        <span id="meta-light-phase">照明阶段: off</span>
+        <button type="button" class="primary sm" id="btn-feed-now">立即喂食</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <div class="sub">传感器趋势曲线（独立单轴展示，悬停查看精确读数，支持切换数据表）</div>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+      <div class="seg" role="group" aria-label="时间范围">
+        <button type="button" class="active" data-range="288">24 小时</button>
+        <button type="button" data-range="72">6 小时</button>
+        <button type="button" data-range="12">1 小时</button>
+      </div>
+      <div class="seg" role="group" aria-label="视图切换">
+        <button type="button" class="active" data-view="chart">曲线视图</button>
+        <button type="button" data-view="table">数据表</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="charts-grid" aria-label="水温与pH历史曲线">
+    <div class="card">
+      <div class="chart-hdr">
+        <div class="chart-title"><span class="swatch" style="background:var(--series-temp)"></span>水温变化曲线</div>
+        <div class="chart-unit">单位: °C · 蓝色带为温控目标区 · 虚线为告警阈值</div>
+      </div>
+      <div class="chart-box" id="box-temp">
+        <svg class="chart-svg" id="svg-temp" aria-label="水温实时曲线图"></svg>
+        <div class="tip" id="tip-temp"></div>
+      </div>
+      <div class="data-table-wrap" id="tbl-temp">
+        <table><thead><tr><th>时间</th><th>水温 (°C)</th><th>加热棒</th></tr></thead><tbody></tbody></table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="chart-hdr">
+        <div class="chart-title"><span class="swatch" style="background:var(--series-ph)"></span>水质 pH 变化曲线</div>
+        <div class="chart-unit">单位: pH · 绿色带为安全区间 · Nernst 温度补偿</div>
+      </div>
+      <div class="chart-box" id="box-ph">
+        <svg class="chart-svg" id="svg-ph" aria-label="pH 实时曲线图"></svg>
+        <div class="tip" id="tip-ph"></div>
+      </div>
+      <div class="data-table-wrap" id="tbl-ph">
+        <table><thead><tr><th>时间</th><th>pH 值</th><th>水泵电流 (mA)</th></tr></thead><tbody></tbody></table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ctrl-grid" aria-label="设备控制与配置">
+    <div class="card">
+      <h2>自动温控与水泵控制 <button type="button" class="primary sm" id="btn-save-thermal">保存</button></h2>
+      <div class="field-row">
+        <label class="fld">目标水温 (°C)<input type="number" id="in-temp-target" step="0.1" min="15" max="34"></label>
+        <label class="fld">温控迟滞 (±°C)<input type="number" id="in-temp-hyst" step="0.1" min="0.1" max="3"></label>
+      </div>
+      <div class="field-row">
+        <label class="fld">高温告警 (°C)<input type="number" id="in-temp-hi" step="0.5" min="20" max="40"></label>
+        <label class="fld">低温告警 (°C)<input type="number" id="in-temp-lo" step="0.5" min="5" max="30"></label>
+      </div>
+      <div class="field-row">
+        <label class="fld">加热棒模式 (R1)
+          <select id="in-heater-ovr"><option value="0">自动温控</option><option value="1">强制关闭</option><option value="2">强制开启</option></select>
+        </label>
+        <label class="fld">水泵模式 (R2)
+          <select id="in-pump-ovr"><option value="0">自动运行</option><option value="1">强制停止</option><option value="2">强制运行</option></select>
+        </label>
+      </div>
+      <div class="field-row">
+        <label class="fld">pH 下限告警<input type="number" id="in-ph-lo" step="0.1" min="4" max="9"></label>
+        <label class="fld">pH 上限告警<input type="number" id="in-ph-hi" step="0.1" min="5" max="10"></label>
+      </div>
+      <div class="led-strip" aria-label="壳体透盖6灯状态">
+        <span class="led-item"><span class="dot dot-good"></span>LED1 电源</span>
+        <span class="led-item"><span class="dot dot-off" id="led2"></span>LED2 WiFi</span>
+        <span class="led-item"><span class="dot dot-off" id="led3"></span>LED3 加热</span>
+        <span class="led-item"><span class="dot dot-off" id="led4"></span>LED4 水泵</span>
+        <span class="led-item"><span class="dot dot-off" id="led5"></span>LED5 照明</span>
+        <span class="led-item"><span class="dot dot-off" id="led6"></span>LED6 告警</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>定时照明 (R3) & 定时喂食 (R4) <button type="button" class="primary sm" id="btn-save-sched">保存</button></h2>
+      <div class="field-row">
+        <label class="fld">开灯时间<input type="time" id="in-light-on"></label>
+        <label class="fld">关灯时间<input type="time" id="in-light-off"></label>
+      </div>
+      <div class="field-row">
+        <label class="fld">日出/日落渐变 (分钟)<input type="number" id="in-light-ramp" min="0" max="180"></label>
+        <label class="fld">照明模式
+          <select id="in-light-ovr"><option value="0">按计划渐变</option><option value="1">强制熄灭</option><option value="2">手动亮度</option></select>
+        </label>
+      </div>
+      <div class="field-row">
+        <label class="fld">最大亮度 (%)<input type="number" id="in-light-max" min="0" max="100"></label>
+        <label class="fld">手动亮度 (%)<input type="number" id="in-light-man" min="0" max="100"></label>
+      </div>
+      <div style="margin-top:6px;font-size:0.78rem;color:var(--ink-2);font-weight:600">每日定时喂食（最多 4 组）</div>
+      <div id="feed-slots-box"></div>
+    </div>
+
+    <div class="card">
+      <h2>pH 电极校准 & 异常告警日志</h2>
+      <div class="sub" style="margin-bottom:8px" id="cal-info">中性基准: 6.86 @ 1650 mV · 斜率: -59.16 mV/pH</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px">
+        <button type="button" class="sm" data-cal="mid" data-ph="6.86">校准 pH 6.86</button>
+        <button type="button" class="sm" data-cal="low" data-ph="4.01">校准 pH 4.01</button>
+        <button type="button" class="sm" data-cal="high" data-ph="9.18">校准 pH 9.18</button>
+        <button type="button" class="sm" data-cal="reset">恢复默认</button>
+      </div>
+      <div style="font-size:0.78rem;color:var(--ink-2);font-weight:600;margin-bottom:6px">最近告警事件</div>
+      <div class="log-list" id="alarm-log"><div class="sub">暂无异常记录</div></div>
+    </div>
+  </section>
+</div>
+
+<dialog id="wifi-dialog">
+  <h2 style="margin:0 0 10px;font-size:1rem">WiFi 配网与 NTP 状态</h2>
+  <div class="sub" id="wifi-detail" style="margin-bottom:12px">状态加载中…</div>
+  <label class="fld" style="margin-bottom:8px">WiFi 名称 (SSID)<input type="text" id="in-wifi-ssid" maxlength="32" placeholder="输入 2.4GHz WiFi 名称"></label>
+  <label class="fld" style="margin-bottom:14px">WiFi 密码<input type="password" id="in-wifi-pass" maxlength="64" placeholder="输入密码（开放网络留空）"></label>
+  <div style="display:flex;justify-content:flex-end;gap:8px">
+    <button type="button" id="btn-wifi-close">取消</button>
+    <button type="button" class="primary" id="btn-wifi-save">保存并连接</button>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const S = { range: 288, view: 'chart', cfg: null, hist: [], status: null };
+const $ = id => document.getElementById(id);
+const toast = msg => { const t=$('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(t._tm); t._tm=setTimeout(()=>t.classList.remove('show'),2600); };
+const fmtHM = m => `${String(Math.floor(m/60)).padStart(2,'0')}:${String(m%60).padStart(2,'0')}`;
+const parseHM = s => { const [h,m]=(s||'00:00').split(':').map(Number); return (h||0)*60+(m||0); };
+const fmtTime = ep => { if(!ep) return '--:--'; const d=new Date(ep*1000); return `${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`; };
+
+async function api(url, opts) {
+  const r = await fetch(url, opts);
+  if (!r.ok) throw new Error(await r.text());
+  return r.json();
+}
+
+function renderSingleChart(cfg) {
+  const svg = $(cfg.svgId);
+  const tip = $(cfg.tipId);
+  const pts = S.hist.slice(-S.range).filter(p => cfg.valid(p));
+  const W = svg.clientWidth || 560, H = 225;
+  const pad = { l: 44, r: 54, t: 16, b: 28 };
+  const iw = W - pad.l - pad.r, ih = H - pad.t - pad.b;
+  if (!pts.length) {
+    svg.innerHTML = `<text x="${W/2}" y="${H/2}" text-anchor="middle" fill="var(--muted)" font-size="13">等待传感器采样…</text>`;
+    return;
+  }
+  const vals = pts.map(cfg.val);
+  let yMin = Math.min(...vals, cfg.bandLo, cfg.alarmLo);
+  let yMax = Math.max(...vals, cfg.bandHi, cfg.alarmHi);
+  const span = Math.max(yMax - yMin, cfg.minSpan);
+  yMin -= span * 0.14; yMax += span * 0.14;
+  const xOf = i => pad.l + (pts.length === 1 ? iw/2 : (i / (pts.length - 1)) * iw);
+  const yOf = v => pad.t + ih - ((v - yMin) / (yMax - yMin)) * ih;
+
+  const yTicks = 4;
+  let grid = '';
+  for (let i = 0; i <= yTicks; i++) {
+    const v = yMin + (i / yTicks) * (yMax - yMin);
+    const y = yOf(v);
+    grid += `<line x1="${pad.l}" y1="${y}" x2="${W-pad.r}" y2="${y}" stroke="var(--grid)" stroke-width="1"/>`;
+    grid += `<text x="${pad.l-8}" y="${y+4}" text-anchor="end" fill="var(--muted)" font-size="11" style="font-variant-numeric:tabular-nums">${v.toFixed(cfg.dec)}</text>`;
+  }
+  const xSteps = Math.min(5, pts.length);
+  for (let i = 0; i < xSteps; i++) {
+    const idx = Math.round(i * (pts.length - 1) / Math.max(1, xSteps - 1));
+    const x = xOf(idx);
+    grid += `<text x="${x}" y="${H-6}" text-anchor="middle" fill="var(--muted)" font-size="11" style="font-variant-numeric:tabular-nums">${fmtTime(pts[idx].t)}</text>`;
+  }
+
+  const bandTop = yOf(cfg.bandHi), bandBot = yOf(cfg.bandLo);
+  const band = `<rect x="${pad.l}" y="${Math.min(bandTop,bandBot)}" width="${iw}" height="${Math.max(2,Math.abs(bandBot-bandTop))}" fill="${cfg.color}" fill-opacity="0.10"/>`;
+  const limHi = `<line x1="${pad.l}" y1="${yOf(cfg.alarmHi)}" x2="${W-pad.r}" y2="${yOf(cfg.alarmHi)}" stroke="var(--st-crit)" stroke-dasharray="4 4" stroke-opacity="0.55" stroke-width="1"/>`;
+  const limLo = `<line x1="${pad.l}" y1="${yOf(cfg.alarmLo)}" x2="${W-pad.r}" y2="${yOf(cfg.alarmLo)}" stroke="var(--st-warn)" stroke-dasharray="4 4" stroke-opacity="0.65" stroke-width="1"/>`;
+
+  const dPath = pts.map((p,i) => `${i?'L':'M'}${xOf(i).toFixed(1)},${yOf(cfg.val(p)).toFixed(1)}`).join(' ');
+  const lastI = pts.length - 1;
+  const lx = xOf(lastI), ly = yOf(cfg.val(pts[lastI]));
+  const directLbl = `<circle cx="${lx}" cy="${ly}" r="4" fill="${cfg.color}" stroke="var(--surface)" stroke-width="2"/>`
+                  + `<text x="${lx+7}" y="${ly+4}" fill="var(--ink)" font-size="12" font-weight="700" style="font-variant-numeric:tabular-nums">${cfg.val(pts[lastI]).toFixed(cfg.dec)}${cfg.unit}</text>`;
+
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.innerHTML = `${band}${grid}${limHi}${limLo}`
+    + `<line x1="${pad.l}" y1="${pad.t+ih}" x2="${W-pad.r}" y2="${pad.t+ih}" stroke="var(--axis)" stroke-width="1"/>`
+    + `<path d="${dPath}" fill="none" stroke="${cfg.color}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>`
+    + directLbl
+    + `<line id="${cfg.svgId}-ch" x1="0" y1="${pad.t}" x2="0" y2="${pad.t+ih}" stroke="var(--ink-2)" stroke-dasharray="3 3" stroke-width="1" visibility="hidden"/>`
+    + `<circle id="${cfg.svgId}-mk" cx="0" cy="0" r="4.5" fill="${cfg.color}" stroke="var(--surface)" stroke-width="2" visibility="hidden"/>`
+    + `<rect id="${cfg.svgId}-hit" x="${pad.l}" y="${pad.t}" width="${iw}" height="${ih}" fill="transparent" style="cursor:crosshair"/>`;
+
+  const hit = $(`${cfg.svgId}-hit`), ch = $(`${cfg.svgId}-ch`), mk = $(`${cfg.svgId}-mk`);
+  hit.onmousemove = ev => {
+    const rect = svg.getBoundingClientRect();
+    const rx = ((ev.clientX - rect.left) / rect.width) * W;
+    const idx = Math.max(0, Math.min(pts.length - 1, Math.round(((rx - pad.l) / iw) * (pts.length - 1))));
+    const cx = xOf(idx), cy = yOf(cfg.val(pts[idx]));
+    ch.setAttribute('x1', cx); ch.setAttribute('x2', cx); ch.setAttribute('visibility', 'visible');
+    mk.setAttribute('cx', cx); mk.setAttribute('cy', cy); mk.setAttribute('visibility', 'visible');
+    tip.style.display = 'block';
+    tip.style.left = Math.min(W - 145, Math.max(8, cx + 10)) + 'px';
+    tip.style.top = Math.max(4, cy - 34) + 'px';
+    tip.innerHTML = `<strong>${cfg.val(pts[idx]).toFixed(cfg.dec)} ${cfg.unit}</strong><div style="color:var(--ink-2)">时间 ${fmtTime(pts[idx].t)} · ${cfg.extra(pts[idx])}</div>`;
+  };
+  hit.onmouseleave = () => { ch.setAttribute('visibility','hidden'); mk.setAttribute('visibility','hidden'); tip.style.display='none'; };
+}
+
+function renderTables() {
+  const pts = S.hist.slice(-S.range).slice(-24).reverse();
+  $('tbl-temp').querySelector('tbody').innerHTML = pts.map(p =>
+    `<tr><td>${fmtTime(p.t)}</td><td>${p.temp > -50 ? p.temp.toFixed(2) : 'FAULT'}</td><td>${p.heat ? '开启' : '关闭'}</td></tr>`).join('');
+  $('tbl-ph').querySelector('tbody').innerHTML = pts.map(p =>
+    `<tr><td>${fmtTime(p.t)}</td><td>${p.ph > 0 ? p.ph.toFixed(2) : 'FAULT'}</td><td>${p.pump_ma}</td></tr>`).join('');
+}
+
+function renderCharts() {
+  const c = S.cfg || { temp_target_c:25, temp_hysteresis_c:0.5, temp_alarm_hi_c:29, temp_alarm_lo_c:21, ph_alarm_lo:6.2, ph_alarm_hi:8.2 };
+  const isTable = S.view === 'table';
+  $('box-temp').style.display = isTable ? 'none' : 'block';
+  $('box-ph').style.display = isTable ? 'none' : 'block';
+  $('tbl-temp').classList.toggle('show', isTable);
+  $('tbl-ph').classList.toggle('show', isTable);
+  renderTables();
+  if (!isTable) {
+    renderSingleChart({
+      svgId:'svg-temp', tipId:'tip-temp', color:'var(--series-temp)', unit:'°C', dec:1, minSpan:3,
+      valid:p=>p.temp>-50, val:p=>p.temp, extra:p=>p.heat?'加热中':'加热待机',
+      bandLo:c.temp_target_c - c.temp_hysteresis_c, bandHi:c.temp_target_c + c.temp_hysteresis_c,
+      alarmLo:c.temp_alarm_lo_c, alarmHi:c.temp_alarm_hi_c
+    });
+    renderSingleChart({
+      svgId:'svg-ph', tipId:'tip-ph', color:'var(--series-ph)', unit:' pH', dec:2, minSpan:1.2,
+      valid:p=>p.ph>0, val:p=>p.ph, extra:p=>`水泵 ${p.pump_ma} mA`,
+      bandLo:c.ph_alarm_lo, bandHi:c.ph_alarm_hi,
+      alarmLo:c.ph_alarm_lo, alarmHi:c.ph_alarm_hi
+    });
+  }
+}
+
+function renderStatus(st, al) {
+  S.status = st;
+  $('val-temp').textContent = st.sensors.temp_valid ? `${st.sensors.temp_c.toFixed(2)} °C` : '探头断线';
+  $('meta-temp-valid').textContent = st.sensors.temp_valid ? 'DS18B20 正常' : '▲ 传感器故障';
+  const bh = $('badge-heater');
+  bh.textContent = st.actuators.heater_cutoff ? '安全切断' : (st.actuators.heater_on ? '加热中' : '待机');
+  bh.className = 'badge ' + (st.actuators.heater_cutoff ? 'crit' : (st.actuators.heater_on ? 'good' : ''));
+
+  $('val-ph').textContent = st.sensors.ph_valid ? `${st.sensors.ph.toFixed(2)} pH` : '探头异常';
+  $('meta-ph-mv').textContent = `${st.sensors.ph_mv.toFixed(0)} mV`;
+  const bp = $('badge-ph');
+  const phBad = !st.sensors.ph_valid || (st.alarms.active_mask & (16|32|64));
+  bp.textContent = phBad ? '▲ 异常' : '正常';
+  bp.className = 'badge ' + (phBad ? 'crit' : 'good');
+
+  $('val-pump').textContent = `${st.sensors.pump_ma.toFixed(0)} mA`;
+  const bpu = $('badge-pump');
+  const pumpFault = st.actuators.pump_fault !== 'ok';
+  bpu.textContent = pumpFault ? `▲ ${st.actuators.pump_fault}` : (st.actuators.pump_on ? '运行中' : '已停止');
+  bpu.className = 'badge ' + (pumpFault ? 'crit' : (st.actuators.pump_on ? 'good' : ''));
+  $('meta-pump-fault').textContent = pumpFault ? `故障码: ${st.actuators.pump_fault}` : '电流正常';
+  $('meta-uptime').textContent = `运行 ${st.uptime_s}s`;
+
+  $('badge-light').textContent = `${st.actuators.light_pct}%`;
+  $('val-feed').textContent = `今日 ${st.actuators.feeds_today} 次`;
+  $('meta-light-phase').textContent = `照明: ${st.actuators.light_phase} · 舵机: ${st.actuators.feeder_phase}`;
+
+  $('dot-wifi').className = 'dot ' + (st.network.wifi_connected ? 'dot-good' : (st.network.ap_mode ? 'dot-warn' : 'dot-crit'));
+  $('txt-wifi').textContent = st.network.wifi_connected
+    ? `${st.network.ssid} (${st.network.rssi_dbm} dBm)`
+    : (st.network.ap_mode ? `配网热点 ${st.network.ssid}` : '未连接');
+  $('pill-time').textContent = st.epoch_s ? `${new Date(st.epoch_s*1000).toLocaleTimeString('zh-CN',{hour12:false})} ${st.network.ntp_synced?'NTP✓':'本地'}` : '--:--:--';
+  $('wifi-detail').textContent = `模式: ${st.network.ap_mode ? 'SoftAP 配网' : 'STA 客户端'} · IP: ${st.network.ip || '-'} · NTP: ${st.network.ntp_synced ? '已同步' : '未同步'}`;
+
+  $('led2').className = 'dot ' + (st.network.wifi_connected ? 'dot-good' : 'dot-off');
+  $('led3').className = 'dot ' + (st.actuators.heater_on ? 'dot-warn' : 'dot-off');
+  $('led4').className = 'dot ' + (st.actuators.pump_on ? 'dot-good' : 'dot-off');
+  $('led5').className = 'dot ' + (st.actuators.light_pct > 0 ? 'dot-warn' : 'dot-off');
+  $('led6').className = 'dot ' + (st.alarms.active_mask ? 'dot-crit' : 'dot-off');
+
+  const bar = $('alarm-bar');
+  if (al && al.active && al.active.length) {
+    bar.classList.add('show');
+    $('alarm-codes').textContent = al.active.join(' / ');
+  } else {
+    bar.classList.remove('show');
+  }
+  if (al && al.log) {
+    $('alarm-log').innerHTML = al.log.length
+      ? al.log.slice(0, 8).map(e => `<div class="log-item"><span><strong>${e.code}</strong> ${e.msg}</span><span style="color:var(--muted)">${fmtTime(e.t)}</span></div>`).join('')
+      : '<div class="sub">暂无异常记录</div>';
+  }
+}
+
+function populateConfig(c) {
+  S.cfg = c;
+  $('in-temp-target').value = c.temp_target_c;
+  $('in-temp-hyst').value = c.temp_hysteresis_c;
+  $('in-temp-hi').value = c.temp_alarm_hi_c;
+  $('in-temp-lo').value = c.temp_alarm_lo_c;
+  $('in-heater-ovr').value = c.heater_override;
+  $('in-pump-ovr').value = c.pump_override;
+  $('in-ph-lo').value = c.ph_alarm_lo;
+  $('in-ph-hi').value = c.ph_alarm_hi;
+  $('meta-temp-target').textContent = `目标 ${c.temp_target_c.toFixed(1)} ± ${c.temp_hysteresis_c.toFixed(1)} °C`;
+  $('meta-ph-range').textContent = `安全 ${c.ph_alarm_lo.toFixed(2)} ~ ${c.ph_alarm_hi.toFixed(2)}`;
+  $('in-light-on').value = fmtHM(c.light_on_min);
+  $('in-light-off').value = fmtHM(c.light_off_min);
+  $('in-light-ramp').value = c.light_ramp_min;
+  $('in-light-max').value = c.light_max_pct;
+  $('in-light-ovr').value = c.light_override;
+  $('in-light-man').value = c.light_manual_pct;
+  $('cal-info').textContent = `中性基准: ${c.ph_cal.neutral_ph.toFixed(2)} @ ${c.ph_cal.neutral_mv.toFixed(0)} mV · 斜率: ${c.ph_cal.slope_mv.toFixed(2)} mV/pH`;
+  $('feed-slots-box').innerHTML = c.feed_slots.map((sl, i) => `
+    <div class="feed-slot">
+      <label style="display:flex;align-items:center;gap:4px"><input type="checkbox" class="fs-en" data-i="${i}" ${sl.enabled?'checked':''}>槽${i+1}</label>
+      <input type="time" class="fs-tm" data-i="${i}" value="${fmtHM(sl.hour*60+sl.minute)}">
+      <select class="fs-pt" data-i="${i}">${[1,2,3].map(n=>`<option value="${n}" ${sl.portions===n?'selected':''}>${n}份</option>`).join('')}</select>
+    </div>`).join('');
+}
+
+async function refreshAll(loadCfg) {
+  try {
+    const reqs = [api('/api/status'), api('/api/history'), api('/api/alarms')];
+    if (loadCfg) reqs.push(api('/api/config'));
+    const [st, hi, al, cfg] = await Promise.all(reqs);
+    if (cfg) populateConfig(cfg);
+    S.hist = hi.points || [];
+    renderStatus(st, al);
+    renderCharts();
+  } catch (e) { console.error(e); }
+}
+
+document.querySelectorAll('[data-range]').forEach(b => b.onclick = () => {
+  document.querySelectorAll('[data-range]').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active'); S.range = Number(b.dataset.range); renderCharts();
+});
+document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => {
+  document.querySelectorAll('[data-view]').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active'); S.view = b.dataset.view; renderCharts();
+});
+$('btn-theme').onclick = () => {
+  const dark = document.documentElement.dataset.theme !== 'dark';
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  $('btn-theme').textContent = dark ? '浅色模式' : '深色模式';
+};
+$('btn-feed-now').onclick = async () => {
+  await api('/api/feed', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({portions:1}) });
+  toast('已触发 1 份喂食'); refreshAll(false);
+};
+$('btn-ack-alarm').onclick = async () => {
+  await api('/api/alarms/ack', { method:'POST' });
+  toast('当前告警已确认消音'); refreshAll(false);
+};
+$('btn-save-thermal').onclick = async () => {
+  const body = {
+    temp_target_c: Number($('in-temp-target').value),
+    temp_hysteresis_c: Number($('in-temp-hyst').value),
+    temp_alarm_hi_c: Number($('in-temp-hi').value),
+    temp_alarm_lo_c: Number($('in-temp-lo').value),
+    heater_override: Number($('in-heater-ovr').value),
+    pump_override: Number($('in-pump-ovr').value),
+    ph_alarm_lo: Number($('in-ph-lo').value),
+    ph_alarm_hi: Number($('in-ph-hi').value)
+  };
+  const cfg = await api('/api/config', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body) });
+  populateConfig(cfg); renderCharts(); toast('温控与告警参数已保存');
+};
+$('btn-save-sched').onclick = async () => {
+  const feed_slots = [0,1,2,3].map(i => {
+    const hm = parseHM(document.querySelector(`.fs-tm[data-i="${i}"]`).value);
+    return {
+      enabled: document.querySelector(`.fs-en[data-i="${i}"]`).checked,
+      hour: Math.floor(hm/60), minute: hm%60,
+      portions: Number(document.querySelector(`.fs-pt[data-i="${i}"]`).value)
+    };
+  });
+  const body = {
+    light_on_min: parseHM($('in-light-on').value),
+    light_off_min: parseHM($('in-light-off').value),
+    light_ramp_min: Number($('in-light-ramp').value),
+    light_max_pct: Number($('in-light-max').value),
+    light_override: Number($('in-light-ovr').value),
+    light_manual_pct: Number($('in-light-man').value),
+    feed_slots
+  };
+  const cfg = await api('/api/config', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body) });
+  populateConfig(cfg); toast('定时照明与喂食计划已保存'); refreshAll(false);
+};
+document.querySelectorAll('[data-cal]').forEach(b => b.onclick = async () => {
+  try {
+    await api('/api/calibrate/ph', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({point:b.dataset.cal, buffer_ph:Number(b.dataset.ph||6.86)}) });
+    toast('pH 校准点已更新'); refreshAll(true);
+  } catch { toast('当前电极电压超出该校准液有效范围'); }
+});
+$('btn-wifi-modal').onclick = () => $('wifi-dialog').showModal();
+$('btn-wifi-close').onclick = () => $('wifi-dialog').close();
+$('btn-wifi-save').onclick = async () => {
+  const ssid = $('in-wifi-ssid').value.trim(), password = $('in-wifi-pass').value;
+  if (!ssid) { toast('请输入 WiFi 名称'); return; }
+  await api('/api/wifi', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({ssid, password}) });
+  $('wifi-dialog').close(); toast(`已保存 WiFi: ${ssid}`); refreshAll(false);
+};
+window.addEventListener('resize', renderCharts);
+refreshAll(true);
+setInterval(() => refreshAll(false), 3000);
+</script>
+</body>
+</html>

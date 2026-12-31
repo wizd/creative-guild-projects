@@ -1,0 +1,24 @@
+menu "Aquarium Controller Configuration"
+
+config AQUA_AP_SSID_PREFIX
+    string "Provisioning SoftAP SSID prefix"
+    default "AquariumCtrl"
+
+config AQUA_DEFAULT_TZ
+    string "Default POSIX Timezone"
+    default "CST-8"
+
+config AQUA_NTP_SERVER_PRIMARY
+    string "Primary NTP Server"
+    default "ntp.aliyun.com"
+
+config AQUA_NTP_SERVER_BACKUP
+    string "Backup NTP Server"
+    default "pool.ntp.org"
+
+config AQUA_HTTP_PORT
+    int "Web Dashboard HTTP Port"
+    default 80
+    range 1 65535
+
+endmenu

@@ -1,20 +1,20 @@
-# #32 R150 模块化双层机器人底盘 / R150 Modular Two-Deck Robot Chassis
+# #32 R150 模块化机器人底盘 / R150 Modular Dual-Layer Robot Chassis & Controller
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Creative Guild](https://img.shields.io/badge/Creative%20Guild-guild.vcorp.ai-brightgreen)](https://guild.vcorp.ai)
 
-![R150 Modular Two-Deck Robot Chassis](docs/images/R150.png)
+![R150 Modular Dual-Layer Robot Chassis & Controller](docs/images/R150.png)
 
 ## 项目简介 / Overview
 
-- **中文**：双层模块化桌面小车机器人底盘，集成双 N20 减速电机座、Ø65 橡胶轮毂、万向轮座、双节 18650 电池仓及超声波/红外巡线多传感器扩展孔阵列。
-- **English**：Modular two-deck desktop robot chassis with dual N20 gear-motor mounts, Ø65 mm wheel hubs, caster block, dual-18650 bay, and sonar/IR/line-tracking sensor mounting arrays.
+- **中文**：R150 模块化双层差速机器人完整开发平台：Ø150 mm M3 孔阵双层 3D 打印底盘 + 88×68 mm KiCad 8 双层电机驱动与传感器扩展板（双路编码器 PID、超声波避障、红外巡线、18650 供电）+ ESP-IDF 5.x Web 遥控固件。
+- **English**：R150 modular Ø150 mm dual-deck differential robot platform combining CadQuery 3D-printed chassis parts, an 88×68 mm KiCad 8 motor/sensor controller PCB (JLCPCB Gerbers), and ESP-IDF 5.x PID + web-joystick firmware.
 
 | 属性 / Field | 信息 / Details |
 |---|---|
-| 类别 / Category | 机械结构 / Mechanical (`mechanical`) |
-| 难度 / Difficulty | ★★★☆☆ (3/5) |
-| 估算成本 / Est. Cost | ¥35 (双 N20 电机 + 轮 + 18650) |
-| 当前状态 / Status | 完整交付 (双层扩展孔阵 + 12 件打印件 + A/B 双盘 3MF + A4 纸样) |
+| 类别 / Category | 跨界组合 / Hybrid (`hybrid`) |
+| 难度 / Difficulty | ★★★★☆ (4/5) |
+| 估算成本 / Est. Cost | ¥145 (Ø150mm 双层底盘 ¥35 + ESP32 电机驱动板与 N20 编码器电机套件) |
+| 当前状态 / Status | 完整交付 (CadQuery Ø150mm 双层底盘 + ESP-IDF PID/遥控固件 + KiCad 8 电机板 + Gerber) |
 | 组装指南 / Assembly Guide | [docs/assembly-guide.md](docs/assembly-guide.md) |
 | 物料清单 / BOM CSV | [hardware/bom.csv](hardware/bom.csv) |
 | 开源协议 / License | [MIT License](LICENSE) |
@@ -31,8 +31,10 @@
 
 ## 目录与交付文件 / Directory & Deliverables
 
-- `hardware/` — 51 个硬件/模型/纸样/PCB/BOM 文件（详见 [hardware/bom.csv](hardware/bom.csv)）
-- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 4 张高清渲染/图解图片
+- `hardware/` — 73 个硬件/模型/纸样/PCB/BOM 文件（详见 [hardware/bom.csv](hardware/bom.csv)）
+- `firmware/` — 45 个嵌入式固件源码与测试文件
+- `software/` — 2 个配套 Web 应用/模拟器/工具文件
+- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 [固件与 PCB 工程报告](docs/firmware-pcb-guide.md) 及 8 张高清渲染/图解图片
 
 ### 核心文件快速入口 / Quick File Links
 
@@ -52,14 +54,16 @@
 - [`hardware/3d-models/parts/deck_upper.stl`](hardware/3d-models/parts/deck_upper.stl)
 - [`hardware/3d-models/parts/hub_L.3mf`](hardware/3d-models/parts/hub_L.3mf)
 - [`hardware/3d-models/parts/hub_L.step`](hardware/3d-models/parts/hub_L.step)
-- [`hardware/3d-models/parts/hub_L.stl`](hardware/3d-models/parts/hub_L.stl)
-- [`hardware/3d-models/parts/hub_R.3mf`](hardware/3d-models/parts/hub_R.3mf)
-- … 以及其余 28 个零件/工程文件（请浏览 `hardware/` 目录）
+- [`docs/firmware-pcb-guide.md`](docs/firmware-pcb-guide.md)
 
 ## 预览图集 / Gallery
 
 ![R150.png](docs/images/R150.png)
 ![interior.png](docs/images/interior.png)
+![phase2-pcb_layout.png](docs/images/phase2-pcb_layout.png)
+![phase2-r150_fit_overlay.png](docs/images/phase2-r150_fit_overlay.png)
+![phase2-schematic_overview.png](docs/images/phase2-schematic_overview.png)
+![phase2-web_panel_desktop.png](docs/images/phase2-web_panel_desktop.png)
 ![sheet.png](docs/images/sheet.png)
 ![underbody.png](docs/images/underbody.png)
 

@@ -1,20 +1,20 @@
-# #23 GUILD 16 WiFi 像素时钟壳体（16×16 LED 矩阵） / GUILD 16 WiFi Pixel Clock Enclosure (16×16 Matrix)
+# #23 GUILD 16 WiFi 像素时钟 / GUILD 16 WiFi 16x16 Pixel Clock
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Creative Guild](https://img.shields.io/badge/Creative%20Guild-guild.vcorp.ai-brightgreen)](https://guild.vcorp.ai)
 
-![GUILD 16 WiFi Pixel Clock Enclosure (16×16 Matrix)](docs/images/desktop.png)
+![GUILD 16 WiFi 16x16 Pixel Clock](docs/images/desktop.png)
 
 ## 项目简介 / Overview
 
-- **中文**：180×180×30 mm 可拆式 16×16 WS2812B 像素时钟机身，含 256 孔独立防串光遮光框、扩散片夹持前框、44 条散热通风槽及可拔 10° 桌脚/壁挂双模式。
-- **English**：180×180×30 mm modular case for 160×160 mm 16×16 WS2812B matrix with 256-cell light baffle grid, diffuser bezel, 44 ventilation slots, and detachable 10° desk feet / wall mount.
+- **中文**：GUILD 16 16×16 全彩像素时钟：CadQuery 精密防串光蜂巢格栅与柔光面板壳体，集成 ESP-IDF 5.x NTP 校时与动画引擎固件、离线 Web 控制面板、OTA 升级及 KiCad 8 控制器原理图与 LCSC BOM。
+- **English**：GUILD 16 WiFi 16×16 RGB pixel clock uniting a 3D-printed anti-bleed honeycomb louver enclosure with ESP-IDF 5.x NTP/animation firmware, offline web control panel, OTA updates, and KiCad 8 controller schematic + LCSC BOM.
 
 | 属性 / Field | 信息 / Details |
 |---|---|
 | 类别 / Category | 跨界组合 / Hybrid (`hybrid`) |
 | 难度 / Difficulty | ★★★☆☆ (3/5) |
-| 估算成本 / Est. Cost | ¥20 (壳体耗材 ~416g) |
-| 当前状态 / Status | Phase 1 壳体完成 (256 孔遮光栅格 + 5 盘 3MF + 桌脚/壁挂) |
+| 估算成本 / Est. Cost | ¥115 (3D 打印蜂巢格栅壳体 ¥20 + 16×16 WS2812 矩阵 + ESP32 控制器) |
+| 当前状态 / Status | 完整交付 (CadQuery 蜂巢防串光壳体 + ESP-IDF 5.x 固件 + KiCad 8 原理图 + Web 面板) |
 | 组装指南 / Assembly Guide | [docs/assembly-guide.md](docs/assembly-guide.md) |
 | 物料清单 / BOM CSV | [hardware/bom.csv](hardware/bom.csv) |
 | 开源协议 / License | [MIT License](LICENSE) |
@@ -29,8 +29,10 @@
 
 ## 目录与交付文件 / Directory & Deliverables
 
-- `hardware/` — 32 个硬件/模型/纸样/PCB/BOM 文件（详见 [hardware/bom.csv](hardware/bom.csv)）
-- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 5 张高清渲染/图解图片
+- `hardware/` — 38 个硬件/模型/纸样/PCB/BOM 文件（详见 [hardware/bom.csv](hardware/bom.csv)）
+- `firmware/` — 40 个嵌入式固件源码与测试文件
+- `software/` — 3 个配套 Web 应用/模拟器/工具文件
+- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 [固件与 PCB 工程报告](docs/firmware-pcb-guide.md) 及 5 张高清渲染/图解图片
 
 ### 核心文件快速入口 / Quick File Links
 
@@ -50,9 +52,7 @@
 - [`hardware/3d-models/parts/stand_left.stl`](hardware/3d-models/parts/stand_left.stl)
 - [`hardware/3d-models/parts/stand_right.3mf`](hardware/3d-models/parts/stand_right.3mf)
 - [`hardware/3d-models/parts/stand_right.step`](hardware/3d-models/parts/stand_right.step)
-- [`hardware/3d-models/parts/stand_right.stl`](hardware/3d-models/parts/stand_right.stl)
-- [`hardware/3d-models/plates/01_front_frame.3mf`](hardware/3d-models/plates/01_front_frame.3mf)
-- … 以及其余 7 个零件/工程文件（请浏览 `hardware/` 目录）
+- [`docs/firmware-pcb-guide.md`](docs/firmware-pcb-guide.md)
 
 ## 预览图集 / Gallery
 

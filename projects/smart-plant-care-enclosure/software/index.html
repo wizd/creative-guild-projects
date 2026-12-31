@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>青芽 80 · Sprout 80 智能植物养护器</title>
+<style>
+:root{
+  --bg:#f2f6f3;--card:#fff;--border:#dce5df;--text:#16241c;--muted:#5a6e62;
+  --accent:#1b8a4b;--accent-dark:#146c3a;--accent-soft:#e7f6ed;
+  --warn:#b45309;--warn-bg:#fef3c7;--danger:#b91c1c;--danger-bg:#fee2e2;
+  --info:#0369a1;--info-bg:#e0f2fe;--radius:14px;--shadow:0 2px 10px rgba(22,36,28,.06);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Noto Sans SC",sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+.wrap{max-width:960px;margin:0 auto;padding:16px 16px 40px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#16a34a,#0f766e);display:grid;place-items:center;color:#fff;font-weight:700;font-size:18px;box-shadow:0 4px 12px rgba(22,163,74,.25)}
+h1{font-size:19px;margin:0;letter-spacing:-.2px}
+.sub{font-size:12px;color:var(--muted)}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+.pill{font-size:12px;padding:4px 10px;border-radius:999px;background:var(--card);border:1px solid var(--border);color:var(--muted);font-weight:500}
+.pill.ok{background:var(--accent-soft);border-color:#b7e4c7;color:var(--accent-dark)}
+.pill.warn{background:var(--warn-bg);border-color:#fde68a;color:var(--warn)}
+.pill.danger{background:var(--danger-bg);border-color:#fecaca;color:var(--danger)}
+.banner{display:none;padding:12px 14px;border-radius:var(--radius);margin-bottom:14px;border:1px solid #fecaca;background:var(--danger-bg);color:var(--danger);align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.banner.show{display:flex}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:440px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow)}
+.k-label{font-size:12px;color:var(--muted);margin-bottom:4px;display:flex;justify-content:space-between;align-items:center}
+.k-val{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.5px}
+.k-meta{font-size:12px;color:var(--muted);margin-top:4px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.bar{position:relative;height:8px;border-radius:99px;background:#e6eee9;overflow:visible;margin-top:8px}
+.bar-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#22c55e,#0ea5e9);transition:width .35s ease}
+.bar-mark{position:absolute;top:-3px;width:2px;height:14px;background:#16241c;border-radius:1px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.act-group{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,.btn{appearance:none;border:1px solid var(--border);background:#fff;color:var(--text);padding:8px 14px;border-radius:10px;font-size:13px;font-weight:600;cursor:pointer;transition:.15s}
+button:hover{background:#f7faf8}
+button:disabled{opacity:.5;cursor:not-allowed}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-dark)}
+.btn-danger{background:var(--danger);border-color:var(--danger);color:#fff}
+.btn-danger:hover{background:#991b1b}
+.btn-warn{background:var(--warn);border-color:var(--warn);color:#fff}
+.btn-sm{padding:5px 10px;font-size:12px}
+input[type=text],input[type=password],input[type=number],select{width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:9px;font-size:13px;background:#fff;color:var(--text)}
+input:focus,select:focus{outline:2px solid rgba(27,138,75,.25);border-color:var(--accent)}
+.inline-num{width:76px!important;text-align:center}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;border-bottom:1px solid var(--border);padding-bottom:10px}
+.tab{background:transparent;border-color:transparent;color:var(--muted);padding:7px 12px}
+.tab.active{background:var(--accent-soft);color:var(--accent-dark);border-color:#b7e4c7}
+.pane{display:none}
+.pane.active{display:block}
+.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(max-width:640px){.form-grid{grid-template-columns:1fr}}
+.field label{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:4px}
+.hint{font-size:11px;color:var(--muted);margin-top:3px}
+.switch-row{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;border:1px solid var(--border);border-radius:10px;background:#fafdfb}
+.switch-row input{width:18px;height:18px;accent-color:var(--accent)}
+.cal-row{display:flex;gap:6px;align-items:center}
+.footer-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
+.toast{position:fixed;right:16px;bottom:16px;max-width:340px;padding:10px 14px;border-radius:10px;background:#16241c;color:#fff;font-size:13px;box-shadow:0 8px 24px rgba(0,0,0,.18);opacity:0;transform:translateY(8px);pointer-events:none;transition:.2s}
+.toast.show{opacity:1;transform:translateY(0)}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V10"/><path d="M12 14C7 14 4 10.5 4 5c5.5 0 8 3 8 9Z"/><path d="M12 11c0-5 3-8 8-8 0 5.5-3 8-8 8Z"/></svg></div>
+      <div>
+        <h1 id="hdrTitle">青芽 80 · Sprout 80</h1>
+        <div class="sub">ESP32-C3 智能植物养护器 · <span class="mono" id="hdrHost">http://plant.local</span></div>
+      </div>
+    </div>
+    <div class="pills">
+      <span class="pill" id="pillNet">连接中…</span>
+      <span class="pill" id="pillMqtt">MQTT: 关闭</span>
+      <span class="pill" id="pillUptime">运行: --</span>
+    </div>
+  </header>
+
+  <div class="banner" id="lockoutBanner" role="alert">
+    <div>
+      <strong>水泵空转保护已触发（LOCKOUT）</strong>
+      <div class="sub" style="color:inherit" id="lockoutText">请检查后置 200 mL 水箱水位与软管后解除锁定。</div>
+    </div>
+    <button class="btn-danger" id="btnResetLockout" type="button">解除空转锁定</button>
+  </div>
+
+  <section class="grid" aria-label="实时遥测">
+    <div class="card">
+      <div class="k-label"><span>土壤湿度</span><span class="mono" id="soilMv">-- mV</span></div>
+      <div class="k-val" id="soilPct">--%</div>
+      <div class="bar"><div class="bar-fill" id="soilBar" style="width:0%"></div><div class="bar-mark" id="threshMark" style="left:35%" title="浇水阈值"></div></div>
+      <div class="k-meta" id="soilStatus">阈值 35% · 采样中</div>
+    </div>
+    <div class="card">
+      <div class="k-label"><span>环境温度 (DHT22)</span><span>°C</span></div>
+      <div class="k-val" id="tempVal">--.-°C</div>
+      <div class="k-meta" id="dhtStatus">传感器就绪</div>
+    </div>
+    <div class="card">
+      <div class="k-label"><span>环境湿度 (DHT22)</span><span>%RH</span></div>
+      <div class="k-val" id="humVal">--.-%</div>
+      <div class="k-meta" id="ipVal">IP: --</div>
+    </div>
+    <div class="card">
+      <div class="k-label"><span>水泵与上次浇水</span><span class="mono" id="pumpState">IDLE</span></div>
+      <div class="k-val" id="lastWatered">Never</div>
+      <div class="k-meta" id="pumpMeta">连续安全上限 60s</div>
+    </div>
+  </section>
+
+  <section class="card actions" aria-label="手动控制">
+    <div class="act-group">
+      <label for="manualSec" style="font-size:13px;font-weight:600">手动浇水(秒)</label>
+      <input id="manualSec" class="inline-num" type="number" min="1" max="60" value="8">
+      <button class="btn-primary" id="btnWater" type="button">立即浇水</button>
+      <button class="btn-danger" id="btnStop" type="button">紧急停泵</button>
+    </div>
+    <div class="act-group">
+      <button id="btnSample" type="button">立即采样</button>
+      <span class="sub" id="safetyBudget">连续运行预算: 0 / 60s</span>
+    </div>
+  </section>
+
+  <section class="card" aria-label="系统配置">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="watering" type="button" role="tab">浇水与安全</button>
+      <button class="tab" data-tab="wifi" type="button" role="tab">WiFi / mDNS</button>
+      <button class="tab" data-tab="mqtt" type="button" role="tab">MQTT / HA</button>
+      <button class="tab" data-tab="http" type="button" role="tab">HTTP / InfluxDB</button>
+    </div>
+
+    <form id="cfgForm" novalidate>
+      <div class="pane active" id="pane-watering">
+        <div class="form-grid">
+          <div class="field">
+            <label>自动浇水开关</label>
+            <div class="switch-row">
+              <span>低于阈值自动启动水泵</span>
+              <input id="auto_water_enabled" type="checkbox" checked>
+            </div>
+          </div>
+          <div class="field">
+            <label>可选水位浮球开关 (GPIO7)</label>
+            <div class="switch-row">
+              <span>启用低水位硬件联锁</span>
+              <input id="use_water_level_switch" type="checkbox">
+            </div>
+          </div>
+          <div class="field">
+            <label for="moisture_threshold_pct">浇水湿度阈值 (%)</label>
+            <input id="moisture_threshold_pct" type="number" min="5" max="90" value="35">
+            <div class="hint">土壤湿度低于此值时触发自动浇水（5–90%）</div>
+          </div>
+          <div class="field">
+            <label for="pump_duration_sec">单次浇水时长 (秒)</label>
+            <input id="pump_duration_sec" type="number" min="1" max="60" value="8">
+            <div class="hint">建议 5–15 秒，受防空转上限严格约束</div>
+          </div>
+          <div class="field">
+            <label for="sample_interval_sec">ADC 采样周期 (秒)</label>
+            <input id="sample_interval_sec" type="number" min="5" max="3600" value="30">
+            <div class="hint">默认 30 秒，16 次采样去极值滤波</div>
+          </div>
+          <div class="field">
+            <label for="cooldown_sec">浇水冷却间隔 (秒)</label>
+            <input id="cooldown_sec" type="number" min="10" max="65000" value="300">
+            <div class="hint">等待水分渗透，避免反复连抽</div>
+          </div>
+          <div class="field">
+            <label for="max_continuous_run_sec">防空转连续运行上限 (秒，硬限 60s)</label>
+            <input id="max_continuous_run_sec" type="number" min="5" max="60" value="60">
+            <div class="hint">固件级强制上限 60 秒，超限自动断泵并锁定</div>
+          </div>
+          <div class="field">
+            <label for="dry_run_max_cycles">无湿度回升判定周期 (次)</label>
+            <input id="dry_run_max_cycles" type="number" min="1" max="10" value="3">
+            <div class="hint">连续 N 次自动浇水湿度无上升则判定缺水/空转</div>
+          </div>
+          <div class="field">
+            <label for="adc_dry_mv">传感器干燥基准 (0% mV)</label>
+            <div class="cal-row">
+              <input id="adc_dry_mv" type="number" min="500" max="3300" value="2450">
+              <button class="btn-sm" id="btnCalDry" type="button">用当前值</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="adc_wet_mv">传感器湿润基准 (100% mV)</label>
+            <div class="cal-row">
+              <input id="adc_wet_mv" type="number" min="100" max="3000" value="1100">
+              <button class="btn-sm" id="btnCalWet" type="button">用当前值</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pane" id="pane-wifi">
+        <div class="form-grid">
+          <div class="field">
+            <label for="device_name">设备名称</label>
+            <input id="device_name" type="text" maxlength="32" value="Sprout80">
+          </div>
+          <div class="field">
+            <label for="mdns_host">mDNS 主机名 (.local)</label>
+            <input id="mdns_host" type="text" maxlength="32" value="plant">
+            <div class="hint">保存后可通过 http://&lt;主机名&gt;.local 访问</div>
+          </div>
+          <div class="field">
+            <label for="wifi_ssid">WiFi 名称 (SSID, 2.4GHz)</label>
+            <input id="wifi_ssid" type="text" maxlength="32" placeholder="输入 2.4GHz WiFi SSID">
+          </div>
+          <div class="field">
+            <label for="wifi_pass">WiFi 密码</label>
+            <input id="wifi_pass" type="password" maxlength="64" placeholder="留空保持已存密码不变">
+            <div class="hint" id="wifiPassHint">将加密/隔离保存在 ESP32 NVS 中</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pane" id="pane-mqtt">
+        <div class="form-grid">
+          <div class="field">
+            <label>启用 MQTT 上报与远控</label>
+            <div class="switch-row">
+              <span>发布遥测并订阅控制主题</span>
+              <input id="mqtt_enabled" type="checkbox">
+            </div>
+          </div>
+          <div class="field">
+            <label>Home Assistant 自动发现</label>
+            <div class="switch-row">
+              <span>自动注册传感器与告警实体</span>
+              <input id="ha_discovery_enabled" type="checkbox" checked>
+            </div>
+          </div>
+          <div class="field">
+            <label for="mqtt_host">MQTT Broker 地址</label>
+            <input id="mqtt_host" type="text" maxlength="64" placeholder="192.168.1.10 或 mqtt.local">
+          </div>
+          <div class="field">
+            <label for="mqtt_port">端口</label>
+            <input id="mqtt_port" type="number" min="1" max="65535" value="1883">
+          </div>
+          <div class="field">
+            <label for="mqtt_user">用户名 (可选)</label>
+            <input id="mqtt_user" type="text" maxlength="32">
+          </div>
+          <div class="field">
+            <label for="mqtt_pass">密码 (可选)</label>
+            <input id="mqtt_pass" type="password" maxlength="64" placeholder="留空保持已存密码">
+            <div class="hint" id="mqttPassHint"></div>
+          </div>
+          <div class="field">
+            <label for="mqtt_base_topic">基础主题 (Base Topic)</label>
+            <input id="mqtt_base_topic" type="text" maxlength="64" value="sprout80">
+            <div class="hint">状态: &lt;topic&gt;/state · 指令: &lt;topic&gt;/cmd</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pane" id="pane-http">
+        <div class="form-grid">
+          <div class="field">
+            <label>启用 HTTP / InfluxDB 上报</label>
+            <div class="switch-row">
+              <span>按周期推送遥测数据</span>
+              <input id="http_enabled" type="checkbox">
+            </div>
+          </div>
+          <div class="field">
+            <label for="http_mode">上报协议格式</label>
+            <select id="http_mode">
+              <option value="0">JSON Webhook (POST)</option>
+              <option value="1">InfluxDB v2 Line Protocol</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="http_url">目标 URL</label>
+            <input id="http_url" type="text" maxlength="160" placeholder="http://192.168.1.20:8086/api/v2/write">
+          </div>
+          <div class="field">
+            <label for="http_token">Bearer / InfluxDB Token</label>
+            <input id="http_token" type="password" maxlength="96" placeholder="留空保持已存 Token">
+            <div class="hint" id="httpTokenHint"></div>
+          </div>
+          <div class="field">
+            <label for="influx_org">InfluxDB Org</label>
+            <input id="influx_org" type="text" maxlength="48" placeholder="my-org">
+          </div>
+          <div class="field">
+            <label for="influx_bucket">InfluxDB Bucket / Measurement</label>
+            <input id="influx_bucket" type="text" maxlength="48" value="plant_care">
+          </div>
+          <div class="field">
+            <label for="report_interval_sec">网络上报周期 (秒)</label>
+            <input id="report_interval_sec" type="number" min="10" max="3600" value="60">
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bar">
+        <div class="act-group">
+          <button class="btn-primary" id="btnSave" type="submit">保存配置到 NVS</button>
+          <button id="btnReload" type="button">重新读取</button>
+        </div>
+        <div class="act-group">
+          <button id="btnReboot" type="button">重启设备</button>
+          <button class="btn-warn" id="btnFactory" type="button">恢复出厂</button>
+        </div>
+      </div>
+    </form>
+  </section>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const $=id=>document.getElementById(id);
+let latestStatus=null;
+let toastTimer=null;
+function toast(msg){
+  const t=$('toast');t.textContent=msg;t.classList.add('show');
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),3200);
+}
+function fmtUptime(s){
+  if(s<60)return s+'s';
+  if(s<3600)return Math.floor(s/60)+'m';
+  const h=Math.floor(s/3600),m=Math.floor((s%3600)/60);
+  return h+'h '+m+'m';
+}
+async function api(url,opts){
+  const r=await fetch(url,opts);
+  const txt=await r.text();
+  let data={};
+  try{data=txt?JSON.parse(txt):{}}catch{data={raw:txt}}
+  if(!r.ok)throw new Error(data.error||('HTTP '+r.status));
+  return data;
+}
+function renderStatus(s){
+  latestStatus=s;
+  $('hdrTitle').textContent=(s.device_name||'Sprout80')+' · 青芽 80';
+  $('soilPct').textContent=s.soil_fault?'故障':(Number(s.soil_moisture).toFixed(1)+'%');
+  $('soilMv').textContent=(s.soil_mv??'--')+' mV';
+  const pct=Math.max(0,Math.min(100,Number(s.soil_moisture)||0));
+  $('soilBar').style.width=pct+'%';
+  $('soilStatus').textContent=s.soil_fault?('传感器故障: '+s.soil_fault_reason):('阈值 '+$('moisture_threshold_pct').value+'% · 正常');
+  $('tempVal').textContent=s.dht_valid&&s.temperature!==null?(Number(s.temperature).toFixed(1)+'°C'):'--.-°C';
+  $('humVal').textContent=s.dht_valid&&s.humidity!==null?(Number(s.humidity).toFixed(1)+'%'):'--.-%';
+  $('dhtStatus').textContent=s.dht_valid?'DHT22 读数正常':'DHT22 未连接/校验失败';
+  $('ipVal').textContent='IP: '+(s.ip||'--');
+  $('pumpState').textContent=s.pump_state||'IDLE';
+  $('lastWatered').textContent=s.last_watered_text||'Never';
+  let pm='累计浇水 '+(s.watering_count||0)+' 次';
+  if(s.pump_on)pm='浇水中，剩余 '+s.remaining_run_sec+'s';
+  else if(s.pump_state==='COOLDOWN')pm='冷却中，剩余 '+s.cooldown_sec+'s';
+  else if(s.lockout)pm='空转保护锁定: '+s.lockout_reason;
+  $('pumpMeta').textContent=pm;
+  const contSec=Math.round((s.continuous_run_ms||0)/1000);
+  $('safetyBudget').textContent='连续运行预算: '+contSec+' / '+$('max_continuous_run_sec').value+'s';
+  $('pillUptime').textContent='运行: '+fmtUptime(s.uptime_sec||0);
+
+  const pNet=$('pillNet');
+  if(s.wifi_connected){pNet.textContent='WiFi '+s.wifi_rssi+' dBm';pNet.className='pill ok';}
+  else if(s.ap_mode){pNet.textContent='AP 配网模式';pNet.className='pill warn';}
+  else{pNet.textContent='WiFi 未连接';pNet.className='pill';}
+
+  const pMqtt=$('pillMqtt');
+  if(s.mqtt_connected){pMqtt.textContent='MQTT: 已连接';pMqtt.className='pill ok';}
+  else{pMqtt.textContent='MQTT: 未连接';pMqtt.className='pill';}
+
+  const banner=$('lockoutBanner');
+  if(s.lockout){
+    banner.classList.add('show');
+    $('lockoutText').textContent='触发原因: '+s.lockout_reason+'。请检查水箱水量与软管连接后点击解除锁定。';
+  }else{
+    banner.classList.remove('show');
+  }
+  $('btnWater').disabled=!!s.lockout;
+}
+function fillConfig(c){
+  const set=(id,v)=>{const el=$(id);if(!el)return;if(el.type==='checkbox')el.checked=!!v;else el.value=v??'';};
+  set('device_name',c.device_name);
+  set('mdns_host',c.mdns_host);
+  set('wifi_ssid',c.wifi_ssid);
+  $('wifi_pass').value='';
+  $('wifiPassHint').textContent=c.has_wifi_pass?'已保存密码（留空不修改）':'未设置 WiFi 密码';
+  set('auto_water_enabled',c.auto_water_enabled);
+  set('use_water_level_switch',c.use_water_level_switch);
+  set('moisture_threshold_pct',c.moisture_threshold_pct);
+  set('pump_duration_sec',c.pump_duration_sec);
+  set('sample_interval_sec',c.sample_interval_sec);
+  set('cooldown_sec',c.cooldown_sec);
+  set('max_continuous_run_sec',c.max_continuous_run_sec);
+  set('dry_run_max_cycles',c.dry_run_max_cycles);
+  set('adc_dry_mv',c.adc_dry_mv);
+  set('adc_wet_mv',c.adc_wet_mv);
+  set('mqtt_enabled',c.mqtt_enabled);
+  set('ha_discovery_enabled',c.ha_discovery_enabled);
+  set('mqtt_host',c.mqtt_host);
+  set('mqtt_port',c.mqtt_port);
+  set('mqtt_user',c.mqtt_user);
+  $('mqtt_pass').value='';
+  $('mqttPassHint').textContent=c.has_mqtt_pass?'已保存 MQTT 密码（留空不修改）':'';
+  set('mqtt_base_topic',c.mqtt_base_topic);
+  set('http_enabled',c.http_enabled);
+  set('http_mode',c.http_mode);
+  set('http_url',c.http_url);
+  $('http_token').value='';
+  $('httpTokenHint').textContent=c.has_http_token?'已保存 Token（留空不修改）':'';
+  set('influx_org',c.influx_org);
+  set('influx_bucket',c.influx_bucket);
+  set('report_interval_sec',c.report_interval_sec);
+  $('hdrHost').textContent='http://'+(c.mdns_host||'plant')+'.local';
+  $('threshMark').style.left=Math.max(0,Math.min(100,Number(c.moisture_threshold_pct)||35))+'%';
+  $('manualSec').value=c.pump_duration_sec||8;
+}
+function collectConfig(){
+  const num=id=>Number($(id).value);
+  const str=id=>$(id).value.trim();
+  const payload={
+    device_name:str('device_name'),
+    mdns_host:str('mdns_host'),
+    wifi_ssid:str('wifi_ssid'),
+    auto_water_enabled:$('auto_water_enabled').checked,
+    use_water_level_switch:$('use_water_level_switch').checked,
+    moisture_threshold_pct:num('moisture_threshold_pct'),
+    pump_duration_sec:num('pump_duration_sec'),
+    sample_interval_sec:num('sample_interval_sec'),
+    cooldown_sec:num('cooldown_sec'),
+    max_continuous_run_sec:Math.min(60,num('max_continuous_run_sec')),
+    dry_run_max_cycles:num('dry_run_max_cycles'),
+    adc_dry_mv:num('adc_dry_mv'),
+    adc_wet_mv:num('adc_wet_mv'),
+    mqtt_enabled:$('mqtt_enabled').checked,
+    ha_discovery_enabled:$('ha_discovery_enabled').checked,
+    mqtt_host:str('mqtt_host'),
+    mqtt_port:num('mqtt_port'),
+    mqtt_user:str('mqtt_user'),
+    mqtt_base_topic:str('mqtt_base_topic'),
+    http_enabled:$('http_enabled').checked,
+    http_mode:num('http_mode'),
+    http_url:str('http_url'),
+    influx_org:str('influx_org'),
+    influx_bucket:str('influx_bucket'),
+    report_interval_sec:num('report_interval_sec')
+  };
+  if($('wifi_pass').value)payload.wifi_pass=$('wifi_pass').value;
+  if($('mqtt_pass').value)payload.mqtt_pass=$('mqtt_pass').value;
+  if($('http_token').value)payload.http_token=$('http_token').value;
+  return payload;
+}
+async function refreshStatus(){
+  try{renderStatus(await api('/api/status'));}catch(e){console.error(e);}
+}
+async function loadConfig(){
+  try{fillConfig(await api('/api/config'));}catch(e){toast('读取配置失败: '+e.message);}
+}
+document.querySelectorAll('.tab').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.pane').forEach(p=>p.classList.remove('active'));
+    btn.classList.add('active');
+    $('pane-'+btn.dataset.tab).classList.add('active');
+  });
+});
+$('cfgForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  try{
+    const res=await api('/api/config',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(collectConfig())});
+    fillConfig(res.config||res);
+    toast('配置已写入 NVS 并生效');
+    refreshStatus();
+  }catch(err){toast('保存失败: '+err.message);}
+});
+$('btnReload').addEventListener('click',()=>{loadConfig();toast('已从设备重新加载配置');});
+$('btnWater').addEventListener('click',async()=>{
+  const sec=Math.max(1,Math.min(60,Number($('manualSec').value)||8));
+  try{
+    await api('/api/pump/water',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({duration_sec:sec})});
+    toast('已启动手动浇水 '+sec+' 秒');
+    refreshStatus();
+  }catch(err){toast('启动失败: '+err.message);}
+});
+$('btnStop').addEventListener('click',async()=>{
+  try{await api('/api/pump/stop',{method:'POST'});toast('水泵已停止');refreshStatus();}
+  catch(err){toast('停止失败: '+err.message);}
+});
+$('btnResetLockout').addEventListener('click',async()=>{
+  try{await api('/api/pump/reset-lockout',{method:'POST'});toast('已解除空转保护锁定');refreshStatus();}
+  catch(err){toast('解除失败: '+err.message);}
+});
+$('btnSample').addEventListener('click',async()=>{
+  try{renderStatus(await api('/api/sensor/sample',{method:'POST'}));toast('已完成立即采样');}
+  catch(err){toast('采样失败: '+err.message);}
+});
+$('btnCalDry').addEventListener('click',()=>{
+  if(latestStatus&&latestStatus.soil_mv){$('adc_dry_mv').value=latestStatus.soil_mv;toast('已填入当前 ADC 电压作为干燥基准');}
+});
+$('btnCalWet').addEventListener('click',()=>{
+  if(latestStatus&&latestStatus.soil_mv){$('adc_wet_mv').value=latestStatus.soil_mv;toast('已填入当前 ADC 电压作为湿润基准');}
+});
+$('btnReboot').addEventListener('click',async()=>{
+  try{await api('/api/system/reboot',{method:'POST'});toast('设备正在重启…');}
+  catch(err){toast('重启请求失败: '+err.message);}
+});
+$('btnFactory').addEventListener('click',async()=>{
+  if(!confirm('确认清空 NVS 参数并恢复出厂默认设置？'))return;
+  try{
+    const res=await api('/api/system/factory-reset',{method:'POST'});
+    if(res.config)fillConfig(res.config);
+    toast('已恢复出厂默认配置');
+    refreshStatus();
+  }catch(err){toast('重置失败: '+err.message);}
+});
+loadConfig().then(refreshStatus);
+setInterval(refreshStatus,2500);
+</script>
+</body>
+</html>

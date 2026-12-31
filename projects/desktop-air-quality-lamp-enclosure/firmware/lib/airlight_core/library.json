@@ -1,0 +1,8 @@
+{
+  "name": "airlight_core",
+  "version": "1.0.0",
+  "description": "Portable C++17 core algorithms for Myco AirLight (PMS5003 parser, CN/US AQI calculator, WS2812B LED mapper, 24h history ring buffer)",
+  "license": "MIT",
+  "frameworks": "*",
+  "platforms": "*"
+}

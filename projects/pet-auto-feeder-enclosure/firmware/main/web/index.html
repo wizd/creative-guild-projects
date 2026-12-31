@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>小爪 #26 · 宠物自动喂食器</title>
+<style>
+:root{
+  --bg:#f6f4ef;--card:#ffffff;--ink:#132a2c;--muted:#5b6d6e;--border:#e4e0d6;
+  --teal:#146b6e;--teal-light:#e6f4f3;--teal-dark:#0f5052;
+  --amber:#e86a24;--amber-bg:#fff4ec;--warn:#d97706;--danger:#c83232;--danger-bg:#fef2f2;
+  --ok:#15803d;--ok-bg:#ecfdf5;--radius:14px;--shadow:0 2px 10px rgba(19,42,44,.06);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;min-height:100vh;padding-bottom:76px}
+.wrap{max-width:980px;margin:0 auto;padding:16px}
+header{background:var(--card);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:20}
+.head-inner{max-width:980px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:36px;height:36px;border-radius:10px;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700;font-size:18px}
+.brand h1{font-size:17px;font-weight:700;letter-spacing:-.2px}
+.brand small{display:block;font-size:11px;color:var(--muted)}
+.pills{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;background:var(--bg);border:1px solid var(--border)}
+.pill.ok{background:var(--ok-bg);color:var(--ok);border-color:#bbf7d0}
+.pill.warn{background:var(--amber-bg);color:var(--amber);border-color:#fed7aa}
+.pill.danger{background:var(--danger-bg);color:var(--danger);border-color:#fecaca}
+.dot{width:8px;height:8px;border-radius:50%;background:currentColor}
+.tabs{display:flex;gap:6px;margin:14px 0 18px;background:var(--card);padding:6px;border-radius:12px;border:1px solid var(--border);overflow-x:auto}
+.tab{flex:1;min-width:92px;border:none;background:transparent;padding:9px 12px;border-radius:9px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;transition:.15s;white-space:nowrap}
+.tab.active{background:var(--teal);color:#fff}
+.banner{display:none;padding:12px 16px;border-radius:12px;margin-bottom:14px;font-size:13px;font-weight:600;align-items:center;justify-content:space-between;gap:12px}
+.banner.show{display:flex}
+.banner.danger{background:var(--danger-bg);color:var(--danger);border:1px solid #fecaca}
+.banner.ap{background:var(--amber-bg);color:#9a3412;border:1px solid #fed7aa}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.card h2{font-size:15px;font-weight:700;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.card h3{font-size:13px;color:var(--muted);font-weight:600;margin-bottom:8px}
+.kpi-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.kpi{background:var(--bg);border-radius:11px;padding:12px}
+.kpi .val{font-size:22px;font-weight:800;color:var(--ink);line-height:1.2}
+.kpi .lbl{font-size:11px;color:var(--muted);margin-top:3px}
+.portion-bar{display:flex;gap:8px;margin:12px 0 16px}
+.p-btn{flex:1;padding:10px 0;border:1.5px solid var(--border);background:var(--bg);border-radius:10px;font-weight:700;font-size:14px;color:var(--ink);cursor:pointer;transition:.12s}
+.p-btn.active{border-color:var(--teal);background:var(--teal-light);color:var(--teal-dark)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 16px;border-radius:10px;border:none;font-size:14px;font-weight:700;cursor:pointer;transition:.15s}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.btn-primary{background:var(--teal);color:#fff;width:100%;padding:13px 16px;font-size:15px}
+.btn-primary:hover:not(:disabled){background:var(--teal-dark)}
+.btn-amber{background:var(--amber);color:#fff}
+.btn-outline{background:var(--card);color:var(--ink);border:1px solid var(--border)}
+.btn-outline:hover{background:var(--bg)}
+.btn-danger{background:var(--danger-bg);color:var(--danger);border:1px solid #fecaca}
+.btn-sm{padding:6px 11px;font-size:12px;border-radius:8px}
+.gate-box{display:flex;align-items:center;gap:16px}
+.gate-svg{width:132px;height:132px;flex-shrink:0}
+.gate-meta{font-size:13px;color:var(--muted)}
+.gate-meta strong{color:var(--ink)}
+.panel{display:none}
+.panel.active{display:block}
+.sched-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid var(--border);border-radius:12px;margin-bottom:10px;background:var(--bg)}
+.sched-time{font-size:22px;font-weight:800;letter-spacing:-.5px}
+.sched-sub{font-size:12px;color:var(--muted);margin-top:2px}
+.day-badges{display:flex;gap:4px;margin-top:6px;flex-wrap:wrap}
+.day-b{font-size:11px;padding:2px 6px;border-radius:5px;background:var(--card);border:1px solid var(--border);color:var(--muted)}
+.day-b.on{background:var(--teal-light);border-color:var(--teal);color:var(--teal-dark);font-weight:700}
+.switch{position:relative;display:inline-block;width:44px;height:24px;flex-shrink:0}
+.switch input{opacity:0;width:0;height:0}
+.slider{position:absolute;inset:0;background:#cbd5d6;border-radius:99px;cursor:pointer;transition:.2s}
+.slider:before{content:"";position:absolute;width:18px;height:18px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s}
+.switch input:checked+.slider{background:var(--teal)}
+.switch input:checked+.slider:before{transform:translateX(20px)}
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px}
+.field label{font-size:12px;font-weight:600;color:var(--muted)}
+.field input,.field select{padding:9px 11px;border:1px solid var(--border);border-radius:9px;font-size:14px;background:#fff;color:var(--ink)}
+.day-pick{display:flex;gap:6px;flex-wrap:wrap}
+.day-pick button{width:36px;height:34px;border-radius:8px;border:1px solid var(--border);background:var(--bg);font-weight:700;font-size:12px;cursor:pointer}
+.day-pick button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--border)}
+th{font-size:11px;color:var(--muted);text-transform:uppercase;font-weight:700}
+.tag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700}
+.tag.schedule{background:#e0f2fe;color:#0369a1}
+.tag.button{background:#fef3c7;color:#92400e}
+.tag.web,.tag.app{background:var(--teal-light);color:var(--teal-dark)}
+.tag.ok{background:var(--ok-bg);color:var(--ok)}
+.tag.warn{background:var(--danger-bg);color:var(--danger)}
+.wifi-list{margin:10px 0;max-height:190px;overflow-y:auto;border:1px solid var(--border);border-radius:10px}
+.wifi-row{display:flex;justify-content:space-between;align-items:center;padding:9px 12px;border-bottom:1px solid var(--border);cursor:pointer;font-size:13px}
+.wifi-row:last-child{border-bottom:none}
+.wifi-row:hover{background:var(--teal-light)}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:13px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:.2s;z-index:50}
+.toast.show{opacity:1}
+.chart-svg{width:100%;height:140px;display:block}
+.row-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+@media(max-width:600px){
+  .kpi-row{grid-template-columns:1fr 1fr}
+  .gate-box{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="head-inner">
+    <div class="brand">
+      <div class="logo">爪</div>
+      <div>
+        <h1>小爪自动喂食器 #26</h1>
+        <small id="clock-text">正在同步时间...</small>
+      </div>
+    </div>
+    <div class="pills">
+      <span class="pill" id="pill-wifi"><span class="dot"></span><span id="wifi-label">连接中</span></span>
+      <span class="pill ok" id="pill-food"><span class="dot"></span><span id="food-label">粮量充足</span></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="banner danger" id="banner-low-food">
+    <span>⚠ 红外传感器检测到料斗余粮不足（约 &lt;120 mL），请及时加粮！</span>
+    <span id="low-food-detail"></span>
+  </div>
+  <div class="banner ap" id="banner-ap">
+    <span>📡 当前处于配网热点模式，请配置家庭 2.4GHz Wi-Fi 以启用 NTP 自动对时与定时喂食。</span>
+    <button class="btn btn-amber btn-sm" onclick="switchTab('settings')">立即配网</button>
+  </div>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="dash" onclick="switchTab('dash')">实时控台</button>
+    <button class="tab" data-tab="sched" onclick="switchTab('sched')">定时计划</button>
+    <button class="tab" data-tab="logs" onclick="switchTab('logs')">喂食记录</button>
+    <button class="tab" data-tab="settings" onclick="switchTab('settings')">硬件与配网</button>
+  </nav>
+
+  <!-- TAB 1: DASHBOARD -->
+  <section id="panel-dash" class="panel active">
+    <div class="kpi-row">
+      <div class="kpi">
+        <div class="val" id="kpi-today">0 次</div>
+        <div class="lbl" id="kpi-today-sub">今日 0 g · 0 份</div>
+      </div>
+      <div class="kpi">
+        <div class="val" id="kpi-next">--:--</div>
+        <div class="lbl" id="kpi-next-sub">暂无启用计划</div>
+      </div>
+      <div class="kpi">
+        <div class="val" id="kpi-ir">充足</div>
+        <div class="lbl" id="kpi-ir-sub">IR ADC -- mV</div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2><span>🍽 手动 / 远程出粮</span><small id="portion-hint" style="color:var(--muted);font-weight:500">≈ 10 g / 份</small></h2>
+        <p style="font-size:13px;color:var(--muted)">选择本次出粮份数，SG90 门片按校准开角自动出粮并复位闭门。</p>
+        <div class="portion-bar" id="portion-bar">
+          <button class="p-btn active" data-p="1" onclick="selectPortion(1)">1 份</button>
+          <button class="p-btn" data-p="2" onclick="selectPortion(2)">2 份</button>
+          <button class="p-btn" data-p="3" onclick="selectPortion(3)">3 份</button>
+          <button class="p-btn" data-p="4" onclick="selectPortion(4)">4 份</button>
+          <button class="p-btn" data-p="5" onclick="selectPortion(5)">5 份</button>
+        </div>
+        <button class="btn btn-primary" id="btn-feed-now" onclick="triggerFeed()">立即喂食（1 份 · 约 10 g）</button>
+      </div>
+
+      <div class="card">
+        <h2><span>⚙ 旋转门实时状态</span><span class="pill" id="servo-state-pill">待机 0°</span></h2>
+        <div class="gate-box">
+          <svg class="gate-svg" viewBox="0 0 140 140" aria-label="旋转门俯视图">
+            <rect x="8" y="8" width="124" height="124" rx="22" fill="#edf7f7" stroke="#cde3e3" stroke-width="2"/>
+            <!-- Chute opening -->
+            <rect x="44" y="64" width="52" height="60" rx="6" fill="#facc15" stroke="#d97706" stroke-width="2"/>
+            <rect x="52" y="70" width="36" height="36" rx="10" fill="#b45309" opacity=".25"/>
+            <!-- Rotating SG90 gate arm pivoting at (70, 42) -->
+            <g id="gate-rotor" transform="rotate(0 70 42)" style="transition:transform .35s ease">
+              <rect x="61" y="30" width="18" height="36" rx="9" fill="#ea580c"/>
+              <circle cx="70" cy="84" r="24" fill="#ea580c"/>
+              <circle cx="70" cy="42" r="4" fill="#fff"/>
+            </g>
+          </svg>
+          <div class="gate-meta">
+            <div>闭门 / 全开标定：<strong id="meta-angles">0° / 80°</strong></div>
+            <div style="margin-top:6px">累计出粮周期：<strong id="meta-cycles">0</strong> 次</div>
+            <div style="margin-top:6px">设备地址：<strong id="meta-ip">--</strong></div>
+            <div style="margin-top:6px">固件版本：<strong id="meta-fw">--</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h2><span>📊 近 7 日喂食克重趋势</span><small style="color:var(--muted);font-weight:500">单位：克 (g)</small></h2>
+      <svg id="chart-7d" class="chart-svg" viewBox="0 0 560 140"></svg>
+    </div>
+  </section>
+
+  <!-- TAB 2: SCHEDULES -->
+  <section id="panel-sched" class="panel">
+    <div class="card" style="margin-bottom:14px">
+      <h2><span id="sched-form-title">➕ 新增定时喂食计划</span><button class="btn btn-outline btn-sm" id="btn-cancel-edit" style="display:none" onclick="resetSchedForm()">取消编辑</button></h2>
+      <input type="hidden" id="sched-id" value="0">
+      <div class="form-grid">
+        <div class="field">
+          <label for="sched-time">喂食时间 (24小时制)</label>
+          <input id="sched-time" type="time" value="08:00">
+        </div>
+        <div class="field">
+          <label for="sched-portions">份数 (1–10 份)</label>
+          <input id="sched-portions" type="number" min="1" max="10" value="2">
+        </div>
+        <div class="field">
+          <label for="sched-label">计划名称</label>
+          <input id="sched-label" type="text" maxlength="24" placeholder="如：早餐 / 晚加餐" value="早餐">
+        </div>
+      </div>
+      <div class="field">
+        <label>重复星期</label>
+        <div class="day-pick" id="day-pick">
+          <button type="button" data-bit="2" class="on">一</button>
+          <button type="button" data-bit="4" class="on">二</button>
+          <button type="button" data-bit="8" class="on">三</button>
+          <button type="button" data-bit="16" class="on">四</button>
+          <button type="button" data-bit="32" class="on">五</button>
+          <button type="button" data-bit="64" class="on">六</button>
+          <button type="button" data-bit="1" class="on">日</button>
+        </div>
+      </div>
+      <button class="btn btn-primary" style="width:auto" onclick="saveSchedule()">保存计划</button>
+    </div>
+
+    <div class="card">
+      <h2><span>🗓 已配置定时计划</span><small id="sched-count" style="color:var(--muted)">0 / 12</small></h2>
+      <div id="sched-list"></div>
+    </div>
+  </section>
+
+  <!-- TAB 3: LOGS -->
+  <section id="panel-logs" class="panel">
+    <div class="card">
+      <h2>
+        <span>📜 喂食历史记录</span>
+        <div class="row-actions">
+          <select id="log-filter" onchange="renderLogs()" style="padding:6px 9px;border-radius:8px;border:1px solid var(--border);font-size:12px">
+            <option value="all">全部来源</option>
+            <option value="schedule">定时计划</option>
+            <option value="button">物理按键</option>
+            <option value="web">Web 面板</option>
+            <option value="app">App 远程</option>
+          </select>
+          <a class="btn btn-outline btn-sm" href="/api/logs.csv" download="feeder_logs.csv">导出 CSV</a>
+          <button class="btn btn-danger btn-sm" onclick="clearLogs()">清空记录</button>
+        </div>
+      </h2>
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr><th>#</th><th>时间</th><th>来源</th><th>份量</th><th>开门时长</th><th>状态</th></tr>
+          </thead>
+          <tbody id="logs-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: HARDWARE & WIFI SETTINGS -->
+  <section id="panel-settings" class="panel">
+    <div class="grid">
+      <div class="card">
+        <h2><span>📶 Wi-Fi 配网与 NTP</span><button class="btn btn-outline btn-sm" onclick="scanWifi()">扫描周边 Wi-Fi</button></h2>
+        <div class="wifi-list" id="wifi-list" style="display:none"></div>
+        <div class="field">
+          <label for="wifi-ssid">2.4 GHz Wi-Fi 名称 (SSID)</label>
+          <input id="wifi-ssid" type="text" placeholder="输入或点击上方扫描列表">
+        </div>
+        <div class="field">
+          <label for="wifi-pass">Wi-Fi 密码</label>
+          <input id="wifi-pass" type="password" placeholder="开放网络留空">
+        </div>
+        <div class="row-actions">
+          <button class="btn btn-primary" style="width:auto;padding:10px 18px" onclick="connectWifi()">保存并连接</button>
+          <button class="btn btn-danger btn-sm" onclick="resetWifi()">重置回 AP 热点</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2><span>🔧 SG90 舵机校准与测试</span></h2>
+        <p style="font-size:12px;color:var(--muted);margin-bottom:10px">壳体标称闭门 0°、逆时针全开 80°。请空载调试后再装粮。</p>
+        <div class="row-actions" style="margin-bottom:14px">
+          <button class="btn btn-outline btn-sm" onclick="testServoAction('close')">测试闭门</button>
+          <button class="btn btn-outline btn-sm" onclick="testServoAction('half')">测试半开</button>
+          <button class="btn btn-amber btn-sm" onclick="testServoAction('open')">测试全开</button>
+        </div>
+        <div class="form-grid">
+          <div class="field"><label for="cfg-closed">闭门角 (°)</label><input id="cfg-closed" type="number" min="0" max="120"></div>
+          <div class="field"><label for="cfg-open">全开角 (°)</label><input id="cfg-open" type="number" min="0" max="120"></div>
+          <div class="field"><label for="cfg-ms">单份开门时长 (ms)</label><input id="cfg-ms" type="number" min="150" max="3000" step="50"></div>
+          <div class="field"><label for="cfg-grams">单份预估克重 (g)</label><input id="cfg-grams" type="number" min="1" max="100"></div>
+          <div class="field"><label for="cfg-defp">物理按键默认份数</label><input id="cfg-defp" type="number" min="1" max="10"></div>
+          <div class="field">
+            <label for="cfg-tz">NTP 时区</label>
+            <select id="cfg-tz">
+              <option value="CST-8">北京时间 (CST-8)</option>
+              <option value="JST-9">东京 (JST-9)</option>
+              <option value="UTC0">协调世界时 (UTC0)</option>
+              <option value="PST8PDT,M3.2.0,M11.1.0">美西 (PST/PDT)</option>
+              <option value="EST5EDT,M3.2.0,M11.1.0">美东 (EST/EDT)</option>
+            </select>
+          </div>
+        </div>
+        <div class="row-actions" style="margin:8px 0 12px">
+          <label style="display:flex;align-items:center;gap:6px;font-size:13px"><input type="checkbox" id="cfg-antijam"> 启用防卡粮微抖</label>
+          <label style="display:flex;align-items:center;gap:6px;font-size:13px"><input type="checkbox" id="cfg-buzzer"> 出粮蜂鸣提示</label>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2><span>🔦 红外低粮传感器 &amp; 安全</span></h2>
+        <div class="form-grid">
+          <div class="field">
+            <label for="cfg-irmode">检测模式</label>
+            <select id="cfg-irmode">
+              <option value="digital">数字比较器 (GPIO35 DO)</option>
+              <option value="analog">模拟 ADC1 (GPIO34 AO)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cfg-irpol">低粮触发极性</label>
+            <select id="cfg-irpol">
+              <option value="true">高电平 / 高电压 = 低粮（常见反射模块）</option>
+              <option value="false">低电平 / 低电压 = 低粮</option>
+            </select>
+          </div>
+          <div class="field"><label for="cfg-irth">ADC 低粮阈值 (mV)</label><input id="cfg-irth" type="number" min="200" max="3100" step="50"></div>
+          <div class="field"><label for="cfg-irhy">ADC 迟滞带宽 (mV)</label><input id="cfg-irhy" type="number" min="0" max="600" step="10"></div>
+        </div>
+        <div class="field">
+          <label for="cfg-token">可选局域网 API Token（用于 App/Siri 捷径鉴权）</label>
+          <input id="cfg-token" type="password" placeholder="留空表示局域网免密">
+        </div>
+        <button class="btn btn-primary" onclick="saveSettings()">保存全部硬件与系统设置</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const state = {
+  portions: 1,
+  gramsPerPortion: 10,
+  schedules: [],
+  logs: [],
+  settings: null,
+  token: localStorage.getItem('gf_token') || ''
+};
+
+const DAY_LABELS = [
+  { bit: 2, name: '一' }, { bit: 4, name: '二' }, { bit: 8, name: '三' },
+  { bit: 16, name: '四' }, { bit: 32, name: '五' }, { bit: 64, name: '六' },
+  { bit: 1, name: '日' }
+];
+
+function toast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(el._t);
+  el._t = setTimeout(() => el.classList.remove('show'), 2600);
+}
+
+async function api(path, opts = {}) {
+  const headers = Object.assign({}, opts.headers || {});
+  if (opts.body && !headers['Content-Type']) headers['Content-Type'] = 'application/json';
+  if (state.token) headers['X-API-Token'] = state.token;
+  const res = await fetch(path, Object.assign({}, opts, { headers }));
+  if (!res.ok) {
+    const txt = await res.text();
+    throw new Error(txt || ('HTTP ' + res.status));
+  }
+  return res.json();
+}
+
+function switchTab(id) {
+  document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === id));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + id));
+  if (id === 'sched') loadSchedules();
+  if (id === 'logs') loadLogs();
+  if (id === 'settings') loadSettings();
+}
+
+function selectPortion(n) {
+  state.portions = n;
+  document.querySelectorAll('.p-btn').forEach(b => b.classList.toggle('active', Number(b.dataset.p) === n));
+  updateFeedBtnLabel();
+}
+
+function updateFeedBtnLabel() {
+  const g = state.portions * state.gramsPerPortion;
+  document.getElementById('btn-feed-now').textContent = `立即喂食（${state.portions} 份 · 约 ${g} g）`;
+  document.getElementById('portion-hint').textContent = `≈ ${state.gramsPerPortion} g / 份`;
+}
+
+function render7dChart(values) {
+  const svg = document.getElementById('chart-7d');
+  const arr = Array.isArray(values) && values.length === 7 ? values : [0,0,0,0,0,0,0];
+  const maxVal = Math.max(20, ...arr);
+  const labels = ['6天前','5天前','4天前','3天前','前天','昨天','今天'];
+  let html = '';
+  for (let i = 0; i < 7; i++) {
+    const x = 22 + i * 76;
+    const h = Math.round((arr[i] / maxVal) * 84);
+    const y = 104 - h;
+    const fill = i === 6 ? '#146b6e' : '#8ec6c5';
+    html += `<rect x="${x}" y="${y}" width="44" height="${Math.max(4, h)}" rx="6" fill="${fill}"/>`;
+    html += `<text x="${x+22}" y="${Math.max(14, y-6)}" text-anchor="middle" font-size="11" font-weight="700" fill="#132a2c">${arr[i]}g</text>`;
+    html += `<text x="${x+22}" y="126" text-anchor="middle" font-size="11" fill="#5b6d6e">${labels[i]}</text>`;
+  }
+  svg.innerHTML = html;
+}
+
+async function refreshStatus() {
+  try {
+    const s = await api('/api/status');
+    document.getElementById('clock-text').textContent =
+      (s.network.ntp_synced ? 'NTP 已同步 · ' : '未同步时钟 · ') + s.network.iso_time;
+
+    const pillWifi = document.getElementById('pill-wifi');
+    const wifiLbl = document.getElementById('wifi-label');
+    if (s.network.state === 'sta_connected') {
+      pillWifi.className = 'pill ok';
+      wifiLbl.textContent = `${s.network.ssid || 'Wi-Fi'} (${s.network.rssi} dBm)`;
+      document.getElementById('banner-ap').classList.remove('show');
+    } else if (s.network.state === 'ap_portal') {
+      pillWifi.className = 'pill warn';
+      wifiLbl.textContent = `热点 ${s.network.ap_ssid}`;
+      document.getElementById('banner-ap').classList.add('show');
+    } else {
+      pillWifi.className = 'pill';
+      wifiLbl.textContent = 'Wi-Fi 连接中';
+    }
+
+    const pillFood = document.getElementById('pill-food');
+    const foodLbl = document.getElementById('food-label');
+    const bannerLow = document.getElementById('banner-low-food');
+    if (s.food.low) {
+      pillFood.className = 'pill danger';
+      foodLbl.textContent = '低粮告警';
+      bannerLow.classList.add('show');
+      document.getElementById('low-food-detail').textContent =
+        `${s.food.ir_mode.toUpperCase()} · ${s.food.adc_mv} mV`;
+      document.getElementById('kpi-ir').textContent = '余粮不足';
+      document.getElementById('kpi-ir').style.color = 'var(--danger)';
+    } else {
+      pillFood.className = 'pill ok';
+      foodLbl.textContent = '粮量充足';
+      bannerLow.classList.remove('show');
+      document.getElementById('kpi-ir').textContent = '充足';
+      document.getElementById('kpi-ir').style.color = 'var(--ok)';
+    }
+    document.getElementById('kpi-ir-sub').textContent =
+      `IR ${s.food.ir_mode === 'analog' ? 'ADC' : 'DO'} · ${s.food.adc_mv} mV`;
+
+    document.getElementById('kpi-today').textContent = `${s.stats.today_feeds} 次`;
+    document.getElementById('kpi-today-sub').textContent =
+      `今日 ${s.stats.today_grams} g · ${s.stats.today_portions} 份`;
+
+    if (s.next_schedule) {
+      const hh = String(s.next_schedule.hour).padStart(2, '0');
+      const mm = String(s.next_schedule.minute).padStart(2, '0');
+      const hrs = Math.floor(s.next_schedule.minutes_until / 60);
+      const mins = s.next_schedule.minutes_until % 60;
+      document.getElementById('kpi-next').textContent = `${hh}:${mm}`;
+      document.getElementById('kpi-next-sub').textContent =
+        `${s.next_schedule.label} · ${s.next_schedule.portions}份（${hrs}h${mins}m后）`;
+    } else {
+      document.getElementById('kpi-next').textContent = '--:--';
+      document.getElementById('kpi-next-sub').textContent = '暂无启用计划';
+    }
+
+    const deg = s.servo.current_deg || 0;
+    document.getElementById('gate-rotor').setAttribute('transform', `rotate(${-deg} 70 42)`);
+    document.getElementById('servo-state-pill').textContent =
+      (s.servo.busy ? '出粮中 ' : '待机 ') + deg + '°';
+    document.getElementById('meta-angles').textContent =
+      `${s.servo.closed_deg ?? 0}° / ${s.servo.open_deg ?? 80}°`;
+    document.getElementById('meta-cycles').textContent = s.servo.total_cycles;
+    document.getElementById('meta-ip').textContent = s.network.ip || '--';
+    document.getElementById('meta-fw').textContent = 'v' + s.fw_version;
+
+    render7dChart(s.stats.daily_grams_7d);
+  } catch (e) {
+    console.warn('status poll:', e);
+  }
+}
+
+async function triggerFeed() {
+  const btn = document.getElementById('btn-feed-now');
+  btn.disabled = true;
+  document.getElementById('gate-rotor').setAttribute('transform', 'rotate(-80 70 42)');
+  try {
+    const res = await api('/api/feed', {
+      method: 'POST',
+      body: JSON.stringify({ portions: state.portions, source: 'web' })
+    });
+    toast(res.result === 'low_food_warn'
+      ? `已完成出粮 ${state.portions} 份（⚠ 请及时加粮）`
+      : `已完成出粮 ${state.portions} 份！`);
+    await refreshStatus();
+  } catch (e) {
+    toast('出粮失败: ' + e.message);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+/* --- Schedules --- */
+document.querySelectorAll('#day-pick button').forEach(b => {
+  b.addEventListener('click', () => b.classList.toggle('on'));
+});
+
+function getSelectedDaysMask() {
+  let mask = 0;
+  document.querySelectorAll('#day-pick button.on').forEach(b => mask |= Number(b.dataset.bit));
+  return mask;
+}
+
+function setSelectedDaysMask(mask) {
+  document.querySelectorAll('#day-pick button').forEach(b => {
+    b.classList.toggle('on', (mask & Number(b.dataset.bit)) !== 0);
+  });
+}
+
+function resetSchedForm() {
+  document.getElementById('sched-id').value = '0';
+  document.getElementById('sched-time').value = '12:00';
+  document.getElementById('sched-portions').value = '2';
+  document.getElementById('sched-label').value = '加餐';
+  setSelectedDaysMask(127);
+  document.getElementById('sched-form-title').textContent = '➕ 新增定时喂食计划';
+  document.getElementById('btn-cancel-edit').style.display = 'none';
+}
+
+function editSchedule(id) {
+  const s = state.schedules.find(x => x.id === id);
+  if (!s) return;
+  document.getElementById('sched-id').value = String(s.id);
+  document.getElementById('sched-time').value =
+    String(s.hour).padStart(2, '0') + ':' + String(s.minute).padStart(2, '0');
+  document.getElementById('sched-portions').value = String(s.portions);
+  document.getElementById('sched-label').value = s.label;
+  setSelectedDaysMask(s.days_mask);
+  document.getElementById('sched-form-title').textContent = `✏ 编辑计划 #${s.id}`;
+  document.getElementById('btn-cancel-edit').style.display = 'inline-flex';
+}
+
+async function loadSchedules() {
+  try {
+    const data = await api('/api/schedules');
+    state.schedules = data.schedules || [];
+    document.getElementById('sched-count').textContent =
+      `${state.schedules.length} / ${data.max_schedules || 12}`;
+    const box = document.getElementById('sched-list');
+    if (state.schedules.length === 0) {
+      box.innerHTML = '<p style="color:var(--muted);font-size:13px">暂无定时计划，请在上方新增。</p>';
+      return;
+    }
+    box.innerHTML = state.schedules.map(s => {
+      const hh = String(s.hour).padStart(2, '0');
+      const mm = String(s.minute).padStart(2, '0');
+      const days = DAY_LABELS.map(d =>
+        `<span class="day-b ${(s.days_mask & d.bit) ? 'on' : ''}">${d.name}</span>`).join('');
+      return `<div class="sched-item">
+        <div>
+          <div class="sched-time">${hh}:${mm} <span style="font-size:13px;font-weight:600;color:var(--teal)">${s.portions} 份</span></div>
+          <div class="sched-sub">${escapeHtml(s.label)} · 约 ${s.portions * state.gramsPerPortion} g</div>
+          <div class="day-badges">${days}</div>
+        </div>
+        <div class="row-actions">
+          <label class="switch">
+            <input type="checkbox" ${s.enabled ? 'checked' : ''} onchange="toggleSchedule(${s.id}, this.checked)">
+            <span class="slider"></span>
+          </label>
+          <button class="btn btn-outline btn-sm" onclick="editSchedule(${s.id})">编辑</button>
+          <button class="btn btn-danger btn-sm" onclick="deleteSchedule(${s.id})">删除</button>
+        </div>
+      </div>`;
+    }).join('');
+  } catch (e) {
+    toast('加载计划失败: ' + e.message);
+  }
+}
+
+async function saveSchedule() {
+  const timeVal = document.getElementById('sched-time').value || '08:00';
+  const [hour, minute] = timeVal.split(':').map(Number);
+  const days_mask = getSelectedDaysMask();
+  if (!days_mask) return toast('请至少选择一天');
+  const payload = {
+    id: Number(document.getElementById('sched-id').value) || 0,
+    enabled: true,
+    hour, minute, days_mask,
+    portions: Number(document.getElementById('sched-portions').value) || 1,
+    label: document.getElementById('sched-label').value.trim() || '定时喂食'
+  };
+  try {
+    await api('/api/schedules', { method: 'POST', body: JSON.stringify(payload) });
+    toast('定时计划已保存');
+    resetSchedForm();
+    await loadSchedules();
+    await refreshStatus();
+  } catch (e) {
+    toast('保存失败: ' + e.message);
+  }
+}
+
+async function toggleSchedule(id, enabled) {
+  const s = state.schedules.find(x => x.id === id);
+  if (!s) return;
+  try {
+    await api('/api/schedules', { method: 'POST', body: JSON.stringify(Object.assign({}, s, { enabled })) });
+    toast(enabled ? '计划已启用' : '计划已暂停');
+    await loadSchedules();
+    await refreshStatus();
+  } catch (e) {
+    toast('切换失败: ' + e.message);
+  }
+}
+
+async function deleteSchedule(id) {
+  try {
+    await api('/api/schedules?id=' + id, { method: 'DELETE' });
+    toast('计划已删除');
+    await loadSchedules();
+    await refreshStatus();
+  } catch (e) {
+    toast('删除失败: ' + e.message);
+  }
+}
+
+/* --- Logs --- */
+const SRC_TEXT = { schedule: '定时计划', button: '物理按键', web: 'Web 面板', app: 'App 远程' };
+async function loadLogs() {
+  try {
+    const data = await api('/api/logs?limit=100');
+    state.logs = data.logs || [];
+    renderLogs();
+  } catch (e) {
+    toast('加载日志失败: ' + e.message);
+  }
+}
+
+function renderLogs() {
+  const filter = document.getElementById('log-filter').value;
+  const rows = state.logs.filter(r => filter === 'all' || r.source === filter);
+  const tbody = document.getElementById('logs-tbody');
+  if (rows.length === 0) {
+    tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;color:var(--muted);padding:24px">暂无喂食记录</td></tr>';
+    return;
+  }
+  tbody.innerHTML = rows.map(r => {
+    const dt = r.timestamp > 1700000000 ? new Date(r.timestamp * 1000).toLocaleString('zh-CN') : '未对时';
+    const st = r.result === 'ok'
+      ? '<span class="tag ok">正常</span>'
+      : `<span class="tag warn">${r.result === 'low_food_warn' ? '低粮告警' : r.result}</span>`;
+    return `<tr>
+      <td>#${r.seq}</td>
+      <td>${dt}</td>
+      <td><span class="tag ${r.source}">${SRC_TEXT[r.source] || r.source}</span></td>
+      <td><strong>${r.portions} 份</strong> (${r.grams_est}g)</td>
+      <td>${r.open_ms} ms</td>
+      <td>${st}</td>
+    </tr>`;
+  }).join('');
+}
+
+async function clearLogs() {
+  if (!confirm('确认清空全部历史喂食记录？')) return;
+  try {
+    await api('/api/logs', { method: 'DELETE' });
+    toast('记录已清空');
+    await loadLogs();
+    await refreshStatus();
+  } catch (e) {
+    toast('清空失败: ' + e.message);
+  }
+}
+
+/* --- Settings & WiFi --- */
+async function loadSettings() {
+  try {
+    const c = await api('/api/settings');
+    state.settings = c;
+    state.gramsPerPortion = c.grams_per_portion || 10;
+    updateFeedBtnLabel();
+    document.getElementById('cfg-closed').value = c.closed_deg;
+    document.getElementById('cfg-open').value = c.open_deg;
+    document.getElementById('cfg-ms').value = c.portion_ms;
+    document.getElementById('cfg-grams').value = c.grams_per_portion;
+    document.getElementById('cfg-defp').value = c.default_portions;
+    document.getElementById('cfg-antijam').checked = !!c.anti_jam_enabled;
+    document.getElementById('cfg-buzzer').checked = !!c.buzzer_enabled;
+    document.getElementById('cfg-irmode').value = c.ir_mode;
+    document.getElementById('cfg-irpol').value = String(!!c.ir_low_active_high);
+    document.getElementById('cfg-irth').value = c.ir_adc_threshold_mv;
+    document.getElementById('cfg-irhy').value = c.ir_adc_hysteresis_mv;
+    document.getElementById('cfg-tz').value = c.timezone || 'CST-8';
+  } catch (e) {
+    toast('读取设置失败: ' + e.message);
+  }
+}
+
+async function saveSettings() {
+  const tokenInput = document.getElementById('cfg-token').value.trim();
+  const payload = {
+    closed_deg: Number(document.getElementById('cfg-closed').value),
+    open_deg: Number(document.getElementById('cfg-open').value),
+    portion_ms: Number(document.getElementById('cfg-ms').value),
+    grams_per_portion: Number(document.getElementById('cfg-grams').value),
+    default_portions: Number(document.getElementById('cfg-defp').value),
+    anti_jam_enabled: document.getElementById('cfg-antijam').checked,
+    buzzer_enabled: document.getElementById('cfg-buzzer').checked,
+    ir_mode: document.getElementById('cfg-irmode').value,
+    ir_low_active_high: document.getElementById('cfg-irpol').value === 'true',
+    ir_adc_threshold_mv: Number(document.getElementById('cfg-irth').value),
+    ir_adc_hysteresis_mv: Number(document.getElementById('cfg-irhy').value),
+    timezone: document.getElementById('cfg-tz').value
+  };
+  if (tokenInput) {
+    payload.api_token = tokenInput;
+    state.token = tokenInput;
+    localStorage.setItem('gf_token', tokenInput);
+  }
+  try {
+    await api('/api/settings', { method: 'POST', body: JSON.stringify(payload) });
+    toast('设置已保存到 NVS');
+    await loadSettings();
+    await refreshStatus();
+  } catch (e) {
+    toast('保存失败: ' + e.message);
+  }
+}
+
+async function testServoAction(action) {
+  try {
+    const res = await api('/api/servo/test', { method: 'POST', body: JSON.stringify({ action }) });
+    toast(`舵机已转至 ${res.angle}°`);
+    await refreshStatus();
+  } catch (e) {
+    toast('舵机测试失败: ' + e.message);
+  }
+}
+
+async function scanWifi() {
+  try {
+    toast('正在扫描周边 2.4GHz Wi-Fi...');
+    const data = await api('/api/wifi/scan');
+    const box = document.getElementById('wifi-list');
+    box.style.display = 'block';
+    const nets = data.networks || [];
+    if (nets.length === 0) {
+      box.innerHTML = '<div class="wifi-row">未扫描到可用网络</div>';
+      return;
+    }
+    box.innerHTML = nets.map(n =>
+      `<div class="wifi-row" onclick="document.getElementById('wifi-ssid').value='${escapeAttr(n.ssid)}'">
+        <span><strong>${escapeHtml(n.ssid)}</strong> ${n.open ? '(开放)' : '🔒'}</span>
+        <span style="color:var(--muted)">${n.rssi} dBm</span>
+      </div>`).join('');
+  } catch (e) {
+    toast('扫描失败: ' + e.message);
+  }
+}
+
+async function connectWifi() {
+  const ssid = document.getElementById('wifi-ssid').value.trim();
+  const password = document.getElementById('wifi-pass').value;
+  if (!ssid) return toast('请输入 Wi-Fi 名称');
+  try {
+    await api('/api/wifi/connect', { method: 'POST', body: JSON.stringify({ ssid, password }) });
+    toast(`正在连接 ${ssid}...`);
+    setTimeout(refreshStatus, 1200);
+  } catch (e) {
+    toast('连接请求失败: ' + e.message);
+  }
+}
+
+async function resetWifi() {
+  if (!confirm('确认清除已保存的 Wi-Fi 并切换回配网热点模式？')) return;
+  try {
+    await api('/api/wifi/reset', { method: 'POST' });
+    toast('已切换回 SoftAP 配网模式');
+    setTimeout(refreshStatus, 600);
+  } catch (e) {
+    toast('操作失败: ' + e.message);
+  }
+}
+
+function escapeHtml(s) {
+  return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function escapeAttr(s) {
+  return String(s || '').replace(/['"\\]/g, '');
+}
+
+(async function init() {
+  await loadSettings();
+  await refreshStatus();
+  setInterval(refreshStatus, 4000);
+})();
+</script>
+</body>
+</html>

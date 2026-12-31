@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>R150 Modular Robot Console</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot" id="conn-dot"></span>
+      <div>
+        <h1>R150 Robot Console</h1>
+        <small id="conn-text">WS Connecting...</small>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <div class="pill" id="batt-pill">🔋 <span id="vbat-val">--.-V</span> (<span id="batt-pct">--</span>%)</div>
+      <div class="pill pill-ok" id="fault-pill">H-BRIDGE OK</div>
+      <button class="btn btn-ble" id="btn-ble" type="button">BLE Connect</button>
+      <button class="btn btn-estop" id="btn-estop" type="button">E-STOP</button>
+    </div>
+  </header>
+
+  <main class="grid">
+    <!-- Left Column: Mode + Virtual Joystick -->
+    <section class="card card-control">
+      <div class="card-head">
+        <h2>Mode &amp; Virtual Joystick</h2>
+        <span class="badge" id="mode-badge">IDLE</span>
+      </div>
+
+      <div class="mode-grid" role="group" aria-label="Operating Mode">
+        <button class="mode-btn active" data-mode="IDLE" type="button">IDLE</button>
+        <button class="mode-btn" data-mode="MANUAL" type="button">MANUAL</button>
+        <button class="mode-btn" data-mode="OBSTACLE_AVOID" type="button">AVOID</button>
+        <button class="mode-btn" data-mode="LINE_FOLLOW" type="button">LINE TRACK</button>
+      </div>
+
+      <div class="joy-wrap">
+        <div class="joy-pad" id="joy-pad" aria-label="Virtual Joystick">
+          <div class="joy-ring"></div>
+          <div class="joy-cross-h"></div>
+          <div class="joy-cross-v"></div>
+          <div class="joy-knob" id="joy-knob"></div>
+        </div>
+        <div class="joy-meta">
+          <div class="kv"><span>Throttle (Y)</span><strong id="joy-y">0.00</strong></div>
+          <div class="kv"><span>Steer (X)</span><strong id="joy-x">0.00</strong></div>
+          <label class="slider-label">
+            Speed Limit: <strong id="speed-val">75%</strong>
+            <input type="range" id="speed-slider" min="20" max="100" step="5" value="75" />
+          </label>
+          <p class="hint">Drag joystick or hold <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / Arrows. Watchdog auto-stops after 500 ms.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Top: Real-Time Sensors -->
+    <section class="card">
+      <div class="card-head">
+        <h2>Real-Time Sensors</h2>
+        <span class="mono" id="ts-val">t = 0 ms</span>
+      </div>
+
+      <div class="sensor-block">
+        <div class="sensor-row">
+          <span>HC-SR04 Front Sonar</span>
+          <strong class="mono" id="sonar-val">--.- cm</strong>
+        </div>
+        <div class="bar-track"><div class="bar-fill" id="sonar-bar"></div></div>
+        <div class="obs-row">
+          <span class="obs-chip" id="obs-l">LEFT IR: CLEAR</span>
+          <span class="obs-chip" id="obs-r">RIGHT IR: CLEAR</span>
+        </div>
+      </div>
+
+      <div class="sensor-block">
+        <div class="sensor-row">
+          <span>5-Ch IR Line Array (PCF8574)</span>
+          <strong class="mono" id="line-err">err: 0.00</strong>
+        </div>
+        <div class="line-leds" id="line-leds">
+          <div class="led" data-idx="0">L2</div>
+          <div class="led" data-idx="1">L1</div>
+          <div class="led" data-idx="2">C</div>
+          <div class="led" data-idx="3">R1</div>
+          <div class="led" data-idx="4">R2</div>
+        </div>
+      </div>
+
+      <div class="sensor-block">
+        <div class="sensor-row">
+          <span>Wheel Encoders (Target / Actual RPM)</span>
+          <strong class="mono" id="i2c-list">I2C: 0x20</strong>
+        </div>
+        <div class="wheel-grid">
+          <div class="wheel-box">
+            <small>LEFT WHEEL</small>
+            <div class="rpm-num" id="wl-rpm">0.0 <small>RPM</small></div>
+            <div class="rpm-tgt">tgt: <span id="wl-tgt">0.0</span></div>
+          </div>
+          <div class="wheel-box">
+            <small>RIGHT WHEEL</small>
+            <div class="rpm-num" id="wr-rpm">0.0 <small>RPM</small></div>
+            <div class="rpm-tgt">tgt: <span id="wr-tgt">0.0</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Left Bottom: Odometry Trajectory Map -->
+    <section class="card">
+      <div class="card-head">
+        <h2>Encoder Odometry Map</h2>
+        <button class="btn btn-sm" id="btn-odom-reset" type="button">Reset Pose</button>
+      </div>
+      <canvas id="odom-canvas" width="440" height="220"></canvas>
+      <div class="odom-stats mono">
+        <span>X: <strong id="odom-x">0.000</strong> m</span>
+        <span>Y: <strong id="odom-y">0.000</strong> m</span>
+        <span>θ: <strong id="odom-th">0.0</strong>°</span>
+        <span>v: <strong id="odom-v">0.00</strong> m/s</span>
+      </div>
+    </section>
+
+    <!-- Right Bottom: Velocity PID Tuning -->
+    <section class="card">
+      <div class="card-head">
+        <h2>Velocity PID Tuning</h2>
+        <span class="mono" id="pid-status">50 Hz Loop</span>
+      </div>
+      <form class="pid-form" id="pid-form">
+        <label>
+          <span>Kp (Proportional)</span>
+          <input type="number" id="pid-kp" step="0.001" min="0" max="50" value="0.008" />
+        </label>
+        <label>
+          <span>Ki (Integral)</span>
+          <input type="number" id="pid-ki" step="0.001" min="0" max="50" value="0.015" />
+        </label>
+        <label>
+          <span>Kd (Derivative)</span>
+          <input type="number" id="pid-kd" step="0.0001" min="0" max="10" value="0.0005" />
+        </label>
+        <button class="btn btn-primary" type="submit" id="btn-pid-apply">Apply PID Gains</button>
+      </form>
+      <div class="exp-footer">
+        <span>Expansion Bus Ready:</span>
+        <code>I2C0 (21/22)</code>
+        <code>SPI3 (18/19/23/5)</code>
+        <code>UART2 (17/16)</code>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

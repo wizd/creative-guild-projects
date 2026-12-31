@@ -1,0 +1,32 @@
+idf_component_register(
+    SRCS
+        "app_main.c"
+        "config_store.c"
+        "valve_ctrl.c"
+        "soil_sensor.c"
+        "irrigation_engine.c"
+        "history_log.c"
+        "wifi_mgr.c"
+        "ntp_sync.c"
+        "power_mgr.c"
+        "api_router.c"
+        "web_server.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        driver
+        esp_adc
+        esp_event
+        esp_http_server
+        esp_netif
+        esp_pm
+        esp_timer
+        esp_wifi
+        json
+        nvs_flash
+        mdns
+    EMBED_TXTFILES
+        "web/index.html"
+        "web/style.css"
+        "web/app.js"
+)

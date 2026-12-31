@@ -1,0 +1,71 @@
+menu "GUILD 16 Pixel Clock Configuration"
+
+    config GUILD16_LED_GPIO
+        int "WS2812B Data GPIO"
+        default 4
+        range 0 48
+        help
+            GPIO driving the SN74AHCT1G125 3.3V->5V level shifter to WS2812B DIN.
+
+    config GUILD16_STATUS_LED_GPIO
+        int "On-board Status LED GPIO (-1 to disable)"
+        default 2
+        range -1 48
+        help
+            Optional on-board status LED GPIO.
+
+    config GUILD16_RESET_BTN_GPIO
+        int "Factory/WiFi Reset Button GPIO (-1 to disable)"
+        default 0
+        range -1 48
+        help
+            Active-low tactile button (BOOT GPIO0). Hold >= 5s to clear WiFi credentials.
+
+    config GUILD16_MAX_CURRENT_MA
+        int "Default Software LED Current Limit (mA)"
+        default 1800
+        range 300 2400
+        help
+            Software current limiter ceiling for the 16x16 WS2812B matrix.
+            GUILD 16 enclosure uses a 5V/3A (15W) supply; keep <= 2000mA initially
+            to leave headroom for ESP32-S3 WiFi TX peaks and thermal safety.
+
+    config GUILD16_DEFAULT_BRIGHTNESS
+        int "Default Startup Brightness (5..255)"
+        default 76
+        range 5 255
+        help
+            Default startup brightness (~30% at 76).
+
+    config GUILD16_AP_SSID_PREFIX
+        string "Provisioning AP SSID Prefix"
+        default "GUILD16-"
+        help
+            SoftAP SSID prefix; last 4 hex digits of MAC are appended automatically.
+
+    config GUILD16_AP_PASSWORD
+        string "Provisioning AP Password (leave empty for open captive portal)"
+        default ""
+        help
+            Optional WPA2 password (>= 8 chars) for provisioning SoftAP.
+
+    config GUILD16_DEFAULT_TZ
+        string "Default POSIX Timezone String"
+        default "CST-8"
+        help
+            POSIX TZ string (e.g. CST-8 for Beijing/Shanghai, UTC0, EST5EDT,M3.2.0,M11.1.0).
+
+    config GUILD16_DEFAULT_NTP
+        string "Primary NTP Server"
+        default "ntp.aliyun.com"
+        help
+            Primary SNTP server hostname. Fallback servers cn.pool.ntp.org and pool.ntp.org are also configured.
+
+    config GUILD16_RAPID_POWERCYCLE_RESET
+        bool "Enable 3x rapid power-cycle AP recovery (for closed shell)"
+        default y
+        help
+            Unplugging and replugging DC power 3 times within 5 seconds forces AP provisioning mode
+            without opening the GUILD 16 enclosure.
+
+endmenu

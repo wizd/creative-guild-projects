@@ -1,0 +1,5 @@
+dependencies:
+  idf:
+    version: ">=5.1.0"
+  espressif/esp32-camera: "^2.0.14"
+  espressif/mdns: "^1.4.2"

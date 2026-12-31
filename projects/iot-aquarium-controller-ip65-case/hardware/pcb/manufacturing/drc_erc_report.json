@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "kicad8_syntax": {
+      "pro_ok": true,
+      "sch": "balanced",
+      "pcb": "balanced"
+    },
+    "erc_sync": {
+      "schematic_components": 76,
+      "pcb_footprints": 76,
+      "matched": true
+    },
+    "electrical_nets": {
+      "total_nets": 55,
+      "missing_required": []
+    },
+    "drc": {
+      "courtyard_overlaps": 0,
+      "segments": 249,
+      "min_track_mm": 0.25,
+      "vias": 93,
+      "min_via_drill_mm": 0.3,
+      "min_annular_ring_mm": 0.15,
+      "antenna_keepout_violations": 0
+    },
+    "mechanical_fit": {
+      "upstream_params_found": true,
+      "board_mm": "80.0x60.0",
+      "expected_holes": [
+        [
+          4.0,
+          4.0
+        ],
+        [
+          4.0,
+          56.0
+        ],
+        [
+          76.0,
+          4.0
+        ],
+        [
+          76.0,
+          56.0
+        ]
+      ],
+      "actual_holes": [
+        [
+          4.0,
+          4.0
+        ],
+        [
+          4.0,
+          56.0
+        ],
+        [
+          76.0,
+          4.0
+        ],
+        [
+          76.0,
+          56.0
+        ]
+      ],
+      "hole_position_error_mm": 0.0,
+      "enclosure_top_clearance_mm": 23.6,
+      "max_component_height_mm": 15.0,
+      "height_margin_mm": 8.6
+    },
+    "manufacturing": {
+      "gerber_and_drill_files": 11,
+      "gerber_zip_bytes": 11031,
+      "bom_components": 72,
+      "cpl_smt_placements": 62
+    }
+  }
+}

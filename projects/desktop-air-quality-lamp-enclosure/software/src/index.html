@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>菌光 Myco · 桌面空气质量指示灯</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="viz-root app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 13c0-4.4 3.6-8 8-8s8 3.6 8 8H4Z"/>
+            <path d="M9 13v5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-5"/>
+          </svg>
+        </span>
+        <div>
+          <h1 class="brand-title">菌光 Myco</h1>
+          <p class="brand-sub">ESP32-C3 空气质量监测仪 · <span id="hdr-mdns">http://airlight.local</span></p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span class="conn-pill" id="conn-pill" aria-live="polite">
+          <span class="conn-dot" id="conn-dot"></span>
+          <span id="conn-text">连接中</span>
+        </span>
+        <button type="button" class="btn-icon" id="btn-theme" title="切换浅色/深色主题" aria-label="切换浅色或深色主题">
+          <svg id="icon-theme" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/>
+          </svg>
+          <span id="theme-label">深色</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <!-- Hero & LED Ring Live Status -->
+      <section class="card hero-card" aria-label="实时空气质量指数">
+        <div class="hero-left">
+          <div class="hero-eyebrow">实时空气质量指数 · <span id="hero-standard">中国 HJ 633</span></div>
+          <div class="hero-row">
+            <div class="hero-figure" id="hero-aqi">--</div>
+            <div class="hero-meta">
+              <span class="status-badge" id="hero-badge" data-level="good">
+                <svg class="status-icon" id="hero-badge-icon" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3.5 8.5 6.5 11.5 12.5 4.5"/>
+                </svg>
+                <span id="hero-level-label">--</span>
+              </span>
+              <div class="hero-detail">
+                首要污染物：<strong id="hero-primary">无</strong> · <span>更新于 <span id="hero-updated" class="tnum">--:--:--</span></span>
+              </div>
+              <div class="hero-alt-std" id="hero-alt-std">US EPA AQI --</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-ring-panel">
+          <div class="ring-visual-wrap">
+            <svg id="led-ring-svg" viewBox="0 0 140 140" width="124" height="124" role="img" aria-label="12颗 WS2812B 环形灯实时状态">
+              <circle cx="70" cy="70" r="56" class="ring-track"/>
+              <circle cx="70" cy="70" r="34" class="ring-core"/>
+              <g id="led-ring-dots"></g>
+              <text x="70" y="67" text-anchor="middle" class="ring-center-label" id="ring-effect-zh">呼吸</text>
+              <text x="70" y="82" text-anchor="middle" class="ring-center-sub tnum" id="ring-bright-text">45%</text>
+            </svg>
+          </div>
+          <div class="ring-caption">
+            <div class="ring-title">12× WS2812B 灯环</div>
+            <div class="ring-sub"><span id="ring-color-desc">绿色呼吸灯</span> · 约 <span id="ring-ma" class="tnum">--</span> mA</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 Stat Tiles -->
+      <section class="stats-row" aria-label="颗粒物实时读数">
+        <article class="card stat-tile">
+          <div class="stat-label">PM2.5 细颗粒物</div>
+          <div class="stat-value-row">
+            <span class="stat-value" id="val-pm25">--</span>
+            <span class="stat-unit">µg/m³</span>
+          </div>
+          <div class="stat-foot">IAQI <span id="val-iaqi25" class="tnum">--</span></div>
+        </article>
+        <article class="card stat-tile">
+          <div class="stat-label">PM10 可吸入颗粒物</div>
+          <div class="stat-value-row">
+            <span class="stat-value" id="val-pm10">--</span>
+            <span class="stat-unit">µg/m³</span>
+          </div>
+          <div class="stat-foot">IAQI <span id="val-iaqi10" class="tnum">--</span></div>
+        </article>
+        <article class="card stat-tile">
+          <div class="stat-label">PM1.0 超细颗粒物</div>
+          <div class="stat-value-row">
+            <span class="stat-value" id="val-pm1">--</span>
+            <span class="stat-unit">µg/m³</span>
+          </div>
+          <div class="stat-foot">PMS5003 大气环境值</div>
+        </article>
+        <article class="card stat-tile">
+          <div class="stat-label" id="stat-window-label">24h 峰值 / 均值 AQI</div>
+          <div class="stat-value-row">
+            <span class="stat-value" id="val-peak">--</span>
+            <span class="stat-unit">/ <span id="val-avg" class="tnum">--</span></span>
+          </div>
+          <div class="stat-foot">最低 <span id="val-min" class="tnum">--</span> · 共 <span id="val-pts" class="tnum">0</span> 采样桶</div>
+        </article>
+      </section>
+
+      <!-- Unified Filter Row (Above Chart) -->
+      <section class="filter-bar" aria-label="图表筛选条件">
+        <div class="filter-group" role="group" aria-label="时间范围">
+          <button type="button" class="seg-btn" data-range="1h">1 小时</button>
+          <button type="button" class="seg-btn" data-range="6h">6 小时</button>
+          <button type="button" class="seg-btn active" data-range="24h">24 小时</button>
+        </div>
+        <div class="filter-group" role="group" aria-label="监测指标">
+          <button type="button" class="seg-btn active" data-metric="aqi">AQI 趋势</button>
+          <button type="button" class="seg-btn" data-metric="pm">PM2.5 &amp; PM10</button>
+        </div>
+        <div class="filter-group" role="group" aria-label="AQI 标准">
+          <button type="button" class="seg-btn active" data-std="cn">中国 HJ 633</button>
+          <button type="button" class="seg-btn" data-std="us">US EPA</button>
+        </div>
+        <div class="filter-group filter-right" role="group" aria-label="视图模式">
+          <button type="button" class="seg-btn active" data-view="chart">趋势图</button>
+          <button type="button" class="seg-btn" data-view="table">数据表</button>
+        </div>
+      </section>
+
+      <!-- 24h Trend Chart / Accessible Table Card -->
+      <section class="card chart-card" aria-label="历史趋势分析">
+        <div class="chart-header">
+          <div>
+            <h2 class="section-title" id="chart-title">过去 24 小时 AQI 趋势</h2>
+            <p class="section-sub" id="chart-subtitle">每 5 分钟聚合采样 · 移动指针或使用左右方向键查看明细</p>
+          </div>
+          <div class="chart-legend" id="chart-legend" hidden></div>
+        </div>
+
+        <div class="chart-stage" id="chart-stage">
+          <svg id="trend-svg" class="trend-svg" tabindex="0" role="img" aria-label="过去24小时空气质量变化折线图"></svg>
+          <div class="chart-tooltip" id="chart-tooltip" hidden role="status"></div>
+        </div>
+
+        <div class="table-stage" id="table-stage" hidden>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>时间</th>
+                  <th class="num">AQI</th>
+                  <th>等级</th>
+                  <th class="num">PM2.5 (µg/m³)</th>
+                  <th class="num">PM10 (µg/m³)</th>
+                  <th class="num">PM1.0 (µg/m³)</th>
+                </tr>
+              </thead>
+              <tbody id="history-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Controls & Settings Grid -->
+      <section class="controls-grid">
+        <!-- LED Control & Preview -->
+        <article class="card">
+          <div class="card-head-row">
+            <h2 class="section-title">灯环控制与试机</h2>
+            <label class="toggle-wrap">
+              <input type="checkbox" id="chk-led-on" checked>
+              <span>开启灯环</span>
+            </label>
+          </div>
+
+          <div class="field-row">
+            <div class="field-label-line">
+              <label for="rng-brightness">亮度上限（防 USB 过流保护）</label>
+              <strong id="lbl-brightness" class="tnum">45%</strong>
+            </div>
+            <input type="range" id="rng-brightness" min="13" max="255" value="115">
+          </div>
+
+          <div class="field-row">
+            <div class="field-label-line">
+              <span>5 档 AQI 颜色与灯效试机</span>
+              <span class="muted-note" id="lbl-test-mode">当前：自动跟随传感器</span>
+            </div>
+            <div class="test-grid" id="led-test-buttons">
+              <button type="button" class="chip-btn active" data-test="auto">自动跟随</button>
+              <button type="button" class="chip-btn" data-test="good"><span class="swatch sw-good"></span>优 · 绿呼吸</button>
+              <button type="button" class="chip-btn" data-test="moderate"><span class="swatch sw-mod"></span>良 · 黄色</button>
+              <button type="button" class="chip-btn" data-test="light"><span class="swatch sw-light"></span>轻度 · 橙色</button>
+              <button type="button" class="chip-btn" data-test="medium"><span class="swatch sw-med"></span>中度 · 红色</button>
+              <button type="button" class="chip-btn" data-test="heavy"><span class="swatch sw-heavy"></span>重度 · 紫闪</button>
+            </div>
+          </div>
+
+          <div class="device-meta-grid">
+            <div><span class="meta-k">IP 地址</span><span class="meta-v tnum" id="meta-ip">--</span></div>
+            <div><span class="meta-k">WiFi 信号</span><span class="meta-v tnum" id="meta-rssi">--</span></div>
+            <div><span class="meta-k">运行时间</span><span class="meta-v tnum" id="meta-uptime">--</span></div>
+            <div><span class="meta-k">传感器帧</span><span class="meta-v tnum" id="meta-frames">--</span></div>
+            <div><span class="meta-k">MQTT 状态</span><span class="meta-v" id="meta-mqtt">未启用</span></div>
+            <div><span class="meta-k">固件版本</span><span class="meta-v tnum" id="meta-ver">--</span></div>
+          </div>
+        </article>
+
+        <!-- WiFi, mDNS & Optional MQTT Config -->
+        <article class="card">
+          <div class="card-head-row">
+            <h2 class="section-title">网络、mDNS 与 MQTT 配置</h2>
+            <span class="muted-note" id="cfg-toast" aria-live="polite"></span>
+          </div>
+
+          <form id="cfg-form" class="cfg-form">
+            <div class="form-2col">
+              <label class="form-field">
+                <span>mDNS 主机名</span>
+                <input type="text" id="cfg-hostname" placeholder="airlight" maxlength="32">
+              </label>
+              <label class="form-field">
+                <span>WiFi SSID</span>
+                <input type="text" id="cfg-ssid" placeholder="留空保持当前配置" maxlength="32">
+              </label>
+            </div>
+
+            <div class="form-2col">
+              <label class="form-field">
+                <span>WiFi 密码</span>
+                <input type="password" id="cfg-wifi-pass" placeholder="留空保持不变" maxlength="64" autocomplete="off">
+              </label>
+              <label class="form-field checkbox-field">
+                <input type="checkbox" id="cfg-mqtt-en">
+                <span>启用 MQTT 上报（可选）</span>
+              </label>
+            </div>
+
+            <div id="mqtt-fields" class="mqtt-box">
+              <div class="form-2col">
+                <label class="form-field">
+                  <span>Broker 主机</span>
+                  <input type="text" id="cfg-mqtt-host" placeholder="192.168.1.10" maxlength="64">
+                </label>
+                <label class="form-field">
+                  <span>端口</span>
+                  <input type="number" id="cfg-mqtt-port" min="1" max="65535" value="1883">
+                </label>
+              </div>
+              <div class="form-2col">
+                <label class="form-field">
+                  <span>用户名（可选）</span>
+                  <input type="text" id="cfg-mqtt-user" maxlength="32">
+                </label>
+                <label class="form-field">
+                  <span>密码（可选）</span>
+                  <input type="password" id="cfg-mqtt-pass" placeholder="留空保持不变" maxlength="64" autocomplete="off">
+                </label>
+              </div>
+              <div class="form-2col">
+                <label class="form-field">
+                  <span>Topic 前缀</span>
+                  <input type="text" id="cfg-mqtt-topic" value="myco/airlight" maxlength="48">
+                </label>
+                <label class="form-field">
+                  <span>上报周期（秒）</span>
+                  <input type="number" id="cfg-mqtt-interval" min="5" max="3600" value="30">
+                </label>
+              </div>
+              <label class="form-field checkbox-field">
+                <input type="checkbox" id="cfg-ha-disc" checked>
+                <span>启用 Home Assistant MQTT 自动发现</span>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary" id="btn-save-cfg">保存配置</button>
+              <button type="button" class="btn-ghost" id="btn-reboot">重启设备</button>
+            </div>
+          </form>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>菌光 Myco · 创客公会开源项目 #21 · MIT License</span>
+      <span>Phase 1 壳体 + Phase 2 ESP32-C3 固件</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

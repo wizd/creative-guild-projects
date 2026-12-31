@@ -1,0 +1,19 @@
+{
+  "name": "guild-doorbell-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js 22 / TypeScript hardware-in-the-loop simulator for Maker Guild #27 ESP32-CAM Smart Doorbell",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

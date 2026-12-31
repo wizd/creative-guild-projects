@@ -1,20 +1,20 @@
-# #22 晨光 296 电子墨水天气屏相框壳体 / Daybreak 296 E-Ink Weather Frame Enclosure
+# #22 晨光 296 电子墨水天气屏 / Daybreak 296 E-Ink Weather Display Frame
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Creative Guild](https://img.shields.io/badge/Creative%20Guild-guild.vcorp.ai-brightgreen)](https://guild.vcorp.ai)
 
-![Daybreak 296 E-Ink Weather Frame Enclosure](docs/images/desktop.png)
+![Daybreak 296 E-Ink Weather Display Frame](docs/images/desktop.png)
 
 ## 项目简介 / Overview
 
-- **中文**：适配 2.9 英寸 296×128 Waveshare 电子墨水屏的双版本相框壳体（带板模组 A 版 / 裸屏 B 版），含可拆 15° 桌架与壁挂钥匙孔，0 错误 0 警告。
-- **English**：Dual-variant 2.9" (296×128) Waveshare E-Ink frame enclosure (Variant A module / Variant B raw panel) with removable 15° desk stand, wall keyhole, and 1:1 A4 alignment sheet.
+- **中文**：晨光 296 超低功耗桌面电子墨水天气相框：适配 2.9 寸 296×128 黑白红三色墨水屏的参数化立式相框，内置 ESP32-C3 深度休眠固件、自研中英文像素字库、三色天气像素图标与 Captive Portal 配网页面。
+- **English**：Daybreak 296 ultra-low-power 2.9" tri-color e-paper weather frame combining a parametric 3D-printed desk frame with ESP32-C3 deep-sleep firmware, bilingual pixel fonts, custom tri-color weather icons, and captive-portal setup.
 
 | 属性 / Field | 信息 / Details |
 |---|---|
 | 类别 / Category | 跨界组合 / Hybrid (`hybrid`) |
-| 难度 / Difficulty | ★★☆☆☆ (2/5) |
-| 估算成本 / Est. Cost | ¥5 (壳体耗材 ~47g) |
-| 当前状态 / Status | Phase 1 壳体完成 (模组 A 版 + 裸屏 B 版 + 1:1 对位纸样) |
+| 难度 / Difficulty | ★★★☆☆ (3/5) |
+| 估算成本 / Est. Cost | ¥95 (3D 打印相框 ¥5 + 2.9寸三色墨水屏 + ESP32-C3 + 锂电) |
+| 当前状态 / Status | 完整交付 (CadQuery 桌立相框壳体 + ESP32-C3 固件 + 中英像素字库 + 三色天气图标) |
 | 组装指南 / Assembly Guide | [docs/assembly-guide.md](docs/assembly-guide.md) |
 | 物料清单 / BOM CSV | [hardware/bom.csv](hardware/bom.csv) |
 | 开源协议 / License | [MIT License](LICENSE) |
@@ -30,7 +30,9 @@
 ## 目录与交付文件 / Directory & Deliverables
 
 - `hardware/` — 32 个硬件/模型/纸样/PCB/BOM 文件（详见 [hardware/bom.csv](hardware/bom.csv)）
-- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 5 张高清渲染/图解图片
+- `firmware/` — 32 个嵌入式固件源码与测试文件
+- `software/` — 46 个配套 Web 应用/模拟器/工具文件
+- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 [固件与 PCB 工程报告](docs/firmware-pcb-guide.md) 及 9 张高清渲染/图解图片
 
 ### 核心文件快速入口 / Quick File Links
 
@@ -50,17 +52,18 @@
 - [`hardware/3d-models/raw-panel/assembly.glb`](hardware/3d-models/raw-panel/assembly.glb)
 - [`hardware/3d-models/raw-panel/parts.3mf`](hardware/3d-models/raw-panel/parts.3mf)
 - [`hardware/3d-models/raw-panel/parts/front_cover.3mf`](hardware/3d-models/raw-panel/parts/front_cover.3mf)
-- [`hardware/3d-models/raw-panel/parts/front_cover.step`](hardware/3d-models/raw-panel/parts/front_cover.step)
-- [`hardware/3d-models/raw-panel/parts/front_cover.stl`](hardware/3d-models/raw-panel/parts/front_cover.stl)
-- … 以及其余 7 个零件/工程文件（请浏览 `hardware/` 目录）
+- [`docs/firmware-pcb-guide.md`](docs/firmware-pcb-guide.md)
 
 ## 预览图集 / Gallery
 
 ![desktop.png](docs/images/desktop.png)
 ![layout.png](docs/images/layout.png)
-![rear.png](docs/images/rear.png)
-![sheet.png](docs/images/sheet.png)
+![phase2-01_weather_zh_shanghai.png](docs/images/phase2-01_weather_zh_shanghai.png)
+![phase2-02_weather_zh_low_batt.png](docs/images/phase2-02_weather_zh_low_batt.png)
+![phase2-03_weather_en_owm.png](docs/images/phase2-03_weather_en_owm.png)
+![phase2-04_weather_offline_cache.png](docs/images/phase2-04_weather_offline_cache.png)
 ![raw-panel_renders_sheet.png](docs/images/raw-panel_renders_sheet.png)
+![rear.png](docs/images/rear.png)
 
 ## 协议 / License
 

@@ -1,0 +1,30 @@
+idf_component_register(
+    SRCS
+        "app_main.c"
+        "nvs_store.c"
+        "servo_gate.c"
+        "ir_sensor.c"
+        "button_led.c"
+        "dns_server.c"
+        "wifi_ntp.c"
+        "scheduler.c"
+        "feed_log.c"
+        "feed_engine.c"
+        "web_api.c"
+        "web_server.c"
+    INCLUDE_DIRS "."
+    EMBED_TXTFILES "web/index.html"
+    PRIV_REQUIRES
+        driver
+        esp_adc
+        esp_driver_ledc
+        esp_driver_gpio
+        esp_wifi
+        esp_netif
+        esp_event
+        esp_http_server
+        esp_timer
+        nvs_flash
+        json
+        lwip
+)

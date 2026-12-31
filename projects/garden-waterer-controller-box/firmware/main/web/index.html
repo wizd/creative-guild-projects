@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GROW-02 远程花园浇水控制面板</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-dot"></div>
+      <div>
+        <h1>GROW-02 花园浇水控制器</h1>
+        <p class="subtitle">创客公会 #28 · 4路智能灌溉 &amp; 太阳能低功耗固件 <span id="fw-ver">v1.0.0</span></p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <div class="mode-switch" role="group" aria-label="运行模式">
+        <button id="btn-mode-auto" class="mode-btn active" data-mode="auto">自动 AUTO</button>
+        <button id="btn-mode-manual" class="mode-btn" data-mode="manual">手动 MANUAL</button>
+      </div>
+      <button id="btn-sample" class="btn btn-secondary">立即采样</button>
+      <button id="btn-estop" class="btn btn-danger">全部急停</button>
+    </div>
+  </header>
+
+  <section class="telemetry-strip" aria-label="系统遥测">
+    <div class="stat-card">
+      <span class="stat-label">系统时间 (NTP)</span>
+      <strong id="stat-time" class="stat-val">--:--:--</strong>
+      <span id="stat-ntp" class="stat-sub">等待对时</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">12V 太阳能储能</span>
+      <strong id="stat-vbat" class="stat-val">--.- V</strong>
+      <span id="stat-vbat-pct" class="stat-sub">--%</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">雨量联锁</span>
+      <strong id="stat-rain" class="stat-val">晴朗干燥</strong>
+      <span id="stat-wake" class="stat-sub">唤醒: power_on</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-label">网络与睡眠</span>
+      <strong id="stat-wifi" class="stat-val">连接中...</strong>
+      <span id="stat-sleep" class="stat-sub">深睡: 关闭</span>
+    </div>
+  </section>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="zones" role="tab">控制总览 (4路)</button>
+    <button class="tab" data-tab="history" role="tab">浇水历史</button>
+    <button class="tab" data-tab="power" role="tab">太阳能与低功耗</button>
+    <button class="tab" data-tab="wifi" role="tab">WiFi 与 NTP 对时</button>
+  </nav>
+
+  <main class="container">
+    <!-- Tab 1: Zones Dashboard -->
+    <section id="tab-zones" class="tab-panel active">
+      <div id="zones-grid" class="zones-grid"></div>
+    </section>
+
+    <!-- Tab 2: History -->
+    <section id="tab-history" class="tab-panel">
+      <div class="panel-card">
+        <div class="panel-head">
+          <div>
+            <h2>浇水事件日志（最近 64 条）</h2>
+            <p class="muted">NVS 掉电持久化，记录触发来源、结果、耗时与前后湿度变化。</p>
+          </div>
+          <div class="row-gap">
+            <select id="hist-filter-zone" class="input-sm">
+              <option value="all">全部区域</option>
+              <option value="1">Zone 1</option>
+              <option value="2">Zone 2</option>
+              <option value="3">Zone 3</option>
+              <option value="4">Zone 4</option>
+            </select>
+            <button id="btn-refresh-hist" class="btn btn-secondary">刷新</button>
+            <button id="btn-clear-hist" class="btn btn-outline-danger">清空日志</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>时间</th>
+                <th>区域</th>
+                <th>触发来源</th>
+                <th>执行结果</th>
+                <th>耗时</th>
+                <th>湿度变化</th>
+                <th>电压</th>
+              </tr>
+            </thead>
+            <tbody id="history-tbody">
+              <tr><td colspan="7" class="empty-cell">暂无浇水记录</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 3: Solar & Power -->
+    <section id="tab-power" class="tab-panel">
+      <form id="form-power" class="panel-card">
+        <div class="panel-head">
+          <div>
+            <h2>太阳能低功耗与驱动硬件配置</h2>
+            <p class="muted">开启深度睡眠后，系统按采样周期或下一次定时计划精确唤醒；按下控制盒按键可唤醒进入 Web 维护窗口。</p>
+          </div>
+          <button type="submit" class="btn btn-primary">保存电源配置</button>
+        </div>
+        <div class="form-grid">
+          <label class="field checkbox-field">
+            <input type="checkbox" id="pwr-sleep-en">
+            <span>启用太阳能深度睡眠模式（Deep Sleep）</span>
+          </label>
+          <label class="field checkbox-field">
+            <input type="checkbox" id="pwr-active-high">
+            <span>电磁阀高电平驱动（勾选=MOSFET板，取消=低电平继电器模块）</span>
+          </label>
+          <label class="field">
+            <span>周期唤醒采样间隔（秒，60–86400）</span>
+            <input type="number" id="pwr-wake-int" min="60" max="86400" step="60">
+          </label>
+          <label class="field">
+            <span>Web 维护保持唤醒窗口（秒，60–3600）</span>
+            <input type="number" id="pwr-web-win" min="60" max="3600" step="30">
+          </label>
+          <label class="field">
+            <span>低电压保护截止值（mV，建议 LiFePO4 11200）</span>
+            <input type="number" id="pwr-low-bat" min="9000" max="13000" step="100">
+          </label>
+          <label class="field">
+            <span>最大同时开启电磁阀数（1–4，默认 1 路排队）</span>
+            <input type="number" id="pwr-max-valves" min="1" max="4" step="1">
+          </label>
+          <label class="field">
+            <span>WiFi / NTP 定时校时间隔（秒，1800–86400）</span>
+            <input type="number" id="pwr-wifi-sync" min="1800" max="86400" step="600">
+          </label>
+          <div class="field info-box">
+            <span>预计下次睡眠时长</span>
+            <strong id="pwr-next-sleep">-- 秒</strong>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <!-- Tab 4: WiFi & NTP -->
+    <section id="tab-wifi" class="tab-panel">
+      <div class="two-col">
+        <form id="form-wifi" class="panel-card">
+          <div class="panel-head">
+            <div>
+              <h2>WiFi 配网与 NTP 时区</h2>
+              <p class="muted">密码仅单向写入 NVS，界面永不回显明文密码。</p>
+            </div>
+            <button type="submit" class="btn btn-primary">保存并重连</button>
+          </div>
+          <div class="form-stack">
+            <label class="field">
+              <span>WiFi SSID</span>
+              <input type="text" id="wifi-ssid" maxlength="32" placeholder="输入或从右侧扫描列表选择">
+            </label>
+            <label class="field">
+              <span>WiFi 密码（留空则保持不变）</span>
+              <input type="password" id="wifi-pass" maxlength="64" placeholder="••••••••">
+            </label>
+            <label class="field">
+              <span>POSIX 时区（如 CST-8 / UTC0）</span>
+              <input type="text" id="wifi-tz" maxlength="47" placeholder="CST-8">
+            </label>
+            <label class="field">
+              <span>主 NTP 服务器</span>
+              <input type="text" id="wifi-ntp1" maxlength="63" placeholder="ntp.aliyun.com">
+            </label>
+            <label class="field">
+              <span>备 NTP 服务器</span>
+              <input type="text" id="wifi-ntp2" maxlength="63" placeholder="pool.ntp.org">
+            </label>
+          </div>
+        </form>
+
+        <div class="panel-card">
+          <div class="panel-head">
+            <div>
+              <h2>周边 2.4GHz 热点扫描</h2>
+              <p class="muted">点击热点名称即可自动填入 SSID。</p>
+            </div>
+            <button id="btn-scan-wifi" class="btn btn-secondary">重新扫描</button>
+          </div>
+          <ul id="wifi-scan-list" class="scan-list">
+            <li class="muted">点击“重新扫描”获取周边 WiFi 列表</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Zone Configuration Modal -->
+  <div id="zone-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-close-bg"></div>
+    <form id="form-zone-edit" class="modal-card">
+      <div class="modal-head">
+        <h2 id="modal-title">配置区域</h2>
+        <button type="button" id="btn-modal-close" class="icon-btn" aria-label="关闭">&times;</button>
+      </div>
+      <input type="hidden" id="ez-id">
+      <div class="form-grid">
+        <label class="field">
+          <span>区域名称</span>
+          <input type="text" id="ez-name" maxlength="31" required>
+        </label>
+        <label class="field">
+          <span>智能策略</span>
+          <select id="ez-strategy">
+            <option value="hybrid">智能混合（定时+湿度智检+干旱应急）</option>
+            <option value="moisture">纯湿度阈值（低于下限开、高于上限停）</option>
+            <option value="schedule">纯定时计划（按星期与时刻执行）</option>
+          </select>
+        </label>
+        <label class="field checkbox-field">
+          <input type="checkbox" id="ez-enabled">
+          <span>启用本区域</span>
+        </label>
+        <label class="field checkbox-field">
+          <input type="checkbox" id="ez-rain-skip">
+          <span>雨天自动跳过</span>
+        </label>
+        <label class="field">
+          <span>启动浇水湿度下限（%）</span>
+          <input type="number" id="ez-low" min="5" max="95">
+        </label>
+        <label class="field">
+          <span>停止浇水湿度上限（%）</span>
+          <input type="number" id="ez-high" min="10" max="100">
+        </label>
+        <label class="field">
+          <span>干旱应急触发湿度（%，0=禁用）</span>
+          <input type="number" id="ez-emerg" min="0" max="50">
+        </label>
+        <label class="field">
+          <span>单次最长超时保护（秒）</span>
+          <input type="number" id="ez-maxrun" min="10" max="3600">
+        </label>
+        <label class="field">
+          <span>自动浇水冷却间隔（秒）</span>
+          <input type="number" id="ez-cooldown" min="0" max="86400">
+        </label>
+        <div class="field-pair">
+          <label class="field">
+            <span>干土标定 (mV)</span>
+            <input type="number" id="ez-drymv" min="1200" max="3300">
+          </label>
+          <label class="field">
+            <span>湿土标定 (mV)</span>
+            <input type="number" id="ez-wetmv" min="200" max="2800">
+          </label>
+        </div>
+      </div>
+
+      <div class="sched-section">
+        <h3>定时计划槽（支持 2 组独立计划）</h3>
+        <div class="sched-slot" data-slot="0">
+          <div class="sched-row">
+            <label class="checkbox-inline"><input type="checkbox" id="ez-s0-en"> <strong>计划 1</strong></label>
+            <input type="time" id="ez-s0-time" value="07:00">
+            <label class="inline-num">时长(秒) <input type="number" id="ez-s0-dur" min="10" max="3600" value="180"></label>
+          </div>
+          <div class="days-row" id="ez-s0-days"></div>
+        </div>
+        <div class="sched-slot" data-slot="1">
+          <div class="sched-row">
+            <label class="checkbox-inline"><input type="checkbox" id="ez-s1-en"> <strong>计划 2</strong></label>
+            <input type="time" id="ez-s1-time" value="18:30">
+            <label class="inline-num">时长(秒) <input type="number" id="ez-s1-dur" min="10" max="3600" value="120"></label>
+          </div>
+          <div class="days-row" id="ez-s1-days"></div>
+        </div>
+      </div>
+
+      <div class="modal-foot">
+        <button type="button" id="btn-modal-cancel" class="btn btn-secondary">取消</button>
+        <button type="submit" class="btn btn-primary">保存区域设置</button>
+      </div>
+    </form>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

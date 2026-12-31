@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="640" viewBox="0 0 1120 640" font-family="system-ui,-apple-system,sans-serif">
+<rect width="100%" height="100%" fill="#fcfcfb"/>
+<text x="32" y="38" fill="#0b0b0b" font-size="20" font-weight="700">Maker Guild #31 — Aquarium Controller Electrical Architecture (KiCad 8 Schematic Summary)</text>
+<text x="32" y="60" fill="#52514e" font-size="12">Dual 5V Power OR-ing (USB-C + DC) · AMS1117-3.3 · CH340C Auto-Boot · ESP32-WROOM-32E · MCP6002 pH AFE · INA180A1 Pump Sense</text>
+<rect x="32" y="90" width="260" height="150" rx="10" fill="#dbeafe" stroke="#2a78d6" stroke-width="2"/>
+<text x="46" y="114" fill="#0b0b0b" font-size="13.5" font-weight="700">Power & USB-C Programming</text>
+<text x="46" y="136" fill="#1f2937" font-size="11.5">J1 USB-C (5.1k CC1/CC2, F1 2A PTC)</text>
+<text x="46" y="155" fill="#1f2937" font-size="11.5">J2 DC 5V Terminal + SMBJ5.0A TVS</text>
+<text x="46" y="174" fill="#1f2937" font-size="11.5">D2/D3 SS34 Schottky OR-ing -> +5V</text>
+<text x="46" y="193" fill="#1f2937" font-size="11.5">C1 470uF Bulk + U3 AMS1117-3.3 -> +3V3</text>
+<text x="46" y="212" fill="#1f2937" font-size="11.5">U2 CH340C + Q1/Q2 Auto-Reset (EN/IO0)</text>
+<rect x="32" y="270" width="260" height="145" rx="10" fill="#dcfce7" stroke="#1baf7a" stroke-width="2"/>
+<text x="46" y="294" fill="#0b0b0b" font-size="13.5" font-weight="700">Sensors (Rear PG7 Glands)</text>
+<text x="46" y="316" fill="#1f2937" font-size="11.5">J7 [T]: DS18B20 1-Wire -> GPIO4</text>
+<text x="46" y="335" fill="#1f2937" font-size="11.5">  + R20 4.7k Pull-up + D8 ESD</text>
+<text x="46" y="354" fill="#1f2937" font-size="11.5">J8 [pH]: pH Probe -> U5 MCP6002 AFE</text>
+<text x="46" y="373" fill="#1f2937" font-size="11.5">  1.65V Ref + High-Z Buffer + RC + BAT54S</text>
+<text x="46" y="392" fill="#1f2937" font-size="11.5">  -> GPIO34 (ADC1_CH6, WiFi-safe)</text>
+<rect x="32" y="445" width="260" height="145" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="46" y="469" fill="#0b0b0b" font-size="13.5" font-weight="700">UI: Transparent-Lid 6 LEDs & Btn</text>
+<text x="46" y="491" fill="#1f2937" font-size="11.5">LED1 Green: +3V3 Power OK</text>
+<text x="46" y="510" fill="#1f2937" font-size="11.5">LED2 Blue (GPIO18): WiFi / AP</text>
+<text x="46" y="529" fill="#1f2937" font-size="11.5">LED3 Orange (GPIO19): Heater R1</text>
+<text x="46" y="548" fill="#1f2937" font-size="11.5">LED4 Cyan (GPIO21): Pump R2</text>
+<text x="46" y="567" fill="#1f2937" font-size="11.5">LED5 Yellow (GPIO22) / LED6 Red (GPIO23)</text>
+<text x="46" y="586" fill="#1f2937" font-size="11.5">SW3 (GPIO33): Feed / 5s WiFi Reset</text>
+<rect x="380" y="170" width="310" height="310" rx="10" fill="#ede9fe" stroke="#6250d6" stroke-width="2"/>
+<text x="394" y="194" fill="#0b0b0b" font-size="13.5" font-weight="700">U1: ESP32-WROOM-32E-N4</text>
+<text x="394" y="216" fill="#1f2937" font-size="11.5">Xtensa LX6 Dual-Core 240MHz · 4MB Flash</text>
+<text x="394" y="235" fill="#1f2937" font-size="11.5">WiFi STA/SoftAP + SNTP + HTTP Web UI</text>
+<text x="394" y="254" fill="#1f2937" font-size="11.5">--------------------------------------</text>
+<text x="394" y="273" fill="#1f2937" font-size="11.5">GPIO4  : DS18B20 1-Wire DQ</text>
+<text x="394" y="292" fill="#1f2937" font-size="11.5">GPIO34 : pH ADC1_CH6</text>
+<text x="394" y="311" fill="#1f2937" font-size="11.5">GPIO35 : Pump INA180A1 ADC1_CH7</text>
+<text x="394" y="330" fill="#1f2937" font-size="11.5">GPIO25 : R1 Heater Relay (Active-High)</text>
+<text x="394" y="349" fill="#1f2937" font-size="11.5">GPIO26 : R2 Pump Relay (Active-High)</text>
+<text x="394" y="368" fill="#1f2937" font-size="11.5">GPIO27 : R3 LED Strip PWM (1kHz 12-bit)</text>
+<text x="394" y="387" fill="#1f2937" font-size="11.5">GPIO17 : R4 Feeder Servo (50Hz 500-2500us)</text>
+<text x="394" y="406" fill="#1f2937" font-size="11.5">GPIO16 : BZ1 Alarm Piezo Buzzer</text>
+<text x="394" y="425" fill="#1f2937" font-size="11.5">GPIO18..23 : Top-Row Status LED2..LED6</text>
+<text x="394" y="444" fill="#1f2937" font-size="11.5">GPIO1/3 : UART0 via CH340C USB-C</text>
+<rect x="780" y="90" width="305" height="165" rx="10" fill="#fee2e2" stroke="#d03b3b" stroke-width="2"/>
+<text x="794" y="114" fill="#0b0b0b" font-size="13.5" font-weight="700">R1+2 Relays & Pump Fault Sense</text>
+<text x="794" y="136" fill="#1f2937" font-size="11.5">K1 SRD-05VDC-SL-C (Heater R1, 10A)</text>
+<text x="794" y="155" fill="#1f2937" font-size="11.5">  Q3 S8050 + D5 SS14 + 10k Boot-Off</text>
+<text x="794" y="174" fill="#1f2937" font-size="11.5">K2 SRD-05VDC-SL-C (Pump R2, 10A)</text>
+<text x="794" y="193" fill="#1f2937" font-size="11.5">  Q4 S8050 + D6 SS14 + 10k Boot-Off</text>
+<text x="794" y="212" fill="#1f2937" font-size="11.5">R_SHUNT 0.05Ω + U4 INA180A1 (20V/V)</text>
+<text x="794" y="231" fill="#1f2937" font-size="11.5">  -> GPIO35 (1mV/mA Dry-Run & Stall)</text>
+<rect x="780" y="285" width="305" height="130" rx="10" fill="#ffedd5" stroke="#eb6834" stroke-width="2"/>
+<text x="794" y="309" fill="#0b0b0b" font-size="13.5" font-weight="700">R3 LED Strip Dimmer (PWM)</text>
+<text x="794" y="331" fill="#1f2937" font-size="11.5">GPIO27 -> R23 100Ω -> Q5 AO3400A (5.7A)</text>
+<text x="794" y="350" fill="#1f2937" font-size="11.5">R24 10k Gate Pulldown (Boot-Safe OFF)</text>
+<text x="794" y="369" fill="#1f2937" font-size="11.5">D7 SS34 Flyback Clamp</text>
+<text x="794" y="388" fill="#1f2937" font-size="11.5">J5 2P 5.08mm Terminal (+5V, LED-)</text>
+<rect x="780" y="445" width="305" height="145" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<text x="794" y="469" fill="#0b0b0b" font-size="13.5" font-weight="700">R4 Feeder Servo & Alarm Buzzer</text>
+<text x="794" y="491" fill="#1f2937" font-size="11.5">GPIO17 -> R25 330Ω -> J6 3P Servo Header</text>
+<text x="794" y="510" fill="#1f2937" font-size="11.5">C14 220uF Local Anti-Brownout Bulk Cap</text>
+<text x="794" y="529" fill="#1f2937" font-size="11.5">--------------------------------------</text>
+<text x="794" y="548" fill="#1f2937" font-size="11.5">GPIO16 -> Q6 S8050 -> BZ1 MLT-7525</text>
+<text x="794" y="567" fill="#1f2937" font-size="11.5">Local Audible Fault Alert (Web Ack)</text>
+<line x1="292" y1="165" x2="380" y2="240" stroke="#2a78d6" stroke-width="2.5"/>
+<circle cx="380" cy="240" r="4" fill="#2a78d6"/>
+<line x1="292" y1="340" x2="380" y2="330" stroke="#1baf7a" stroke-width="2.5"/>
+<circle cx="380" cy="330" r="4" fill="#1baf7a"/>
+<line x1="292" y1="510" x2="380" y2="420" stroke="#d97706" stroke-width="2.5"/>
+<circle cx="380" cy="420" r="4" fill="#d97706"/>
+<line x1="690" y1="235" x2="780" y2="175" stroke="#d03b3b" stroke-width="2.5"/>
+<circle cx="780" cy="175" r="4" fill="#d03b3b"/>
+<line x1="690" y1="345" x2="780" y2="345" stroke="#eb6834" stroke-width="2.5"/>
+<circle cx="780" cy="345" r="4" fill="#eb6834"/>
+<line x1="690" y1="425" x2="780" y2="510" stroke="#0284c7" stroke-width="2.5"/>
+<circle cx="780" cy="510" r="4" fill="#0284c7"/>
+</svg>

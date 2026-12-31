@@ -1,0 +1,15 @@
+{
+  "name": "guild-feeder-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local ESP32 hardware simulator & E2E verification harness for Maker Guild Project #26 Pet Feeder",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "start": "node --experimental-strip-types src/server.ts",
+    "test:api": "node --experimental-strip-types --test tests/api.test.ts"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

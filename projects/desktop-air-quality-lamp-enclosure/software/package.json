@@ -1,0 +1,12 @@
+{
+  "name": "myco-airlight-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency built-in Web Dashboard for Myco AirLight ESP32-C3",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/mock-server.mjs",
+    "test:e2e": "node tests/e2e.mjs"
+  }
+}

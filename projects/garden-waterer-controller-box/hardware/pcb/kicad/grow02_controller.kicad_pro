@@ -1,0 +1,47 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.1
+      }
+    }
+  },
+  "meta": {
+    "filename": "grow02_controller.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25
+      },
+      {
+        "name": "Power_12V",
+        "clearance": 0.35,
+        "track_width": 1.2
+      }
+    ]
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "meta": {
+      "version": 1
+    }
+  },
+  "sheets": [
+    [
+      "842d73a5-7d95-5b0d-820b-523e2013c415",
+      "Root"
+    ],
+    [
+      "04cd2476-c62b-526a-a60a-3961b6439cfe",
+      "MCU & Solar Power (28x51mm)"
+    ],
+    [
+      "75da675c-5641-51cf-8f85-362ac5a5e212",
+      "4-Ch Solenoid Driver (50x36mm)"
+    ]
+  ]
+}

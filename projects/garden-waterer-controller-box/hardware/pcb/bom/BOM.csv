@@ -1,0 +1,87 @@
+Designator,Qty,Value,Footprint,MPN,LCSC_Part,Description,Unit_CNY,Ext_CNY,Board
+C1,1,47uF_25V,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,ECA-1EM470,C134799,12V Input Bulk Electrolytic Capacitor 47uF 25V,0.25,0.25,mcu_power
+C10,1,100nF,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C14663,Wake Button Hardware Debounce 100nF,0.02,0.02,mcu_power
+C11,1,100nF,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C14663,Soil Ch1 ADC Filter Cap 100nF,0.02,0.02,mcu_power
+C12,1,100nF,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C14663,Soil Ch2 ADC Filter Cap 100nF,0.02,0.02,mcu_power
+C13,1,100nF,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C14663,Soil Ch3 ADC Filter Cap 100nF,0.02,0.02,mcu_power
+C14,1,100nF,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C14663,Soil Ch4 ADC Filter Cap 100nF,0.02,0.02,mcu_power
+C15,1,100nF,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C14663,VBAT ADC Smoothing Capacitor 100nF,0.02,0.02,mcu_power
+C16,1,470uF_25V,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,ECA-1EM471,C134832,12V Solenoid Surge Bulk Capacitor 470uF 25V,0.45,0.45,valve_driver
+C17,1,100nF_50V,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C14663,12V Driver Board High-Freq Decoupling 100nF,0.02,0.02,valve_driver
+C18,1,100nF,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C14663,CH340C V3 Internal Regulator Decoupling 100nF,0.02,0.02,mcu_power
+C2,1,100nF_50V,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C14663,12V Input Ceramic Decoupling Capacitor 100nF 50V,0.02,0.02,mcu_power
+C3,1,100nF_25V,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C14663,Buck Bootstrap Capacitor 100nF 0603,0.02,0.02,mcu_power
+"C4,C5",2,22uF_10V,Capacitor_SMD:C_0805_2012Metric,CL21A226MPQNNNE,C45783,3.3V Buck Output Ceramic Capacitor 22uF 10V,0.12,0.24,mcu_power
+C6,1,10uF_25V,Capacitor_SMD:C_0805_2012Metric,CL21A106KAYNNNE,C15850,Buck Input Ceramic Capacitor 10uF 25V 0805,0.08,0.08,mcu_power
+C7,1,10uF_10V,Capacitor_SMD:C_0805_2012Metric,CL21A106KAYNNNE,C15850,ESP32 3.3V Bulk Decoupling 10uF,0.08,0.08,mcu_power
+C8,1,100nF,Capacitor_SMD:C_0603_1608Metric,CL10B104KB8NNNC,C14663,ESP32 3.3V High-Freq Decoupling 100nF,0.02,0.02,mcu_power
+C9,1,1uF,Capacitor_SMD:C_0603_1608Metric,CL10A105KB8NNNC,C15849,ESP32 EN Power-On Reset Delay Cap 1uF,0.02,0.02,mcu_power
+D1,1,SS34,Diode_SMD:D_SMA,SS34,C8678,Ch1 Solenoid Flyback Schottky Diode 40V 3A SMA,0.16,0.16,valve_driver
+D2,1,SS34,Diode_SMD:D_SMA,SS34,C8678,Ch2 Solenoid Flyback Schottky Diode 40V 3A SMA,0.16,0.16,valve_driver
+D3,1,SS34,Diode_SMD:D_SMA,SS34,C8678,Ch3 Solenoid Flyback Schottky Diode 40V 3A SMA,0.16,0.16,valve_driver
+D4,1,SS34,Diode_SMD:D_SMA,SS34,C8678,Ch4 Solenoid Flyback Schottky Diode 40V 3A SMA,0.16,0.16,valve_driver
+D5,1,SS54,Diode_SMD:D_SMC,SS54,C22452,Schottky Reverse-Polarity Diode 40V 5A SMC,0.32,0.32,mcu_power
+D6,1,SMBJ15A,Diode_SMD:D_SMB,SMBJ15A,C115091,TVS Surge Protection Diode 15V 600W SMB,0.38,0.38,mcu_power
+D7,1,LED_GREEN,LED_SMD:LED_0805_2012Metric,17-215/G6C-BM1N2B/3T,C2297,System/WiFi Status LED Green 0805 (lid visible),0.08,0.08,mcu_power
+D8,1,SS34,Diode_SMD:D_SMA,SS34,C8678,USB 5V OR-ing Schottky Diode 40V 3A SMA,0.16,0.16,mcu_power
+D9,1,SS34,Diode_SMD:D_SMA,SS34,C8678,12V Buck OR-ing Schottky Diode 40V 3A SMA,0.16,0.16,mcu_power
+F1,1,3A_16V_PTC,Fuse:Fuse_1812_4532Metric,SMD1812P300TF/16,C70072,Resettable PTC Fuse 3A 16V 1812,0.45,0.45,mcu_power
+J1,1,DC_12V_IN,Connector_BarrelJack:BarrelJack_PanelMount_8mm,DC-022B-8mm,C431234,12V DC Panel Barrel Jack (GROW-02 R1 Ø8.4mm port),1.20,1.20,mcu_power
+J10,1,VALVE_3_12V,TerminalBlock_Phoenix:TerminalBlock_bornier-2_P5.08mm,KF301-5.0-2P,C8465,Ch3 12V Solenoid Valve Terminal Block 5.08mm 2P,0.42,0.42,valve_driver
+J11,1,VALVE_4_12V,TerminalBlock_Phoenix:TerminalBlock_bornier-2_P5.08mm,KF301-5.0-2P,C8465,Ch4 12V Solenoid Valve Terminal Block 5.08mm 2P,0.42,0.42,valve_driver
+J2,1,USB-C_16P,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,TYPE-C-31-M-12,C165948,USB-C 16P Receptacle (wires to GROW-02 R1 panel USB-C),0.85,0.85,mcu_power
+J3,1,SOIL_SENSORS_4CH,Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical,B6B-XH-A,C158037,4-Channel Capacitive Soil Sensor Header (XH2.54 6P),0.35,0.35,mcu_power
+J4,1,RAIN_SENSE,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,B2B-XH-A,C157990,Optional Rain/Float Dry-Contact Sensor Header,0.18,0.18,mcu_power
+J5,1,I2C_EXP,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,B4B-XH-A,C158012,I2C Expansion Header (DS3231 / BME280 / INA219),0.25,0.25,mcu_power
+J6,1,TO_VALVE_DRV,Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical,B6B-XH-A,C158037,Inter-Board Harness to 4-Ch Valve Driver Board,0.35,0.35,mcu_power
+J7,1,FROM_MCU_BOARD,Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical,B6B-XH-A,C158037,Inter-Board Input from MCU Carrier Board,0.35,0.35,valve_driver
+J8,1,VALVE_1_12V,TerminalBlock_Phoenix:TerminalBlock_bornier-2_P5.08mm,KF301-5.0-2P,C8465,Ch1 12V Solenoid Valve Terminal Block 5.08mm 2P,0.42,0.42,valve_driver
+J9,1,VALVE_2_12V,TerminalBlock_Phoenix:TerminalBlock_bornier-2_P5.08mm,KF301-5.0-2P,C8465,Ch2 12V Solenoid Valve Terminal Block 5.08mm 2P,0.42,0.42,valve_driver
+L1,1,4.7uH_3A,Inductor_SMD:L_4020,NR4018T4R7M,C167220,Shielded Power Inductor 4.7uH 3A SMD,0.65,0.65,mcu_power
+LED1,1,LED_BLUE,LED_SMD:LED_0805_2012Metric,17-215/BHC-AN1P2/3T,C2293,Ch1 Valve Active Indicator LED Blue 0805 (lid visible),0.08,0.08,valve_driver
+LED2,1,LED_BLUE,LED_SMD:LED_0805_2012Metric,17-215/BHC-AN1P2/3T,C2293,Ch2 Valve Active Indicator LED Blue 0805 (lid visible),0.08,0.08,valve_driver
+LED3,1,LED_BLUE,LED_SMD:LED_0805_2012Metric,17-215/BHC-AN1P2/3T,C2293,Ch3 Valve Active Indicator LED Blue 0805 (lid visible),0.08,0.08,valve_driver
+LED4,1,LED_BLUE,LED_SMD:LED_0805_2012Metric,17-215/BHC-AN1P2/3T,C2293,Ch4 Valve Active Indicator LED Blue 0805 (lid visible),0.08,0.08,valve_driver
+Q1,1,AOD4184A,Package_TO_SOT_SMD:TO-252-2,AOD4184A,C79563,Ch1 Low-Side Solenoid N-MOSFET 40V 50A DPAK,0.55,0.55,valve_driver
+Q2,1,AOD4184A,Package_TO_SOT_SMD:TO-252-2,AOD4184A,C79563,Ch2 Low-Side Solenoid N-MOSFET 40V 50A DPAK,0.55,0.55,valve_driver
+Q3,1,AOD4184A,Package_TO_SOT_SMD:TO-252-2,AOD4184A,C79563,Ch3 Low-Side Solenoid N-MOSFET 40V 50A DPAK,0.55,0.55,valve_driver
+Q4,1,AOD4184A,Package_TO_SOT_SMD:TO-252-2,AOD4184A,C79563,Ch4 Low-Side Solenoid N-MOSFET 40V 50A DPAK,0.55,0.55,valve_driver
+Q5,1,2N7002,Package_TO_SOT_SMD:SOT-23,2N7002,C8545,Sensor High-Side Switch Driver N-MOSFET SOT-23,0.08,0.08,mcu_power
+Q6,1,AO3401A,Package_TO_SOT_SMD:SOT-23,AO3401A,C15127,High-Side Sensor Power Load Switch P-MOSFET 30V 4A,0.14,0.14,mcu_power
+Q7,1,MMBT3904,Package_TO_SOT_SMD:SOT-23,MMBT3904,C20526,ESP32 Auto-Reset NPN Transistor (EN),0.06,0.06,mcu_power
+Q8,1,MMBT3904,Package_TO_SOT_SMD:SOT-23,MMBT3904,C20526,ESP32 Auto-Reset NPN Transistor (IO0),0.06,0.06,mcu_power
+R1,1,10k,Resistor_SMD:R_0603_1608Metric,0603WAF1002T5E,C25804,ESP32 EN Pull-up Resistor 10k 0603,0.01,0.01,mcu_power
+R10,1,1k,Resistor_SMD:R_0603_1608Metric,0603WAF1001T5E,C21190,Soil Ch1 ADC RC Filter Resistor 1k,0.01,0.01,mcu_power
+R11,1,1k,Resistor_SMD:R_0603_1608Metric,0603WAF1001T5E,C21190,Soil Ch2 ADC RC Filter Resistor 1k,0.01,0.01,mcu_power
+R12,1,1k,Resistor_SMD:R_0603_1608Metric,0603WAF1001T5E,C21190,Soil Ch3 ADC RC Filter Resistor 1k,0.01,0.01,mcu_power
+R13,1,1k,Resistor_SMD:R_0603_1608Metric,0603WAF1001T5E,C21190,Soil Ch4 ADC RC Filter Resistor 1k,0.01,0.01,mcu_power
+R14,1,100k_1%,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,VBAT 12V Divider Top Resistor 100k 1%,0.01,0.01,mcu_power
+R15,1,22k_1%,Resistor_SMD:R_0603_1608Metric,0603WAF2202T5E,C31850,VBAT 12V Divider Bottom Resistor 22k 1%,0.01,0.01,mcu_power
+R16,1,10k,Resistor_SMD:R_0603_1608Metric,0603WAF1002T5E,C25804,Rain Sensor Pull-up Resistor 10k,0.01,0.01,mcu_power
+R17,1,4.7k,Resistor_SMD:R_0603_1608Metric,0603WAF4701T5E,C23162,I2C SDA Pull-up Resistor 4.7k,0.01,0.01,mcu_power
+R18,1,4.7k,Resistor_SMD:R_0603_1608Metric,0603WAF4701T5E,C23162,I2C SCL Pull-up Resistor 4.7k,0.01,0.01,mcu_power
+R19,1,100R,Resistor_SMD:R_0603_1608Metric,0603WAF1000T5E,C22775,Ch1 MOSFET Gate Series Resistor 100R,0.01,0.01,valve_driver
+R2,1,10k,Resistor_SMD:R_0603_1608Metric,0603WAF1002T5E,C25804,Wake Button Pull-up Resistor 10k,0.01,0.01,mcu_power
+R20,1,100R,Resistor_SMD:R_0603_1608Metric,0603WAF1000T5E,C22775,Ch2 MOSFET Gate Series Resistor 100R,0.01,0.01,valve_driver
+R21,1,100R,Resistor_SMD:R_0603_1608Metric,0603WAF1000T5E,C22775,Ch3 MOSFET Gate Series Resistor 100R,0.01,0.01,valve_driver
+R22,1,100R,Resistor_SMD:R_0603_1608Metric,0603WAF1000T5E,C22775,Ch4 MOSFET Gate Series Resistor 100R,0.01,0.01,valve_driver
+R23,1,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,Ch1 MOSFET Gate Pulldown 100k (Fail-Safe OFF),0.01,0.01,valve_driver
+R24,1,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,Ch2 MOSFET Gate Pulldown 100k (Fail-Safe OFF),0.01,0.01,valve_driver
+R25,1,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,Ch3 MOSFET Gate Pulldown 100k (Fail-Safe OFF),0.01,0.01,valve_driver
+R26,1,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,Ch4 MOSFET Gate Pulldown 100k (Fail-Safe OFF),0.01,0.01,valve_driver
+R27,1,2.2k,Resistor_SMD:R_0603_1608Metric,0603WAF2201T5E,C4190,Ch1 Active LED Current Resistor 2.2k (12V),0.01,0.01,valve_driver
+R28,1,2.2k,Resistor_SMD:R_0603_1608Metric,0603WAF2201T5E,C4190,Ch2 Active LED Current Resistor 2.2k (12V),0.01,0.01,valve_driver
+R29,1,2.2k,Resistor_SMD:R_0603_1608Metric,0603WAF2201T5E,C4190,Ch3 Active LED Current Resistor 2.2k (12V),0.01,0.01,valve_driver
+R3,1,1k,Resistor_SMD:R_0603_1608Metric,0603WAF1001T5E,C21190,Status LED Current Limiting Resistor 1k,0.01,0.01,mcu_power
+R30,1,2.2k,Resistor_SMD:R_0603_1608Metric,0603WAF2201T5E,C4190,Ch4 Active LED Current Resistor 2.2k (12V),0.01,0.01,valve_driver
+R4,1,5.1k,Resistor_SMD:R_0603_1608Metric,0603WAF5101T5E,C23186,USB-C CC1 Pulldown 5.1k,0.01,0.01,mcu_power
+R5,1,5.1k,Resistor_SMD:R_0603_1608Metric,0603WAF5101T5E,C23186,USB-C CC2 Pulldown 5.1k,0.01,0.01,mcu_power
+R6,1,10k,Resistor_SMD:R_0603_1608Metric,0603WAF1002T5E,C25804,Auto-Reset Q7 Base Resistor 10k,0.01,0.01,mcu_power
+R7,1,10k,Resistor_SMD:R_0603_1608Metric,0603WAF1002T5E,C25804,Auto-Reset Q8 Base Resistor 10k,0.01,0.01,mcu_power
+R8,1,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,Sensor Power Enable Pulldown 100k,0.01,0.01,mcu_power
+R9,1,100k,Resistor_SMD:R_0603_1608Metric,0603WAF1003T5E,C25803,P-MOSFET Gate Pull-up 100k (default OFF),0.01,0.01,mcu_power
+SW1,1,SW_RESET,Button_Switch_SMD:SW_SPST_TL3342,TS-1187A-B-A-B,C318884,Tactile Reset Switch SMD,0.15,0.15,mcu_power
+SW2,1,SW_WAKE_CFG,Button_Switch_SMD:SW_SPST_TL3342,TS-1187A-B-A-B,C318884,EXT0 Deep-Sleep Wake & 3s WiFi Config Button,0.15,0.15,mcu_power
+U1,1,ESP32-WROOM-32E-N4,RF_Module:ESP32-WROOM-32,ESP32-WROOM-32E-N4,C701341,ESP32 WiFi/BT Dual-Core MCU Module 4MB Flash,14.50,14.50,mcu_power
+U2,1,AP63203WU-7,Package_TO_SOT_SMD:TSOT-23-6,AP63203WU-7,C2071856,3.8-32V to 3.3V 2A Low-Iq (22uA) Buck Regulator,2.40,2.40,mcu_power
+U3,1,CH340C,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,CH340C,C84681,"USB-to-UART Bridge IC (VBUS-only powered, 0uA in sleep)",2.20,2.20,mcu_power

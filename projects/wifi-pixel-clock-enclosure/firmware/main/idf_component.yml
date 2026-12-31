@@ -1,0 +1,6 @@
+## ESP-IDF Component Manager Manifest for GUILD 16 Pixel Clock
+dependencies:
+  idf:
+    version: ">=5.1.0"
+  espressif/mdns:
+    version: "^1.4.0"

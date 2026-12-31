@@ -1,0 +1,44 @@
+# Default configuration for Maker Guild #27 Smart Doorbell (AI-Thinker ESP32-CAM)
+CONFIG_IDF_TARGET="esp32"
+
+# Flash & Partition Table (4MB SPI Flash)
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+
+# PSRAM (required for OV2640 SVGA/VGA JPEG buffers + WiFi + HTTP + I2S)
+# NOTE: Reserves GPIO16 (CS) and GPIO17 (CLK) on AI-Thinker ESP32-CAM.
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_QUAD=y
+CONFIG_SPIRAM_SPEED_80M=y
+CONFIG_SPIRAM_USE_MALLOC=y
+CONFIG_SPIRAM_TRY_ALLOCATE_WIFI_LWIP=y
+CONFIG_SPIRAM_IGNORE_NOTFOUND=n
+
+# Disable UART0 console in production so GPIO1 (I2S_DOUT) & GPIO3 (I2S_DIN) stay clean
+# For initial bench bring-up without audio daughterboard, override via `idf.py menuconfig`.
+CONFIG_ESP_CONSOLE_NONE=y
+
+# HTTP Server with WebSocket support (for /ws/audio and /ws/events)
+CONFIG_HTTPD_WS_SUPPORT=y
+CONFIG_HTTPD_MAX_REQ_HDR_LEN=1024
+CONFIG_HTTPD_MAX_URI_LEN=512
+
+# TLS Certificate Bundle for HTTPS push notifications (Bark/Telegram/ntfy/ServerChan)
+CONFIG_MBEDTLS_CERTIFICATE_BUNDLE=y
+CONFIG_MBEDTLS_CERTIFICATE_BUNDLE_DEFAULT_FULL=y
+
+# FATFS Long Filename support for SD card visitor event logs
+CONFIG_FATFS_LFN_HEAP=y
+CONFIG_FATFS_MAX_LFN=128
+
+# FreeRTOS & WiFi tuning
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+CONFIG_ESP_WIFI_SOFTAP_SUPPORT=y
+CONFIG_LWIP_MAX_SOCKETS=14
+CONFIG_LWIP_SO_REUSE=y
+
+# Camera driver
+CONFIG_CAMERA_CORE0=y
+CONFIG_OV2640_SUPPORT=y

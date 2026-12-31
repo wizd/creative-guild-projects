@@ -1,0 +1,74 @@
+menu "R150 Modular Robot Configuration"
+
+    choice R150_MOTOR_DRIVER_TYPE
+        prompt "Motor H-Bridge Driver IC"
+        default R150_MOTOR_DRIVER_DRV8833
+        help
+            Select the dual H-bridge driver connected to the ESP32.
+            DRV8833 is the default populated on the custom R150 PCB.
+            L298N is supported for breadboard / off-the-shelf module builds.
+
+        config R150_MOTOR_DRIVER_DRV8833
+            bool "DRV8833 (2-PWM per channel + nSLEEP + nFAULT)"
+
+        config R150_MOTOR_DRIVER_L298N
+            bool "L298N (ENA/ENB PWM + IN1/IN2 direction)"
+    endchoice
+
+    config R150_ENCODER_TICKS_PER_REV
+        int "Encoder quadrature ticks per output wheel revolution"
+        default 2800
+        range 16 100000
+        help
+            N20 Hall encoder default: 7 PPR * 100:1 gearbox * 4x quadrature = 2800 ticks/rev.
+
+    config R150_MAX_LINEAR_SPEED_MM_S
+        int "Maximum linear speed (mm/s)"
+        default 450
+        range 50 1500
+
+    config R150_MAX_ANGULAR_SPEED_MDEG_S
+        int "Maximum angular speed (milli-rad/s)"
+        default 3000
+        range 500 10000
+
+    config R150_IR_USE_PCF8574
+        bool "Read 5-ch IR line array & side IR via on-board PCF8574T (I2C 0x20)"
+        default y
+        help
+            Uses U5 (PCF8574T) on I2C0 so SPI/UART expansion pins remain dedicated.
+            Disable only for breadboard builds using direct GPIO 3-ch line sensors.
+
+    config R150_IR_LINE_ACTIVE_LOW
+        bool "IR line sensor reads LOW on black line"
+        default n
+        help
+            Enable if your TCRT5000 module outputs LOW (0) over dark tape.
+            Most comparator boards output HIGH (1) on black line.
+
+    config R150_WIFI_AP_SSID
+        string "SoftAP WiFi SSID"
+        default "R150-Robot"
+
+    config R150_WIFI_AP_PASSWORD
+        string "SoftAP WiFi Password (min 8 chars, empty for open)"
+        default "r150maker32"
+
+    config R150_WIFI_STA_SSID
+        string "Optional Station WiFi SSID (leave blank for AP-only)"
+        default ""
+
+    config R150_WIFI_STA_PASSWORD
+        string "Optional Station WiFi Password"
+        default ""
+
+    config R150_BLE_DEVICE_NAME
+        string "BLE GAP Device Name"
+        default "R150-Bot"
+
+    config R150_WATCHDOG_TIMEOUT_MS
+        int "Manual remote control watchdog timeout (ms)"
+        default 500
+        range 100 5000
+
+endmenu

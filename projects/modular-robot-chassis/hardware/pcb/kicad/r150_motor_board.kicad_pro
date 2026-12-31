@@ -1,0 +1,73 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.15,
+        "copper_line_width": 0.25,
+        "silk_line_width": 0.15
+      },
+      "rules": {
+        "min_clearance": 0.15,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.25,
+        "min_through_hole_diameter": 0.3,
+        "min_track_width": 0.2,
+        "min_via_annular_width": 0.15,
+        "min_via_diameter": 0.6
+      }
+    },
+    "layer_presets": []
+  },
+  "meta": {
+    "filename": "r150_motor_board.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "via_diameter": 0.65,
+        "via_drill": 0.3
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.25,
+        "name": "Power",
+        "pcb_color": "rgba(255, 80, 0, 0.800)",
+        "track_width": 0.6,
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      }
+    ],
+    "netclass_assignments": {
+      "+3V3": "Power",
+      "+5V": "Power",
+      "AISEN": "Power",
+      "BISEN": "Power",
+      "BUCK_SW": "Power",
+      "MOT_L_N": "Power",
+      "MOT_L_P": "Power",
+      "MOT_R_N": "Power",
+      "MOT_R_P": "Power",
+      "VBAT_FUSED": "Power",
+      "VBAT_IN": "Power",
+      "VBAT_PROT": "Power",
+      "VBAT_SW": "Power",
+      "VBUS": "Power"
+    }
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "9300bd42-7ad2-5fba-b44d-15dbb40f23da",
+      "Root"
+    ]
+  ]
+}

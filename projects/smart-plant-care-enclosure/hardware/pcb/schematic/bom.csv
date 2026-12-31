@@ -1,0 +1,25 @@
+Designator,Value,Footprint,Perfboard/THT Alternative,Qty,Purpose,LCSC Hint
+U1,ESP32-C3-MINI-1,RF_Module:ESP32-C3-MINI-1,ESP32-C3 SuperMini breakout (18x24mm),1,Main WiFi/BLE RISC-V MCU (4MB Flash),C2934560
+U2,AMS1117-3.3,Package_TO_SOT_SMD:SOT-223-3_TabPin2,AMS1117-3.3 / HT7333 module,1,5V to 3.3V 800mA LDO regulator,C6186
+Q1,AO3400A,Package_TO_SOT_SMD:SOT-23,IRLZ44N / FQP30N06L (TO-220 logic-level NMOS),1,Low-side 5V water pump MOSFET switch,C20917
+D1,1N5819,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,1N5819 Schottky or 1N4007,1,Pump inductive flyback protection diode,C8598
+D2,LED_Green,LED_THT:LED_D3.0mm,3mm Green LED,1,Status / Lockout heartbeat indicator (GPIO8),C2297
+F1,1A_PPTC,Fuse:Fuse_1206_3216Metric,RXEF110 radial 1A resettable fuse,1,USB-C 5V over-current protection,C369159
+J1,USB_C_5V,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,USB-C 6-pin pigtail breakout (Phase 1 shell),1,5V USB-C power + optional USB D-/D+,C165948
+J2,SOIL_ADC_3P,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,XH2.54-3P (3V3 / GND / AO),1,Capacitive soil moisture sensor v1.2/v2.0,C225514
+J3,DHT22_3P,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,XH2.54-3P (3V3 / DATA / GND),1,DHT22 (AM2302) temp & humidity sensor,C225514
+J4,OLED_I2C_4P,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,1x4 2.54mm female header (GND/3V3/SCL/SDA),1,0.96 inch SSD1306 OLED display (0x3C),C225515
+J5,PUMP_5V_2P,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.54mm_Vertical,XH2.54-2P (+5V / PUMP-),1,5V micro submersible water pump,C157929
+J6,UART_DBG_4P,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,1x4 2.54mm pin header,1,Optional UART0 flash/debug (3V3/GND/TX/RX),C124378
+J7,FLOAT_SW_2P,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,1x2 2.54mm pin header,1,Optional tank low-water float switch (GPIO7),C124375
+SW1,RESET,Button_Switch_THT:SW_PUSH_6mm,6x6mm tactile button,1,Hardware EN reset button,C318884
+SW2,USER_BOOT,Button_Switch_THT:SW_PUSH_6mm,6x6mm tactile button,1,Manual water / 5s factory reset / BOOT (GPIO9),C318884
+"R1,R2",5.1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1/4W 5.1kOhm 1% axial,2,USB-C CC1/CC2 5V PD sink pull-downs,C23186
+"R3,R4,R6,R7,R11",10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1/4W 10kOhm axial,5,"EN/BOOT/DHT22 pull-ups, ADC RC R, MOSFET gate pull-down",C25804
+R5,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1/4W 1kOhm axial,1,Status LED current limiter,C21190
+"R8,R9",4.7k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1/4W 4.7kOhm axial,2,I2C SDA/SCL pull-up resistors,C23162
+R10,220,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1/4W 220Ohm axial,1,MOSFET gate series damping resistor,C22962
+"C1,C3",10uF,Capacitor_THT:CP_Radial_D5.0mm_P2.50mm,10uF 16V electrolytic/ceramic,2,LDO input & output bulk decoupling,C15850
+"C2,C4,C6,C8",100nF,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,0.1uF 50V ceramic (104),4,High-frequency decoupling & ADC RC filter cap,C49678
+C5,1uF,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm,1uF ceramic,1,ESP32-C3 EN power-on reset delay,C28323
+C7,470uF,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,470uF 10V low-ESR electrolytic,1,5V pump startup brownout reservoir,C134738

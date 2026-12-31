@@ -1,20 +1,20 @@
-# #31 物联网鱼缸控制器防水壳体（IP65 目标） / IoT Aquarium Controller Waterproof Enclosure (IP65 Target)
+# #31 物联网鱼缸控制器 / IoT Smart Aquarium Controller
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Creative Guild](https://img.shields.io/badge/Creative%20Guild-guild.vcorp.ai-brightgreen)](https://guild.vcorp.ai)
 
-![IoT Aquarium Controller Waterproof Enclosure (IP65 Target)](docs/images/installed.png)
+![IoT Smart Aquarium Controller](docs/images/base.png)
 
 ## 项目简介 / Overview
 
-- **中文**：130×90×40 mm 鱼缸外侧低压控制器三件式防水壳体（IP65 设计目标），适配 80×60 mm 主板、前四后二共 6 个 PG7 接头、透明整盖与 Ø2.5 mm 端面密封圈，支持平放或吸盘挂载。
-- **English**：130×90×40 mm 3-piece aquarium controller case (IP65 target) for 80×60 mm PCB with 6× PG7 glands, clear top lid, Ø2.5 mm face-seal O-ring, and desk or suction-cup tank mounting.
+- **中文**：全栈物联网鱼缸智能控制器：130×90×40 mm IP65 透明整盖 O 型圈密封壳体，精准适配 80×60 mm KiCad 8 双层控制板（DS18B20 水温、pH 探头、定时光照与加热/过滤继电器保护），附 ESP-IDF 5.x 固件与嘉立创生产包。
+- **English**：Full-stack IoT smart aquarium controller integrating a 130×90×40 mm IP65 gasketed enclosure with an 80×60 mm KiCad 8 2-layer PCB (DS18B20 temp, pH sensing, heater/light/filter control), ESP-IDF 5.x firmware, and JLCPCB Gerber/BOM/CPL.
 
 | 属性 / Field | 信息 / Details |
 |---|---|
 | 类别 / Category | 跨界组合 / Hybrid (`hybrid`) |
-| 难度 / Difficulty | ★★★☆☆ (3/5) |
-| 估算成本 / Est. Cost | ¥12 (PETG + PC 净料估算) |
-| 当前状态 / Status | Phase 1 壳体完成 (6×PG7 穿板孔 + Ø2.5mm 密封圈 + 吸盘壁挂) |
+| 难度 / Difficulty | ★★★★☆ (4/5) |
+| 估算成本 / Est. Cost | ¥110 (IP65 密封壳体 ¥12 + 双层控制器 PCB/元器件 ¥55 + 探头与继电器) |
+| 当前状态 / Status | 完整交付 (IP65 防水壳体 + ESP-IDF 5.x 固件 + KiCad 8 双层 PCB + 嘉立创 Gerber/BOM/CPL) |
 | 组装指南 / Assembly Guide | [docs/assembly-guide.md](docs/assembly-guide.md) |
 | 物料清单 / BOM CSV | [hardware/bom.csv](hardware/bom.csv) |
 | 开源协议 / License | [MIT License](LICENSE) |
@@ -28,8 +28,10 @@
 
 ## 目录与交付文件 / Directory & Deliverables
 
-- `hardware/` — 20 个硬件/模型/纸样/PCB/BOM 文件（详见 [hardware/bom.csv](hardware/bom.csv)）
-- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 4 张高清渲染/图解图片
+- `hardware/` — 45 个硬件/模型/纸样/PCB/BOM 文件（详见 [hardware/bom.csv](hardware/bom.csv)）
+- `firmware/` — 56 个嵌入式固件源码与测试文件
+- `software/` — 2 个配套 Web 应用/模拟器/工具文件
+- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 [固件与 PCB 工程报告](docs/firmware-pcb-guide.md) 及 8 张高清渲染/图解图片
 
 ### 核心文件快速入口 / Quick File Links
 
@@ -49,12 +51,17 @@
 - [`hardware/3d-models/parts/lid.stl`](hardware/3d-models/parts/lid.stl)
 - [`hardware/3d-models/src/finish.py`](hardware/3d-models/src/finish.py)
 - [`hardware/3d-models/src/studio.py`](hardware/3d-models/src/studio.py)
+- [`docs/firmware-pcb-guide.md`](docs/firmware-pcb-guide.md)
 
 ## 预览图集 / Gallery
 
 ![base.png](docs/images/base.png)
 ![installed.png](docs/images/installed.png)
 ![open.png](docs/images/open.png)
+![phase2-dashboard_alarm_dark.png](docs/images/phase2-dashboard_alarm_dark.png)
+![phase2-dashboard_desktop.png](docs/images/phase2-dashboard_desktop.png)
+![phase2-dashboard_mobile.png](docs/images/phase2-dashboard_mobile.png)
+![phase2-enclosure_fit.png](docs/images/phase2-enclosure_fit.png)
 ![sheet.png](docs/images/sheet.png)
 
 ## 协议 / License

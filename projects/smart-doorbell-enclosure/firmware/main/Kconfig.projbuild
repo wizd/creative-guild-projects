@@ -1,0 +1,59 @@
+menu "Maker Guild #27 Smart Doorbell Configuration"
+
+    choice DOORBELL_BOARD_PROFILE
+        prompt "Target Camera Board Profile"
+        default DOORBELL_BOARD_AITHINKER_ESP32_CAM
+        help
+            Select the hardware board profile matching the 40.5 x 27 mm enclosure bay.
+
+        config DOORBELL_BOARD_AITHINKER_ESP32_CAM
+            bool "AI-Thinker ESP32-CAM (OV2640 + 1-bit SDMMC + AW9523B)"
+            help
+                Default profile matching upstream enclosure 20261231-498eb507.
+                Uses 1-bit SDMMC (GPIO14/15/2), full-duplex I2S (GPIO12/13/1/3),
+                and shared I2C (GPIO26/27) to AW9523B on the 46x32mm daughterboard.
+
+        config DOORBELL_BOARD_ESP32S3_CAM
+            bool "ESP32-S3-CAM (OV2640 + Dedicated I2C/I2S GPIOs)"
+            help
+                Optional profile for ESP32-S3-CAM modules sharing the 40.5x27mm footprint.
+    endchoice
+
+    config DOORBELL_DEVICE_NAME
+        string "Default Device Name"
+        default "Guild-Doorbell-27"
+
+    config DOORBELL_MDNS_HOSTNAME
+        string "mDNS Hostname (.local)"
+        default "doorbell"
+
+    config DOORBELL_AP_SSID_PREFIX
+        string "Provisioning SoftAP SSID Prefix"
+        default "Doorbell-Setup"
+
+    config DOORBELL_PIR_COOLDOWN_SEC
+        int "Default PIR Motion Cooldown (seconds)"
+        range 3 300
+        default 15
+
+    config DOORBELL_SD_MAX_EVENTS
+        int "Maximum Visitor Records Stored on SD Card (FIFO)"
+        range 10 2000
+        default 500
+
+    config DOORBELL_SD_MAX_MB
+        int "Maximum Visitor Photo Storage Quota on SD Card (MB)"
+        range 8 4096
+        default 256
+
+    config DOORBELL_DEFAULT_SPEAKER_VOL
+        int "Default Speaker Volume (%)"
+        range 0 100
+        default 75
+
+    config DOORBELL_DEFAULT_LED_BRIGHTNESS
+        int "Default Ring LED Max Brightness (0..255)"
+        range 0 255
+        default 140
+
+endmenu

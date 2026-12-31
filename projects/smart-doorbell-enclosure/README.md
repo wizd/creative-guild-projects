@@ -1,20 +1,20 @@
-# #27 ESP32-CAM 智能门铃壁挂壳体 / ESP32-CAM Smart Doorbell Wall-Mount Enclosure
+# #27 ESP32-CAM 智能门铃 / ESP32-CAM Smart Video Doorbell
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Creative Guild](https://img.shields.io/badge/Creative%20Guild-guild.vcorp.ai-brightgreen)](https://guild.vcorp.ai)
 
-![ESP32-CAM Smart Doorbell Wall-Mount Enclosure](docs/images/finish.png)
+![ESP32-CAM Smart Video Doorbell](docs/images/finish.png)
 
 ## 项目简介 / Overview
 
-- **中文**：90×60×30 mm 三件式壁挂智能门铃外壳（IPX3 设计目标），集成 OV2640 镜头窗、五道喇叭音孔、Ø30 mm 透光大按钮、隔离盲腔挂孔与底部向下 USB-C 口。
-- **English**：90×60×30 mm 3-piece wall-mount doorbell case (IPX3 design target) for ESP32-CAM with OV2640 lens window, speaker grille, Ø30 mm illuminated button, and A4 gasket template.
+- **中文**：开源 ESP32-CAM 智能可视门铃：带遮雨檐与门铃按键的 3D 打印壁挂壳体，完整集成 ESP-IDF 5.x MJPEG 实时视频流、WebSocket 双向语音对讲、SD 卡抓拍、消息推送、KiCad 8 原理图及移动端 Web 面板。
+- **English**：Open-source ESP32-CAM smart video doorbell combining a rain-shielded 3D-printed wall enclosure with ESP-IDF 5.x MJPEG live streaming, WebSocket two-way audio intercom, SD snapshots, KiCad 8 schematic, and responsive web panel.
 
 | 属性 / Field | 信息 / Details |
 |---|---|
-| 类别 / Category | 跨界组合 / Hybrid (`hybrid`) |
-| 难度 / Difficulty | ★★☆☆☆ (2/5) |
-| 估算成本 / Est. Cost | ¥8 (壳体耗材 ~73g) |
-| 当前状态 / Status | Phase 1 壳体完成 (三件式壁挂 + 透光按钮 + A4 密封纸样) |
+| 类别 / Category | 联网服务 / Online Service (`online-service`) |
+| 难度 / Difficulty | ★★★☆☆ (3/5) |
+| 估算成本 / Est. Cost | ¥90 (防雨壁挂壳体 ¥8 + ESP32-CAM + 双向音频与通知系统) |
+| 当前状态 / Status | 完整交付 (CadQuery 防雨壁挂壳体 + ESP-IDF 5.x 视频对讲固件 + KiCad 8 原理图 + Web 面板) |
 | 组装指南 / Assembly Guide | [docs/assembly-guide.md](docs/assembly-guide.md) |
 | 物料清单 / BOM CSV | [hardware/bom.csv](hardware/bom.csv) |
 | 开源协议 / License | [MIT License](LICENSE) |
@@ -29,8 +29,10 @@
 
 ## 目录与交付文件 / Directory & Deliverables
 
-- `hardware/` — 19 个硬件/模型/纸样/PCB/BOM 文件（详见 [hardware/bom.csv](hardware/bom.csv)）
-- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 3 张高清渲染/图解图片
+- `hardware/` — 27 个硬件/模型/纸样/PCB/BOM 文件（详见 [hardware/bom.csv](hardware/bom.csv)）
+- `firmware/` — 34 个嵌入式固件源码与测试文件
+- `software/` — 10 个配套 Web 应用/模拟器/工具文件
+- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 [固件与 PCB 工程报告](docs/firmware-pcb-guide.md) 及 3 张高清渲染/图解图片
 
 ### 核心文件快速入口 / Quick File Links
 
@@ -48,6 +50,9 @@
 - [`hardware/3d-models/parts/rear_shell.stl`](hardware/3d-models/parts/rear_shell.stl)
 - [`hardware/3d-models/src/check_fit.py`](hardware/3d-models/src/check_fit.py)
 - [`hardware/3d-models/template.pdf`](hardware/3d-models/template.pdf)
+- [`hardware/pcb/kicad/guild-doorbell.kicad_sch`](hardware/pcb/kicad/guild-doorbell.kicad_sch)
+- [`hardware/pcb/scripts/generate_kicad_sch.py`](hardware/pcb/scripts/generate_kicad_sch.py)
+- [`docs/firmware-pcb-guide.md`](docs/firmware-pcb-guide.md)
 
 ## 预览图集 / Gallery
 

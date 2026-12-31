@@ -1,20 +1,20 @@
-# #26 小爪 500mL 宠物自动喂食器壳体 / GuildFeeder 500 mL Automatic Pet Feeder Enclosure
+# #26 小爪 宠物自动喂食器 / GuildFeeder Smart Automatic Pet Feeder
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Creative Guild](https://img.shields.io/badge/Creative%20Guild-guild.vcorp.ai-brightgreen)](https://guild.vcorp.ai)
 
-![GuildFeeder 500 mL Automatic Pet Feeder Enclosure](docs/images/cover.png)
+![GuildFeeder Smart Automatic Pet Feeder](docs/images/cover.png)
 
 ## 项目简介 / Overview
 
-- **中文**：160×104×206 mm、500 mL 料斗容积的宠物干粮自动喂食器壳体，SG90 驱动水平计量门片 + 可拆清洗滑道与 Ø90 mm 碗位，7 件独立 PETG 打印件。
-- **English**：500 mL dry-food pet feeder mechanical enclosure (7 printable PETG parts) with SG90 horizontal dosing gate, removable washable chute, and Ø90 mm bowl seat.
+- **中文**：小爪 500 mL 联网智能宠物自动喂食器：防卡粮斜坡粮仓与舵机闸门 3D 打印结构，配合 ESP-IDF 5.x 定时喂食/红外落粮防堵检测/NVS 日志固件、嵌入式 Web 控制面板及 KiCad 8 原理图与 Node.js 模拟器。
+- **English**：GuildFeeder 500 mL connected automatic pet feeder pairing a jam-resistant 3D-printed hopper and servo gate with ESP-IDF 5.x scheduled feeding & IR drop-detection firmware, web console, KiCad 8 schematic, and Node.js simulator.
 
 | 属性 / Field | 信息 / Details |
 |---|---|
-| 类别 / Category | 跨界组合 / Hybrid (`hybrid`) |
+| 类别 / Category | 联网服务 / Online Service (`online-service`) |
 | 难度 / Difficulty | ★★★☆☆ (3/5) |
-| 估算成本 / Est. Cost | ¥15 (PETG 耗材 ~376g) |
-| 当前状态 / Status | Phase 1 壳体完成 (7 件 PETG 机械件 + 3 盘分色 3MF) |
+| 估算成本 / Est. Cost | ¥80 (500 mL 3D 打印粮仓壳体 ¥15 + ESP32 + 舵机 + 红外落粮检测) |
+| 当前状态 / Status | 完整交付 (CadQuery 500mL 粮仓壳体 + ESP-IDF 5.x 固件 + KiCad 8 原理图 + Web 调度台) |
 | 组装指南 / Assembly Guide | [docs/assembly-guide.md](docs/assembly-guide.md) |
 | 物料清单 / BOM CSV | [hardware/bom.csv](hardware/bom.csv) |
 | 开源协议 / License | [MIT License](LICENSE) |
@@ -28,8 +28,10 @@
 
 ## 目录与交付文件 / Directory & Deliverables
 
-- `hardware/` — 33 个硬件/模型/纸样/PCB/BOM 文件（详见 [hardware/bom.csv](hardware/bom.csv)）
-- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 4 张高清渲染/图解图片
+- `hardware/` — 42 个硬件/模型/纸样/PCB/BOM 文件（详见 [hardware/bom.csv](hardware/bom.csv)）
+- `firmware/` — 53 个嵌入式固件源码与测试文件
+- `software/` — 5 个配套 Web 应用/模拟器/工具文件
+- `docs/` — [组装与制造指南](docs/assembly-guide.md) 及 [固件与 PCB 工程报告](docs/firmware-pcb-guide.md) 及 4 张高清渲染/图解图片
 
 ### 核心文件快速入口 / Quick File Links
 
@@ -49,9 +51,7 @@
 - [`hardware/3d-models/parts/collar.3mf`](hardware/3d-models/parts/collar.3mf)
 - [`hardware/3d-models/parts/collar.step`](hardware/3d-models/parts/collar.step)
 - [`hardware/3d-models/parts/collar.stl`](hardware/3d-models/parts/collar.stl)
-- [`hardware/3d-models/parts/hopper.3mf`](hardware/3d-models/parts/hopper.3mf)
-- [`hardware/3d-models/parts/hopper.step`](hardware/3d-models/parts/hopper.step)
-- … 以及其余 11 个零件/工程文件（请浏览 `hardware/` 目录）
+- [`docs/firmware-pcb-guide.md`](docs/firmware-pcb-guide.md)
 
 ## 预览图集 / Gallery
 

@@ -1,0 +1,12 @@
+idf_component_register(
+    SRCS
+        "src/matrix_map.c"
+        "src/power_limiter.c"
+        "src/pixel_font.c"
+        "src/clock_render.c"
+        "src/pixel_anim.c"
+        "src/custom_pattern.c"
+        "src/config_codec.c"
+    INCLUDE_DIRS
+        "include"
+)

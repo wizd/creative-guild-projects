@@ -1,0 +1,22 @@
+#ifndef MOCK_SDKCONFIG_H
+#define MOCK_SDKCONFIG_H
+
+#define CONFIG_FEEDER_SERVO_GPIO          18
+#define CONFIG_FEEDER_BUTTON_GPIO         27
+#define CONFIG_FEEDER_IR_DO_GPIO          35
+#define CONFIG_FEEDER_IR_AO_GPIO          34
+#define CONFIG_FEEDER_LED_STATUS_GPIO     25
+#define CONFIG_FEEDER_LED_ALERT_GPIO      26
+#define CONFIG_FEEDER_BUZZER_GPIO         19
+
+#define CONFIG_FEEDER_SERVO_CLOSED_DEG    0
+#define CONFIG_FEEDER_SERVO_OPEN_DEG      80
+#define CONFIG_FEEDER_PORTION_MS          650
+#define CONFIG_FEEDER_GRAMS_PER_PORTION   10
+
+#define CONFIG_FEEDER_AP_SSID_PREFIX      "GuildFeeder"
+#define CONFIG_FEEDER_NTP_SERVER_1        "ntp.aliyun.com"
+#define CONFIG_FEEDER_NTP_SERVER_2        "pool.ntp.org"
+#define CONFIG_FEEDER_DEFAULT_TZ          "CST-8"
+
+#endif

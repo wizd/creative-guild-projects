@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1128" height="798" viewBox="0 0 297.0 210.0">
+<rect width="100%" height="100%" fill="#fcfdfb"/>
+<rect x="6" y="6" width="285.0" height="198.0" fill="none" stroke="#14766f" stroke-width="0.6"/>
+<rect x="182.0" y="188.0" width="109" height="16" fill="#eef6f5" stroke="#14766f" stroke-width="0.4"/>
+<text x="185.0" y="196.0" font-family="sans-serif" font-size="3.0" font-weight="bold" fill="#0f2523">GROW-02 Remote Garden Waterer - Top-Level Architecture</text>
+<text x="185.0" y="201.0" font-family="sans-serif" font-size="2.2" fill="#516b68">Maker Guild #28 · GROW-02 R1.0 · KiCad 8 Schematic · MIT</text>
+<rect x="30.48" y="50.8" width="81.28" height="76.2" rx="1.5" fill="#dff2ef" stroke="#14766f" stroke-width="0.6"/>
+<text x="32.480000000000004" y="48.8" font-family="sans-serif" font-size="3.2" font-weight="bold" fill="#0f2523">MCU &amp; Solar Power (28x51mm)</text>
+<text x="32.480000000000004" y="131.5" font-family="monospace" font-size="2.5" fill="#516b68">sheet_mcu_power.kicad_sch</text>
+<circle cx="111.76" cy="60.96" r="0.8" fill="#14766f"/>
+<text x="109.76" y="61.86" text-anchor="end" font-family="monospace" font-size="2.3" fill="#0f2523">+12V_PROT</text>
+<circle cx="111.76" cy="71.12" r="0.8" fill="#14766f"/>
+<text x="109.76" y="72.02000000000001" text-anchor="end" font-family="monospace" font-size="2.3" fill="#0f2523">GND</text>
+<circle cx="111.76" cy="81.28" r="0.8" fill="#14766f"/>
+<text x="109.76" y="82.18" text-anchor="end" font-family="monospace" font-size="2.3" fill="#0f2523">VALVE_1_OUT</text>
+<circle cx="111.76" cy="91.44" r="0.8" fill="#14766f"/>
+<text x="109.76" y="92.34" text-anchor="end" font-family="monospace" font-size="2.3" fill="#0f2523">VALVE_2_OUT</text>
+<circle cx="111.76" cy="101.6" r="0.8" fill="#14766f"/>
+<text x="109.76" y="102.5" text-anchor="end" font-family="monospace" font-size="2.3" fill="#0f2523">VALVE_3_OUT</text>
+<circle cx="111.76" cy="111.76" r="0.8" fill="#14766f"/>
+<text x="109.76" y="112.66000000000001" text-anchor="end" font-family="monospace" font-size="2.3" fill="#0f2523">VALVE_4_OUT</text>
+<rect x="177.8" y="50.8" width="81.28" height="76.2" rx="1.5" fill="#dff2ef" stroke="#14766f" stroke-width="0.6"/>
+<text x="179.8" y="48.8" font-family="sans-serif" font-size="3.2" font-weight="bold" fill="#0f2523">4-Ch Solenoid Driver (50x36mm)</text>
+<text x="179.8" y="131.5" font-family="monospace" font-size="2.5" fill="#516b68">sheet_valve_driver.kicad_sch</text>
+<circle cx="177.8" cy="60.96" r="0.8" fill="#14766f"/>
+<text x="179.8" y="61.86" text-anchor="start" font-family="monospace" font-size="2.3" fill="#0f2523">+12V_PROT</text>
+<circle cx="177.8" cy="71.12" r="0.8" fill="#14766f"/>
+<text x="179.8" y="72.02000000000001" text-anchor="start" font-family="monospace" font-size="2.3" fill="#0f2523">GND</text>
+<circle cx="177.8" cy="81.28" r="0.8" fill="#14766f"/>
+<text x="179.8" y="82.18" text-anchor="start" font-family="monospace" font-size="2.3" fill="#0f2523">VALVE_1_OUT</text>
+<circle cx="177.8" cy="91.44" r="0.8" fill="#14766f"/>
+<text x="179.8" y="92.34" text-anchor="start" font-family="monospace" font-size="2.3" fill="#0f2523">VALVE_2_OUT</text>
+<circle cx="177.8" cy="101.6" r="0.8" fill="#14766f"/>
+<text x="179.8" y="102.5" text-anchor="start" font-family="monospace" font-size="2.3" fill="#0f2523">VALVE_3_OUT</text>
+<circle cx="177.8" cy="111.76" r="0.8" fill="#14766f"/>
+<text x="179.8" y="112.66000000000001" text-anchor="start" font-family="monospace" font-size="2.3" fill="#0f2523">VALVE_4_OUT</text>
+<line x1="111.76" y1="60.96" x2="177.8" y2="60.96" stroke="#0e7490" stroke-width="0.35"/>
+<line x1="111.76" y1="71.12" x2="177.8" y2="71.12" stroke="#0e7490" stroke-width="0.35"/>
+<line x1="111.76" y1="81.28" x2="177.8" y2="81.28" stroke="#0e7490" stroke-width="0.35"/>
+<line x1="111.76" y1="91.44" x2="177.8" y2="91.44" stroke="#0e7490" stroke-width="0.35"/>
+<line x1="111.76" y1="101.6" x2="177.8" y2="101.6" stroke="#0e7490" stroke-width="0.35"/>
+<line x1="111.76" y1="111.76" x2="177.8" y2="111.76" stroke="#0e7490" stroke-width="0.35"/>
+<circle cx="144.78" cy="59.69" r="0.45" fill="#b91c1c"/>
+<text x="145.58" y="60.29" text-anchor="start" font-family="monospace" font-size="1.65" fill="#b91c1c">+12V_PROT</text>
+<circle cx="144.78" cy="69.85" r="0.45" fill="#374151"/>
+<text x="145.58" y="70.45" text-anchor="start" font-family="monospace" font-size="1.65" fill="#374151">GND</text>
+<circle cx="144.78" cy="80.01" r="0.45" fill="#0f766e"/>
+<text x="145.58" y="80.61" text-anchor="start" font-family="monospace" font-size="1.65" fill="#0f766e">VALVE_1_OUT</text>
+<circle cx="144.78" cy="90.17" r="0.45" fill="#0f766e"/>
+<text x="145.58" y="90.77" text-anchor="start" font-family="monospace" font-size="1.65" fill="#0f766e">VALVE_2_OUT</text>
+<circle cx="144.78" cy="100.33" r="0.45" fill="#0f766e"/>
+<text x="145.58" y="100.93" text-anchor="start" font-family="monospace" font-size="1.65" fill="#0f766e">VALVE_3_OUT</text>
+<circle cx="144.78" cy="110.49" r="0.45" fill="#0f766e"/>
+<text x="145.58" y="111.09" text-anchor="start" font-family="monospace" font-size="1.65" fill="#0f766e">VALVE_4_OUT</text>
+<text x="30.48" y="25.40" font-family="sans-serif" font-size="2.7" font-weight="bold" fill="#14766f">GROW-02 Remote Garden Waterer - Dual-Board Modular Architecture</text>
+<text x="30.48" y="33.02" font-family="sans-serif" font-size="2.7" font-weight="bold" fill="#14766f">Enclosure Fitment: GROW-02 R1 (120x80x50mm IP54 DIN Box, 20261231-0cae89b6)</text>
+<text x="30.48" y="147.32" font-family="sans-serif" font-size="2.7" font-weight="bold" fill="#14766f">Inter-board Harness: JST-XH 6-Pin (J6 &lt;-&gt; J7) carrying +12V_PROT, GND, VALVE_1..4_OUT</text>
+<text x="30.48" y="157.48" font-family="sans-serif" font-size="2.7" font-weight="bold" fill="#14766f">Solar Low-Power Budget: Deep Sleep ~40-150uA (AP63203 Iq=22uA, CH340C VBUS-only, AO3401A gated sensors)</text>
+</svg>

@@ -1,0 +1,92 @@
+menu "GuildFeeder #26 Configuration"
+
+    menu "Hardware Pinout"
+        config FEEDER_SERVO_GPIO
+            int "SG90 Servo PWM GPIO (LEDC)"
+            range 0 33
+            default 18
+            help
+                GPIO driving SG90 signal pin via 330R series resistor and 10kR pulldown.
+
+        config FEEDER_BUTTON_GPIO
+            int "Manual Feed Button GPIO (Active-Low)"
+            range 0 39
+            default 27
+            help
+                Physical tactile switch GPIO. Short press feeds; 5s long press starts WiFi AP mode.
+
+        config FEEDER_IR_DO_GPIO
+            int "IR Low-Food Digital Input GPIO"
+            range 0 39
+            default 35
+            help
+                Digital comparator output from IR sensor module (3.3V logic).
+
+        config FEEDER_IR_AO_GPIO
+            int "IR Low-Food Analog Input GPIO (ADC1)"
+            range 32 39
+            default 34
+            help
+                Analog IR sensor pin on ADC1 (GPIO34 = ADC1_CH6), safe to read while WiFi is active.
+
+        config FEEDER_LED_STATUS_GPIO
+            int "Status LED GPIO (Teal/Green)"
+            range 0 33
+            default 25
+
+        config FEEDER_LED_ALERT_GPIO
+            int "Low-Food Alert LED GPIO (Amber/Red)"
+            range 0 33
+            default 26
+
+        config FEEDER_BUZZER_GPIO
+            int "Optional Active Buzzer GPIO (-1 to disable)"
+            range -1 33
+            default 19
+    endmenu
+
+    menu "Mechanical & Servo Defaults"
+        config FEEDER_SERVO_CLOSED_DEG
+            int "Gate closed angle (degrees)"
+            range 0 180
+            default 0
+            help
+                Upstream Project #26 enclosure closed position is 0 degrees.
+
+        config FEEDER_SERVO_OPEN_DEG
+            int "Gate full-open angle (degrees)"
+            range 0 180
+            default 80
+            help
+                Upstream Project #26 enclosure full-open position is 80 degrees CCW.
+
+        config FEEDER_PORTION_MS
+            int "Default gate open hold duration per portion (ms)"
+            range 150 3000
+            default 650
+
+        config FEEDER_GRAMS_PER_PORTION
+            int "Estimated grams dispensed per portion"
+            range 1 100
+            default 10
+    endmenu
+
+    menu "WiFi & NTP Defaults"
+        config FEEDER_AP_SSID_PREFIX
+            string "SoftAP Provisioning SSID prefix"
+            default "GuildFeeder"
+
+        config FEEDER_NTP_SERVER_1
+            string "Primary NTP Server"
+            default "ntp.aliyun.com"
+
+        config FEEDER_NTP_SERVER_2
+            string "Secondary NTP Server"
+            default "pool.ntp.org"
+
+        config FEEDER_DEFAULT_TZ
+            string "Default POSIX Timezone"
+            default "CST-8"
+    endmenu
+
+endmenu
