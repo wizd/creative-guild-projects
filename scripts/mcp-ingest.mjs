@@ -14,6 +14,7 @@
  * Usage:
  *   node scripts/mcp-ingest.mjs --dry-run [--batch 3]
  *   GUILD_API_TOKEN=... node scripts/mcp-ingest.mjs [--batch 1|2|3] [--only slug1,slug2] [--report ingest.json]
+ *   GUILD_API_TOKEN=... node scripts/mcp-ingest.mjs --sync-engineering <slug_or_manifest> [--dry-run] [--report out.json]
  *   GUILD_API_TOKEN=<admin> node scripts/mcp-ingest.mjs --cleanup-samples
  *   node scripts/mcp-ingest.mjs --verify
  */
@@ -43,9 +44,11 @@ const LEGACY_SAMPLE_SLUGS = [
 ];
 
 const ALLOWED_FILE_EXTS = new Set([
-  '.jpg', '.jpeg', '.png', '.webp', '.stl', '.glb', '.gltf', '.3mf', '.step',
+  '.jpg', '.jpeg', '.png', '.webp', '.svg', '.stl', '.glb', '.gltf', '.3mf', '.step',
   '.pdf', '.zip', '.dxf', '.csv', '.md',
 ]);
+const ALLOWED_IMAGE_EXTS = new Set(['.jpg', '.jpeg', '.png', '.webp', '.svg']);
+const MAX_IMAGE_BYTES = 15 * 1024 * 1024;
 
 // Canonical 114-project metadata aligned 1:1 with Batch 1 (#01-#32) + Batch 2 (#33-#64) + Batch 3 (#65-#114) manifests
 const CATALOG = [
@@ -715,6 +718,444 @@ function sanitizeAssetName(slug, origName) {
   return `${slug}-${stem}${ext}`;
 }
 
+function parseCsvRecords(csvPath) {
+  if (!csvPath || !fs.existsSync(csvPath)) return [];
+  const raw = fs.readFileSync(csvPath, 'utf8').replace(/^﻿/, '');
+  const lines = raw.split(/\r?\n/).filter((l) => l.trim());
+  if (lines.length < 2) return [];
+  const headers = parseCsvLine(lines[0]).map((h) => h.trim());
+  return lines.slice(1).map((line) => {
+    const cols = parseCsvLine(line);
+    const obj = {};
+    headers.forEach((h, idx) => {
+      obj[h] = (cols[idx] ?? '').trim();
+      obj[h.toLowerCase()] = (cols[idx] ?? '').trim();
+    });
+    return obj;
+  });
+}
+
+function pickCol(row, keys) {
+  for (const k of keys) {
+    if (row[k] !== undefined && row[k] !== '') return row[k];
+    const low = k.toLowerCase();
+    if (row[low] !== undefined && row[low] !== '') return row[low];
+  }
+  return '';
+}
+
+function isRemoteOrAssetUrl(value) {
+  return typeof value === 'string' && (/^https:\/\//i.test(value) || value.startsWith('/assets/'));
+}
+
+function resolveLocalAssetPath(ref, baseDirs) {
+  if (!ref || typeof ref !== 'string') return null;
+  if (path.isAbsolute(ref) && fs.existsSync(ref)) return ref;
+  for (const dir of baseDirs) {
+    if (!dir) continue;
+    const candidate = path.resolve(dir, ref);
+    if (fs.existsSync(candidate) && fs.statSync(candidate).isFile()) return candidate;
+  }
+  return null;
+}
+
+function findFirstExisting(baseDirs, relativeCandidates) {
+  for (const dir of baseDirs) {
+    if (!dir || !fs.existsSync(dir)) continue;
+    for (const rel of relativeCandidates) {
+      const p = path.resolve(dir, rel);
+      if (fs.existsSync(p) && fs.statSync(p).isFile()) return p;
+    }
+  }
+  return null;
+}
+
+function parseBoardBomCsv(csvPath) {
+  const rows = parseCsvRecords(csvPath);
+  const out = [];
+  for (const r of rows) {
+    const designator = pickCol(r, ['designator', '位号', 'ref', 'refdes', 'references']).slice(0, 240);
+    const nameZh = pickCol(r, ['name_zh', '器件名称', '名称', '物料', 'part_name', 'comment', 'value', 'description', '型号']).slice(0, 120);
+    const nameEn = pickCol(r, ['name_en', 'part_name_en', 'comment', 'value', 'description', '器件名称', '名称', '型号']).slice(0, 120);
+    if (!nameZh && !nameEn) continue;
+    const qty = Math.max(0.01, numVal(pickCol(r, ['qty', 'quantity', '数量']), 1));
+    const unit = (pickCol(r, ['unit', '单位']) || 'pcs').slice(0, 20);
+    const unitPrice = Math.max(0, numVal(pickCol(r, ['unit_price', 'unit_price_cny', '单价', 'price']), 0));
+    const footprint = pickCol(r, ['footprint', 'package', '封装']).slice(0, 120);
+    const smtLib = pickCol(r, ['smt_lib', 'library', 'smt库', '贴装库', '库类型']).slice(0, 60);
+    const side = pickCol(r, ['side', 'layer', '安装面', '贴装面']).slice(0, 40);
+    const lcsc = pickCol(r, ['lcsc', 'lcsc_part', 'supplier_part', 'supplier part', '立创料号', '料号', '编号']).slice(0, 60);
+    const lcscUrlRaw = pickCol(r, ['lcsc_url', 'purchase_url', '立创链接', '采购链接', 'url']);
+    const lcscUrl = /^https:\/\//i.test(lcscUrlRaw) ? lcscUrlRaw.slice(0, 500) : '';
+    const item = {
+      name_zh: nameZh || nameEn,
+      name_en: nameEn || nameZh,
+      qty,
+      unit,
+      unit_price: Number(unitPrice.toFixed(4)),
+      ...(designator ? { designator } : {}),
+      ...(footprint ? { footprint } : {}),
+      ...(smtLib ? { smt_lib: smtLib } : {}),
+      ...(side ? { side } : {}),
+      ...(lcsc ? { lcsc } : {}),
+      ...(lcscUrl ? { lcsc_url: lcscUrl } : {}),
+    };
+    out.push(item);
+  }
+  return out.slice(0, 300);
+}
+
+function parsePinCheckCsv(csvPath) {
+  const rows = parseCsvRecords(csvPath);
+  const out = [];
+  for (const r of rows) {
+    const group = pickCol(r, ['group', '线组', 'harness', 'bus']).slice(0, 80);
+    const endpoint = pickCol(r, ['endpoint', '端点', 'connector', 'ref', '接口']).slice(0, 120);
+    const pin = pickCol(r, ['pin', '针号', 'pin_no', '脚位']).slice(0, 60);
+    const signal = pickCol(r, ['signal', '信号', 'net', '信号名称']).slice(0, 120);
+    if (!group || !endpoint || !pin || !signal) continue;
+    const noteZh = pickCol(r, ['note_zh', '备注', '说明', 'note']).slice(0, 500);
+    const noteEn = pickCol(r, ['note_en', 'note', 'remarks', '备注']).slice(0, 500);
+    out.push({
+      group,
+      endpoint,
+      pin,
+      signal,
+      ...(noteZh ? { note_zh: noteZh } : {}),
+      ...(noteEn ? { note_en: noteEn } : {}),
+    });
+  }
+  return out.slice(0, 400);
+}
+
+function parseWiringRoutesCsv(csvPath) {
+  const rows = parseCsvRecords(csvPath);
+  const out = [];
+  for (const r of rows) {
+    const group = pickCol(r, ['group', '线组', 'harness']).slice(0, 80);
+    const from = pickCol(r, ['from', '起点', 'source', 'start']).slice(0, 160);
+    const to = pickCol(r, ['to', '终点', 'target', 'end']).slice(0, 160);
+    if (!group || !from || !to) continue;
+    const lenRaw = pickCol(r, ['length_mm', 'length', '净长', '路径净长', '长度']);
+    const lengthVal = lenRaw ? (Number.isFinite(Number(lenRaw)) ? Number(lenRaw) : lenRaw.slice(0, 40)) : undefined;
+    const connector = pickCol(r, ['connector', '连接器', 'plug']).slice(0, 120);
+    const noteZh = pickCol(r, ['note_zh', '备注', '说明', 'note']).slice(0, 500);
+    const noteEn = pickCol(r, ['note_en', 'note', 'remarks', '备注']).slice(0, 500);
+    out.push({
+      group,
+      from,
+      to,
+      ...(lengthVal !== undefined ? { length_mm: lengthVal } : {}),
+      ...(connector ? { connector } : {}),
+      ...(noteZh ? { note_zh: noteZh } : {}),
+      ...(noteEn ? { note_en: noteEn } : {}),
+    });
+  }
+  return out.slice(0, 200);
+}
+
+function normalizeQcStatus(raw) {
+  const s = String(raw || '').trim().toLowerCase();
+  if (!s) return undefined;
+  if (['pass', 'passed', 'ok', '已放行', '通过'].includes(s)) return 'pass';
+  if (['design_verified', 'design', '设计已核验', '模型已验证'].includes(s)) return 'design_verified';
+  if (['bench_pending', 'pending', 'hold', '待实物', '待台架', '待实物台架验证', '未验证'].includes(s)) return 'bench_pending';
+  return undefined;
+}
+
+function parseQcRecordCsv(csvPath) {
+  const rows = parseCsvRecords(csvPath);
+  const out = [];
+  for (const r of rows) {
+    const gate = pickCol(r, ['gate', '门禁', 'id', 'stage_id']).slice(0, 40);
+    const titleZh = pickCol(r, ['title_zh', '阶段', '阶段名称', '名称', 'title', 'stage']).slice(0, 160);
+    const titleEn = pickCol(r, ['title_en', 'title', 'stage', '阶段', '阶段名称']).slice(0, 160);
+    const criteriaZh = pickCol(r, ['criteria_zh', '停检条件', '放行条件', '验收标准', 'criteria', 'check']).slice(0, 1000);
+    const criteriaEn = pickCol(r, ['criteria_en', 'criteria', 'check', '停检条件', '验收标准']).slice(0, 1000);
+    if (!gate || (!titleZh && !titleEn) || (!criteriaZh && !criteriaEn)) continue;
+    const status = normalizeQcStatus(pickCol(r, ['status', '状态', '当前状态']));
+    out.push({
+      gate,
+      title_zh: titleZh || titleEn,
+      title_en: titleEn || titleZh,
+      criteria_zh: criteriaZh || criteriaEn,
+      criteria_en: criteriaEn || criteriaZh,
+      ...(status ? { status } : {}),
+    });
+  }
+  return out.slice(0, 40);
+}
+
+function mergeVerificationJson(pcb, verificationPath) {
+  if (!verificationPath || !fs.existsSync(verificationPath)) return pcb;
+  const raw = JSON.parse(fs.readFileSync(verificationPath, 'utf8'));
+  const next = { ...(pcb || {}) };
+  if (next.eda_tool === undefined && raw.eda_tool) next.eda_tool = String(raw.eda_tool).slice(0, 80);
+  if (next.lceda_url === undefined && /^https:\/\//i.test(raw.lceda_url || '')) next.lceda_url = raw.lceda_url;
+  if (next.fab_ready === undefined && typeof raw.fab_ready === 'boolean') next.fab_ready = raw.fab_ready;
+  if (next.revision === undefined && raw.revision) next.revision = String(raw.revision).slice(0, 40);
+  if (next.board_size_mm === undefined && raw.board_size_mm) next.board_size_mm = String(raw.board_size_mm).slice(0, 80);
+  if (next.layers === undefined && Number.isInteger(raw.layers)) next.layers = raw.layers;
+  if (next.thickness_mm === undefined && raw.thickness_mm) next.thickness_mm = String(raw.thickness_mm).slice(0, 40);
+  if (next.copper_oz === undefined && raw.copper_oz) next.copper_oz = String(raw.copper_oz).slice(0, 40);
+  if (next.surface_finish === undefined && raw.surface_finish) next.surface_finish = String(raw.surface_finish).slice(0, 60);
+  if (next.erc_errors === undefined && Number.isInteger(raw.erc_errors)) next.erc_errors = raw.erc_errors;
+  if (next.drc_errors === undefined && Number.isInteger(raw.drc_errors)) next.drc_errors = raw.drc_errors;
+  if (!next.metrics && Array.isArray(raw.metrics) && raw.metrics.length > 0) next.metrics = raw.metrics;
+  return next;
+}
+
+async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
+  if (!dryRun && !API_TOKEN) {
+    throw new Error('GUILD_API_TOKEN environment variable is required for --sync-engineering (or pass --dry-run)');
+  }
+
+  let items = [];
+  const candidatePath = path.resolve(targetArg);
+  if (fs.existsSync(candidatePath) && fs.statSync(candidatePath).isFile()) {
+    const parsed = JSON.parse(fs.readFileSync(candidatePath, 'utf8'));
+    const manifestDir = path.dirname(candidatePath);
+    const list = Array.isArray(parsed) ? parsed : Array.isArray(parsed.projects) ? parsed.projects : [parsed];
+    items = list.map((entry) => ({ entry, manifestDir }));
+  } else {
+    const slug = targetArg.trim();
+    const projDir = path.join(PROJECTS_DIR, slug);
+    if (!fs.existsSync(projDir)) {
+      throw new Error(`--sync-engineering target not found as file or project slug directory: ${targetArg}`);
+    }
+    const specFile = findFirstExisting([projDir], ['engineering_spec.json', 'docs/engineering_spec.json', 'hardware/engineering_spec.json']);
+    const parsed = specFile ? JSON.parse(fs.readFileSync(specFile, 'utf8')) : { slug };
+    items = [{ entry: { slug, ...parsed }, manifestDir: specFile ? path.dirname(specFile) : projDir, projDir }];
+  }
+
+  let who = null;
+  if (!dryRun) {
+    who = await mcpCall('whoami', {});
+    console.log('whoami:', JSON.stringify(who));
+    if (!who.authenticated) throw new Error('Authentication failed in whoami');
+  } else {
+    console.log(`[DRY RUN] Validating ${items.length} engineering_spec sync target(s)...`);
+  }
+
+  const uploadCache = new Map();
+  async function uploadEngineeringAsset(kind, localRef, slug, baseDirs) {
+    if (isRemoteOrAssetUrl(localRef)) return { url: localRef, reused: true };
+    const absPath = resolveLocalAssetPath(localRef, baseDirs);
+    if (!absPath) {
+      throw new Error(`[${slug}] Local ${kind} asset not found: ${localRef}`);
+    }
+    const ext = path.extname(absPath).toLowerCase();
+    const size = fs.statSync(absPath).size;
+    if (kind === 'image') {
+      if (!ALLOWED_IMAGE_EXTS.has(ext)) {
+        throw new Error(`[${slug}] Unsupported image extension "${ext}" for ${absPath}`);
+      }
+      if (size > MAX_IMAGE_BYTES) {
+        throw new Error(`[${slug}] Image exceeds 15 MB limit (${size} bytes): ${absPath}`);
+      }
+    } else if (!ALLOWED_FILE_EXTS.has(ext)) {
+      throw new Error(`[${slug}] Unsupported file extension "${ext}" for ${absPath}`);
+    }
+
+    const cacheKey = `${kind}:${absPath}`;
+    if (uploadCache.has(cacheKey)) return uploadCache.get(cacheKey);
+
+    const safeName = sanitizeAssetName(slug, path.basename(absPath));
+    let result;
+    if (dryRun) {
+      const dirKey = kind === 'image' ? 'images' : 'files';
+      result = { url: `/assets/${dirKey}/dry-${safeName}`, size_bytes: size, localPath: absPath };
+    } else {
+      const uploaded = await uploadViaMultipart(kind, absPath, safeName);
+      result = { ...uploaded, localPath: absPath };
+    }
+    uploadCache.set(cacheKey, result);
+    return result;
+  }
+
+  const results = [];
+  for (const { entry, manifestDir, projDir: explicitProjDir } of items) {
+    const slug = entry.slug;
+    if (!slug) throw new Error('Each engineering sync entry must specify "slug"');
+    const projDir = explicitProjDir || (fs.existsSync(path.join(PROJECTS_DIR, slug)) ? path.join(PROJECTS_DIR, slug) : manifestDir);
+    const baseDirs = [manifestDir, projDir, path.join(projDir, 'hardware'), path.join(projDir, 'docs')];
+
+    // Clone raw engineering_spec (either nested under entry.engineering_spec or top-level keys)
+    const rawSpec = structuredClone(
+      entry.engineering_spec ?? {
+        ...(entry.scene_previews ? { scene_previews: entry.scene_previews } : {}),
+        ...(entry.pcb ? { pcb: entry.pcb } : {}),
+        ...(entry.assembly_gallery ? { assembly_gallery: entry.assembly_gallery } : {}),
+        ...(entry.wiring_routes ? { wiring_routes: entry.wiring_routes } : {}),
+        ...(entry.pin_check ? { pin_check: entry.pin_check } : {}),
+        ...(entry.qc_gates ? { qc_gates: entry.qc_gates } : {}),
+      },
+    );
+
+    // Optional companion CSV / JSON files (explicit paths in entry.sources or auto-discovered in project dir)
+    const sources = entry.sources || {};
+    const verificationPath = sources.verification
+      ? resolveLocalAssetPath(sources.verification, baseDirs)
+      : findFirstExisting(baseDirs, ['VERIFICATION.json', 'pcb/VERIFICATION.json', 'hardware/pcb/VERIFICATION.json']);
+    if (verificationPath) {
+      rawSpec.pcb = mergeVerificationJson(rawSpec.pcb, verificationPath);
+    }
+
+    const boardBomPath = sources.board_bom
+      ? resolveLocalAssetPath(sources.board_bom, baseDirs)
+      : findFirstExisting(baseDirs, ['BOARD_BOM.csv', 'pcb/BOARD_BOM.csv', 'hardware/BOARD_BOM.csv', 'hardware/pcb/BOARD_BOM.csv']);
+    let enhancedBom = Array.isArray(entry.bom) && entry.bom.length > 0 ? entry.bom : undefined;
+    if (!enhancedBom && boardBomPath) {
+      const parsedBom = parseBoardBomCsv(boardBomPath);
+      if (parsedBom.length > 0) enhancedBom = parsedBom;
+    }
+
+    if (!rawSpec.pin_check || rawSpec.pin_check.length === 0) {
+      const pinPath = sources.pin_check
+        ? resolveLocalAssetPath(sources.pin_check, baseDirs)
+        : findFirstExisting(baseDirs, ['PIN_CHECK.csv', 'docs/PIN_CHECK.csv', 'hardware/PIN_CHECK.csv']);
+      if (pinPath) {
+        const pins = parsePinCheckCsv(pinPath);
+        if (pins.length > 0) rawSpec.pin_check = pins;
+      }
+    }
+
+    if (!rawSpec.wiring_routes || rawSpec.wiring_routes.length === 0) {
+      const routesPath = sources.wiring_routes
+        ? resolveLocalAssetPath(sources.wiring_routes, baseDirs)
+        : findFirstExisting(baseDirs, ['ROUTES.csv', 'WIRING_ROUTES.csv', 'docs/ROUTES.csv', 'hardware/ROUTES.csv']);
+      if (routesPath) {
+        const routes = parseWiringRoutesCsv(routesPath);
+        if (routes.length > 0) rawSpec.wiring_routes = routes;
+      }
+    }
+
+    if (!rawSpec.qc_gates || rawSpec.qc_gates.length === 0) {
+      const qcPath = sources.qc_gates
+        ? resolveLocalAssetPath(sources.qc_gates, baseDirs)
+        : findFirstExisting(baseDirs, ['QC_RECORD.csv', 'QC_GATES.csv', 'docs/QC_RECORD.csv', 'hardware/QC_RECORD.csv']);
+      if (qcPath) {
+        const gates = parseQcRecordCsv(qcPath);
+        if (gates.length > 0) rawSpec.qc_gates = gates;
+      }
+    }
+
+    // Upload all local images & fab files
+    let uploadedImages = 0;
+    let uploadedFiles = 0;
+
+    if (Array.isArray(rawSpec.scene_previews)) {
+      for (const item of rawSpec.scene_previews) {
+        const up = await uploadEngineeringAsset('image', item.url, slug, baseDirs);
+        item.url = up.url;
+        if (!up.reused) uploadedImages++;
+      }
+    }
+    if (rawSpec.pcb && Array.isArray(rawSpec.pcb.images)) {
+      for (const item of rawSpec.pcb.images) {
+        const up = await uploadEngineeringAsset('image', item.url, slug, baseDirs);
+        item.url = up.url;
+        if (!up.reused) uploadedImages++;
+      }
+    }
+    if (rawSpec.pcb && Array.isArray(rawSpec.pcb.fab_files)) {
+      for (const item of rawSpec.pcb.fab_files) {
+        const up = await uploadEngineeringAsset('file', item.url, slug, baseDirs);
+        item.url = up.url;
+        if (!up.reused) uploadedFiles++;
+      }
+    }
+    if (Array.isArray(rawSpec.assembly_gallery)) {
+      for (const item of rawSpec.assembly_gallery) {
+        const up = await uploadEngineeringAsset('image', item.url, slug, baseDirs);
+        item.url = up.url;
+        if (!up.reused) uploadedImages++;
+      }
+    }
+
+    if (dryRun) {
+      console.log(
+        `  [DRY SYNC OK] ${slug} | scenes=${rawSpec.scene_previews?.length || 0} | pcb=${rawSpec.pcb ? 'Y' : '-'} (imgs=${rawSpec.pcb?.images?.length || 0}, fab=${rawSpec.pcb?.fab_files?.length || 0}) | asm=${rawSpec.assembly_gallery?.length || 0} | routes=${rawSpec.wiring_routes?.length || 0} | pins=${rawSpec.pin_check?.length || 0} | qc=${rawSpec.qc_gates?.length || 0} | bom=${enhancedBom?.length || 0}`,
+      );
+      results.push({
+        slug,
+        dryRun: true,
+        uploadedImages,
+        uploadedFiles,
+        bomCount: enhancedBom?.length || 0,
+        engineering_spec: rawSpec,
+      });
+      continue;
+    }
+
+    // Lossless merge: inspect existing project first so thumbnail, model_url, phases, and github_url are never overwritten.
+    let existing = null;
+    try {
+      const got = await mcpCall('get_project', { project: slug });
+      existing = got.project || null;
+    } catch (e) {
+      if (!String(e.message).includes('-32004')) throw e;
+    }
+
+    let syncedProject;
+    let mode;
+    if (existing) {
+      const updatePayload = {
+        project: slug,
+        engineering_spec: rawSpec,
+        ...(enhancedBom ? { bom: enhancedBom } : {}),
+      };
+      const updated = await mcpCall('update_project', updatePayload);
+      syncedProject = updated.project || updated;
+      mode = 'UPDATED_LOSSLESS';
+    } else {
+      const catalogMeta = CATALOG.find((c) => c.slug === slug);
+      const titleZh = entry.title_zh || catalogMeta?.title_zh;
+      const titleEn = entry.title_en || catalogMeta?.title_en;
+      const category = entry.category || catalogMeta?.category;
+      if ((!titleZh && !titleEn) || !category) {
+        throw new Error(`Project "${slug}" does not exist on server yet; provide title_zh/title_en and category or ingest base project first.`);
+      }
+      const upserted = await mcpCall('upsert_project', {
+        slug,
+        ...(titleZh ? { title_zh: titleZh } : {}),
+        ...(titleEn ? { title_en: titleEn } : {}),
+        ...(entry.description_zh ? { description_zh: entry.description_zh } : {}),
+        ...(entry.description_en ? { description_en: entry.description_en } : {}),
+        category,
+        difficulty: entry.difficulty ?? catalogMeta?.difficulty ?? 3,
+        ...(entry.cost_estimate !== undefined ? { cost_estimate: entry.cost_estimate } : catalogMeta ? { cost_estimate: catalogMeta.cost_estimate } : {}),
+        ...(enhancedBom ? { bom: enhancedBom } : {}),
+        engineering_spec: rawSpec,
+      });
+      syncedProject = upserted.project || upserted;
+      mode = 'UPSERTED_NEW';
+    }
+
+    console.log(
+      `  [${mode}] ${slug} -> id=${syncedProject.id} imgs=${uploadedImages} files=${uploadedFiles} has_lceda_pcb=${syncedProject.has_lceda_pcb} has_assembly_gallery=${syncedProject.has_assembly_gallery} has_scene_previews=${syncedProject.has_scene_previews}`,
+    );
+    results.push({
+      slug,
+      id: syncedProject.id,
+      mode,
+      uploadedImages,
+      uploadedFiles,
+      bomCount: syncedProject.bom?.length ?? 0,
+      has_lceda_pcb: syncedProject.has_lceda_pcb,
+      has_assembly_gallery: syncedProject.has_assembly_gallery,
+      has_scene_previews: syncedProject.has_scene_previews,
+    });
+  }
+
+  console.log(`\nCompleted engineering sync for ${results.length}/${items.length} project(s) (${dryRun ? 'DRY RUN' : 'LIVE'}).`);
+  if (reportPath) {
+    fs.mkdirSync(path.dirname(path.resolve(reportPath)), { recursive: true });
+    fs.writeFileSync(reportPath, JSON.stringify({ apiUrl: API_URL, who, count: results.length, results }, null, 2));
+    console.log(`Saved report to ${reportPath}`);
+  }
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const dryRun = args.includes('--dry-run');
@@ -728,6 +1169,14 @@ async function main() {
     : null;
   const reportIdx = args.indexOf('--report');
   const reportPath = reportIdx >= 0 ? args[reportIdx + 1] : null;
+  const syncEngIdx = args.indexOf('--sync-engineering');
+  const syncEngTarget = syncEngIdx >= 0 ? args[syncEngIdx + 1] : null;
+
+  if (syncEngIdx >= 0) {
+    if (!syncEngTarget) throw new Error('--sync-engineering requires a <slug_or_manifest> argument');
+    await syncEngineeringTarget(syncEngTarget, { dryRun, reportPath });
+    return;
+  }
 
   if (verifyOnly) {
     const allProjects = [];
