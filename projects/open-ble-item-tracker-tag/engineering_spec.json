@@ -1,5 +1,122 @@
 {
   "slug": "open-ble-item-tracker-tag",
+  "sources": {
+    "verification": "eda_lceda_revA/VERIFICATION.json",
+    "board_bom": "eda_lceda_revA/BOARD_BOM.csv"
+  },
+  "pcb": {
+    "eda_tool": "嘉立创 EDA Pro v4.1.148 · CG065_FindTag_BLE_RevA",
+    "lceda_url": "https://pro.lceda.cn/editor#id=4a25e2257cf04297a4d3be82571c6914",
+    "fab_ready": false,
+    "revision": "Rev A (0-ERC / PCB HOLD)",
+    "board_size_mm": "Ø34.0 mm 圆形（目标 DXF，待导入）",
+    "layers": 2,
+    "thickness_mm": "1.0 mm（目标）",
+    "copper_oz": "1 oz",
+    "surface_finish": "待定（PCB 待打板）",
+    "erc_errors": 0,
+    "drc_errors": 1,
+    "summary_zh": "嘉立创 EDA Pro 云端 0-ERC 原理图与立创 BOM 已验真 · PCB 待打板（禁止用旧 Gerber 投产）。云端工程 CG065_FindTag_BLE_RevA 已完成 Schematic1/P1 全部 35 件（18 种立创料：12 基础库 + 6 扩展库）、16 网络、80 已接脚与 31 个明确 NC 脚的真实库绑定，关闭重开后原生严格 ERC 0 致命 / 0 错误 / 0 警告；按 2027-01-01 立创首档价复算单板器件估算 ¥69.84（不含 PCB/SMT/外壳，其中 U1 E73-2G4M08S1C / C356849 在途 998 件且 SMT 库存未显示，投产前需核实备料）。因受保护 PCB 写入动作（pcb.import_changes / pcb.outline.set / pcb.add_component）遇 [INTERNAL] ctx is not defined，当前 PCB1 为 0 封装、0 网络、0 板框，原生严格 DRC 报 1 项 Netlist Error / Import Changes（fab_ready=false）。机械复核显示 U1 与 BZ1 名义间隙仅 0.95 mm，已在 CAP_CLEARANCE_REVIEW.dxf 给出偏左 C1–C4 去耦预留区；上游旧 Gerber 存在 15 处异网同层交叉与电池负极开锡膏窗缺陷，严禁用旧 Gerber 替代投产。",
+    "summary_en": "EasyEDA Pro cloud 0-ERC schematic & LCSC 18-part BOM verified · PCB NOT fab-ready (DO NOT fabricate with legacy Gerber). Cloud project CG065_FindTag_BLE_RevA passed strict native ERC (0 fatal / 0 errors / 0 warnings) on Schematic1/P1 after reopen with 35 verified library instances (18 LCSC parts: 12 Basic + 6 Extended), 16 nets, 80 connected pins, and 31 explicit NC pins. Estimated single-board component cost is ¥69.84 at 2027-01-01 LCSC tier-1 pricing (excl. PCB/SMT/enclosure; U1 E73-2G4M08S1C / C356849 shows 998 in transit with no SMT stock displayed). Protected PCB write actions (pcb.import_changes, pcb.outline.set, pcb.add_component) hit [INTERNAL] ctx is not defined, leaving PCB1 with 0 footprints, 0 nets, 0 outline, and native strict DRC = 1 (Netlist Error / Import Changes, fab_ready=false). Mechanical review confirmed only 0.95 mm nominal clearance between U1 and BZ1 (shifted C1–C4 keep-in zones provided in CAP_CLEARANCE_REVIEW.dxf). Upstream legacy Gerber has 15 same-layer cross-net intersections and a battery-negative paste aperture — never use legacy Gerber for production.",
+    "metrics": [
+      {
+        "label_zh": "云端工程名称",
+        "label_en": "Cloud Project Name",
+        "value": "CG065_FindTag_BLE_RevA",
+        "target": "UUID 4a25e225…6914",
+        "status": "pass"
+      },
+      {
+        "label_zh": "原理图原生严格 ERC",
+        "label_en": "Schematic Strict ERC",
+        "value": "0 Errors / 0 Warnings",
+        "target": "重开复核 0 错误",
+        "status": "pass"
+      },
+      {
+        "label_zh": "原理图库绑定与网表",
+        "label_en": "Library Bindings & Netlist",
+        "value": "35 件 / 18 料 / 16 网 / 80 脚 + 31 NC",
+        "target": "源库 100% 匹配",
+        "status": "pass"
+      },
+      {
+        "label_zh": "正式立创核料 BOM 估算",
+        "label_en": "Verified LCSC BOM Cost",
+        "value": "¥69.84 / 板 (12 基础 + 6 扩展)",
+        "target": "2027-01-01 首档价 (不含板/贴片)",
+        "status": "warn"
+      },
+      {
+        "label_zh": "主控模组供料复查",
+        "label_en": "MCU Module Supply (C356849)",
+        "value": "E73-2G4M08S1C 在途 998 件",
+        "target": "SMT 库存未显示，投产前需核料",
+        "status": "warn"
+      },
+      {
+        "label_zh": "PCB 原生严格 DRC",
+        "label_en": "PCB Strict DRC",
+        "value": "1 Error (Netlist Error / Import Changes)",
+        "target": "0 Errors（PCB 待导入布线）",
+        "status": "hold"
+      },
+      {
+        "label_zh": "打板放行门禁",
+        "label_en": "Fabrication Gate",
+        "value": "fab_ready: false (0 封装 / 0 板框)",
+        "target": "禁止投产 / 禁止用旧 Gerber",
+        "status": "hold"
+      },
+      {
+        "label_zh": "机械间隙复核 (U1–BZ1)",
+        "label_en": "Mechanical Clearance (U1–BZ1)",
+        "value": "名义空隙 0.95 mm",
+        "target": "C1–C4 偏左预留见 CAP_CLEARANCE_REVIEW.dxf",
+        "status": "warn"
+      }
+    ],
+    "images": [
+      {
+        "url": "eda_lceda_revA/SCH_page1.png",
+        "side": "schematic",
+        "title_zh": "Rev A 嘉立创 EDA Pro 原生原理图（0-ERC 已验真）",
+        "title_en": "Rev A Native EasyEDA Pro Schematic (0-ERC Verified)",
+        "caption_zh": "CG065_FindTag_BLE_RevA Schematic1/P1 原生 A4 导出（2362×1672），35 个真实库实例、16 网络、80 已接脚与 31 NC 脚，原生严格 ERC 0 错误 0 警告。PCB 尚未完成布线（fab_ready=false），禁止投产。",
+        "caption_en": "Native A4 export (2362×1672) of CG065_FindTag_BLE_RevA Schematic1/P1 with 35 verified library instances, 16 nets, 80 connected pins, and 31 NC pins (strict ERC 0 errors/0 warnings). PCB layout pending (fab_ready=false) — DO NOT fabricate."
+      },
+      {
+        "url": "eda_lceda_revA/SCH_reading.svg",
+        "side": "schematic",
+        "title_zh": "Rev A 原理图矢量阅读版（SVG）",
+        "title_en": "Rev A Readable Vector Schematic (SVG)",
+        "caption_zh": "基于原生原理图仅平移 8 处较挤网络标签以提升可读性，所有电气连线、网络与器件几何零改动。",
+        "caption_en": "Readable vector schematic derived from native export with only 8 crowded net labels shifted; all wires, nets, and component geometry remain unchanged."
+      }
+    ],
+    "fab_files": [
+      {
+        "name": "RevA_BOARD_BOM.csv (18料核料·禁投产)",
+        "url": "eda_lceda_revA/BOARD_BOM.csv",
+        "kind": "bom"
+      },
+      {
+        "name": "RevA_EDGE_ONLY.dxf (Ø34mm目标外圆)",
+        "url": "eda_lceda_revA/EDGE_ONLY.dxf",
+        "kind": "dxf"
+      },
+      {
+        "name": "RevA_PCB_Outline.dxf (机械协调叠图)",
+        "url": "eda_lceda_revA/PCB_Outline.dxf",
+        "kind": "dxf"
+      },
+      {
+        "name": "RevA_CAP_CLEARANCE_REVIEW.dxf (C1-C4避让)",
+        "url": "eda_lceda_revA/CAP_CLEARANCE_REVIEW.dxf",
+        "kind": "dxf"
+      }
+    ]
+  },
   "scene_previews": [
     {
       "url": "docs/scenes/scene_01_edc_desk.png",
@@ -318,6 +435,41 @@
     }
   ],
   "phase_files": [
+    {
+      "phase": "design",
+      "name": "RevA_SCH_page1.png",
+      "url": "eda_lceda_revA/SCH_page1.png"
+    },
+    {
+      "phase": "design",
+      "name": "RevA_SCH_reading.svg",
+      "url": "eda_lceda_revA/SCH_reading.svg"
+    },
+    {
+      "phase": "design",
+      "name": "RevA_PINMAP.csv",
+      "url": "eda_lceda_revA/PINMAP.csv"
+    },
+    {
+      "phase": "design",
+      "name": "RevA_NETCHECK.md",
+      "url": "eda_lceda_revA/NETCHECK.md"
+    },
+    {
+      "phase": "design",
+      "name": "RevA_MECHANICAL.md",
+      "url": "eda_lceda_revA/MECHANICAL.md"
+    },
+    {
+      "phase": "design",
+      "name": "RevA_REPORT.md",
+      "url": "eda_lceda_revA/REPORT.md"
+    },
+    {
+      "phase": "prototype",
+      "name": "RevA_BOARD_BOM.csv",
+      "url": "eda_lceda_revA/BOARD_BOM.csv"
+    },
     {
       "phase": "manufacturing",
       "name": "Assembly_Plates.pdf",

@@ -1,0 +1,253 @@
+[
+  {
+    "lcsc": "C356849",
+    "mpn": "E73-2G4M08S1C",
+    "refs": [
+      "U1"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "a3083c7cc97d4ade864653b8b6ae50f2",
+    "symbol_uuid": "df183cd1a6d3461fa8cbcbc7eeb03fe1",
+    "footprint_uuid": "40cc144c7efc4e1998d85fb11a6fc349",
+    "datasheet": "https://item.szlcsc.com/datasheet/E73-2G4M08S1C/332782.html",
+    "item": "https://item.szlcsc.com/332782.html"
+  },
+  {
+    "lcsc": "C7501066",
+    "mpn": "BAT-HLD-001",
+    "refs": [
+      "BT1"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "d17ac8c0d08246708b2c29f158a72f06",
+    "symbol_uuid": "01a4b044853f4a268d313113719ef01d",
+    "footprint_uuid": "f97803d8c0a24613b4360e1d41bac3e0",
+    "datasheet": "https://item.szlcsc.com/datasheet/BAT-HLD-001/8581451.html",
+    "item": "https://item.szlcsc.com/8581451.html"
+  },
+  {
+    "lcsc": "C910763",
+    "mpn": "PKMCS0909E4000-R1",
+    "refs": [
+      "BZ1"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "a4a454edd71d47948d8c61674baaa42c",
+    "symbol_uuid": "791a36cfd0ce46d98e29eeca267b4437",
+    "footprint_uuid": "9426e7d8ef174538b48142805e533289",
+    "datasheet": "https://item.szlcsc.com/datasheet/PKMCS0909E4000-R1/979151.html",
+    "item": "https://item.szlcsc.com/979151.html"
+  },
+  {
+    "lcsc": "C318884",
+    "mpn": "TS-1187A-B-A-B",
+    "refs": [
+      "SW1"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "9b1d934c3e3a4920af227bab22a915b2",
+    "symbol_uuid": "491952e4d57b4ee4a524a485d9ced403",
+    "footprint_uuid": "854f05672a2643598f85fa536d86e40f",
+    "datasheet": "https://item.szlcsc.com/datasheet/TS-1187A-B-A-B/299976.html",
+    "item": "https://item.szlcsc.com/299976.html"
+  },
+  {
+    "lcsc": "C965799",
+    "mpn": "XL-1608SURC-06",
+    "refs": [
+      "D1"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "522b742b8a174d0d839a231cbfc2c535",
+    "symbol_uuid": "31755c9ca39f48aea6f6d455fb075daa",
+    "footprint_uuid": "dbc9dd21ec144c16b38c127d4f56d0b8",
+    "datasheet": "https://item.szlcsc.com/datasheet/XL-1608SURC-06/1051408.html",
+    "item": "https://item.szlcsc.com/1051408.html"
+  },
+  {
+    "lcsc": "C10487",
+    "mpn": "SI2301CDS-T1-GE3",
+    "refs": [
+      "Q1"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "f04890a5733d46f3af20c86c64fc9097",
+    "symbol_uuid": "af2f98ccb8aa4ae9b3bca4730ff6a41b",
+    "footprint_uuid": "fae38395b68f489a87a99c91828ad0fa",
+    "datasheet": "https://item.szlcsc.com/datasheet/SI2301CDS-T1-GE3/11030.html",
+    "item": "https://item.szlcsc.com/11030.html"
+  },
+  {
+    "lcsc": "C20526",
+    "mpn": "MMBT3904(RANGE:100-300)",
+    "refs": [
+      "Q2"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "e84258a7c4c54ed6b903438d47c3f671",
+    "symbol_uuid": "9067f4d1fa094b64b35720151951d347",
+    "footprint_uuid": "bdad16194d454cb292a50525f39c3ffd",
+    "datasheet": "https://item.szlcsc.com/datasheet/MMBT3904(RANGE%253A100-300)/21237.html",
+    "item": "https://item.szlcsc.com/21237.html"
+  },
+  {
+    "lcsc": "C70371",
+    "mpn": "PESD3V3S1UL,315",
+    "refs": [
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "b3ab501f28444d029f7c5b03babf680c",
+    "symbol_uuid": "afecaadb3aa24815b531c4d956909170",
+    "footprint_uuid": "a341e7c619614073b16fc371f88a5f61",
+    "datasheet": "https://item.szlcsc.com/datasheet/PESD3V3S1UL%252C315/71466.html",
+    "item": "https://item.szlcsc.com/71466.html"
+  },
+  {
+    "lcsc": "C5846954",
+    "mpn": "S2761-46R",
+    "refs": [
+      "TP1",
+      "TP2",
+      "TP3",
+      "TP4",
+      "TP5"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "ff579040681345b9ab8098196199d0a3",
+    "symbol_uuid": "1ee11601fa374e04b87bee3086025463",
+    "footprint_uuid": "8ea831de65384668b3cad3b8bb93a0e6",
+    "datasheet": "https://item.szlcsc.com/datasheet/S2761-46R/6779008.html",
+    "item": "https://item.szlcsc.com/6779008.html"
+  },
+  {
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104",
+    "refs": [
+      "C1",
+      "C3",
+      "C5",
+      "C6",
+      "C7"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "96b39256cc3f4d80bd3b503deb4f3328",
+    "symbol_uuid": "061a2c804ac94030b09af596bddca03c",
+    "footprint_uuid": "76d6c29a47804db487f8a92b2621751b",
+    "datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+    "item": "https://item.szlcsc.com/15331.html"
+  },
+  {
+    "lcsc": "C15850",
+    "mpn": "CL21A106KAYNNNE",
+    "refs": [
+      "C2",
+      "C4"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "8c1f4a9e9d204b148b36ce719c891bd1",
+    "symbol_uuid": "5f9529790e034d94aefbb6c46308260a",
+    "footprint_uuid": "ccb32feceadc4298b406326a506ce8e7",
+    "datasheet": "https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html",
+    "item": "https://item.szlcsc.com/16532.html"
+  },
+  {
+    "lcsc": "C16780",
+    "mpn": "CL21A476MQYNNNE",
+    "refs": [
+      "C8"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "7f87cb16bd494d889088e74cc5bee9b1",
+    "symbol_uuid": "6f4b9ac0b5f841c9834c3c2ee5c9ce7f",
+    "footprint_uuid": "ccb32feceadc4298b406326a506ce8e7",
+    "datasheet": "https://item.szlcsc.com/datasheet/CL21A476MQYNNNE/17464.html",
+    "item": "https://item.szlcsc.com/17464.html"
+  },
+  {
+    "lcsc": "C25741",
+    "mpn": "0402WGF1003TCE",
+    "refs": [
+      "R1",
+      "R4",
+      "R9"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "acc294b6661948399f609b41c77ed19f",
+    "symbol_uuid": "5b6d839cb6dd45f8bc4194b8b542e63d",
+    "footprint_uuid": "df9dfd54cabd403f88cae9927dcd418d",
+    "datasheet": "https://item.szlcsc.com/datasheet/0402WGF1003TCE/26484.html",
+    "item": "https://item.szlcsc.com/26484.html"
+  },
+  {
+    "lcsc": "C11702",
+    "mpn": "0402WGF1001TCE",
+    "refs": [
+      "R2",
+      "R6"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "65abbad5fa864933b552e0f016ece0db",
+    "symbol_uuid": "18e085fc20b941a69c01086555a38f6c",
+    "footprint_uuid": "df9dfd54cabd403f88cae9927dcd418d",
+    "datasheet": "https://item.szlcsc.com/datasheet/0402WGF1001TCE/12256.html",
+    "item": "https://item.szlcsc.com/12256.html"
+  },
+  {
+    "lcsc": "C25879",
+    "mpn": "0402WGF2201TCE",
+    "refs": [
+      "R3"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "a5af5fd5005a45819ff0ab771881db3d",
+    "symbol_uuid": "b75169e2e2c1498f874dfc4cabcaff1e",
+    "footprint_uuid": "df9dfd54cabd403f88cae9927dcd418d",
+    "datasheet": "https://item.szlcsc.com/datasheet/0402WGF2201TCE/26622.html",
+    "item": "https://item.szlcsc.com/26622.html"
+  },
+  {
+    "lcsc": "C25744",
+    "mpn": "0402WGF1002TCE",
+    "refs": [
+      "R5"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "c3b9baa5ef2e4070a4c0f9e9cd04fe6e",
+    "symbol_uuid": "b4bb0b94f5d04a92a4e5542845335d53",
+    "footprint_uuid": "df9dfd54cabd403f88cae9927dcd418d",
+    "datasheet": "https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html",
+    "item": "https://item.szlcsc.com/26487.html"
+  },
+  {
+    "lcsc": "C26083",
+    "mpn": "0402WGF1004TCE",
+    "refs": [
+      "R7",
+      "R8"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "512988296f6244ad86a0777e419ee0f1",
+    "symbol_uuid": "6f307515ca8a4dcfaa448c81a329a1b6",
+    "footprint_uuid": "df9dfd54cabd403f88cae9927dcd418d",
+    "datasheet": "https://item.szlcsc.com/datasheet/0402WGF1004TCE/26826.html",
+    "item": "https://item.szlcsc.com/26826.html"
+  },
+  {
+    "lcsc": "C25076",
+    "mpn": "0402WGF1000TCE",
+    "refs": [
+      "R10"
+    ],
+    "library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "device_uuid": "372a75f52e5c428bb7d965aa9a4dec67",
+    "symbol_uuid": "148eb5360f61429fa3c8b7309b4c0416",
+    "footprint_uuid": "df9dfd54cabd403f88cae9927dcd418d",
+    "datasheet": "https://item.szlcsc.com/datasheet/0402WGF1000TCE/25819.html",
+    "item": "https://item.szlcsc.com/25819.html"
+  }
+]

@@ -1,0 +1,40 @@
+--- a/firmware/include/findtag_config.h
++++ b/firmware/include/findtag_config.h
+@@ -3,10 +3,10 @@
+ 
+ #include <stdint.h>
+ 
+-/* nRF52840-QIAA Hardware Pin Mapping (matches hardware/kicad/findtag-ble.kicad_sch) */
++/* FindTag Rev A proposal: E73-2G4M08S1C only, not the original bare IC */
+ #define FINDTAG_PIN_VBAT_AIN      2U   /* P0.02 / AIN0: SAADC battery monitor */
+-#define FINDTAG_PIN_BUZZ_PWM      6U   /* P0.06: 4.0kHz PWM to Q2 MMBT3904 + L4 4.7mH boost */
+-#define FINDTAG_PIN_BTN_USER      11U  /* P0.11: Active-low tactile switch SW1 */
++#define FINDTAG_PIN_BUZZ_PWM      6U   /* P0.06: 4.0kHz PWM to Q2 MMBT3904 + AC-coupled piezo */
++#define FINDTAG_PIN_BTN_USER      12U  /* P0.12: Active-low tactile switch SW1 */
+ #define FINDTAG_PIN_LED_STAT      13U  /* P0.13: Micro status LED D1 via R2 1.0k */
+ #define FINDTAG_PIN_NRESET        18U  /* P0.18: nRESET */
+ 
+--- a/firmware/src/nrf52840_hal_stub.c
++++ b/firmware/src/nrf52840_hal_stub.c
+@@ -8,9 +8,9 @@
+ /*
+  * nRF52840 Hardware Abstraction Layer (HAL) Reference Implementation / Host Stub.
+  * On Zephyr RTOS / nRF Connect SDK, bind these hooks to:
+- *   - PWM0 on P0.06 (4.0 kHz 50% duty square wave -> Q2 + 4.7mH boost across BZ1 piezo)
+- *   - GPIO P0.13 (LED_STAT), P0.11 (BTN_USER with GPIOTE PORT wake)
+- *   - SAADC VDDHDIV5 / AIN0 for CR2032 voltage measurement
++ *   - PWM0 on P0.06 (4.0 kHz 50% duty square wave -> Q2 + AC-coupled BZ1)
++ *   - GPIO P0.13 (LED_STAT), P0.12 (BTN_USER with GPIOTE PORT wake)
++ *   - SAADC AIN0: 1M/1M divider, allow settling, scale measurement by 2
+  *   - SoftDevice / Zephyr BT Controller bt_le_adv_start() + bt_id_reset() on 15-min epoch
+  *   - NRF_POWER->DCDCEN = 1; __WFE(); System ON idle sleep (~1.5 uA)
+  */
+@@ -19,7 +19,7 @@
+ 
+ void findtag_hal_buzzer_set(uint8_t level) {
+     (void)level;
+-    /* level 0: PWM disabled; 1: 25% duty gentle chirp; 2: 50% duty 4kHz resonant >=85dB */
++    /* level 0: PWM disabled; 1: 25% duty gentle chirp; 2: 50% duty 4kHz, SPL pending measurement */
+ }
+ 
+ void findtag_hal_led_set(bool on) {

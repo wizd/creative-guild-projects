@@ -758,17 +758,45 @@ function parseBoardBomCsv(csvPath) {
   const out = [];
   for (const r of rows) {
     const designator = pickCol(r, ['designator', '位号', 'ref', 'refdes', 'references']).slice(0, 240);
-    const nameZh = pickCol(r, ['name_zh', '器件名称', '名称', '物料', 'part_name', 'comment', 'value', 'description', '型号']).slice(0, 120);
-    const nameEn = pickCol(r, ['name_en', 'part_name_en', 'comment', 'value', 'description', '器件名称', '名称', '型号']).slice(0, 120);
+    const role = pickCol(r, ['role', '用途', '功能']);
+    const comment = pickCol(r, ['comment', 'value']);
+    const mpn = pickCol(r, ['mpn', 'manufacturer part', 'manufacturer_part']);
+    const storeStatus = pickCol(r, ['store_status', '库存状态']);
+    const transitTagZh = /在途|缺货|停产/.test(storeStatus) ? `（${storeStatus}）` : '';
+    const transitTagEn = /在途(\d+)?/.test(storeStatus)
+      ? ` (In transit${storeStatus.match(/在途(\d+)/)?.[1] ? ' ' + storeStatus.match(/在途(\d+)/)[1] : ''})`
+      : /缺货/.test(storeStatus) ? ' (Out of stock)' : '';
+
+    let nameZh = pickCol(r, ['name_zh', '器件名称', '名称', '物料', 'part_name']);
+    if (!nameZh && role) {
+      const partLabel = comment && !role.includes(comment)
+        ? `${role} · ${comment}`
+        : (mpn && !role.includes(mpn) ? `${role} · ${mpn}` : role);
+      nameZh = `${partLabel}${transitTagZh}`;
+    }
+    if (!nameZh) {
+      nameZh = `${pickCol(r, ['comment', 'value', 'description', '型号', 'mpn'])}${transitTagZh}`;
+    }
+    nameZh = nameZh.slice(0, 120);
+
+    let nameEn = pickCol(r, ['name_en', 'part_name_en']);
+    if (!nameEn) {
+      const baseEn = mpn && comment && !mpn.includes(comment) && comment.length <= 24
+        ? `${comment} (${mpn})`
+        : (mpn || comment || pickCol(r, ['description', '器件名称', '名称', '型号']));
+      nameEn = `${baseEn}${transitTagEn}`;
+    }
+    nameEn = nameEn.slice(0, 120);
+
     if (!nameZh && !nameEn) continue;
     const qty = Math.max(0.01, numVal(pickCol(r, ['qty', 'quantity', '数量']), 1));
     const unit = (pickCol(r, ['unit', '单位']) || 'pcs').slice(0, 20);
-    const unitPrice = Math.max(0, numVal(pickCol(r, ['unit_price', 'unit_price_cny', '单价', 'price']), 0));
+    const unitPrice = Math.max(0, numVal(pickCol(r, ['unit_price', 'unit_price_cny', 'unit_cny', '单价', 'price']), 0));
     const footprint = pickCol(r, ['footprint', 'package', '封装']).slice(0, 120);
-    const smtLib = pickCol(r, ['smt_lib', 'library', 'smt库', '贴装库', '库类型']).slice(0, 60);
-    const side = pickCol(r, ['side', 'layer', '安装面', '贴装面']).slice(0, 40);
+    const smtLib = pickCol(r, ['smt_lib', 'smt_class', 'library', 'smt库', '贴装库', '库类型']).slice(0, 60);
+    const side = pickCol(r, ['side', 'planned_side', 'layer', '安装面', '贴装面']).slice(0, 40);
     const lcsc = pickCol(r, ['lcsc', 'lcsc_part', 'supplier_part', 'supplier part', '立创料号', '料号', '编号']).slice(0, 60);
-    const lcscUrlRaw = pickCol(r, ['lcsc_url', 'purchase_url', '立创链接', '采购链接', 'url']);
+    const lcscUrlRaw = pickCol(r, ['lcsc_url', 'item_url', 'purchase_url', '立创链接', '采购链接', 'url']);
     const lcscUrl = /^https:\/\//i.test(lcscUrlRaw) ? lcscUrlRaw.slice(0, 500) : '';
     const item = {
       name_zh: nameZh || nameEn,
@@ -877,9 +905,28 @@ function mergeVerificationJson(pcb, verificationPath) {
   if (next.lceda_url === undefined && /^https:\/\//i.test(raw.lceda_url || '')) next.lceda_url = raw.lceda_url;
   if (next.fab_ready === undefined && typeof raw.fab_ready === 'boolean') next.fab_ready = raw.fab_ready;
   if (next.revision === undefined && raw.revision) next.revision = String(raw.revision).slice(0, 40);
-  if (next.board_size_mm === undefined && raw.board_size_mm) next.board_size_mm = String(raw.board_size_mm).slice(0, 80);
+  if (next.board_size_mm === undefined && raw.board_size_mm) {
+    if (typeof raw.board_size_mm === 'string') {
+      next.board_size_mm = raw.board_size_mm.slice(0, 80);
+    } else if (typeof raw.board_size_mm === 'object') {
+      const bs = raw.board_size_mm;
+      const shapeStr = bs.diameter
+        ? `Ø${bs.diameter} mm`
+        : bs.width && bs.height
+          ? `${bs.width}×${bs.height} mm`
+          : '';
+      const basisStr = bs.basis ? ` (${bs.basis})` : '';
+      const formatted = `${shapeStr}${basisStr}`.trim();
+      if (formatted) next.board_size_mm = formatted.slice(0, 80);
+    }
+  }
   if (next.layers === undefined && Number.isInteger(raw.layers)) next.layers = raw.layers;
-  if (next.thickness_mm === undefined && raw.thickness_mm) next.thickness_mm = String(raw.thickness_mm).slice(0, 40);
+  if (next.thickness_mm === undefined) {
+    if (raw.thickness_mm) next.thickness_mm = String(raw.thickness_mm).slice(0, 40);
+    else if (raw.board_size_mm && typeof raw.board_size_mm === 'object' && raw.board_size_mm.thickness) {
+      next.thickness_mm = `${raw.board_size_mm.thickness} mm`.slice(0, 40);
+    }
+  }
   if (next.copper_oz === undefined && raw.copper_oz) next.copper_oz = String(raw.copper_oz).slice(0, 40);
   if (next.surface_finish === undefined && raw.surface_finish) next.surface_finish = String(raw.surface_finish).slice(0, 60);
   if (next.erc_errors === undefined && Number.isInteger(raw.erc_errors)) next.erc_errors = raw.erc_errors;
@@ -980,14 +1027,14 @@ async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
     const sources = entry.sources || {};
     const verificationPath = sources.verification
       ? resolveLocalAssetPath(sources.verification, baseDirs)
-      : findFirstExisting(baseDirs, ['VERIFICATION.json', 'pcb/VERIFICATION.json', 'hardware/pcb/VERIFICATION.json']);
+      : findFirstExisting(baseDirs, ['VERIFICATION.json', 'eda_lceda_revA/VERIFICATION.json', 'pcb/VERIFICATION.json', 'hardware/pcb/VERIFICATION.json']);
     if (verificationPath) {
       rawSpec.pcb = mergeVerificationJson(rawSpec.pcb, verificationPath);
     }
 
     const boardBomPath = sources.board_bom
       ? resolveLocalAssetPath(sources.board_bom, baseDirs)
-      : findFirstExisting(baseDirs, ['BOARD_BOM.csv', 'pcb/BOARD_BOM.csv', 'hardware/BOARD_BOM.csv', 'hardware/pcb/BOARD_BOM.csv']);
+      : findFirstExisting(baseDirs, ['BOARD_BOM.csv', 'eda_lceda_revA/BOARD_BOM.csv', 'pcb/BOARD_BOM.csv', 'hardware/BOARD_BOM.csv', 'hardware/pcb/BOARD_BOM.csv']);
     let enhancedBom = Array.isArray(entry.bom) && entry.bom.length > 0 ? entry.bom : undefined;
     if (!enhancedBom && boardBomPath) {
       const parsedBom = parseBoardBomCsv(boardBomPath);
@@ -1078,6 +1125,7 @@ async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
         uploadedFiles,
         phaseFiles: uploadedPhaseFiles,
         bomCount: enhancedBom?.length || 0,
+        bom: enhancedBom || [],
         engineering_spec: rawSpec,
       });
       continue;
@@ -1162,6 +1210,11 @@ async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
     console.log(
       `  [${mode}] ${slug} -> id=${syncedProject.id} imgs=${uploadedImages} files=${uploadedFiles} has_lceda_pcb=${syncedProject.has_lceda_pcb} has_assembly_gallery=${syncedProject.has_assembly_gallery} has_scene_previews=${syncedProject.has_scene_previews}`,
     );
+    if (rawSpec.pcb && rawSpec.pcb.fab_ready !== true && syncedProject.has_lceda_pcb) {
+      console.warn(
+        `  [HARD-GATE WARN] ${slug} has pcb.fab_ready=${rawSpec.pcb.fab_ready} but server reported has_lceda_pcb=true — verify backend featureCounts.lceda_pcb only counts fab_ready===true projects!`,
+      );
+    }
     results.push({
       slug,
       id: syncedProject.id,

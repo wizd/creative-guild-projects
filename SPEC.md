@@ -39,6 +39,8 @@ creative-guild-projects/
         │   ├── 3d-models/       # GLB (<=15MB), STL, STEP, 3MF, DXF, PLT, A4 PDF, CAD/Blender source
         │   ├── pcb/             # KiCad project/sch/pcb, Gerbers, CPL, schematic PDF/SVG
         │   └── bom.csv          # Standardized BOM
+        ├── eda_lceda_revA/      # Optional verified EasyEDA Pro cloud archive (0-ERC schematic, LCSC BOARD_BOM, VERIFICATION.json, DXF clearance)
+        ├── engineering_spec.json # Optional lossless --sync-engineering manifest (scenes, pcb, assembly, pins, qc_gates, phase_files)
         ├── firmware/            # ESP-IDF / nRF / RP2040 / PlatformIO firmware & tests (if applicable)
         ├── software/            # Web UI / CLI / simulator / self-hosted server (if applicable)
         └── docs/
@@ -53,6 +55,7 @@ creative-guild-projects/
   - `whoami`: verify `authenticated: true`, `role: "publisher"`, `author_name: "Creative Guild Official"`.
   - `upload_asset` (`kind=thumb`) & `POST /api/assets` (`multipart/form-data`, `kind=model|file|image`, ≤ 50 MB / 15 MB for image) → returns `{ url: "/assets/..." }`.
   - `upsert_project` / `update_project`: idempotent publish keyed by `slug`, strictly limited to the 6 whitelisted categories, with 4 phases (`design`, `prototype`, `manufacturing`, `product`), real `bom`, `cost_estimate`, `difficulty` (1–5), `license: "MIT"`, `thumbnail`, `github_url`, and optional `engineering_spec`.
+  - `--sync-engineering <slug>` supports `eda_lceda_revA/BOARD_BOM.csv` (`unit_cny`, `smt_class`, `planned_side`, `item_url`, `role`, `store_status`) and structured object `board_size_mm` in `VERIFICATION.json`, and enforces an honesty gate: `pcb.fab_ready: false` must never be marketed as fab-ready or inflate `featureCounts.lceda_pcb`.
   - `list_projects` (`limit: 100`, paginated via `offset: 0, 100, ...`): verify `total === 104`.
 - `GET /healthz`: returns `{"ok":true,"projects":104}`.
 - `GET /api/projects?limit=100&offset=0` & `offset=100`: dynamic no-store verification (`total === 104`, 6-category counts `22/11/24/11/22/14`).
@@ -61,6 +64,7 @@ creative-guild-projects/
 | Check | Scope | Target |
 |---|---|---|
 | Repo completeness | 104/104 slugs, README, LICENSE, thumb.jpg (≤350KB), BOM, all files <50MB, all Batch 3 GLBs ≤15MB | 100% pass |
+| Engineering sync contract | `node --test scripts/test-sync-engineering.mjs` | 100% pass (17-file #65 Rev A archive, 18-part ¥69.84 BOM, `fab_ready: false`, lossless scenes/assembly/pins/qc) |
 | Secret & hygiene scan | `gitleaks` on entire repo | 0 leaks |
 | GitHub push | `main` branch of `wizd/creative-guild-projects` (fast-forward, no force-push) | Synced |
 | MCP verification | `node scripts/mcp-ingest.mjs --verify` against `https://guild.vcorp.ai` | `104/104`, 6 categories only, 0 missing, 0 extra |

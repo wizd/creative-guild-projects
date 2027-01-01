@@ -1,0 +1,687 @@
+{
+  "project_uuid": "4a25e2257cf04297a4d3be82571c6914",
+  "board": {
+    "name": "Board1",
+    "schematicUuid": "37f3ba3ce09d6423",
+    "schematicName": "Schematic1",
+    "pcbUuid": "fa48d37eab2d9a29",
+    "pcbName": "PCB1",
+    "parentProjectUuid": "4a25e2257cf04297a4d3be82571c6914"
+  },
+  "page_uuid": "b93370c488d6db2a",
+  "erc_before_annotations": {
+    "passed": true,
+    "fatal": 0,
+    "summary": {
+      "fatal": 0,
+      "error": 0,
+      "warn": 0,
+      "info": 0,
+      "unknown": 0,
+      "total": 0
+    },
+    "violations": [],
+    "raw": [],
+    "nativePassed": true,
+    "strict": true,
+    "countsAvailable": true,
+    "detailsAvailable": true,
+    "verdictSource": "boolean-overload"
+  },
+  "erc_saved": {
+    "passed": true,
+    "fatal": 0,
+    "summary": {
+      "fatal": 0,
+      "error": 0,
+      "warn": 0,
+      "info": 0,
+      "unknown": 0,
+      "total": 0
+    },
+    "violations": [],
+    "raw": [],
+    "nativePassed": true,
+    "strict": true,
+    "countsAvailable": true,
+    "detailsAvailable": true,
+    "verdictSource": "boolean-overload"
+  },
+  "schematic_check": {
+    "passed": true,
+    "summary": {
+      "floatingPins": 0,
+      "componentsWithFloating": 0,
+      "geomNetMismatches": 0,
+      "netMarkerMismatches": 0,
+      "multiNetWires": 0,
+      "wireContacts": 0,
+      "wireCrossings": 0,
+      "wireOverPins": 0,
+      "zeroLengthWires": 0,
+      "danglingWires": 0,
+      "polarityConventionOutliers": 0,
+      "total": 0
+    },
+    "findings": []
+  },
+  "net_counts": {
+    "GND": 26,
+    "VBAT_ADC": 4,
+    "BUZZ_PWM": 2,
+    "VDD": 13,
+    "BTN_USER": 5,
+    "NRESET": 4,
+    "LED_STAT": 2,
+    "SWDIO": 3,
+    "SWCLK": 3,
+    "VBAT_RAW": 3,
+    "PGATE": 2,
+    "LED_ANODE": 2,
+    "BUZZ_DRV": 3,
+    "BUZZ_BASE": 3,
+    "BUZZ_OUT": 3,
+    "BUZZ_AC": 2
+  },
+  "nc": [
+    "U1.1",
+    "U1.2",
+    "U1.3",
+    "U1.4",
+    "U1.6",
+    "U1.8",
+    "U1.9",
+    "U1.10",
+    "U1.11",
+    "U1.12",
+    "U1.13",
+    "U1.15",
+    "U1.16",
+    "U1.17",
+    "U1.18",
+    "U1.22",
+    "U1.25",
+    "U1.27",
+    "U1.28",
+    "U1.29",
+    "U1.30",
+    "U1.31",
+    "U1.32",
+    "U1.34",
+    "U1.35",
+    "U1.36",
+    "U1.38",
+    "U1.40",
+    "U1.41",
+    "U1.42",
+    "U1.43"
+  ],
+  "matched_pins": 80,
+  "source_device_matches": 35,
+  "source_footprint_matches": 35,
+  "pcb_drc_before": {
+    "passed": false,
+    "violations": [
+      {
+        "name": "Netlist Error",
+        "list": [
+          {
+            "name": "Netlist Error",
+            "list": [
+              {
+                "visible": true,
+                "errorType": "Netlist Error",
+                "errorObjType": "Netlist Error",
+                "ruleName": "Import Changes",
+                "ruleTypeName": "Import Changes",
+                "obj1": {
+                  "typeName": "Schematic Netlist",
+                  "suffix": ""
+                },
+                "obj2": {
+                  "typeName": "PCB Netlist",
+                  "suffix": ""
+                },
+                "objs": [
+                  "err0"
+                ],
+                "explanation": {
+                  "str": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+                  "param": {}
+                },
+                "globalIndex": "err0",
+                "parentId": "DRCTab|_|Errors|_|Netlist Error|_|Netlist Error"
+              }
+            ],
+            "count": 1,
+            "title": [
+              "Netlist Error",
+              "(1)"
+            ],
+            "visible": true
+          }
+        ],
+        "visible": true,
+        "count": 1,
+        "title": [
+          "Netlist Error",
+          "(1)"
+        ]
+      }
+    ],
+    "binding": {
+      "boardName": "Board1",
+      "schematicUuid": "37f3ba3ce09d6423",
+      "schematicName": "Schematic1",
+      "pcbUuid": "fa48d37eab2d9a29",
+      "pcbName": "PCB1",
+      "hint": "Netlist Error is often a stale Board binding — verify the schematic UUID matches the open schematic; if not, run `easyeda board rebind --schematic <uuid> --pcb <uuid>`."
+    }
+  },
+  "pcb_drc_after": {
+    "passed": false,
+    "violations": [
+      {
+        "name": "Netlist Error",
+        "list": [
+          {
+            "name": "Netlist Error",
+            "list": [
+              {
+                "visible": true,
+                "errorType": "Netlist Error",
+                "errorObjType": "Netlist Error",
+                "ruleName": "Import Changes",
+                "ruleTypeName": "Import Changes",
+                "obj1": {
+                  "typeName": "Schematic Netlist",
+                  "suffix": ""
+                },
+                "obj2": {
+                  "typeName": "PCB Netlist",
+                  "suffix": ""
+                },
+                "objs": [
+                  "err4"
+                ],
+                "explanation": {
+                  "str": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+                  "param": {}
+                },
+                "globalIndex": "err4",
+                "parentId": "DRCTab|_|Errors|_|Netlist Error|_|Netlist Error"
+              }
+            ],
+            "count": 1,
+            "title": [
+              "Netlist Error",
+              "(1)"
+            ],
+            "visible": true
+          }
+        ],
+        "visible": true,
+        "count": 1,
+        "title": [
+          "Netlist Error",
+          "(1)"
+        ]
+      }
+    ],
+    "binding": {
+      "boardName": "Board1",
+      "schematicUuid": "37f3ba3ce09d6423",
+      "schematicName": "Schematic1",
+      "pcbUuid": "fa48d37eab2d9a29",
+      "pcbName": "PCB1",
+      "hint": "Netlist Error is often a stale Board binding — verify the schematic UUID matches the open schematic; if not, run `easyeda board rebind --schematic <uuid> --pcb <uuid>`."
+    }
+  },
+  "pcb_silkscreen": [
+    {
+      "primitiveId": "d704e6f20285a4a4",
+      "lineWidth": 7,
+      "lineWidthAvailability": "available",
+      "lineWidthSource": "getState_LineWidth",
+      "visible": true,
+      "visibilityAvailability": "available",
+      "visibilitySource": "primitive-string",
+      "bbox": {
+        "minX": -280.1,
+        "minY": 480,
+        "maxX": 282,
+        "maxY": 520
+      },
+      "kind": "string",
+      "text": "CG065 FindTag BLE Rev A",
+      "layer": 4,
+      "mirror": false,
+      "reverse": false,
+      "rotation": 0,
+      "fontFamily": "default",
+      "fontSize": 40,
+      "componentId": "",
+      "componentLayer": 0,
+      "x": 282,
+      "y": 520
+    },
+    {
+      "primitiveId": "8f61c5c952aa6bb5",
+      "lineWidth": 7,
+      "lineWidthAvailability": "available",
+      "lineWidthSource": "getState_LineWidth",
+      "visible": true,
+      "visibilityAvailability": "available",
+      "visibilitySource": "primitive-string",
+      "bbox": {
+        "minX": -200.5,
+        "minY": -588,
+        "maxX": 200.5,
+        "maxY": -548
+      },
+      "kind": "string",
+      "text": "MIT Open Hardware",
+      "layer": 4,
+      "mirror": false,
+      "reverse": false,
+      "rotation": 0,
+      "fontFamily": "default",
+      "fontSize": 40,
+      "componentId": "",
+      "componentLayer": 0,
+      "x": 200.5,
+      "y": -548
+    },
+    {
+      "primitiveId": "2cfeb15d19f2ecee",
+      "lineWidth": 7,
+      "lineWidthAvailability": "available",
+      "lineWidthSource": "getState_LineWidth",
+      "visible": true,
+      "visibilityAvailability": "available",
+      "visibilitySource": "primitive-string",
+      "bbox": {
+        "minX": -355,
+        "minY": -190,
+        "maxX": -266.70000000000005,
+        "maxY": -150
+      },
+      "kind": "string",
+      "text": "PAIR",
+      "layer": 3,
+      "mirror": false,
+      "reverse": false,
+      "rotation": 0,
+      "fontFamily": "default",
+      "fontSize": 40,
+      "componentId": "",
+      "componentLayer": 0,
+      "x": -355,
+      "y": -150
+    },
+    {
+      "primitiveId": "caae8908f467d24d",
+      "lineWidth": 7,
+      "lineWidthAvailability": "available",
+      "lineWidthSource": "getState_LineWidth",
+      "visible": true,
+      "visibilityAvailability": "available",
+      "visibilitySource": "primitive-string",
+      "bbox": {
+        "minX": -391.9,
+        "minY": 400,
+        "maxX": 392,
+        "maxY": 440
+      },
+      "kind": "string",
+      "text": "GND  RST  SWCLK  SWDIO  3V3 REF",
+      "layer": 4,
+      "mirror": false,
+      "reverse": false,
+      "rotation": 0,
+      "fontFamily": "default",
+      "fontSize": 40,
+      "componentId": "",
+      "componentLayer": 0,
+      "x": 392,
+      "y": 440
+    },
+    {
+      "primitiveId": "91c4918be8278a73",
+      "lineWidth": 7,
+      "lineWidthAvailability": "available",
+      "lineWidthSource": "getState_LineWidth",
+      "visible": true,
+      "visibilityAvailability": "available",
+      "visibilitySource": "primitive-string",
+      "bbox": {
+        "minX": 260,
+        "minY": 225,
+        "maxX": 390,
+        "maxY": 265
+      },
+      "kind": "string",
+      "text": "+ OUT",
+      "layer": 4,
+      "mirror": false,
+      "reverse": false,
+      "rotation": 0,
+      "fontFamily": "default",
+      "fontSize": 40,
+      "componentId": "",
+      "componentLayer": 0,
+      "x": 390,
+      "y": 265
+    },
+    {
+      "primitiveId": "e986422a9b4e4bd7",
+      "lineWidth": 7,
+      "lineWidthAvailability": "available",
+      "lineWidthSource": "getState_LineWidth",
+      "visible": true,
+      "visibilityAvailability": "available",
+      "visibilitySource": "primitive-string",
+      "bbox": {
+        "minX": -408.9,
+        "minY": 225,
+        "maxX": -280,
+        "maxY": 265
+      },
+      "kind": "string",
+      "text": "- PCB",
+      "layer": 4,
+      "mirror": false,
+      "reverse": false,
+      "rotation": 0,
+      "fontFamily": "default",
+      "fontSize": 40,
+      "componentId": "",
+      "componentLayer": 0,
+      "x": -280,
+      "y": 265
+    }
+  ],
+  "pcb_multilayer_region": {
+    "primitiveId": "37a641a70737a704",
+    "layer": 12,
+    "ruleType": [
+      6,
+      5,
+      7
+    ],
+    "ruleTypeNames": [
+      "no-fills",
+      "no-wires",
+      "no-pours"
+    ],
+    "regionName": null,
+    "geometryAvailable": true,
+    "source": [
+      -492.126,
+      466.5354,
+      "L",
+      -492.126,
+      669.2913,
+      492.126,
+      669.2913,
+      492.126,
+      466.5354,
+      -492.126,
+      466.5354
+    ],
+    "bbox": {
+      "minX": -492.22599999999994,
+      "minY": 466.4354,
+      "maxX": 492.22599999999994,
+      "maxY": 669.3913
+    },
+    "lineWidth": 0.2,
+    "locked": true
+  },
+  "clearance_change": [
+    {
+      "path": "Spacing.Safe Spacing.copperThickness1oz.tables.1.content.0.0",
+      "before": 0.10199878,
+      "after": 0.15239999999999998,
+      "unit": "mm"
+    }
+  ],
+  "track_mm": {
+    "minValue": 0.127,
+    "defaultValue": 0.254,
+    "maxValue": 2.54
+  },
+  "pcb_counts": {
+    "components": 0,
+    "nets": 0,
+    "outlines": 0
+  },
+  "failed_actions": [
+    {
+      "action": "pcb.import_changes",
+      "error": "[INTERNAL] ctx is not defined",
+      "readback": "0 footprints / 0 nets"
+    },
+    {
+      "action": "pcb.outline.set",
+      "error": "[INTERNAL] ctx is not defined",
+      "readback": "0 outlines"
+    },
+    {
+      "action": "pcb.add_component",
+      "error": "[INTERNAL] ctx is not defined",
+      "readback": "0 footprints"
+    }
+  ],
+  "resumed_session": {
+    "checked_utc": "2027-01-01T10:33:50Z",
+    "actions": [
+      {
+        "action": "pcb.import_changes",
+        "error": "[INTERNAL] ctx is not defined",
+        "duration_s": 300.4,
+        "time_utc": "2027-01-01T10:18:53Z"
+      },
+      {
+        "action": "pcb.outline.set",
+        "error": "[INTERNAL] ctx is not defined",
+        "duration_s": 302.5,
+        "time_utc": "2027-01-01T10:24:53Z"
+      },
+      {
+        "action": "pcb.add_component",
+        "error": "[INTERNAL] ctx is not defined",
+        "duration_s": 300.1,
+        "time_utc": "2027-01-01T10:33:39Z"
+      }
+    ],
+    "pcb_before": {
+      "components": 0,
+      "nets": 0,
+      "traces": 0,
+      "vias": 0,
+      "pours": 0,
+      "regions": 1,
+      "silkscreen": 6,
+      "outlines": 0
+    },
+    "pcb_after": {
+      "components": 0,
+      "nets": 0,
+      "traces": 0,
+      "vias": 0,
+      "pours": 0,
+      "regions": 1,
+      "silkscreen": 6,
+      "outlines": 0
+    },
+    "pcb_drc_before": {
+      "passed": false,
+      "violations": [
+        {
+          "name": "Netlist Error",
+          "list": [
+            {
+              "name": "Netlist Error",
+              "list": [
+                {
+                  "visible": true,
+                  "errorType": "Netlist Error",
+                  "errorObjType": "Netlist Error",
+                  "ruleName": "Import Changes",
+                  "ruleTypeName": "Import Changes",
+                  "obj1": {
+                    "typeName": "Schematic Netlist",
+                    "suffix": ""
+                  },
+                  "obj2": {
+                    "typeName": "PCB Netlist",
+                    "suffix": ""
+                  },
+                  "objs": [
+                    "err2"
+                  ],
+                  "explanation": {
+                    "str": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+                    "param": {}
+                  },
+                  "globalIndex": "err2",
+                  "parentId": "DRCTab|_|Errors|_|Netlist Error|_|Netlist Error"
+                }
+              ],
+              "count": 1,
+              "title": [
+                "Netlist Error",
+                "(1)"
+              ],
+              "visible": true
+            }
+          ],
+          "visible": true,
+          "count": 1,
+          "title": [
+            "Netlist Error",
+            "(1)"
+          ]
+        }
+      ],
+      "binding": {
+        "boardName": "Board1",
+        "schematicUuid": "37f3ba3ce09d6423",
+        "schematicName": "Schematic1",
+        "pcbUuid": "fa48d37eab2d9a29",
+        "pcbName": "PCB1",
+        "hint": "Netlist Error is often a stale Board binding — verify the schematic UUID matches the open schematic; if not, run `easyeda board rebind --schematic <uuid> --pcb <uuid>`."
+      }
+    },
+    "pcb_drc_after": {
+      "passed": false,
+      "violations": [
+        {
+          "name": "Netlist Error",
+          "list": [
+            {
+              "name": "Netlist Error",
+              "list": [
+                {
+                  "visible": true,
+                  "errorType": "Netlist Error",
+                  "errorObjType": "Netlist Error",
+                  "ruleName": "Import Changes",
+                  "ruleTypeName": "Import Changes",
+                  "obj1": {
+                    "typeName": "Schematic Netlist",
+                    "suffix": ""
+                  },
+                  "obj2": {
+                    "typeName": "PCB Netlist",
+                    "suffix": ""
+                  },
+                  "objs": [
+                    "err4"
+                  ],
+                  "explanation": {
+                    "str": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+                    "param": {}
+                  },
+                  "globalIndex": "err4",
+                  "parentId": "DRCTab|_|Errors|_|Netlist Error|_|Netlist Error"
+                }
+              ],
+              "count": 1,
+              "title": [
+                "Netlist Error",
+                "(1)"
+              ],
+              "visible": true
+            }
+          ],
+          "visible": true,
+          "count": 1,
+          "title": [
+            "Netlist Error",
+            "(1)"
+          ]
+        }
+      ],
+      "binding": {
+        "boardName": "Board1",
+        "schematicUuid": "37f3ba3ce09d6423",
+        "schematicName": "Schematic1",
+        "pcbUuid": "fa48d37eab2d9a29",
+        "pcbName": "PCB1",
+        "hint": "Netlist Error is often a stale Board binding — verify the schematic UUID matches the open schematic; if not, run `easyeda board rebind --schematic <uuid> --pcb <uuid>`."
+      }
+    },
+    "erc": {
+      "passed": true,
+      "fatal": 0,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": [],
+      "raw": [],
+      "nativePassed": true,
+      "strict": true,
+      "countsAvailable": true,
+      "detailsAvailable": true,
+      "verdictSource": "boolean-overload"
+    },
+    "matched_instances": 35,
+    "matched_pin_rows": 111,
+    "stock_recheck": [
+      {
+        "LCSC": "C7501066",
+        "MPN": "BAT-HLD-001",
+        "item_url": "https://item.szlcsc.com/8581451.html",
+        "store_status": "现货2082",
+        "jlc_stock": "2267",
+        "unit_cny": "5.6",
+        "stock_date": "2027-01-01"
+      },
+      {
+        "LCSC": "C5846954",
+        "MPN": "S2761-46R",
+        "item_url": "https://item.szlcsc.com/6779008.html",
+        "store_status": "现货1760",
+        "jlc_stock": "2278",
+        "unit_cny": "1.6175",
+        "stock_date": "2027-01-01"
+      },
+      {
+        "LCSC": "C356849",
+        "MPN": "E73-2G4M08S1C",
+        "item_url": "https://item.szlcsc.com/332782.html",
+        "store_status": "在途998",
+        "jlc_stock": "未显示",
+        "unit_cny": "47.57",
+        "stock_date": "2027-01-01"
+      }
+    ]
+  }
+}

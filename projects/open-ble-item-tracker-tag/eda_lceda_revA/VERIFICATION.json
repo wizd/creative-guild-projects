@@ -1,0 +1,100 @@
+{
+  "project": "CG065_FindTag_BLE_RevA",
+  "date": "2027-01-01",
+  "license_target": "MIT",
+  "device": "dev_MX1ezArb1aqfD-V5",
+  "editor_version": "4.1.148",
+  "login_verified": true,
+  "project_find": "found",
+  "confirmation": "written authorization for new project, no browser ask",
+  "cloud_project_created": true,
+  "lceda_url": "https://pro.lceda.cn/editor#id=4a25e2257cf04297a4d3be82571c6914",
+  "erc_errors": 0,
+  "drc_errors": 1,
+  "erc_status": "native_strict_pass_after_reopen",
+  "drc_status": "native_strict_failed_netlist_mismatch",
+  "fab_ready": false,
+  "board_size_mm": {
+    "shape": "circle",
+    "diameter": 34,
+    "thickness": 1.0,
+    "basis": "target_DXF_only"
+  },
+  "layers": 2,
+  "layers_verified": true,
+  "target_npth_mm": [
+    [
+      -14.6,
+      0,
+      1.6
+    ],
+    [
+      14.6,
+      0,
+      1.6
+    ]
+  ],
+  "rf_keepout_verified": false,
+  "decoupling_verified": false,
+  "placement_verified": false,
+  "mechanical_fit_verified": false,
+  "gerber_exported": false,
+  "cpl_exported": false,
+  "upstream": {
+    "commit": "f3d6986e01484cd83cebb357074803e6c9b873e8",
+    "fab_zip_sha256": "36056a5efc6fedd0ebaf9aa879bb19be2276906267936570284e6ea879e17102",
+    "matched_top_segments": 46,
+    "matched_bottom_segments": 7,
+    "different_net_interior_crossings": 15,
+    "different_net_endpoint_contacts": 1,
+    "u1_pad_count": 19,
+    "source": "static_geometry_only"
+  },
+  "blockers": [
+    "pcb.import_changes, pcb.outline.set, pcb.add_component: [INTERNAL] ctx is not defined",
+    "PCB missing footprints, netlist, outline and mounting holes",
+    "Placement, routing, return paths, silk clearance, RF and manufacturing checks incomplete",
+    "C356849 in transit; SMT availability not confirmed",
+    "Module supply, antenna geometry and revised enclosure fit require validation"
+  ],
+  "project_uuid": "4a25e2257cf04297a4d3be82571c6914",
+  "cloud_schematic_saved": true,
+  "cloud_pcb_saved": true,
+  "pcb_outline_verified": false,
+  "thickness_verified": false,
+  "rf_region_readback": true,
+  "schematic_components": 35,
+  "schematic_nets": 16,
+  "connected_pins": 80,
+  "nc_pins": 31,
+  "pcb_components": 0,
+  "pcb_nets": 0,
+  "pcb_outlines": 0,
+  "pcb_silk_texts": 6,
+  "unrouted_count": null,
+  "pcb_track_min_mil": 5,
+  "pcb_track_gap_mil": 6,
+  "pcb_thickness_measured_mm": null,
+  "board_bom_source": "verified schematic and native BOM, planned mounting sides only",
+  "board_bom": {
+    "types": 18,
+    "qty": 35,
+    "in_transit": [
+      "C356849"
+    ],
+    "estimated_consumption_cny": 69.84,
+    "production_approved": false
+  },
+  "last_checked_utc": "2027-01-01T10:33:50Z",
+  "pcb_tracks": 0,
+  "pcb_vias": 0,
+  "pcb_pours": 0,
+  "pcb_regions": 1,
+  "pcb_checked_after_restart": true,
+  "stock_rechecked": [
+    "C7501066",
+    "C5846954",
+    "C356849"
+  ],
+  "measurements_available": false
+}
