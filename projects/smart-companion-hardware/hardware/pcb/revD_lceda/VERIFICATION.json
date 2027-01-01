@@ -1,0 +1,1032 @@
+{
+  "project": "5827b40c036442c7b0192739f96ac66e",
+  "version": "4.1.128",
+  "date_utc": "2026-12-18",
+  "boards": {
+    "PCB1": {
+      "uuid": "bdb58b2e014e2b68",
+      "save": {
+        "saved": true
+      },
+      "strict": true,
+      "after_reopen": {
+        "passed": true,
+        "violations": []
+      },
+      "source_sha256": "27cbe894a9c545332d1170553a40e7b994fbc30b99b2e05bc889df8b3e337114",
+      "source_bytes": 1063503,
+      "report": {
+        "nets": [
+          {
+            "net": "GND",
+            "length": 2419.667327
+          },
+          {
+            "net": "5V",
+            "length": 1640.241266
+          },
+          {
+            "net": "AGND",
+            "length": 1270.054363
+          },
+          {
+            "net": "3V3_ANA",
+            "length": 770.855323
+          },
+          {
+            "net": "3V3_DIG",
+            "length": 1213.047425
+          },
+          {
+            "net": "USB_DN",
+            "length": 1544.28136
+          },
+          {
+            "net": "USB_DP",
+            "length": 1544.277311
+          },
+          {
+            "net": "LX",
+            "length": 61.1
+          },
+          {
+            "net": "RTC_XI",
+            "length": 114.460007
+          },
+          {
+            "net": "RTC_XO",
+            "length": 115.217805
+          },
+          {
+            "net": "LCD_PCLK",
+            "length": 65
+          },
+          {
+            "net": "SPK_P",
+            "length": 433.470895
+          },
+          {
+            "net": "SW_BL",
+            "length": 226.378629
+          },
+          {
+            "net": "LED_A",
+            "length": 635.478147
+          },
+          {
+            "net": "LED_K",
+            "length": 563.893383
+          },
+          {
+            "net": "BL_FB",
+            "length": 329.354747
+          },
+          {
+            "net": "FB",
+            "length": 118.016147
+          },
+          {
+            "net": "FB_MID",
+            "length": 61.200714
+          },
+          {
+            "net": "ADC_2N",
+            "length": 147.132156
+          },
+          {
+            "net": "ADC_2P",
+            "length": 158.493217
+          },
+          {
+            "net": "REFQ12",
+            "length": 44.672287
+          },
+          {
+            "net": "REFP12",
+            "length": 75.106201
+          },
+          {
+            "net": "REFP34",
+            "length": 82.007971
+          },
+          {
+            "net": "REFQ34",
+            "length": 116.02166
+          },
+          {
+            "net": "I2C_SCL",
+            "length": 4268.660517
+          },
+          {
+            "net": "I2S_MCLK",
+            "length": 1294.682693
+          },
+          {
+            "net": "DAC_N",
+            "length": 257.981628
+          },
+          {
+            "net": "DAC_P",
+            "length": 318.253283
+          },
+          {
+            "net": "DAC_REF",
+            "length": 49.64386
+          },
+          {
+            "net": "I2S_BCLK",
+            "length": 928.593348
+          },
+          {
+            "net": "I2S_LRCK",
+            "length": 1032.452676
+          },
+          {
+            "net": "I2S_DIN",
+            "length": 633.518622
+          },
+          {
+            "net": "ADC_REF",
+            "length": 65.963874
+          },
+          {
+            "net": "ADC_1P",
+            "length": 115.26934
+          },
+          {
+            "net": "ADC_1N",
+            "length": 82.935447
+          },
+          {
+            "net": "REFQM",
+            "length": 48.058623
+          },
+          {
+            "net": "BIAS12",
+            "length": 77.947727
+          },
+          {
+            "net": "BIAS34",
+            "length": 63.105669
+          },
+          {
+            "net": "VMID",
+            "length": 48.15858
+          },
+          {
+            "net": "PA_P",
+            "length": 86.190873
+          },
+          {
+            "net": "PA_N",
+            "length": 97.623167
+          },
+          {
+            "net": "PA_BYP",
+            "length": 77.628427
+          },
+          {
+            "net": "EN",
+            "length": 356.854747
+          },
+          {
+            "net": "DVI",
+            "length": 119.816147
+          },
+          {
+            "net": "MUTE_B",
+            "length": 94.167027
+          },
+          {
+            "net": "LED_MUTE_AMBER",
+            "length": 903.559608
+          },
+          {
+            "net": "I2S_DOUT",
+            "length": 894.281589
+          },
+          {
+            "net": "LCD_B7",
+            "length": 893.046068
+          },
+          {
+            "net": "LCD_B6",
+            "length": 864.506754
+          },
+          {
+            "net": "LCD_B5",
+            "length": 836.107962
+          },
+          {
+            "net": "LCD_B4",
+            "length": 805.054069
+          },
+          {
+            "net": "LCD_B3",
+            "length": 776.514755
+          },
+          {
+            "net": "LCD_G2",
+            "length": 995.361357
+          },
+          {
+            "net": "LCD_R3",
+            "length": 1631.495215
+          },
+          {
+            "net": "LCD_R4",
+            "length": 1560.632332
+          },
+          {
+            "net": "LCD_R5",
+            "length": 1391.581332
+          },
+          {
+            "net": "LCD_R6",
+            "length": 1334.192027
+          },
+          {
+            "net": "LCD_R7",
+            "length": 1274.832019
+          },
+          {
+            "net": "LCD_PCLK_FPC",
+            "length": 1644.694628
+          },
+          {
+            "net": "LCD_DISP_EN",
+            "length": 2752.978504
+          },
+          {
+            "net": "LCD_DE",
+            "length": 1613.087925
+          },
+          {
+            "net": "KEY_BOOT",
+            "length": 573.720288
+          },
+          {
+            "net": "TP_INT",
+            "length": 1608.893104
+          },
+          {
+            "net": "VRTC",
+            "length": 313.750093
+          },
+          {
+            "net": "MIC_SW",
+            "length": 1423.774828
+          },
+          {
+            "net": "MIC2N",
+            "length": 381.535483
+          },
+          {
+            "net": "MIC2P",
+            "length": 476.146466
+          },
+          {
+            "net": "MIC1N",
+            "length": 797.538398
+          },
+          {
+            "net": "MIC1P",
+            "length": 694.467503
+          },
+          {
+            "net": "DAC_ACP",
+            "length": 490.570895
+          },
+          {
+            "net": "DAC_ACN",
+            "length": 437.855462
+          },
+          {
+            "net": "REF_P",
+            "length": 1345.215682
+          },
+          {
+            "net": "REF_N",
+            "length": 1105.805867
+          },
+          {
+            "net": "IO_EXP_INT",
+            "length": 2652.060266
+          },
+          {
+            "net": "VBAT",
+            "length": 2919.296333
+          },
+          {
+            "net": "WS2812_DIN",
+            "length": 1026.815942
+          },
+          {
+            "net": "PA_EN",
+            "length": 965.727299
+          },
+          {
+            "net": "MUTE_INV",
+            "length": 219.095454
+          },
+          {
+            "net": "WIFI_A",
+            "length": 125.9
+          },
+          {
+            "net": "LED_5V",
+            "length": 148.273976
+          },
+          {
+            "net": "LED_DATA",
+            "length": 194.77544
+          },
+          {
+            "net": "LED_WIFI_STATUS",
+            "length": 247.667027
+          },
+          {
+            "net": "MIC_MUTE_SW",
+            "length": 330.183174
+          },
+          {
+            "net": "KEY_VOL_UP",
+            "length": 650.622163
+          },
+          {
+            "net": "KEY_TOP_BIG",
+            "length": 687.034591
+          },
+          {
+            "net": "KEY_VOL_DN",
+            "length": 901.003361
+          },
+          {
+            "net": "LCD_BL_PWM",
+            "length": 1051.484851
+          },
+          {
+            "net": "RTC_INT",
+            "length": 1360.263793
+          },
+          {
+            "net": "TP_RST",
+            "length": 1381.522649
+          },
+          {
+            "net": "SPK_N",
+            "length": 476.438163
+          },
+          {
+            "net": "ADC_3P",
+            "length": 143.169048
+          },
+          {
+            "net": "ADC_3N",
+            "length": 172.625033
+          },
+          {
+            "net": "I2C_SDA",
+            "length": 4271.033171
+          },
+          {
+            "net": "LCD_G3",
+            "length": 1259.856655
+          },
+          {
+            "net": "LCD_G4",
+            "length": 986.760223
+          },
+          {
+            "net": "LCD_G5",
+            "length": 944.442403
+          },
+          {
+            "net": "LCD_G6",
+            "length": 970.278793
+          },
+          {
+            "net": "LCD_G7",
+            "length": 1524.861249
+          },
+          {
+            "net": "LCD_HSYNC",
+            "length": 1239.823796
+          },
+          {
+            "net": "LCD_VSYNC",
+            "length": 1316.817426
+          },
+          {
+            "net": "MIC_RAW",
+            "length": 772.796732
+          }
+        ],
+        "netCount": 101,
+        "netClasses": [
+          {
+            "name": "RC01_GND",
+            "nets": [
+              "GND"
+            ],
+            "totalLength": 2419.667327
+          },
+          {
+            "name": "RC11_RTC",
+            "nets": [
+              "VBAT",
+              "VRTC",
+              "RTC_XI",
+              "RTC_XO"
+            ],
+            "totalLength": 3462.724238
+          },
+          {
+            "name": "RC12_IO",
+            "nets": [
+              "EN",
+              "KEY_TOP_BIG",
+              "KEY_VOL_UP",
+              "KEY_VOL_DN",
+              "DVI",
+              "WIFI_A",
+              "LCD_DISP_EN",
+              "I2C_SDA",
+              "I2C_SCL",
+              "TP_INT",
+              "TP_RST",
+              "LED_MUTE_AMBER",
+              "LED_DATA",
+              "MUTE_B",
+              "MUTE_INV",
+              "MIC_MUTE_SW",
+              "KEY_BOOT",
+              "IO_EXP_INT",
+              "LED_5V",
+              "WS2812_DIN",
+              "PA_EN",
+              "LED_WIFI_STATUS",
+              "RTC_INT"
+            ],
+            "totalLength": 25840.628248
+          },
+          {
+            "name": "RC10_PWR",
+            "nets": [
+              "3V3_DIG",
+              "5V",
+              "3V3_ANA"
+            ],
+            "totalLength": 3624.1440139999995
+          },
+          {
+            "name": "RC06_ANA",
+            "nets": [
+              "AGND",
+              "REF_P",
+              "REF_N",
+              "ADC_3P",
+              "ADC_3N",
+              "DAC_ACP",
+              "DAC_P",
+              "DAC_ACN",
+              "DAC_N",
+              "PA_BYP",
+              "DAC_REF",
+              "ADC_REF",
+              "VMID",
+              "REFP12",
+              "REFQ12",
+              "REFP34",
+              "REFQ34",
+              "REFQM",
+              "BIAS12",
+              "BIAS34",
+              "PA_P",
+              "PA_N"
+            ],
+            "totalLength": 6473.660179999999
+          },
+          {
+            "name": "RC08_BL",
+            "nets": [
+              "LED_A",
+              "SW_BL",
+              "LED_K",
+              "LCD_BL_PWM",
+              "BL_FB"
+            ],
+            "totalLength": 2806.589757
+          },
+          {
+            "name": "RC05_MIC",
+            "nets": [
+              "ADC_1P",
+              "MIC1P",
+              "ADC_1N",
+              "MIC1N",
+              "ADC_2P",
+              "MIC2P",
+              "ADC_2N",
+              "MIC2N",
+              "MIC_SW",
+              "MIC_RAW"
+            ],
+            "totalLength": 5050.08957
+          },
+          {
+            "name": "RC03_RGB",
+            "nets": [
+              "LCD_DE",
+              "LCD_VSYNC",
+              "LCD_HSYNC",
+              "LCD_PCLK_FPC",
+              "LCD_B7",
+              "LCD_B6",
+              "LCD_B5",
+              "LCD_B4",
+              "LCD_B3",
+              "LCD_G7",
+              "LCD_G6",
+              "LCD_G5",
+              "LCD_G4",
+              "LCD_G3",
+              "LCD_G2",
+              "LCD_R7",
+              "LCD_R6",
+              "LCD_R5",
+              "LCD_R4",
+              "LCD_R3",
+              "LCD_PCLK"
+            ],
+            "totalLength": 23928.946988
+          },
+          {
+            "name": "RC09_BTL",
+            "nets": [
+              "SPK_P",
+              "SPK_N"
+            ],
+            "totalLength": 909.909058
+          },
+          {
+            "name": "RC02_USB",
+            "nets": [
+              "USB_DN",
+              "USB_DP"
+            ],
+            "totalLength": 3088.558671
+          },
+          {
+            "name": "RC07_BUCK",
+            "nets": [
+              "LX",
+              "FB",
+              "FB_MID"
+            ],
+            "totalLength": 240.31686100000002
+          },
+          {
+            "name": "RC04_I2S",
+            "nets": [
+              "I2S_MCLK",
+              "I2S_DIN",
+              "I2S_DOUT",
+              "I2S_BCLK",
+              "I2S_LRCK"
+            ],
+            "totalLength": 4783.528928
+          }
+        ],
+        "differentialPairs": [
+          {
+            "name": "USB_FS",
+            "positiveNet": "USB_DP",
+            "negativeNet": "USB_DN",
+            "positiveLength": 1544.277311,
+            "negativeLength": 1544.28136,
+            "skew": 0.004
+          }
+        ],
+        "equalLengthNetGroups": []
+      }
+    },
+    "PCB2": {
+      "uuid": "bcf23c5d1e8cac8b",
+      "save": {
+        "saved": true
+      },
+      "strict": true,
+      "after_reopen": {
+        "passed": true,
+        "violations": []
+      },
+      "source_sha256": "644e98a43860aff9396e1c4e61e6a262397e7d31c3db7055a27a7e5ba77bfc13",
+      "source_bytes": 90265,
+      "report": {
+        "nets": [
+          {
+            "net": "GND",
+            "length": 420.552503
+          },
+          {
+            "net": "5V",
+            "length": 241.3385
+          },
+          {
+            "net": "CC1",
+            "length": 187.690768
+          },
+          {
+            "net": "CC2",
+            "length": 184.380109
+          },
+          {
+            "net": "USB_DN",
+            "length": 553.329597
+          },
+          {
+            "net": "USB_DP",
+            "length": 553.344213
+          }
+        ],
+        "netCount": 6,
+        "netClasses": [
+          {
+            "name": "RC01_GND",
+            "nets": [
+              "GND"
+            ],
+            "totalLength": 420.552503
+          },
+          {
+            "name": "RC10_PWR",
+            "nets": [
+              "5V"
+            ],
+            "totalLength": 241.3385
+          },
+          {
+            "name": "RC12_IO",
+            "nets": [
+              "CC1",
+              "CC2"
+            ],
+            "totalLength": 372.070877
+          },
+          {
+            "name": "RC02_USB",
+            "nets": [
+              "USB_DN",
+              "USB_DP"
+            ],
+            "totalLength": 1106.67381
+          }
+        ],
+        "differentialPairs": [
+          {
+            "name": "USB_FS",
+            "positiveNet": "USB_DP",
+            "negativeNet": "USB_DN",
+            "positiveLength": 553.344213,
+            "negativeLength": 553.329597,
+            "skew": 0.015
+          }
+        ],
+        "equalLengthNetGroups": []
+      }
+    },
+    "PCB3": {
+      "uuid": "b291ca71b7fb7899",
+      "save": {
+        "saved": true
+      },
+      "strict": true,
+      "after_reopen": {
+        "passed": true,
+        "violations": []
+      },
+      "source_sha256": "d5a97fcc90c0a6a5db60ec864c2e07824f2292509c365f9b4847e352944358b0",
+      "source_bytes": 106660,
+      "report": {
+        "nets": [
+          {
+            "net": "GND",
+            "length": 338.5826
+          },
+          {
+            "net": "3V3_DIG",
+            "length": 178.854439
+          },
+          {
+            "net": "KEY_TOP_BIG",
+            "length": 2861.56915
+          },
+          {
+            "net": "KEY_VOL_UP",
+            "length": 692.983269
+          },
+          {
+            "net": "KEY_VOL_DN",
+            "length": 1459.83048
+          },
+          {
+            "net": "MIC_RAW",
+            "length": 772.278119
+          },
+          {
+            "net": "MIC_SW",
+            "length": 743.739757
+          },
+          {
+            "net": "LED_MUTE_AMBER",
+            "length": 1360.33497
+          },
+          {
+            "net": "AMBER_A",
+            "length": 104.643607
+          }
+        ],
+        "netCount": 9,
+        "netClasses": [
+          {
+            "name": "RC01_GND",
+            "nets": [
+              "GND"
+            ],
+            "totalLength": 338.5826
+          },
+          {
+            "name": "RC10_PWR",
+            "nets": [
+              "3V3_DIG"
+            ],
+            "totalLength": 178.854439
+          },
+          {
+            "name": "RC12_IO",
+            "nets": [
+              "AMBER_A",
+              "KEY_TOP_BIG",
+              "KEY_VOL_UP",
+              "KEY_VOL_DN",
+              "LED_MUTE_AMBER"
+            ],
+            "totalLength": 6479.361476
+          },
+          {
+            "name": "RC05_MIC",
+            "nets": [
+              "MIC_RAW",
+              "MIC_SW"
+            ],
+            "totalLength": 1516.017876
+          }
+        ],
+        "differentialPairs": [],
+        "equalLengthNetGroups": []
+      }
+    }
+  },
+  "schematics": {
+    "Schematic1_P1": {
+      "uuid": "09aa9652de467076",
+      "strict": true,
+      "passed": true,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": []
+    },
+    "Schematic1_P2": {
+      "uuid": "88539a634a1b6b25",
+      "strict": true,
+      "passed": true,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": []
+    },
+    "Schematic1_P3": {
+      "uuid": "066602b4361773fb",
+      "strict": true,
+      "passed": true,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": []
+    },
+    "Schematic1_P4": {
+      "uuid": "b0ce21b3d99eeff1",
+      "strict": true,
+      "passed": true,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": []
+    },
+    "Schematic1_P5": {
+      "uuid": "4121ae5dce275202",
+      "strict": true,
+      "passed": true,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": []
+    },
+    "Schematic1_P6": {
+      "uuid": "b3b84f758a4f33b6",
+      "strict": true,
+      "passed": true,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": []
+    },
+    "Schematic1_P7": {
+      "uuid": "f8fc8eeff12fbc81",
+      "strict": true,
+      "passed": true,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": []
+    },
+    "Schematic1_P8": {
+      "uuid": "033af5abab20a0ea",
+      "strict": true,
+      "passed": true,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": []
+    },
+    "Schematic2_P1": {
+      "uuid": "acbd5b9150041509",
+      "strict": true,
+      "passed": true,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": []
+    },
+    "Schematic3_P1": {
+      "uuid": "88b26e2f111445a1",
+      "strict": true,
+      "passed": true,
+      "summary": {
+        "fatal": 0,
+        "error": 0,
+        "warn": 0,
+        "info": 0,
+        "unknown": 0,
+        "total": 0
+      },
+      "violations": []
+    }
+  },
+  "metrics_rows": 194,
+  "h1_j2": [
+    {
+      "primitiveId": "911ed02583f4b03bee0",
+      "lineWidth": 6,
+      "lineWidthAvailability": "available",
+      "lineWidthSource": "getState_LineWidth",
+      "visibilitySource": "getState_ValueVisible",
+      "valueVisible": true,
+      "visible": true,
+      "visibilityAvailability": "available",
+      "keyVisibilitySource": "getState_KeyVisible",
+      "keyVisible": false,
+      "keyVisibilityAvailability": "available",
+      "bbox": {
+        "minX": 3685.0394,
+        "minY": 303.1496,
+        "maxX": 3726.0394,
+        "maxY": 348.14959999999996
+      },
+      "kind": "attribute",
+      "text": "H1",
+      "key": "Designator",
+      "layer": 3,
+      "mirror": false,
+      "reverse": false,
+      "rotation": 0,
+      "fontFamily": "default",
+      "fontSize": 45,
+      "componentId": "911ed02583f4b03b",
+      "componentLayer": 1,
+      "x": 3685.0394,
+      "y": 303.1496
+    },
+    {
+      "primitiveId": "c185ecb6530f5995e30",
+      "lineWidth": 6,
+      "lineWidthAvailability": "available",
+      "lineWidthSource": "getState_LineWidth",
+      "visibilitySource": "getState_ValueVisible",
+      "valueVisible": true,
+      "visible": true,
+      "visibilityAvailability": "available",
+      "keyVisibilitySource": "getState_KeyVisible",
+      "keyVisible": false,
+      "keyVisibilityAvailability": "available",
+      "bbox": {
+        "minX": 907.4802999999999,
+        "minY": 183.0709,
+        "maxX": 954.5803,
+        "maxY": 228.0709
+      },
+      "kind": "attribute",
+      "text": "J2",
+      "key": "Designator",
+      "layer": 3,
+      "mirror": false,
+      "reverse": false,
+      "rotation": 0,
+      "fontFamily": "default",
+      "fontSize": 45,
+      "componentId": "c185ecb6530f5995",
+      "componentLayer": 1,
+      "x": 907.4802999999999,
+      "y": 183.0709
+    },
+    {
+      "primitiveId": "9524a1725b8e1225e23",
+      "lineWidth": 6,
+      "lineWidthAvailability": "available",
+      "lineWidthSource": "getState_LineWidth",
+      "visibilitySource": "getState_ValueVisible",
+      "valueVisible": true,
+      "visible": true,
+      "visibilityAvailability": "available",
+      "keyVisibilitySource": "getState_KeyVisible",
+      "keyVisible": false,
+      "keyVisibilityAvailability": "available",
+      "bbox": {
+        "minX": 3421.3309,
+        "minY": 299.2515,
+        "maxX": 3468.4308999999994,
+        "maxY": 344.2515
+      },
+      "kind": "attribute",
+      "text": "J7",
+      "key": "Designator",
+      "layer": 3,
+      "mirror": false,
+      "reverse": false,
+      "rotation": 0,
+      "fontFamily": "default",
+      "fontSize": 45,
+      "componentId": "9524a1725b8e1225",
+      "componentLayer": 1,
+      "x": 3421.3309,
+      "y": 299.2515
+    }
+  ]
+}

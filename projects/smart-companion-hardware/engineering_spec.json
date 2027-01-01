@@ -1,0 +1,223 @@
+{
+  "slug": "smart-companion-hardware",
+  "sources": {
+    "verification": "hardware/pcb/revD_lceda/VERIFICATION.json"
+  },
+  "pcb": {
+    "eda_tool": "嘉立创 EDA Pro v4.1.128 · ZXDR_V1_ESP32S3_Mainboard",
+    "lceda_url": "https://pro.lceda.cn/editor#id=5827b40c036442c7b0192739f96ac66e",
+    "fab_ready": true,
+    "revision": "Rev D (3-Board 0-ERC / 0-DRC)",
+    "board_size_mm": "PCB1 96×64mm (4L) + PCB2 USB-C (4L) + PCB3 SideKey (2L)",
+    "layers": 4,
+    "thickness_mm": "1.6 mm (JLC04161H-3313)",
+    "copper_oz": "1 oz",
+    "surface_finish": "ENIG / HASL",
+    "erc_errors": 0,
+    "drc_errors": 0,
+    "summary_zh": "执行力小达人 ZXDR-V1 Rev D 三板嘉立创 EDA Pro 云端工程已完成保存、关闭并重开后的原生严格校验：10 页原理图严格 ERC 0 错误，PCB1（96×64 mm 4 层主板）/ PCB2（18×20 mm 4 层 USB-C 子板）/ PCB3（38×76.6 mm 2 层侧键子板）三板严格 DRC 均为 0（passed=true，violations=[]），146 个位号、536 个逻辑引脚与 544 个物理焊盘双向匹配 0 差异。主板总铜线 2,098.771 mm（≤ 2,100 mm，较 Rev B1 缩减 52.97%），USB_FS 差分线全在 L1 零过孔、原生差长 0.0001 mm，17/17 项 IC 同用途去耦供电脚距均 ≤ 2.0 mm（最大 1.7888 mm）、回流孔距均 ≤ 0.8 mm（最大 0.7598 mm），PCB3 KEY_VOL_DN 至 Z52 净距 1.1458 mm。当前已上线 PCB2/PCB3 原生 3D 视图及三板全套正反面实图与可打板制造包；PCB1 主板 3D 渲染正由 Blender Wave 1 生成并将随后补入。投板量产前请继续复核 JLC04161H-3313 叠层控阻/TDR、7 寸屏排线与背光电流、5V 浪涌保护及原单网长度评审项。",
+    "summary_en": "ZXDR-V1 Rev D three-board EasyEDA Pro cloud project passed native strict checks after save, close, and reopen: 0 ERC across all 10 schematic sheets, strict 0/0/0 DRC across PCB1 (96×64 mm 4L mainboard), PCB2 (18×20 mm 4L USB-C board), and PCB3 (38×76.6 mm 2L side-key board), with 0-diff bidirectional matching across 146 designators, 536 logical pins, and 544 physical pads. PCB1 total routed copper is 2,098.771 mm (≤ 2,100 mm, -52.97% vs Rev B1), USB_FS stays on L1 with 0 vias and 0.0001 mm skew, 17/17 same-purpose IC decoupling pairs measure ≤ 2.0 mm (max 1.7888 mm) with return vias ≤ 0.8 mm (max 0.7598 mm), and PCB3 KEY_VOL_DN clears Z52 by 1.1458 mm. Native 3D renders for PCB2/PCB3 plus all 2D copper views and fab packages are live now; PCB1 3D render is being generated in Blender Wave 1 and will follow shortly. Before mass fabrication, confirm JLC04161H-3313 stackup/TDR impedance control, 7-inch LCD FPC & backlight current, 5V surge protection, and remaining single-net length review items.",
+    "metrics": [
+      {
+        "label_zh": "10 页原理图原生严格 ERC",
+        "label_en": "10-Sheet Schematic Strict ERC",
+        "value": "0 Errors / 0 Warnings",
+        "target": "10 页逐页 0 违规",
+        "status": "pass"
+      },
+      {
+        "label_zh": "三板重开原生严格 DRC (PCB1 / PCB2 / PCB3)",
+        "label_en": "3-Board Reopen Strict DRC (PCB1 / PCB2 / PCB3)",
+        "value": "0 / 0 / 0 Violations",
+        "target": "strict=true 全 0",
+        "status": "pass"
+      },
+      {
+        "label_zh": "原理图与 PCB 双向焊盘核对",
+        "label_en": "Schematic vs PCB Pad Match",
+        "value": "146 位号 · 536 脚 · 544 焊盘 (0 差异)",
+        "target": "0 差异",
+        "status": "pass"
+      },
+      {
+        "label_zh": "PCB1 主板总铜线长度",
+        "label_en": "PCB1 Total Routed Copper",
+        "value": "2,098.771 mm (-52.97% vs B1)",
+        "target": "≤ 2,100 mm",
+        "status": "pass"
+      },
+      {
+        "label_zh": "PCB1 板框与封装面积利用率",
+        "label_en": "PCB1 Outline & Area Utilization",
+        "value": "96×64 mm R3 · 38.13%",
+        "target": "≥ 35%",
+        "status": "pass"
+      },
+      {
+        "label_zh": "USB_FS 差分等长与走线层",
+        "label_en": "USB_FS Differential Skew & Layer",
+        "value": "0.0001 mm (L1 · 0 过孔)",
+        "target": "≤ 0.15 mm · L1 / 0 via",
+        "status": "pass"
+      },
+      {
+        "label_zh": "17 项 IC 同用途去耦供电脚距",
+        "label_en": "17-IC Decoupling Supply Distance",
+        "value": "17/17 通过 (最大 1.7888 mm)",
+        "target": "≤ 2.0 mm",
+        "status": "pass"
+      },
+      {
+        "label_zh": "17 项去耦电容回流孔距",
+        "label_en": "17-IC Return Via Distance",
+        "value": "17/17 通过 (最大 0.7598 mm)",
+        "target": "≤ 0.8 mm",
+        "status": "pass"
+      },
+      {
+        "label_zh": "RGB565 / 原生 RC03_RGB 总线总长",
+        "label_en": "RGB565 / Native RC03_RGB Sum",
+        "value": "634.295 / 607.795 mm",
+        "target": "≤ 650 mm",
+        "status": "pass"
+      },
+      {
+        "label_zh": "I²C SDA/SCL 与 I²S 五网总长",
+        "label_en": "I2C SDA/SCL & I2S 5-Net Sum",
+        "value": "108.48 / 108.42 mm · I²S 121.50 mm",
+        "target": "I²C ≤ 110 · I²S ≤ 140 mm",
+        "status": "pass"
+      },
+      {
+        "label_zh": "PCB3 KEY_VOL_DN 至 Z52 铜边净距",
+        "label_en": "PCB3 KEY_VOL_DN to Z52 Clearance",
+        "value": "1.1458 mm (0 mm 重叠)",
+        "target": "≥ 1.0 mm",
+        "status": "pass"
+      },
+      {
+        "label_zh": "投板前板厂控阻与 5V/USB 复核",
+        "label_en": "Pre-Fab Impedance Control & 5V/USB Review",
+        "value": "USB 标称 90.23 Ω (角点 83.8–96.5 Ω)",
+        "target": "下单指定 JLC04161H-3313 · 复核 TDR 与浪涌",
+        "status": "warn"
+      },
+      {
+        "label_zh": "投板前屏背光与原单网超限复核",
+        "label_en": "Pre-Fab Backlight & Single-Net Length Review",
+        "value": "RGB 最长 41.78 · MCLK 32.88 · LED_A/K 16.14/14.32 mm",
+        "target": "确认 7 寸屏排线背光电流并评审原单网门槛",
+        "status": "warn"
+      }
+    ],
+    "images": [
+      {
+        "url": "hardware/pcb/revD_lceda/PCB2_3D_top.png",
+        "side": "3d_top",
+        "title_zh": "PCB2 USB-C 子板 3D 正面渲染（Rev D · 4 层）",
+        "title_en": "PCB2 USB-C Sub-Board 3D Top Render (Rev D · 4L)",
+        "caption_zh": "嘉立创 EDA Pro 原生 OBJ 网格渲染（2628×2880，30,329 面）。下侧 J21 USB-C 开口朝外，上端 J22 四针插座，中部为 C210/R210/R220/U21；PCB1 主板 3D 渲染正由 Blender Wave 1 生成并将随后补入。",
+        "caption_en": "Native EasyEDA Pro OBJ mesh render (2628×2880, 30,329 triangles). Shows J21 USB-C port at bottom edge, J22 4-pin header at top, and C210/R210/R220/U21 in between. PCB1 3D render is being generated by Blender Wave 1 and will be added shortly."
+      },
+      {
+        "url": "hardware/pcb/revD_lceda/PCB2_3D_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "PCB2 USB-C 子板 3D 背面渲染（Rev D · 4 层）",
+        "title_en": "PCB2 USB-C Sub-Board 3D Bottom Render (Rev D · 4L)",
+        "caption_zh": "原生 3D 网格背面视角（2622×2880），展示 J22 穿板引脚与 J21 固定槽，无背面贴装器件（全顶面 6 件贴片）。",
+        "caption_en": "Native 3D bottom mesh view (2622×2880) showing J22 through-hole pins and J21 mounting slots; no bottom-side SMD components (all 6 parts top-mounted)."
+      },
+      {
+        "url": "hardware/pcb/revD_lceda/PCB3_3D_top.png",
+        "side": "3d_top",
+        "title_zh": "PCB3 侧键静音子板 3D 正面渲染（Rev D · 2 层）",
+        "title_en": "PCB3 Side-Key & Mute Sub-Board 3D Top Render (Rev D · 2L)",
+        "caption_zh": "原生 3D 网格正面视角（1665×2880，7,655 面），从上至下可见 D31、R310、C310、SW33 与 SW34（SW31/SW32/SW35 原库未绑定 3D 模型，按实留空）。",
+        "caption_en": "Native 3D top mesh view (1665×2880, 7,655 triangles) showing D31, R310, C310, SW33, and SW34 top-to-bottom (SW31/SW32/SW35 have no library 3D bodies and are left honestly blank)."
+      },
+      {
+        "url": "hardware/pcb/revD_lceda/PCB3_3D_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "PCB3 侧键静音子板 3D 背面渲染（Rev D · 2 层）",
+        "title_en": "PCB3 Side-Key & Mute Sub-Board 3D Bottom Render (Rev D · 2L)",
+        "caption_zh": "原生 3D 网格背面视角（1665×2880），背面安装 8 针连接器 J31（底面 0°），开口方向清晰可见。",
+        "caption_en": "Native 3D bottom mesh view (1665×2880) showing bottom-mounted 8-pin connector J31 at 0° orientation."
+      },
+      {
+        "url": "hardware/pcb/revD_lceda/PCB1_top.jpg",
+        "side": "top",
+        "title_zh": "PCB1 四层主板正面铜层与丝印（96×64mm · 0-DRC）",
+        "title_en": "PCB1 4-Layer Mainboard Top Copper & Silkscreen (96×64mm · 0-DRC)",
+        "caption_zh": "嘉立创 EDA Pro 实拍顶层铜层与丝印，U1（ESP32-S3）紧贴 J1（40P RGB LCD），USB_FS 走 L1 零过孔、总铜线 2,098.771 mm。说明：PCB1 原生 STEP/OBJ 超出传输上限，PCB1 3D 渲染正由 Blender Wave 1 生成并将随后补入。",
+        "caption_en": "EasyEDA Pro top copper and silkscreen view with U1 (ESP32-S3) tightly paired with J1 (40P RGB LCD), zero-via L1 USB_FS routing, and 2,098.771 mm total copper. Note: PCB1 3D render is being generated by Blender Wave 1 and will follow shortly."
+      },
+      {
+        "url": "hardware/pcb/revD_lceda/PCB1_bottom.jpg",
+        "side": "bottom",
+        "title_zh": "PCB1 四层主板背面铜层与丝印（底面 5 件 · U6 锁定）",
+        "title_en": "PCB1 4-Layer Mainboard Bottom Copper & Silkscreen (5 Bottom Parts)",
+        "caption_zh": "主板背面实图，含底面 5 件（C2、C50、C51、R33 与光学中心锁定 U6 BH1750 @ 48.000, 62.400 mm）及 282 枚标准 24/12 mil 过孔。",
+        "caption_en": "Bottom copper and silkscreen showing the 5 bottom-side parts (C2, C50, C51, R33, and optically locked U6 BH1750 at 48.000, 62.400 mm) plus 282 standard 24/12 mil vias."
+      },
+      {
+        "url": "hardware/pcb/revD_lceda/PCB2_top.jpg",
+        "side": "top",
+        "title_zh": "PCB2 USB-C 子板正面铜层（18×20mm · 4L · 0-DRC）",
+        "title_en": "PCB2 USB-C Sub-Board Top Copper (18×20mm · 4L · 0-DRC)",
+        "caption_zh": "后置 USB-C 供电与烧录子板正面 2D 布线实图，含 5.1kΩ CC 下拉与 USBLC6-2SC6 ESD 保护。",
+        "caption_en": "Rear USB-C power & programming sub-board top copper layout with 5.1kΩ CC resistors and USBLC6-2SC6 ESD protection."
+      },
+      {
+        "url": "hardware/pcb/revD_lceda/PCB2_bottom.jpg",
+        "side": "bottom",
+        "title_zh": "PCB2 USB-C 子板背面铜层（18×20mm · 4L）",
+        "title_en": "PCB2 USB-C Sub-Board Bottom Copper (18×20mm · 4L)",
+        "caption_zh": "PCB2 背面参考地铜与过孔实图，纯单面贴装无背面器件。",
+        "caption_en": "PCB2 bottom reference ground copper and via stitch view; single-sided SMD assembly."
+      },
+      {
+        "url": "hardware/pcb/revD_lceda/PCB3_top.jpg",
+        "side": "top",
+        "title_zh": "PCB3 侧键子板正面铜层（38×76.6mm · 2L · 0-DRC）",
+        "title_en": "PCB3 Side-Key Sub-Board Top Copper (38×76.6mm · 2L · 0-DRC)",
+        "caption_zh": "顶面布局 8 件（物理静音开关、音量按键与琥珀色静音指示灯），严格 DRC 0 错误。",
+        "caption_en": "Top layout with 8 components (hardware mute switch, volume keys, amber mute LED), strict DRC 0 errors."
+      },
+      {
+        "url": "hardware/pcb/revD_lceda/PCB3_bottom.jpg",
+        "side": "bottom",
+        "title_zh": "PCB3 侧键子板背面铜层（KEY_VOL_DN 绕行 Z52 净距 1.146 mm）",
+        "title_en": "PCB3 Side-Key Sub-Board Bottom Copper (1.146 mm Z52 Clearance)",
+        "caption_zh": "底层已按 (22.00, 25.00) 至 (24.50, 22.50) mm 斜段绕避 Z52 背托窗口，KEY_VOL_DN 铜边净距 1.1458 mm（≥ 1.0 mm，0 重叠），J31 保持底面 0°。",
+        "caption_en": "Bottom copper rerouted via diagonal segment (22.00, 25.00) to (24.50, 22.50) mm for 1.1458 mm clearance to Z52 window (0 overlap) with J31 at bottom 0°."
+      }
+    ],
+    "fab_files": [
+      {
+        "name": "Board1_RevD_Fab.zip (PCB1 96×64mm 4L Gerber+BOM+CPL)",
+        "url": "hardware/pcb/revD_lceda/Board1_RevD_Fab.zip",
+        "kind": "gerber"
+      },
+      {
+        "name": "Board2_RevD_Fab.zip (PCB2 USB-C 4L Gerber+BOM+CPL)",
+        "url": "hardware/pcb/revD_lceda/Board2_RevD_Fab.zip",
+        "kind": "gerber"
+      },
+      {
+        "name": "Board3_RevD_Fab.zip (PCB3 SideKey 2L Gerber+BOM+CPL)",
+        "url": "hardware/pcb/revD_lceda/Board3_RevD_Fab.zip",
+        "kind": "gerber"
+      },
+      {
+        "name": "PCB1_96x64_RevD.dxf (主板 96×64 R3 板框与禁布 DXF)",
+        "url": "hardware/pcb/revD_lceda/PCB1_96x64_RevD.dxf",
+        "kind": "dxf"
+      },
+      {
+        "name": "PCB1_RevD_Placement.csv (131 件机械锚点坐标表)",
+        "url": "hardware/pcb/revD_lceda/PCB1_RevD_Placement.csv",
+        "kind": "cpl"
+      }
+    ]
+  }
+}
