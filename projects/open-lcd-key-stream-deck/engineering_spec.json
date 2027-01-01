@@ -1,0 +1,1190 @@
+{
+  "slug": "open-lcd-key-stream-deck",
+  "scene_previews": [
+    {
+      "url": "docs/scenes/scene_01_creator_desk_setup.png",
+      "title_zh": "双屏创作与直播桌面场景",
+      "title_en": "Dual-Monitor Creator & Streaming Desk Setup",
+      "caption_zh": "StreamKey LCD 40° 楔形机身置于机械键盘与音频控制器之间，清晰呈现 K1–K6 六枚彩屏图标（推流/静音/切场/灯控/录音/宏脚本）与真实桌面尺度。",
+      "caption_en": "40° angled StreamKey LCD placed between a mechanical keyboard and audio controller on a dual-monitor creator desk, showing K1–K6 illuminated color IPS macro icons at real 132×92×48 mm scale.",
+      "resolution": "2400×1350"
+    },
+    {
+      "url": "docs/scenes/scene_02_closeup_lcd_keys.png",
+      "title_zh": "35° 仰角六枚发光 PMMA 导光键特写",
+      "title_en": "35° Macro Close-Up of 6 Illuminated PMMA Keys",
+      "caption_zh": "近距呈现 6 枚 21.5×21.5×4.95 mm 固定 PMMA 透明导光盖、深色遮光面框与下方 3.5\" 整屏 IPS 光学叠层折射质感（演示预览，实物亮度与触控灵敏度待样机标定）。",
+      "caption_en": "Macro view of the six fixed 21.5×21.5×4.95 mm PMMA optical lenses, dark masking bezel, and underlying 3.5\" IPS icons (preview render; actual luminance and touch sensitivity require prototype calibration).",
+      "resolution": "2400×1350"
+    },
+    {
+      "url": "docs/scenes/scene_03_minimal_studio_hero.png",
+      "title_zh": "极简石材桌面棚拍主视觉",
+      "title_en": "Minimal Stone Desk Studio Hero",
+      "caption_zh": "暖白细纹上壳、深蓝灰底托与珊瑚橙翻页盖完整入画，搭配左侧编织 USB-C 数据线与监听耳机轮廓，呈现整机工业造型。",
+      "caption_en": "Full studio product view showcasing the warm-white textured 40° upper shell, slate base tray, coral-orange page-turn caps, and rear braided USB-C cable.",
+      "resolution": "2400×1350"
+    }
+  ],
+  "assembly_gallery": [
+    {
+      "step": 0,
+      "url": "docs/assembly/assembly_00_exploded_master.png",
+      "title_zh": "00 总装爆炸图与 12 组光学/机身索引（方案 A 整屏电容）",
+      "title_en": "00 Exploded Master & 12 Part Groups (Option A Single-IPS)",
+      "caption_zh": "光学叠层（PMMA 盖/面框/OCA/3.5\" IPS）与机身底托（上壳/翻页盖/2 层 1.2 mm FR4 主板/80×38×2 钢配重/M2.5 嵌件/脚垫）分列展示。",
+      "caption_en": "Exploded view separating optical stack (PMMA lenses, bezel, 0.30 mm OCA, 3.5\" IPS) and chassis stack (40° shell, page caps, 2-layer 1.2 mm FR4 PCB, steel ballast, M2.5 inserts, silicone feet).",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 1,
+      "url": "docs/assembly/assembly_step_01_inserts_frame.png",
+      "title_zh": "01 空壳清理与 8 枚 M2.5×3 铜嵌件热熔（严禁代换 M3）",
+      "title_en": "01 Shell Cleanup & 8× M2.5×3 Heat-Set Inserts (No M3)",
+      "caption_zh": "上壳 4 柱（±61.65, ±30）与底托 4 板柱（±53, −28/38）均为 Ø3.5×4.1 导孔；压入 M2.5（OD 3.6×L 3.0）至端面齐平留 1.1 mm 余深，遮光面框不装嵌件，严禁直接代换 M3。",
+      "caption_en": "Install 8× M2.5 brass inserts (OD 3.6, L 3.0 mm) flush into Ø3.5×4.1 mm bosses on upper shell and base tray, retaining 1.1 mm bottom clearance; bezel takes no inserts and M3 must never be substituted.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 2,
+      "url": "docs/assembly/assembly_step_02_keys_lcd.png",
+      "title_zh": "02 3.5\" 整屏 IPS、0.30 OCA 贴合与 K1–K6 固定 PMMA 盖",
+      "title_en": "02 3.5\" IPS, 0.30 mm Optical Bonding & K1–K6 Fixed PMMA Lenses",
+      "caption_zh": "按使用者视角排布 K1–K6（坡向中心距 25×24.8 mm），非显示区与光路分区贴合 0.30 mm 周边胶/OCA，置入 6 枚 21.5×21.5×4.95 PMMA 透镜（单边余隙 0.25 mm，无机械行程）与左右翻页电极。",
+      "caption_en": "Position 3.5\" IPS behind 0.30 mm perimeter adhesive and optical OCA, seat six 21.5×21.5×4.95 mm PMMA lenses (0.25 mm clearance, zero mechanical travel) for K1–K6, and mount left/right page electrodes.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 3,
+      "url": "docs/assembly/assembly_step_03_pcb_fpc.png",
+      "title_zh": "03 钢配重绝缘、主板锁附与 J1–J7 排线插接",
+      "title_en": "03 Ballast Insulation, PCB Mounting & J1–J7 FPC Connections",
+      "caption_zh": "80×38×2 mm 钢配重满覆 ≤0.10 mm PET 绝缘膜，4 颗 M2.5×4 低头钉固定 114×74×1.2 mm 2 层主板（前缘 −32≤Y≤−18 禁布件）；核对 J2 P1 GND / P11 VBUS_5V / P12 BL_KATHODE 及 J5/J6 方向（投板前须按原厂手册逐针复核 U1）。",
+      "caption_en": "Insulate 80×38×2 mm steel weight with ≤0.10 mm PET film, mount 114×74×1.2 mm 2-layer PCB with 4× M2.5×4 low-profile screws (front keep-out -32≤Y≤-18), and verify J2/J5/J6 FPC pinouts plus U1 datasheet mapping before fab.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 4,
+      "url": "docs/assembly/assembly_step_04_rear_stand.png",
+      "title_zh": "04 竖直合壳、底钉对角锁紧与 Ø12 硅胶脚垫",
+      "title_en": "04 Vertical Closure, Diagonal Base Screws & Ø12 Silicone Feet",
+      "caption_zh": "底托沿 +Z 自然合入一体 40° 上壳，核对后口 16.4×7 mm 内藏 J1 USB-C 无顶壳，按底视图 1→2→3→4 对角锁紧 4 颗 M2.5×6 低头钉，并贴装 4 枚 Ø12×1.6 mm 硅胶脚垫。",
+      "caption_en": "Close base tray vertically (+Z) into the integrated 40° shell, check recessed rear J1 USB-C alignment (16.4×7 mm opening), fasten 4× M2.5×6 screws diagonally (1→2→3→4), and apply four Ø12×1.6 mm silicone feet.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 5,
+      "url": "docs/assembly/assembly_step_05_qc_sheet.png",
+      "title_zh": "05 三向正交尺寸（132×92×48 mm · 40°）与 H0–H6 产测门禁",
+      "title_en": "05 Orthographic Dimensions (132×92×48 mm · 40°) & H0–H6 QC Gates",
+      "caption_zh": "俯/主/右正交视图标注 132×92×48 mm 整机外形与 40° 读屏倾角，完整列出 H0 前置安全与 H1–H6 实物产测门禁（含 WebSerial 配置同步，明确 WebHID 未实现）。",
+      "caption_en": "Top/front/right orthographic views marking 132×92×48 mm footprint and 40° viewing tilt, paired with H0 pre-power safety and H1–H6 bench acceptance gates (WebSerial config; WebHID noted as unimplemented).",
+      "resolution": "2400×1350"
+    }
+  ],
+  "wiring_routes": [
+    {
+      "group": "R01 (A/B)",
+      "from": "主机",
+      "to": "J1 (0 / 39 mm)",
+      "length_mm": "TBD (Bench)",
+      "connector": "USB-C 数据线",
+      "note_zh": "路径：后口沿 +Y 出线，口心 Z10，插座前端 Y42.8｜核对：核对正反插、应力与外壳干涉（待核）",
+      "note_en": "[Opt A/B] Exits +Y rear cutout (center Z10, front face Y42.8). Verify reversible plug fit, strain relief, and shell clearance. Length/bend radius TBD on physical sample."
+    },
+    {
+      "group": "R02 (A)",
+      "from": "整屏 IPS",
+      "to": "J2 (0 / 16.5 mm)",
+      "length_mm": "TBD (Bench)",
+      "connector": "18P · 0.5 mm",
+      "note_zh": "路径：从屏背引入中后部，避开屏下沿最窄处和后口｜核对：弹片侧接金手指，核 P1 GND、P11 VBUS_5V 与 P12 BL_KATHODE（待核）",
+      "note_en": "[Opt A Primary] Route from rear of panel into mid-rear bay, avoiding narrow lower edge (0.58 mm clearance) and J1. Align gold fingers to contact side; verify P1 GND, P11 VBUS_5V, P12 BL_KATHODE."
+    },
+    {
+      "group": "R03 (B 备选)",
+      "from": "六屏载板",
+      "to": "J3 (0 / 4 mm)",
+      "length_mm": "TBD (Bench)",
+      "connector": "14P · 0.5 mm",
+      "note_zh": "路径：需另配载板，禁止与 A 同装｜核对：P1 3V3，P2 GND，P7–12 独立片选（待核）",
+      "note_en": "[Opt B Alternate] Mutually exclusive with Option A; leave unpopulated on Option A builds. P1 3V3, P2 GND, P7–P12 individual CS lines."
+    },
+    {
+      "group": "R04 (机械备选)",
+      "from": "机械按键子板",
+      "to": "J4 (28 / 16 mm)",
+      "length_mm": "TBD (Bench)",
+      "connector": "12P · 1.25 mm",
+      "note_zh": "路径：A 版留空，机械行程另需结构设计｜核对：核对行列及 D2–D7 方向（待核）",
+      "note_en": "[Mech Alternate] Leave unpopulated on Option A fixed-lens capacitive builds; mechanical travel requires a separate sub-board and enclosure revision."
+    },
+    {
+      "group": "R05 (A)",
+      "from": "独立电容层",
+      "to": "J5 (0 / -8 mm)",
+      "length_mm": "TBD (Bench)",
+      "connector": "6P · 0.5 mm",
+      "note_zh": "路径：紧贴屏背缓弯，避开前缘禁布区和铜柱｜核对：若 J2 集成触控，先确认总线地址及中断复位兼容（待核）",
+      "note_en": "[Opt A] Gentle bend along rear of panel avoiding front keep-out zone (-32 ≤ Y ≤ -18) and brass bosses. If J2 integrates touch, verify I²C address/INT/RST to prevent bus conflict."
+    },
+    {
+      "group": "R06 (A)",
+      "from": "左、右翻页电极",
+      "to": "J6 (29 / -8 mm)",
+      "length_mm": "TBD (Bench)",
+      "connector": "4P · 1.25 mm",
+      "note_zh": "路径：从前台阶内面沿侧缘固定，跨接段预留拆修弯｜核对：P1 左经 R11，P2 右经 R12。裸电极不接 P4 供电（待核）",
+      "note_en": "[Opt A] Route along inner front step and side rim with service loop. P1 Left via R11, P2 Right via R12; never tie bare touch electrodes to P4 3V3."
+    },
+    {
+      "group": "R07 (维护)",
+      "from": "调试器",
+      "to": "J7 (45 / 16 mm)",
+      "length_mm": "TBD (Bench)",
+      "connector": "4P · 1.25 mm",
+      "note_zh": "路径：调试完成拔出，勿夹进壳缝｜核对：3.3 V 逻辑，共地交叉收发，避免双源回灌（待核）",
+      "note_en": "[Service Only] 3.3 V logic, common GND, crossed TX/RX; avoid dual-supply backfeeding. Unplug before closing shell."
+    }
+  ],
+  "pin_check": [
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "A1",
+      "signal": "GND",
+      "note_zh": "坐标 (-2.75, 36.2) mm · 数据口正反向及屏蔽脚；核实接座实物焊盘（待实物核测）",
+      "note_en": "XY (-2.75, 36.2) mm · Verify J1.A1 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "A4",
+      "signal": "VBUS_RAW",
+      "note_zh": "坐标 (-2.25, 36.2) mm · 数据口正反向及屏蔽脚；核实接座实物焊盘。电源域核对，防止混接（待实物核测）",
+      "note_en": "XY (-2.25, 36.2) mm · Verify J1.A4 continuity & voltage domain (VBUS_RAW) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "A5",
+      "signal": "USB_CC1",
+      "note_zh": "坐标 (-1.75, 36.2) mm · 数据口正反向及屏蔽脚；核实接座实物焊盘（待实物核测）",
+      "note_en": "XY (-1.75, 36.2) mm · Verify J1.A5 continuity & voltage domain (USB_CC1) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "A6",
+      "signal": "USB_DP_RAW (GPIO20)",
+      "note_zh": "坐标 (-1.25, 36.2) mm · U1 焊盘 14 / 固件 GPIO20 · 数据口正反向及屏蔽脚；核实接座实物焊盘。经U2（待实物核测）",
+      "note_en": "XY (-1.25, 36.2) mm · U1 pad 14 / FW GPIO20 · Verify J1.A6 continuity & voltage domain (USB_DP_RAW) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "A7",
+      "signal": "USB_DM_RAW (GPIO19)",
+      "note_zh": "坐标 (-0.75, 36.2) mm · U1 焊盘 13 / 固件 GPIO19 · 数据口正反向及屏蔽脚；核实接座实物焊盘。经U2（待实物核测）",
+      "note_en": "XY (-0.75, 36.2) mm · U1 pad 13 / FW GPIO19 · Verify J1.A7 continuity & voltage domain (USB_DM_RAW) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "A8",
+      "signal": "NC",
+      "note_zh": "坐标 (-0.25, 36.2) mm · 按预留脚检查，不作自由跳线（待实物核测）",
+      "note_en": "XY (-0.25, 36.2) mm · Reserved NC pin — verify open, do not repurpose as jumper."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "B8",
+      "signal": "NC",
+      "note_zh": "坐标 (0.25, 36.2) mm · 按预留脚检查，不作自由跳线（待实物核测）",
+      "note_en": "XY (0.25, 36.2) mm · Reserved NC pin — verify open, do not repurpose as jumper."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "B7",
+      "signal": "USB_DM_RAW (GPIO19)",
+      "note_zh": "坐标 (0.75, 36.2) mm · U1 焊盘 13 / 固件 GPIO19 · 数据口正反向及屏蔽脚；核实接座实物焊盘。经U2（待实物核测）",
+      "note_en": "XY (0.75, 36.2) mm · U1 pad 13 / FW GPIO19 · Verify J1.B7 continuity & voltage domain (USB_DM_RAW) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "B6",
+      "signal": "USB_DP_RAW (GPIO20)",
+      "note_zh": "坐标 (1.25, 36.2) mm · U1 焊盘 14 / 固件 GPIO20 · 数据口正反向及屏蔽脚；核实接座实物焊盘。经U2（待实物核测）",
+      "note_en": "XY (1.25, 36.2) mm · U1 pad 14 / FW GPIO20 · Verify J1.B6 continuity & voltage domain (USB_DP_RAW) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "B5",
+      "signal": "USB_CC2",
+      "note_zh": "坐标 (1.75, 36.2) mm · 数据口正反向及屏蔽脚；核实接座实物焊盘（待实物核测）",
+      "note_en": "XY (1.75, 36.2) mm · Verify J1.B5 continuity & voltage domain (USB_CC2) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "B4",
+      "signal": "VBUS_RAW",
+      "note_zh": "坐标 (2.25, 36.2) mm · 数据口正反向及屏蔽脚；核实接座实物焊盘。电源域核对，防止混接（待实物核测）",
+      "note_en": "XY (2.25, 36.2) mm · Verify J1.B4 continuity & voltage domain (VBUS_RAW) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "B1",
+      "signal": "GND",
+      "note_zh": "坐标 (2.75, 36.2) mm · 数据口正反向及屏蔽脚；核实接座实物焊盘（待实物核测）",
+      "note_en": "XY (2.75, 36.2) mm · Verify J1.B1 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "S1",
+      "signal": "GND",
+      "note_zh": "坐标 (-4.32, 39.4) mm · 数据口正反向及屏蔽脚；核实接座实物焊盘（待实物核测）",
+      "note_en": "XY (-4.32, 39.4) mm · Verify J1.S1 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "S2",
+      "signal": "GND",
+      "note_zh": "坐标 (4.32, 39.4) mm · 数据口正反向及屏蔽脚；核实接座实物焊盘（待实物核测）",
+      "note_en": "XY (4.32, 39.4) mm · Verify J1.S2 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "S3",
+      "signal": "GND",
+      "note_zh": "坐标 (-4.32, 36.5) mm · 数据口正反向及屏蔽脚；核实接座实物焊盘（待实物核测）",
+      "note_en": "XY (-4.32, 36.5) mm · Verify J1.S3 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J1 USB-C (Host/Power)",
+      "endpoint": "J1",
+      "pin": "S4",
+      "signal": "GND",
+      "note_zh": "坐标 (4.32, 36.5) mm · 数据口正反向及屏蔽脚；核实接座实物焊盘（待实物核测）",
+      "note_en": "XY (4.32, 36.5) mm · Verify J1.S4 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "1",
+      "signal": "GND",
+      "note_zh": "坐标 (-4.25, 17.7) mm · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (-4.25, 17.7) mm · Verify J2.1 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "2",
+      "signal": "3V3",
+      "note_zh": "坐标 (-3.75, 17.7) mm · 整屏排线核对1脚与弹片方向。电源域核对，防止混接（待实物核测）",
+      "note_en": "XY (-3.75, 17.7) mm · Verify J2.2 continuity & voltage domain (3V3) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "3",
+      "signal": "3V3",
+      "note_zh": "坐标 (-3.25, 17.7) mm · 整屏排线核对1脚与弹片方向。电源域核对，防止混接（待实物核测）",
+      "note_en": "XY (-3.25, 17.7) mm · Verify J2.3 continuity & voltage domain (3V3) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "4",
+      "signal": "SPI_SCLK (GPIO12)",
+      "note_zh": "坐标 (-2.75, 17.7) mm · U1 焊盘 18 / 固件 GPIO12 · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (-2.75, 17.7) mm · U1 pad 18 / FW GPIO12 · Verify J2.4 continuity & voltage domain (SPI_SCLK) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "5",
+      "signal": "SPI_MOSI (GPIO11)",
+      "note_zh": "坐标 (-2.25, 17.7) mm · U1 焊盘 17 / 固件 GPIO11 · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (-2.25, 17.7) mm · U1 pad 17 / FW GPIO11 · Verify J2.5 continuity & voltage domain (SPI_MOSI) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "6",
+      "signal": "SPI_MISO (GPIO13)",
+      "note_zh": "坐标 (-1.75, 17.7) mm · U1 焊盘 19 / 固件 GPIO13 · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (-1.75, 17.7) mm · U1 pad 19 / FW GPIO13 · Verify J2.6 continuity & voltage domain (SPI_MISO) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "7",
+      "signal": "DISP_DC (GPIO14)",
+      "note_zh": "坐标 (-1.25, 17.7) mm · U1 焊盘 20 / 固件 GPIO14 · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (-1.25, 17.7) mm · U1 pad 20 / FW GPIO14 · Verify J2.7 continuity & voltage domain (DISP_DC) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "8",
+      "signal": "DISP_RST (GPIO21)",
+      "note_zh": "坐标 (-0.75, 17.7) mm · U1 焊盘 21 / 固件 GPIO21 · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (-0.75, 17.7) mm · U1 pad 21 / FW GPIO21 · Verify J2.8 continuity & voltage domain (DISP_RST) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "9",
+      "signal": "DISP_CS0 (GPIO10)",
+      "note_zh": "坐标 (-0.25, 17.7) mm · U1 焊盘 16 / 固件 GPIO10 · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (-0.25, 17.7) mm · U1 pad 16 / FW GPIO10 · Verify J2.9 continuity & voltage domain (DISP_CS0) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "10",
+      "signal": "GND",
+      "note_zh": "坐标 (0.25, 17.7) mm · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (0.25, 17.7) mm · Verify J2.10 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "11",
+      "signal": "VBUS_5V",
+      "note_zh": "坐标 (0.75, 17.7) mm · 整屏排线核对1脚与弹片方向。电源域核对，防止混接（待实物核测）",
+      "note_en": "XY (0.75, 17.7) mm · Verify J2.11 continuity & voltage domain (VBUS_5V) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "12",
+      "signal": "BL_KATHODE (GPIO47)",
+      "note_zh": "坐标 (1.25, 17.7) mm · U1 焊盘 22 / 固件 GPIO47 · 整屏排线核对1脚与弹片方向。经Q1背光驱动，非直连（待实物核测）",
+      "note_en": "XY (1.25, 17.7) mm · U1 pad 22 / FW GPIO47 · Verify J2.12 continuity & voltage domain (BL_KATHODE) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "13",
+      "signal": "I2C_SDA (GPIO41)",
+      "note_zh": "坐标 (1.75, 17.7) mm · U1 焊盘 31 / 固件 GPIO41 · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (1.75, 17.7) mm · U1 pad 31 / FW GPIO41 · Verify J2.13 continuity & voltage domain (I2C_SDA) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "14",
+      "signal": "I2C_SCL (GPIO42)",
+      "note_zh": "坐标 (2.25, 17.7) mm · U1 焊盘 30 / 固件 GPIO42 · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (2.25, 17.7) mm · U1 pad 30 / FW GPIO42 · Verify J2.14 continuity & voltage domain (I2C_SCL) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "15",
+      "signal": "TP_INT (GPIO40)",
+      "note_zh": "坐标 (2.75, 17.7) mm · U1 焊盘 32 / 固件 GPIO40 · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (2.75, 17.7) mm · U1 pad 32 / FW GPIO40 · Verify J2.15 continuity & voltage domain (TP_INT) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "16",
+      "signal": "TP_RST (GPIO39)",
+      "note_zh": "坐标 (3.25, 17.7) mm · U1 焊盘 33 / 固件 GPIO39 · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (3.25, 17.7) mm · U1 pad 33 / FW GPIO39 · Verify J2.16 continuity & voltage domain (TP_RST) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "17",
+      "signal": "GND",
+      "note_zh": "坐标 (3.75, 17.7) mm · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (3.75, 17.7) mm · Verify J2.17 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "18",
+      "signal": "GND",
+      "note_zh": "坐标 (4.25, 17.7) mm · 整屏排线核对1脚与弹片方向（待实物核测）",
+      "note_en": "XY (4.25, 17.7) mm · Verify J2.18 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "MP1",
+      "signal": "GND",
+      "note_zh": "坐标 (-5.6, 15.5) mm · FPC固定焊盘，非排线触点（待实物核测）",
+      "note_en": "XY (-5.6, 15.5) mm · Verify J2.MP1 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J2 3.5\" IPS FPC (Opt A)",
+      "endpoint": "J2",
+      "pin": "MP2",
+      "signal": "GND",
+      "note_zh": "坐标 (5.6, 15.5) mm · FPC固定焊盘，非排线触点（待实物核测）",
+      "note_en": "XY (5.6, 15.5) mm · Verify J2.MP2 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "1",
+      "signal": "3V3",
+      "note_zh": "坐标 (-3.25, 5.2) mm · 六屏备选，整屏方案留空。电源域核对，防止混接（待实物核测）",
+      "note_en": "XY (-3.25, 5.2) mm · Verify J3.1 continuity & voltage domain (3V3) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "坐标 (-2.75, 5.2) mm · 六屏备选，整屏方案留空（待实物核测）",
+      "note_en": "XY (-2.75, 5.2) mm · Verify J3.2 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "3",
+      "signal": "SPI_SCLK (GPIO12)",
+      "note_zh": "坐标 (-2.25, 5.2) mm · U1 焊盘 18 / 固件 GPIO12 · 六屏备选，整屏方案留空（待实物核测）",
+      "note_en": "XY (-2.25, 5.2) mm · U1 pad 18 / FW GPIO12 · Verify J3.3 continuity & voltage domain (SPI_SCLK) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "4",
+      "signal": "SPI_MOSI (GPIO11)",
+      "note_zh": "坐标 (-1.75, 5.2) mm · U1 焊盘 17 / 固件 GPIO11 · 六屏备选，整屏方案留空（待实物核测）",
+      "note_en": "XY (-1.75, 5.2) mm · U1 pad 17 / FW GPIO11 · Verify J3.4 continuity & voltage domain (SPI_MOSI) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "5",
+      "signal": "DISP_DC (GPIO14)",
+      "note_zh": "坐标 (-1.25, 5.2) mm · U1 焊盘 20 / 固件 GPIO14 · 六屏备选，整屏方案留空（待实物核测）",
+      "note_en": "XY (-1.25, 5.2) mm · U1 pad 20 / FW GPIO14 · Verify J3.5 continuity & voltage domain (DISP_DC) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "6",
+      "signal": "DISP_RST (GPIO21)",
+      "note_zh": "坐标 (-0.75, 5.2) mm · U1 焊盘 21 / 固件 GPIO21 · 六屏备选，整屏方案留空（待实物核测）",
+      "note_en": "XY (-0.75, 5.2) mm · U1 pad 21 / FW GPIO21 · Verify J3.6 continuity & voltage domain (DISP_RST) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "7",
+      "signal": "DISP_CS0 (GPIO10)",
+      "note_zh": "坐标 (-0.25, 5.2) mm · U1 焊盘 16 / 固件 GPIO10 · 六屏备选，整屏方案留空（待实物核测）",
+      "note_en": "XY (-0.25, 5.2) mm · U1 pad 16 / FW GPIO10 · Verify J3.7 continuity & voltage domain (DISP_CS0) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "8",
+      "signal": "DISP_CS1 (GPIO9)",
+      "note_zh": "坐标 (0.25, 5.2) mm · U1 焊盘 15 / 固件 GPIO9 · 六屏备选，整屏方案留空（待实物核测）",
+      "note_en": "XY (0.25, 5.2) mm · U1 pad 15 / FW GPIO9 · Verify J3.8 continuity & voltage domain (DISP_CS1) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "9",
+      "signal": "DISP_CS2 (GPIO8)",
+      "note_zh": "坐标 (0.75, 5.2) mm · U1 焊盘 11 / 固件 GPIO8 · 六屏备选，整屏方案留空（待实物核测）",
+      "note_en": "XY (0.75, 5.2) mm · U1 pad 11 / FW GPIO8 · Verify J3.9 continuity & voltage domain (DISP_CS2) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "10",
+      "signal": "DISP_CS3 (GPIO18)",
+      "note_zh": "坐标 (1.25, 5.2) mm · U1 焊盘 10 / 固件 GPIO18 · 六屏备选，整屏方案留空（待实物核测）",
+      "note_en": "XY (1.25, 5.2) mm · U1 pad 10 / FW GPIO18 · Verify J3.10 continuity & voltage domain (DISP_CS3) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "11",
+      "signal": "DISP_CS4 (GPIO17)",
+      "note_zh": "坐标 (1.75, 5.2) mm · U1 焊盘 9 / 固件 GPIO17 · 六屏备选，整屏方案留空（待实物核测）",
+      "note_en": "XY (1.75, 5.2) mm · U1 pad 9 / FW GPIO17 · Verify J3.11 continuity & voltage domain (DISP_CS4) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "12",
+      "signal": "DISP_CS5 (GPIO16)",
+      "note_zh": "坐标 (2.25, 5.2) mm · U1 焊盘 12 / 固件 GPIO16 · 六屏备选，整屏方案留空（待实物核测）",
+      "note_en": "XY (2.25, 5.2) mm · U1 pad 12 / FW GPIO16 · Verify J3.12 continuity & voltage domain (DISP_CS5) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "13",
+      "signal": "VBUS_5V",
+      "note_zh": "坐标 (2.75, 5.2) mm · 六屏备选，整屏方案留空。电源域核对，防止混接（待实物核测）",
+      "note_en": "XY (2.75, 5.2) mm · Verify J3.13 continuity & voltage domain (VBUS_5V) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "14",
+      "signal": "BL_KATHODE (GPIO47)",
+      "note_zh": "坐标 (3.25, 5.2) mm · U1 焊盘 22 / 固件 GPIO47 · 六屏备选，整屏方案留空。经Q1背光驱动，非直连（待实物核测）",
+      "note_en": "XY (3.25, 5.2) mm · U1 pad 22 / FW GPIO47 · Verify J3.14 continuity & voltage domain (BL_KATHODE) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "MP1",
+      "signal": "GND",
+      "note_zh": "坐标 (-4.6, 3.0) mm · FPC固定焊盘，非排线触点（待实物核测）",
+      "note_en": "XY (-4.6, 3.0) mm · Verify J3.MP1 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J3 6-LCD Carrier (Opt B)",
+      "endpoint": "J3",
+      "pin": "MP2",
+      "signal": "GND",
+      "note_zh": "坐标 (4.6, 3.0) mm · FPC固定焊盘，非排线触点（待实物核测）",
+      "note_en": "XY (4.6, 3.0) mm · Verify J3.MP2 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J4 Mech Matrix (Alt)",
+      "endpoint": "J4",
+      "pin": "1",
+      "signal": "KEY_ROW0 (GPIO4)",
+      "note_zh": "坐标 (21.125, 16.0) mm · U1 焊盘 4 / 固件 GPIO4 · 矩阵备选，固定透镜版留空（待实物核测）",
+      "note_en": "XY (21.125, 16.0) mm · U1 pad 4 / FW GPIO4 · Verify J4.1 continuity & voltage domain (KEY_ROW0) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J4 Mech Matrix (Alt)",
+      "endpoint": "J4",
+      "pin": "2",
+      "signal": "KEY_ROW1 (GPIO5)",
+      "note_zh": "坐标 (22.375, 16.0) mm · U1 焊盘 5 / 固件 GPIO5 · 矩阵备选，固定透镜版留空（待实物核测）",
+      "note_en": "XY (22.375, 16.0) mm · U1 pad 5 / FW GPIO5 · Verify J4.2 continuity & voltage domain (KEY_ROW1) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J4 Mech Matrix (Alt)",
+      "endpoint": "J4",
+      "pin": "3",
+      "signal": "KEY_COL0 (GPIO6)",
+      "note_zh": "坐标 (23.625, 16.0) mm · U1 焊盘 6 / 固件 GPIO6 · 矩阵备选，固定透镜版留空（待实物核测）",
+      "note_en": "XY (23.625, 16.0) mm · U1 pad 6 / FW GPIO6 · Verify J4.3 continuity & voltage domain (KEY_COL0) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J4 Mech Matrix (Alt)",
+      "endpoint": "J4",
+      "pin": "4",
+      "signal": "KEY_COL1 (GPIO7)",
+      "note_zh": "坐标 (24.875, 16.0) mm · U1 焊盘 7 / 固件 GPIO7 · 矩阵备选，固定透镜版留空（待实物核测）",
+      "note_en": "XY (24.875, 16.0) mm · U1 pad 7 / FW GPIO7 · Verify J4.4 continuity & voltage domain (KEY_COL1) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J4 Mech Matrix (Alt)",
+      "endpoint": "J4",
+      "pin": "5",
+      "signal": "KEY_COL2 (GPIO15)",
+      "note_zh": "坐标 (26.125, 16.0) mm · U1 焊盘 8 / 固件 GPIO15 · 矩阵备选，固定透镜版留空（待实物核测）",
+      "note_en": "XY (26.125, 16.0) mm · U1 pad 8 / FW GPIO15 · Verify J4.5 continuity & voltage domain (KEY_COL2) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J4 Mech Matrix (Alt)",
+      "endpoint": "J4",
+      "pin": "6",
+      "signal": "M_K1",
+      "note_zh": "坐标 (27.375, 16.0) mm · 矩阵备选，固定透镜版留空（待实物核测）",
+      "note_en": "XY (27.375, 16.0) mm · Verify J4.6 continuity & voltage domain (M_K1) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J4 Mech Matrix (Alt)",
+      "endpoint": "J4",
+      "pin": "7",
+      "signal": "M_K2",
+      "note_zh": "坐标 (28.625, 16.0) mm · 矩阵备选，固定透镜版留空（待实物核测）",
+      "note_en": "XY (28.625, 16.0) mm · Verify J4.7 continuity & voltage domain (M_K2) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J4 Mech Matrix (Alt)",
+      "endpoint": "J4",
+      "pin": "8",
+      "signal": "M_K3",
+      "note_zh": "坐标 (29.875, 16.0) mm · 矩阵备选，固定透镜版留空（待实物核测）",
+      "note_en": "XY (29.875, 16.0) mm · Verify J4.8 continuity & voltage domain (M_K3) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J4 Mech Matrix (Alt)",
+      "endpoint": "J4",
+      "pin": "9",
+      "signal": "M_K4",
+      "note_zh": "坐标 (31.125, 16.0) mm · 矩阵备选，固定透镜版留空（待实物核测）",
+      "note_en": "XY (31.125, 16.0) mm · Verify J4.9 continuity & voltage domain (M_K4) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J4 Mech Matrix (Alt)",
+      "endpoint": "J4",
+      "pin": "10",
+      "signal": "M_K5",
+      "note_zh": "坐标 (32.375, 16.0) mm · 矩阵备选，固定透镜版留空（待实物核测）",
+      "note_en": "XY (32.375, 16.0) mm · Verify J4.10 continuity & voltage domain (M_K5) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J4 Mech Matrix (Alt)",
+      "endpoint": "J4",
+      "pin": "11",
+      "signal": "M_K6",
+      "note_zh": "坐标 (33.625, 16.0) mm · 矩阵备选，固定透镜版留空（待实物核测）",
+      "note_en": "XY (33.625, 16.0) mm · Verify J4.11 continuity & voltage domain (M_K6) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J4 Mech Matrix (Alt)",
+      "endpoint": "J4",
+      "pin": "12",
+      "signal": "GND",
+      "note_zh": "坐标 (34.875, 16.0) mm · 矩阵备选，固定透镜版留空（待实物核测）",
+      "note_en": "XY (34.875, 16.0) mm · Verify J4.12 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J5 Capacitive Touch",
+      "endpoint": "J5",
+      "pin": "1",
+      "signal": "3V3",
+      "note_zh": "坐标 (-1.25, -6.8) mm · 独立触控层，检查I²C地址和上拉。电源域核对，防止混接（待实物核测）",
+      "note_en": "XY (-1.25, -6.8) mm · Verify J5.1 continuity & voltage domain (3V3) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J5 Capacitive Touch",
+      "endpoint": "J5",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "坐标 (-0.75, -6.8) mm · 独立触控层，检查I²C地址和上拉（待实物核测）",
+      "note_en": "XY (-0.75, -6.8) mm · Verify J5.2 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J5 Capacitive Touch",
+      "endpoint": "J5",
+      "pin": "3",
+      "signal": "I2C_SDA (GPIO41)",
+      "note_zh": "坐标 (-0.25, -6.8) mm · U1 焊盘 31 / 固件 GPIO41 · 独立触控层，检查I²C地址和上拉（待实物核测）",
+      "note_en": "XY (-0.25, -6.8) mm · U1 pad 31 / FW GPIO41 · Verify J5.3 continuity & voltage domain (I2C_SDA) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J5 Capacitive Touch",
+      "endpoint": "J5",
+      "pin": "4",
+      "signal": "I2C_SCL (GPIO42)",
+      "note_zh": "坐标 (0.25, -6.8) mm · U1 焊盘 30 / 固件 GPIO42 · 独立触控层，检查I²C地址和上拉（待实物核测）",
+      "note_en": "XY (0.25, -6.8) mm · U1 pad 30 / FW GPIO42 · Verify J5.4 continuity & voltage domain (I2C_SCL) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J5 Capacitive Touch",
+      "endpoint": "J5",
+      "pin": "5",
+      "signal": "TP_INT (GPIO40)",
+      "note_zh": "坐标 (0.75, -6.8) mm · U1 焊盘 32 / 固件 GPIO40 · 独立触控层，检查I²C地址和上拉（待实物核测）",
+      "note_en": "XY (0.75, -6.8) mm · U1 pad 32 / FW GPIO40 · Verify J5.5 continuity & voltage domain (TP_INT) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J5 Capacitive Touch",
+      "endpoint": "J5",
+      "pin": "6",
+      "signal": "TP_RST (GPIO39)",
+      "note_zh": "坐标 (1.25, -6.8) mm · U1 焊盘 33 / 固件 GPIO39 · 独立触控层，检查I²C地址和上拉（待实物核测）",
+      "note_en": "XY (1.25, -6.8) mm · U1 pad 33 / FW GPIO39 · Verify J5.6 continuity & voltage domain (TP_RST) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J5 Capacitive Touch",
+      "endpoint": "J5",
+      "pin": "MP1",
+      "signal": "GND",
+      "note_zh": "坐标 (-2.6, -9.0) mm · FPC固定焊盘，非排线触点（待实物核测）",
+      "note_en": "XY (-2.6, -9.0) mm · Verify J5.MP1 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J5 Capacitive Touch",
+      "endpoint": "J5",
+      "pin": "MP2",
+      "signal": "GND",
+      "note_zh": "坐标 (2.6, -9.0) mm · FPC固定焊盘，非排线触点（待实物核测）",
+      "note_en": "XY (2.6, -9.0) mm · Verify J5.MP2 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J6 Page Electrodes",
+      "endpoint": "J6",
+      "pin": "1",
+      "signal": "PAGE_L_PAD (GPIO1)",
+      "note_zh": "坐标 (27.125, -8.0) mm · U1 焊盘 25 / 固件 GPIO1 · 核对左右翻页电极与绝缘。经R11（待实物核测）",
+      "note_en": "XY (27.125, -8.0) mm · U1 pad 25 / FW GPIO1 · Verify J6.1 continuity & voltage domain (PAGE_L_PAD) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J6 Page Electrodes",
+      "endpoint": "J6",
+      "pin": "2",
+      "signal": "PAGE_R_PAD (GPIO2)",
+      "note_zh": "坐标 (28.375, -8.0) mm · U1 焊盘 26 / 固件 GPIO2 · 核对左右翻页电极与绝缘。经R12（待实物核测）",
+      "note_en": "XY (28.375, -8.0) mm · U1 pad 26 / FW GPIO2 · Verify J6.2 continuity & voltage domain (PAGE_R_PAD) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J6 Page Electrodes",
+      "endpoint": "J6",
+      "pin": "3",
+      "signal": "GND",
+      "note_zh": "坐标 (29.625, -8.0) mm · 核对左右翻页电极与绝缘（待实物核测）",
+      "note_en": "XY (29.625, -8.0) mm · Verify J6.3 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J6 Page Electrodes",
+      "endpoint": "J6",
+      "pin": "4",
+      "signal": "3V3",
+      "note_zh": "坐标 (30.875, -8.0) mm · 核对左右翻页电极与绝缘。电源域核对，防止混接（待实物核测）",
+      "note_en": "XY (30.875, -8.0) mm · Verify J6.4 continuity & voltage domain (3V3) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J7 UART Debug",
+      "endpoint": "J7",
+      "pin": "1",
+      "signal": "3V3",
+      "note_zh": "坐标 (43.125, 16.0) mm · 维护口，先核对电平及收发方向。电源域核对，防止混接（待实物核测）",
+      "note_en": "XY (43.125, 16.0) mm · Verify J7.1 continuity & voltage domain (3V3) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J7 UART Debug",
+      "endpoint": "J7",
+      "pin": "2",
+      "signal": "UART_TX (GPIO43)",
+      "note_zh": "坐标 (44.375, 16.0) mm · U1 焊盘 28 / 固件 GPIO43 · 维护口，先核对电平及收发方向（待实物核测）",
+      "note_en": "XY (44.375, 16.0) mm · U1 pad 28 / FW GPIO43 · Verify J7.2 continuity & voltage domain (UART_TX) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J7 UART Debug",
+      "endpoint": "J7",
+      "pin": "3",
+      "signal": "UART_RX (GPIO44)",
+      "note_zh": "坐标 (45.625, 16.0) mm · U1 焊盘 29 / 固件 GPIO44 · 维护口，先核对电平及收发方向（待实物核测）",
+      "note_en": "XY (45.625, 16.0) mm · U1 pad 29 / FW GPIO44 · Verify J7.3 continuity & voltage domain (UART_RX) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "J7 UART Debug",
+      "endpoint": "J7",
+      "pin": "4",
+      "signal": "GND",
+      "note_zh": "坐标 (46.875, 16.0) mm · 维护口，先核对电平及收发方向（待实物核测）",
+      "note_en": "XY (46.875, 16.0) mm · Verify J7.4 continuity & voltage domain (GND) against purchased module datasheet before power-on."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "1",
+      "signal": "GND",
+      "note_zh": "坐标 (-43.75, 10.5) mm · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-43.75, 10.5) mm · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "2",
+      "signal": "3V3",
+      "note_zh": "坐标 (-43.75, 9.23) mm · 投板前对照原厂模组引脚图逐针复核。电源域核对，防止混接（待实物核测）",
+      "note_en": "XY (-43.75, 9.23) mm · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "3",
+      "signal": "EN",
+      "note_zh": "坐标 (-43.75, 7.96) mm · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-43.75, 7.96) mm · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "4",
+      "signal": "KEY_ROW0 (GPIO4)",
+      "note_zh": "坐标 (-43.75, 6.69) mm · U1 焊盘 4 / 固件 GPIO4 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-43.75, 6.69) mm · U1 pad 4 / FW GPIO4 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "5",
+      "signal": "KEY_ROW1 (GPIO5)",
+      "note_zh": "坐标 (-43.75, 5.42) mm · U1 焊盘 5 / 固件 GPIO5 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-43.75, 5.42) mm · U1 pad 5 / FW GPIO5 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "6",
+      "signal": "KEY_COL0 (GPIO6)",
+      "note_zh": "坐标 (-43.75, 4.15) mm · U1 焊盘 6 / 固件 GPIO6 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-43.75, 4.15) mm · U1 pad 6 / FW GPIO6 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "7",
+      "signal": "KEY_COL1 (GPIO7)",
+      "note_zh": "坐标 (-43.75, 2.88) mm · U1 焊盘 7 / 固件 GPIO7 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-43.75, 2.88) mm · U1 pad 7 / FW GPIO7 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "8",
+      "signal": "KEY_COL2 (GPIO15)",
+      "note_zh": "坐标 (-43.75, 1.61) mm · U1 焊盘 8 / 固件 GPIO15 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-43.75, 1.61) mm · U1 pad 8 / FW GPIO15 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "9",
+      "signal": "DISP_CS4 (GPIO17)",
+      "note_zh": "坐标 (-43.75, 0.34) mm · U1 焊盘 9 / 固件 GPIO17 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-43.75, 0.34) mm · U1 pad 9 / FW GPIO17 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "10",
+      "signal": "DISP_CS3 (GPIO18)",
+      "note_zh": "坐标 (-43.75, -0.93) mm · U1 焊盘 10 / 固件 GPIO18 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-43.75, -0.93) mm · U1 pad 10 / FW GPIO18 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "11",
+      "signal": "DISP_CS2 (GPIO8)",
+      "note_zh": "坐标 (-43.75, -2.2) mm · U1 焊盘 11 / 固件 GPIO8 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-43.75, -2.2) mm · U1 pad 11 / FW GPIO8 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "12",
+      "signal": "DISP_CS5 (GPIO16)",
+      "note_zh": "坐标 (-43.75, -3.47) mm · U1 焊盘 12 / 固件 GPIO16 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-43.75, -3.47) mm · U1 pad 12 / FW GPIO16 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "13",
+      "signal": "USB_DM (GPIO19)",
+      "note_zh": "坐标 (-43.75, -4.74) mm · U1 焊盘 13 / 固件 GPIO19 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-43.75, -4.74) mm · U1 pad 13 / FW GPIO19 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "14",
+      "signal": "USB_DP (GPIO20)",
+      "note_zh": "坐标 (-43.75, -6.01) mm · U1 焊盘 14 / 固件 GPIO20 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-43.75, -6.01) mm · U1 pad 14 / FW GPIO20 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "15",
+      "signal": "DISP_CS1 (GPIO9)",
+      "note_zh": "坐标 (-42.0, -6.5) mm · U1 焊盘 15 / 固件 GPIO9 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-42.0, -6.5) mm · U1 pad 15 / FW GPIO9 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "16",
+      "signal": "DISP_CS0 (GPIO10)",
+      "note_zh": "坐标 (-40.73, -6.5) mm · U1 焊盘 16 / 固件 GPIO10 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-40.73, -6.5) mm · U1 pad 16 / FW GPIO10 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "17",
+      "signal": "SPI_MOSI (GPIO11)",
+      "note_zh": "坐标 (-39.46, -6.5) mm · U1 焊盘 17 / 固件 GPIO11 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-39.46, -6.5) mm · U1 pad 17 / FW GPIO11 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "18",
+      "signal": "SPI_SCLK (GPIO12)",
+      "note_zh": "坐标 (-38.19, -6.5) mm · U1 焊盘 18 / 固件 GPIO12 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-38.19, -6.5) mm · U1 pad 18 / FW GPIO12 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "19",
+      "signal": "SPI_MISO (GPIO13)",
+      "note_zh": "坐标 (-36.92, -6.5) mm · U1 焊盘 19 / 固件 GPIO13 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-36.92, -6.5) mm · U1 pad 19 / FW GPIO13 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "20",
+      "signal": "DISP_DC (GPIO14)",
+      "note_zh": "坐标 (-35.65, -6.5) mm · U1 焊盘 20 / 固件 GPIO14 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-35.65, -6.5) mm · U1 pad 20 / FW GPIO14 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "21",
+      "signal": "DISP_RST (GPIO21)",
+      "note_zh": "坐标 (-34.38, -6.5) mm · U1 焊盘 21 / 固件 GPIO21 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-34.38, -6.5) mm · U1 pad 21 / FW GPIO21 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "22",
+      "signal": "BL_PWM (GPIO47)",
+      "note_zh": "坐标 (-33.11, -6.5) mm · U1 焊盘 22 / 固件 GPIO47 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-33.11, -6.5) mm · U1 pad 22 / FW GPIO47 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "23",
+      "signal": "STATUS_LED (GPIO48)",
+      "note_zh": "坐标 (-31.84, -6.5) mm · U1 焊盘 23 / 固件 GPIO48 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-31.84, -6.5) mm · U1 pad 23 / FW GPIO48 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "24",
+      "signal": "BOOT_BTN (GPIO0)",
+      "note_zh": "坐标 (-30.57, -6.5) mm · U1 焊盘 24 / 固件 GPIO0 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-30.57, -6.5) mm · U1 pad 24 / FW GPIO0 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "25",
+      "signal": "PAGE_L (GPIO1)",
+      "note_zh": "坐标 (-29.3, -6.5) mm · U1 焊盘 25 / 固件 GPIO1 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-29.3, -6.5) mm · U1 pad 25 / FW GPIO1 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "26",
+      "signal": "PAGE_R (GPIO2)",
+      "note_zh": "坐标 (-28.03, -6.5) mm · U1 焊盘 26 / 固件 GPIO2 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-28.03, -6.5) mm · U1 pad 26 / FW GPIO2 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "27",
+      "signal": "GND",
+      "note_zh": "坐标 (-26.25, -5.96) mm · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-26.25, -5.96) mm · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "28",
+      "signal": "UART_TX (GPIO43)",
+      "note_zh": "坐标 (-26.25, -4.69) mm · U1 焊盘 28 / 固件 GPIO43 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-26.25, -4.69) mm · U1 pad 28 / FW GPIO43 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "29",
+      "signal": "UART_RX (GPIO44)",
+      "note_zh": "坐标 (-26.25, -3.42) mm · U1 焊盘 29 / 固件 GPIO44 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-26.25, -3.42) mm · U1 pad 29 / FW GPIO44 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "30",
+      "signal": "I2C_SCL (GPIO42)",
+      "note_zh": "坐标 (-26.25, -2.15) mm · U1 焊盘 30 / 固件 GPIO42 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-26.25, -2.15) mm · U1 pad 30 / FW GPIO42 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "31",
+      "signal": "I2C_SDA (GPIO41)",
+      "note_zh": "坐标 (-26.25, -0.88) mm · U1 焊盘 31 / 固件 GPIO41 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-26.25, -0.88) mm · U1 pad 31 / FW GPIO41 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "32",
+      "signal": "TP_INT (GPIO40)",
+      "note_zh": "坐标 (-26.25, 0.39) mm · U1 焊盘 32 / 固件 GPIO40 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-26.25, 0.39) mm · U1 pad 32 / FW GPIO40 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "33",
+      "signal": "TP_RST (GPIO39)",
+      "note_zh": "坐标 (-26.25, 1.66) mm · U1 焊盘 33 / 固件 GPIO39 · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-26.25, 1.66) mm · U1 pad 33 / FW GPIO39 · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "34",
+      "signal": "NC",
+      "note_zh": "坐标 (-26.25, 2.93) mm · 按预留脚检查，不作自由跳线（待实物核测）",
+      "note_en": "XY (-26.25, 2.93) mm · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "35",
+      "signal": "NC",
+      "note_zh": "坐标 (-26.25, 4.2) mm · 按预留脚检查，不作自由跳线（待实物核测）",
+      "note_en": "XY (-26.25, 4.2) mm · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "36",
+      "signal": "NC",
+      "note_zh": "坐标 (-26.25, 5.47) mm · 按预留脚检查，不作自由跳线（待实物核测）",
+      "note_en": "XY (-26.25, 5.47) mm · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "37",
+      "signal": "NC",
+      "note_zh": "坐标 (-26.25, 6.74) mm · 按预留脚检查，不作自由跳线（待实物核测）",
+      "note_en": "XY (-26.25, 6.74) mm · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "38",
+      "signal": "NC",
+      "note_zh": "坐标 (-26.25, 8.01) mm · 按预留脚检查，不作自由跳线（待实物核测）",
+      "note_en": "XY (-26.25, 8.01) mm · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "39",
+      "signal": "NC",
+      "note_zh": "坐标 (-26.25, 9.28) mm · 按预留脚检查，不作自由跳线（待实物核测）",
+      "note_en": "XY (-26.25, 9.28) mm · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "40",
+      "signal": "GND",
+      "note_zh": "坐标 (-26.25, 10.55) mm · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-26.25, 10.55) mm · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1",
+      "endpoint": "U1",
+      "pin": "41",
+      "signal": "GND",
+      "note_zh": "坐标 (-35.0, 2.0) mm · 投板前对照原厂模组引脚图逐针复核（待实物核测）",
+      "note_en": "XY (-35.0, 2.0) mm · Cross-check against official ESP32-S3-WROOM-1-N16R8 datasheet before fab/power (pad # ≠ GPIO #)."
+    }
+  ],
+  "qc_gates": [
+    {
+      "gate": "H0",
+      "title_zh": "前置安全",
+      "title_en": "Pre-Power Safety & Pinout Audit",
+      "criteria_zh": "【待实物台架验证】操作：断电核对实购物料、U1、排线极性、绝缘和短路；核准供电条件｜判据：接线与实物手册一致，电源无短路，配重绝缘，仅用隔离限流5 V USB｜必记：电阻、限流设定、核验文件",
+      "criteria_en": "[BENCH PENDING] Unpowered verification of purchased BOM, U1 ESP32-S3 pad-to-GPIO mapping, FPC polarity, steel-weight PET insulation, and zero power shorts; power strictly via isolated current-limited 5 V USB SELV.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H1",
+      "title_zh": "结构合缝",
+      "title_en": "Mechanical Seam, Heat-Set Inserts & Torque",
+      "criteria_zh": "【待实物台架验证】操作：试合后目视四边、四角按压，插拔检查并核对紧固记录｜判据：无夹线、无翘脚、钉头不凸出、壳缝均匀、后口不顶插头｜必记：板钉与底钉实测值 N·m、批准扭矩依据",
+      "criteria_en": "[BENCH PENDING] M2.5×3 brass inserts flush with 1.1 mm bottom reserve (no M3 substitution); zero pinched cables, zero wobble on Ø12×1.6 silicone feet, flush fastener heads, clear rear USB-C plug entry, and logged approved torque (N·m).",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H2",
+      "title_zh": "USB-C 识别",
+      "title_en": "USB-C Reversible Enumeration",
+      "criteria_zh": "【待实物台架验证】操作：用已知良好数据线正反插，检查枚举和断开重连｜判据：两向均识别，HID和配置串口按目标固件出现｜必记：主机系统、VID/PID、端口、枚举日志",
+      "criteria_en": "[BENCH PENDING] Enumerates reliably in both USB-C orientations across disconnect/reconnect cycles; both USB HID keyboard/media interface and WebSerial configuration port appear per target firmware.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H3",
+      "title_zh": "LCD 六键",
+      "title_en": "6-Window Single IPS Display Alignment",
+      "criteria_zh": "【待实物台架验证】操作：显示纯色及六枚不同图标，逐一核对顺序｜判据：无错位、尘点、遮挡、闪屏或异常亮斑｜必记：六窗照片、亮度、屏型号",
+      "criteria_en": "[BENCH PENDING] Display solid colors and 6 distinct icons (K1–K6) across the 3.5\" 480×320 IPS behind fixed PMMA lenses with zero misalignment, dust specks, bezel clipping, flicker, or bright spots.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H4",
+      "title_zh": "触发与手感",
+      "title_en": "Capacitive Touch Trigger & Page-Turn Feel",
+      "criteria_zh": "【待实物台架验证】操作：逐键轻触、长触、邻键交替及左右翻页｜判据：表面平齐，单次事件正确，无漏触误触或串扰；固定盖无机械行程｜必记：每键次数、异常数、触控阈值",
+      "criteria_en": "[BENCH PENDING] Verify single tap, long press, adjacent-key alternation, and left/right page electrodes with flush lens height, zero missed/ghost triggers or crosstalk (fixed lenses have zero mechanical travel).",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H5",
+      "title_zh": "配置同步",
+      "title_en": "Studio WebSerial Configuration Sync",
+      "criteria_zh": "【待实物台架验证】操作：Studio 经 WebSerial 传送测试配置，在真机核对图标和安全动作｜判据：设备实际生效，保存传输和触发证据；WebHID 配置通道当前不适用｜必记：浏览器、配置版本、日志、动作回读",
+      "criteria_en": "[BENCH PENDING] Push test icons and safe macro actions from Studio over WebSerial to real hardware and verify execution on host (simulator does not count; WebHID config transport is not implemented).",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H6",
+      "title_zh": "持续温升",
+      "title_en": "Sustained Thermal Soak",
+      "criteria_zh": "【待实物台架验证】操作：按批准时长和最高预定亮度连续轮显并触发，测稳压、背光、USB、外壳热点｜判据：峰值及温升均在已批准限值内，无失联复位；无时长或限值则不能判合格｜必记：时长、环境温度、各点峰值及温升、限值来源",
+      "criteria_en": "[BENCH PENDING] Run continuous cycling display & triggers at max target brightness for approved duration; log ambient, regulator, backlight, USB, and touch-surface hotspots within signed limits with zero resets.",
+      "status": "bench_pending"
+    }
+  ],
+  "phase_files": [
+    {
+      "phase": "manufacturing",
+      "name": "Assembly_Plates.pdf",
+      "url": "docs/assembly/Assembly_Plates.pdf"
+    },
+    {
+      "phase": "product",
+      "name": "ASSEMBLY_GUIDE.md",
+      "url": "docs/assembly/ASSEMBLY_GUIDE.md"
+    }
+  ]
+}

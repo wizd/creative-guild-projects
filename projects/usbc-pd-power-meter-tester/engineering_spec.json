@@ -1,0 +1,1492 @@
+{
+  "slug": "usbc-pd-power-meter-tester",
+  "scene_previews": [
+    {
+      "url": "docs/scenes/scene_01_laptop_gan_desk.png",
+      "title_zh": "桌面 GaN 140W 快充串联场景（UI 演示）",
+      "title_en": "Desktop 140W GaN Fast-Charge Inline Scene (UI Demo)",
+      "caption_zh": "J1 USB-C 公头直插 GaN 充电器，J2 母座经 240W 标称编织线接笔记本；屏显 28.0 V / 4.82 A / 135.0 W 为外观演示，当前硬件包处于 Gerber 与结构 HOLD 停检状态。",
+      "caption_en": "J1 USB-C plug inserted inline into a GaN charger with J2 feeding a laptop via a braided cable. Displayed 28.0 V / 4.82 A / 135.0 W UI is a visual demo; hardware package remains on HOLD.",
+      "resolution": "2400×1350"
+    },
+    {
+      "url": "docs/scenes/scene_02_engineer_workbench.png",
+      "title_zh": "硬件工程师防静电工作台场景",
+      "title_en": "Hardware Engineer ESD Workbench Scene",
+      "caption_zh": "防静电网格垫、开发板、万用表表笔与编织线围绕机身，直观呈现 69.0 mm 含端子紧凑尺寸与实验室调试定位（J1 未接电，亮屏仅演示 UI）。",
+      "caption_en": "ESD mat, dev board, multimeter probes, and braided cable framing the 69.0 mm compact inline meter on an engineering bench (J1 unpowered; lit screen is UI preview only).",
+      "resolution": "2400×1350"
+    },
+    {
+      "url": "docs/scenes/scene_03_closeup_oled_hero.png",
+      "title_zh": "45° 俯角屏窗与三向侧键特写",
+      "title_en": "45° Hero Close-Up: Display Window & Jog Switch",
+      "caption_zh": "45° 俯视清晰展示透明 PMMA 视窗框、上盖丝印、右侧 SW1 拨轮纹路及 J1/J2 金属屏蔽端子（源硬件采用 1.14\" ST7789V IPS 屏）。",
+      "caption_en": "45° close-up highlighting the clear PMMA window, matte cover silkscreen, side SW1 jog switch texture, and USB-C metal shields (source hardware uses 1.14\" ST7789V IPS).",
+      "resolution": "2400×1350"
+    }
+  ],
+  "assembly_gallery": [
+    {
+      "step": 0,
+      "url": "docs/assembly/assembly_00_exploded_master.png",
+      "title_zh": "00 总装爆炸图、01–07 零件与 R1 放大（Gerber/结构 HOLD）",
+      "title_en": "00 Exploded Master, Parts 01–07 & R1 Inset (Gerber/Mech HOLD)",
+      "caption_zh": "7 组零件轴向展开并放大 2512 10 mΩ 合金分流电阻 R1；首页醒目标注制造数据顶铜短接与锁附结构 HOLD，禁止投板或上电。",
+      "caption_en": "Axial exploded view of all 7 part groups with a close-up of the 2512 10 mΩ alloy shunt R1, carrying front-page Gerber short-circuit and fastener HOLD warnings.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 1,
+      "url": "docs/assembly/assembly_step_01_pcb_ports.png",
+      "title_zh": "01 主板、J1/J2 槽口与 37.0×21.6 孔位干配（背面 J3 复核）",
+      "title_en": "01 PCB, J1/J2 Port Slots & 37.0×21.6 Mounting Fit (Rear J3 Check)",
+      "caption_zh": "左 J1 公头对 10.2 mm 槽、右 J2 母座对 9.6 mm 槽，4 孔 Ø2.2 NPTH 中心距 37.0×21.6 mm；【HOLD】J1/J2 顶铜存在异网焊盘相交，背面 J3 封装与承台存在干涉风险，仅作断电干配评审。",
+      "caption_en": "Align left J1 plug to 10.2 mm slot and right J2 receptacle to 9.6 mm slot across 37.0×21.6 mm Ø2.2 NPTH holes. [HOLD] Top-copper short risk on J1/J2 and rear J3 ledge interference require revision before build.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 2,
+      "url": "docs/assembly/assembly_step_02_oled_buttons.png",
+      "title_zh": "02 1.14\" IPS 屏 J4 8P FPC 与 SW1 侧向三向键",
+      "title_en": "02 1.14\" IPS J4 8P FPC & SW1 Side Jog Switch",
+      "caption_zh": "核对 J4 1–8 脚位（GND/+3V3/SPI/BL_K）与 0.5 mm 翻盖锁扣防折要求，以及 SW1 9.2 mm 侧槽回中行程；【HOLD】现版 Gerber J4 1/2 脚 GND/+3V3 交叠 0.70 mm，须修订后方可上电。",
+      "caption_en": "Verify J4 8-pin 0.5 mm ZIF pinout (GND/+3V3/SPI/BL_K), FPC bend safety, and SW1 9.2 mm slot clearance. [HOLD] Current Gerber overlaps J4 pin 1/2 (GND/+3V3) by 0.70 mm — do not energize.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 3,
+      "url": "docs/assembly/assembly_step_03_cover_screws.png",
+      "title_zh": "03 视窗干合与紧固结构停检（M2×6 叠层 HOLD）",
+      "title_en": "03 Window Dry-Fit & Fastener Stackup HOLD (M2×6)",
+      "caption_zh": "【HOLD】底壳厚 7.4 mm 已超过 BOM 4 颗 M2×6 螺钉总长，且上盖缺受牙柱、底面缺沉头座；当前版本在干合检查处停止，对角 1→2→3→4 顺序仅适用于结构修订签批后。",
+      "caption_en": "[HOLD] 7.4 mm lower shell exceeds 6 mm M2 screws with no upper threaded bosses or countersinks. Stop at dry-fit on current revision; diagonal 1→2→3→4 sequence applies only after mechanical revision.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 4,
+      "url": "docs/assembly/assembly_step_04_qc_sheet.png",
+      "title_zh": "04 三向正交尺寸（62×32×12.6 / 总长 69 mm）与首件质检卡",
+      "title_en": "04 Orthographic Dimensions (62×32×12.6 / 69 mm OAL) & QC Card",
+      "caption_zh": "俯/正/右三视图标注 62.0 mm 壳长、69.0 mm 含端子总长、32.0 mm 壳宽与 12.6 mm 壳高，汇总 00 HOLD 阻断项与修订版 5/9/15/20/28 V EPR 五项产测门禁。",
+      "caption_en": "Orthographic projections marking 62.0 mm shell / 69.0 mm overall length, 32.0 mm width, and 12.6 mm height, summarizing Gate 00 blockers and five 5–28 V EPR first-article gates.",
+      "resolution": "2400×1350"
+    }
+  ],
+  "pin_check": [
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J1 (F.Cu)",
+      "pin": "A4",
+      "signal": "VBUS_IN",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 A1 相交，禁止投板/上电；输入公头。对照实购全针定义及屏蔽脚，查电源对地短接（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) A1 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J1.A4 (F.Cu, net VBUS_IN). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J1 (F.Cu)",
+      "pin": "B4",
+      "signal": "VBUS_IN",
+      "note_zh": "输入公头。对照实购全针定义及屏蔽脚，查电源对地短接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J1.B4 (F.Cu, net VBUS_IN). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J1 (F.Cu)",
+      "pin": "A9",
+      "signal": "VBUS_IN",
+      "note_zh": "输入公头。对照实购全针定义及屏蔽脚，查电源对地短接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J1.A9 (F.Cu, net VBUS_IN). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J1 (F.Cu)",
+      "pin": "B9",
+      "signal": "VBUS_IN",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 B12 相交，禁止投板/上电；输入公头。对照实购全针定义及屏蔽脚，查电源对地短接（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) B12 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J1.B9 (F.Cu, net VBUS_IN). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J1 (F.Cu)",
+      "pin": "A1",
+      "signal": "GND",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 A4 相交，禁止投板/上电；输入公头。对照实购全针定义及屏蔽脚，查电源对地短接（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) A4 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J1.A1 (F.Cu, net GND). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J1 (F.Cu)",
+      "pin": "B12",
+      "signal": "GND",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 B9 相交，禁止投板/上电；输入公头。对照实购全针定义及屏蔽脚，查电源对地短接（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) B9 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J1.B12 (F.Cu, net GND). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J1 (F.Cu)",
+      "pin": "A5",
+      "signal": "CC1",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 A6 相交，禁止投板/上电；输入公头。对照实购全针定义及屏蔽脚，查电源对地短接（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) A6 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J1.A5 (F.Cu, net CC1). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J1 (F.Cu)",
+      "pin": "B5",
+      "signal": "CC2",
+      "note_zh": "输入公头。对照实购全针定义及屏蔽脚，查电源对地短接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J1.B5 (F.Cu, net CC2). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J1 (F.Cu)",
+      "pin": "A6",
+      "signal": "USB_DP",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 A5 / A7 相交，禁止投板/上电；输入公头。对照实购全针定义及屏蔽脚，查电源对地短接（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) A5 / A7 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J1.A6 (F.Cu, net USB_DP). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J1 (F.Cu)",
+      "pin": "A7",
+      "signal": "USB_DN",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 A6 相交，禁止投板/上电；输入公头。对照实购全针定义及屏蔽脚，查电源对地短接（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) A6 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J1.A7 (F.Cu, net USB_DN). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J1 (F.Cu)",
+      "pin": "S1",
+      "signal": "GND",
+      "note_zh": "输入公头。对照实购全针定义及屏蔽脚，查电源对地短接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J1.S1 (F.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J1 (F.Cu)",
+      "pin": "S2",
+      "signal": "GND",
+      "note_zh": "输入公头。对照实购全针定义及屏蔽脚，查电源对地短接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J1.S2 (F.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J2 (F.Cu)",
+      "pin": "A4",
+      "signal": "VBUS_OUT",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 A1 相交，禁止投板/上电；输出母座。对照实购针位，查电源对地短接及正反插（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) A1 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J2.A4 (F.Cu, net VBUS_OUT). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J2 (F.Cu)",
+      "pin": "B4",
+      "signal": "VBUS_OUT",
+      "note_zh": "输出母座。对照实购针位，查电源对地短接及正反插（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J2.B4 (F.Cu, net VBUS_OUT). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J2 (F.Cu)",
+      "pin": "A9",
+      "signal": "VBUS_OUT",
+      "note_zh": "输出母座。对照实购针位，查电源对地短接及正反插（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J2.A9 (F.Cu, net VBUS_OUT). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J2 (F.Cu)",
+      "pin": "B9",
+      "signal": "VBUS_OUT",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 B12 相交，禁止投板/上电；输出母座。对照实购针位，查电源对地短接及正反插（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) B12 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J2.B9 (F.Cu, net VBUS_OUT). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J2 (F.Cu)",
+      "pin": "A1",
+      "signal": "GND",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 A4 相交，禁止投板/上电；输出母座。对照实购针位，查电源对地短接及正反插（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) A4 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J2.A1 (F.Cu, net GND). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J2 (F.Cu)",
+      "pin": "B12",
+      "signal": "GND",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 B9 相交，禁止投板/上电；输出母座。对照实购针位，查电源对地短接及正反插（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) B9 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J2.B12 (F.Cu, net GND). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J2 (F.Cu)",
+      "pin": "A5",
+      "signal": "CC1",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 A6 相交，禁止投板/上电；输出母座。对照实购针位，查电源对地短接及正反插（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) A6 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J2.A5 (F.Cu, net CC1). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J2 (F.Cu)",
+      "pin": "B5",
+      "signal": "CC2",
+      "note_zh": "输出母座。对照实购针位，查电源对地短接及正反插（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J2.B5 (F.Cu, net CC2). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J2 (F.Cu)",
+      "pin": "A6",
+      "signal": "USB_DP",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 A5 / A7 相交，禁止投板/上电；输出母座。对照实购针位，查电源对地短接及正反插（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) A5 / A7 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J2.A6 (F.Cu, net USB_DP). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J2 (F.Cu)",
+      "pin": "A7",
+      "signal": "USB_DN",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 A6 相交，禁止投板/上电；输出母座。对照实购针位，查电源对地短接及正反插（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) A6 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J2.A7 (F.Cu, net USB_DN). Status: HOLD."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J2 (F.Cu)",
+      "pin": "S1",
+      "signal": "GND",
+      "note_zh": "输出母座。对照实购针位，查电源对地短接及正反插（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J2.S1 (F.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "J2 (F.Cu)",
+      "pin": "S2",
+      "signal": "GND",
+      "note_zh": "输出母座。对照实购针位，查电源对地短接及正反插（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J2.S2 (F.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "AUX Port & Jog Switch",
+      "endpoint": "J3 (B.Cu)",
+      "pin": "VBUS",
+      "signal": "AUX_5V",
+      "note_zh": "背面 AUX。核对独立 5 V 网络、防倒灌及壳体避空（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J3.VBUS (B.Cu, net AUX_5V). Status: PENDING."
+    },
+    {
+      "group": "AUX Port & Jog Switch",
+      "endpoint": "J3 (B.Cu)",
+      "pin": "GND",
+      "signal": "GND",
+      "note_zh": "背面 AUX。核对独立 5 V 网络、防倒灌及壳体避空（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J3.GND (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "AUX Port & Jog Switch",
+      "endpoint": "J3 (B.Cu)",
+      "pin": "DP",
+      "signal": "AUX_USB_DP",
+      "note_zh": "背面 AUX。核对独立 5 V 网络、防倒灌及壳体避空（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J3.DP (B.Cu, net AUX_USB_DP). Status: PENDING."
+    },
+    {
+      "group": "AUX Port & Jog Switch",
+      "endpoint": "J3 (B.Cu)",
+      "pin": "DN",
+      "signal": "AUX_USB_DN",
+      "note_zh": "背面 AUX。核对独立 5 V 网络、防倒灌及壳体避空（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J3.DN (B.Cu, net AUX_USB_DN). Status: PENDING."
+    },
+    {
+      "group": "AUX Port & Jog Switch",
+      "endpoint": "J3 (B.Cu)",
+      "pin": "CC1",
+      "signal": "AUX_CC1",
+      "note_zh": "背面 AUX。核对独立 5 V 网络、防倒灌及壳体避空（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J3.CC1 (B.Cu, net AUX_CC1). Status: PENDING."
+    },
+    {
+      "group": "AUX Port & Jog Switch",
+      "endpoint": "J3 (B.Cu)",
+      "pin": "CC2",
+      "signal": "AUX_CC2",
+      "note_zh": "背面 AUX。核对独立 5 V 网络、防倒灌及壳体避空（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on J3.CC2 (B.Cu, net AUX_CC2). Status: PENDING."
+    },
+    {
+      "group": "1.14\" IPS Display (J4)",
+      "endpoint": "J4 (F.Cu)",
+      "pin": "1",
+      "signal": "GND",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 2 / 3 相交，禁止投板/上电；下接触。核实屏尾线 1 脚、方向和相邻脚隔离（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) 2 / 3 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J4.1 (F.Cu, net GND). Status: HOLD."
+    },
+    {
+      "group": "1.14\" IPS Display (J4)",
+      "endpoint": "J4 (F.Cu)",
+      "pin": "2",
+      "signal": "NET +3V3",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 1 / 3 / 4 相交，禁止投板/上电；下接触。核实屏尾线 1 脚、方向和相邻脚隔离（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) 1 / 3 / 4 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J4.2 (F.Cu, net NET +3V3). Status: HOLD."
+    },
+    {
+      "group": "1.14\" IPS Display (J4)",
+      "endpoint": "J4 (F.Cu)",
+      "pin": "3",
+      "signal": "LCD_SCK (GPIO2)",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 1 / 2 / 4 / 5 相交，禁止投板/上电；下接触。核实屏尾线 1 脚、方向和相邻脚隔离（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) 1 / 2 / 4 / 5 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J4.3 (F.Cu, net LCD_SCK | GPIO: GPIO2). Status: HOLD."
+    },
+    {
+      "group": "1.14\" IPS Display (J4)",
+      "endpoint": "J4 (F.Cu)",
+      "pin": "4",
+      "signal": "LCD_MOSI (GPIO3)",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 2 / 3 / 5 / 6 相交，禁止投板/上电；下接触。核实屏尾线 1 脚、方向和相邻脚隔离（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) 2 / 3 / 5 / 6 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J4.4 (F.Cu, net LCD_MOSI | GPIO: GPIO3). Status: HOLD."
+    },
+    {
+      "group": "1.14\" IPS Display (J4)",
+      "endpoint": "J4 (F.Cu)",
+      "pin": "5",
+      "signal": "LCD_RST (GPIO8)",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 3 / 4 / 6 / 7 相交，禁止投板/上电；下接触。核实屏尾线 1 脚、方向和相邻脚隔离（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) 3 / 4 / 6 / 7 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J4.5 (F.Cu, net LCD_RST | GPIO: GPIO8). Status: HOLD."
+    },
+    {
+      "group": "1.14\" IPS Display (J4)",
+      "endpoint": "J4 (F.Cu)",
+      "pin": "6",
+      "signal": "LCD_DC (GPIO0)",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 4 / 5 / 7 / 8 相交，禁止投板/上电；下接触。核实屏尾线 1 脚、方向和相邻脚隔离（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) 4 / 5 / 7 / 8 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J4.6 (F.Cu, net LCD_DC | GPIO: GPIO0). Status: HOLD."
+    },
+    {
+      "group": "1.14\" IPS Display (J4)",
+      "endpoint": "J4 (F.Cu)",
+      "pin": "7",
+      "signal": "LCD_CS (GPIO1)",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 5 / 6 / 8 相交，禁止投板/上电；下接触。核实屏尾线 1 脚、方向和相邻脚隔离（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) 5 / 6 / 8 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J4.7 (F.Cu, net LCD_CS | GPIO: GPIO1). Status: HOLD."
+    },
+    {
+      "group": "1.14\" IPS Display (J4)",
+      "endpoint": "J4 (F.Cu)",
+      "pin": "8",
+      "signal": "LCD_BL_K",
+      "note_zh": "【Gerber 顶铜短接 HOLD】与同封装脚 6 / 7 相交，禁止投板/上电；背光阴极经 Q1 控制，勿直接接 GPIO10（当前状态：HOLD）",
+      "note_en": "[GERBER COPPER SHORT HOLD] Overlaps pad(s) 6 / 7 in F_Cu.gtl — DO NOT FAB/POWER; Unpowered continuity & datasheet check on J4.8 (F.Cu, net LCD_BL_K). Status: HOLD."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "R1 (F.Cu)",
+      "pin": "1",
+      "signal": "VBUS_IN",
+      "note_zh": "四线低阻检查，核对采样极性、焊点及走线（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R1.1 (F.Cu, net VBUS_IN). Status: PENDING."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "R1 (F.Cu)",
+      "pin": "2",
+      "signal": "VBUS_OUT",
+      "note_zh": "四线低阻检查，核对采样极性、焊点及走线（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R1.2 (F.Cu, net VBUS_OUT). Status: PENDING."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "R1 (F.Cu)",
+      "pin": "3",
+      "signal": "SHUNT_P",
+      "note_zh": "四线低阻检查，核对采样极性、焊点及走线（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R1.3 (F.Cu, net SHUNT_P). Status: PENDING."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "R1 (F.Cu)",
+      "pin": "4",
+      "signal": "SHUNT_N",
+      "note_zh": "四线低阻检查，核对采样极性、焊点及走线（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R1.4 (F.Cu, net SHUNT_N). Status: PENDING."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "U2 (F.Cu)",
+      "pin": "1",
+      "signal": "SHUNT_P",
+      "note_zh": "与 INA228 数据手册复核封装脚序及 Kelvin 连接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U2.1 (F.Cu, net SHUNT_P). Status: PENDING."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "U2 (F.Cu)",
+      "pin": "2",
+      "signal": "SHUNT_N",
+      "note_zh": "与 INA228 数据手册复核封装脚序及 Kelvin 连接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U2.2 (F.Cu, net SHUNT_N). Status: PENDING."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "U2 (F.Cu)",
+      "pin": "3",
+      "signal": "VBUS_IN",
+      "note_zh": "与 INA228 数据手册复核封装脚序及 Kelvin 连接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U2.3 (F.Cu, net VBUS_IN). Status: PENDING."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "U2 (F.Cu)",
+      "pin": "4",
+      "signal": "GND",
+      "note_zh": "与 INA228 数据手册复核封装脚序及 Kelvin 连接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U2.4 (F.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "U2 (F.Cu)",
+      "pin": "5",
+      "signal": "NET +3V3",
+      "note_zh": "与 INA228 数据手册复核封装脚序及 Kelvin 连接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U2.5 (F.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "U2 (F.Cu)",
+      "pin": "6",
+      "signal": "GND",
+      "note_zh": "与 INA228 数据手册复核封装脚序及 Kelvin 连接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U2.6 (F.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "U2 (F.Cu)",
+      "pin": "7",
+      "signal": "INA_ALERT_N (GPIO4)",
+      "note_zh": "与 INA228 数据手册复核封装脚序及 Kelvin 连接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U2.7 (F.Cu, net INA_ALERT_N | GPIO: GPIO4). Status: PENDING."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "U2 (F.Cu)",
+      "pin": "8",
+      "signal": "I2C_SDA (GPIO6)",
+      "note_zh": "与 INA228 数据手册复核封装脚序及 Kelvin 连接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U2.8 (F.Cu, net I2C_SDA | GPIO: GPIO6). Status: PENDING."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "U2 (F.Cu)",
+      "pin": "9",
+      "signal": "I2C_SCL (GPIO7)",
+      "note_zh": "与 INA228 数据手册复核封装脚序及 Kelvin 连接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U2.9 (F.Cu, net I2C_SCL | GPIO: GPIO7). Status: PENDING."
+    },
+    {
+      "group": "Shunt & INA228 Sense",
+      "endpoint": "U2 (F.Cu)",
+      "pin": "10",
+      "signal": "GND",
+      "note_zh": "与 INA228 数据手册复核封装脚序及 Kelvin 连接（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U2.10 (F.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "1",
+      "signal": "CC2",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.1 (B.Cu, net CC2). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "2",
+      "signal": "VBUS_SENSE",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.2 (B.Cu, net VBUS_SENSE). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "3",
+      "signal": "NET +3V3",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.3 (B.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "4",
+      "signal": "NET +3V3",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.4 (B.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "5",
+      "signal": "PD_INT_N (GPIO5)",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.5 (B.Cu, net PD_INT_N | GPIO: GPIO5). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "6",
+      "signal": "I2C_SCL (GPIO7)",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.6 (B.Cu, net I2C_SCL | GPIO: GPIO7). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "7",
+      "signal": "I2C_SDA (GPIO6)",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.7 (B.Cu, net I2C_SDA | GPIO: GPIO6). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "8",
+      "signal": "GND",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.8 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "9",
+      "signal": "GND",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.9 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "10",
+      "signal": "CC1",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.10 (B.Cu, net CC1). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "11",
+      "signal": "CC1",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.11 (B.Cu, net CC1). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "12",
+      "signal": "VCONN_5V",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.12 (B.Cu, net VCONN_5V). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "13",
+      "signal": "VCONN_5V",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.13 (B.Cu, net VCONN_5V). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "14",
+      "signal": "CC2",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.14 (B.Cu, net CC2). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "15",
+      "signal": "GND",
+      "note_zh": "核对 CC、VCONN、I²C 及中断网络（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U3.15 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "1",
+      "signal": "GND",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.1 (F.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "3",
+      "signal": "NET +3V3",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.3 (F.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "5",
+      "signal": "LCD_SCK (GPIO2)",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.5 (F.Cu, net LCD_SCK | GPIO: GPIO2). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "6",
+      "signal": "LCD_MOSI (GPIO3)",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.6 (F.Cu, net LCD_MOSI | GPIO: GPIO3). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "8",
+      "signal": "ESP_EN",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.8 (F.Cu, net ESP_EN). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "12",
+      "signal": "LCD_DC (GPIO0)",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.12 (F.Cu, net LCD_DC | GPIO: GPIO0). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "13",
+      "signal": "LCD_CS (GPIO1)",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.13 (F.Cu, net LCD_CS | GPIO: GPIO1). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "16",
+      "signal": "LCD_BL (GPIO10)",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.16 (F.Cu, net LCD_BL | GPIO: GPIO10). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "18",
+      "signal": "INA_ALERT_N (GPIO4)",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.18 (F.Cu, net INA_ALERT_N | GPIO: GPIO4). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "19",
+      "signal": "PD_INT_N (GPIO5)",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.19 (F.Cu, net PD_INT_N | GPIO: GPIO5). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "20",
+      "signal": "I2C_SDA (GPIO6)",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.20 (F.Cu, net I2C_SDA | GPIO: GPIO6). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "21",
+      "signal": "I2C_SCL (GPIO7)",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.21 (F.Cu, net I2C_SCL | GPIO: GPIO7). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "22",
+      "signal": "LCD_RST (GPIO8)",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.22 (F.Cu, net LCD_RST | GPIO: GPIO8). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "23",
+      "signal": "JOG_PRESS (GPIO9)",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.23 (F.Cu, net JOG_PRESS | GPIO: GPIO9). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "26",
+      "signal": "AUX_USB_DN",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.26 (F.Cu, net AUX_USB_DN). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "27",
+      "signal": "AUX_USB_DP",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.27 (F.Cu, net AUX_USB_DP). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "30",
+      "signal": "JOG_LEFT (GPIO20)",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.30 (F.Cu, net JOG_LEFT | GPIO: GPIO20). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "31",
+      "signal": "JOG_RIGHT (GPIO21)",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.31 (F.Cu, net JOG_RIGHT | GPIO: GPIO21). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U4 (F.Cu)",
+      "pin": "37",
+      "signal": "GND",
+      "note_zh": "按模组资料核对焊盘到 GPIO，焊盘号不等于 GPIO（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U4.37 (F.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "1",
+      "signal": "I2C_SCL (GPIO7)",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U5.1 (B.Cu, net I2C_SCL | GPIO: GPIO7). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "2",
+      "signal": "I2C_SDA (GPIO6)",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U5.2 (B.Cu, net I2C_SDA | GPIO: GPIO6). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "3",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U5.3 (B.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "4",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U5.4 (B.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "5",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U5.5 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "PD PHY & ESP32-C3 MCU",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "6",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U5.6 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "1",
+      "signal": "BUCK_BST",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U1.1 (B.Cu, net BUCK_BST). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U1.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "3",
+      "signal": "BUCK_FB",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U1.3 (B.Cu, net BUCK_FB). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "4",
+      "signal": "BUCK_EN",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U1.4 (B.Cu, net BUCK_EN). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "5",
+      "signal": "VIN_OR",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U1.5 (B.Cu, net VIN_OR). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "6",
+      "signal": "BUCK_SW",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on U1.6 (B.Cu, net BUCK_SW). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "D1 (B.Cu)",
+      "pin": "1",
+      "signal": "VBUS_IN",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D1.1 (B.Cu, net VBUS_IN). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "D1 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D1.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "D2 (B.Cu)",
+      "pin": "1",
+      "signal": "VBUS_OUT",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D2.1 (B.Cu, net VBUS_OUT). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "D2 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D2.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "D3 (B.Cu)",
+      "pin": "1",
+      "signal": "CC1",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D3.1 (B.Cu, net CC1). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "D3 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D3.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "D4 (B.Cu)",
+      "pin": "1",
+      "signal": "CC2",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D4.1 (B.Cu, net CC2). Status: PENDING."
+    },
+    {
+      "group": "USB-C PD Ports",
+      "endpoint": "D4 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D4.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "D5 (B.Cu)",
+      "pin": "A",
+      "signal": "VBUS_IN",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D5.A (B.Cu, net VBUS_IN). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "D5 (B.Cu)",
+      "pin": "K",
+      "signal": "VIN_OR",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D5.K (B.Cu, net VIN_OR). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "D6 (B.Cu)",
+      "pin": "A",
+      "signal": "VBUS_OUT",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D6.A (B.Cu, net VBUS_OUT). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "D6 (B.Cu)",
+      "pin": "K",
+      "signal": "VIN_OR",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D6.K (B.Cu, net VIN_OR). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "D7 (B.Cu)",
+      "pin": "A",
+      "signal": "AUX_5V",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D7.A (B.Cu, net AUX_5V). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "D7 (B.Cu)",
+      "pin": "K",
+      "signal": "VIN_OR",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on D7.K (B.Cu, net VIN_OR). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "L1 (B.Cu)",
+      "pin": "1",
+      "signal": "BUCK_SW",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on L1.1 (B.Cu, net BUCK_SW). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "L1 (B.Cu)",
+      "pin": "2",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on L1.2 (B.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "1.14\" IPS Display (J4)",
+      "endpoint": "Q1 (F.Cu)",
+      "pin": "1",
+      "signal": "LCD_BL (GPIO10)",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on Q1.1 (F.Cu, net LCD_BL | GPIO: GPIO10). Status: PENDING."
+    },
+    {
+      "group": "1.14\" IPS Display (J4)",
+      "endpoint": "Q1 (F.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on Q1.2 (F.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "1.14\" IPS Display (J4)",
+      "endpoint": "Q1 (F.Cu)",
+      "pin": "3",
+      "signal": "LCD_BL_K",
+      "note_zh": "背光阴极经 Q1 控制，勿直接接 GPIO10（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on Q1.3 (F.Cu, net LCD_BL_K). Status: PENDING."
+    },
+    {
+      "group": "AUX Port & Jog Switch",
+      "endpoint": "SW1 (F.Cu)",
+      "pin": "1",
+      "signal": "JOG_LEFT (GPIO20)",
+      "note_zh": "无按压及左、右、按下三态分别测通断与回中（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on SW1.1 (F.Cu, net JOG_LEFT | GPIO: GPIO20). Status: PENDING."
+    },
+    {
+      "group": "AUX Port & Jog Switch",
+      "endpoint": "SW1 (F.Cu)",
+      "pin": "2",
+      "signal": "JOG_PRESS (GPIO9)",
+      "note_zh": "无按压及左、右、按下三态分别测通断与回中（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on SW1.2 (F.Cu, net JOG_PRESS | GPIO: GPIO9). Status: PENDING."
+    },
+    {
+      "group": "AUX Port & Jog Switch",
+      "endpoint": "SW1 (F.Cu)",
+      "pin": "3",
+      "signal": "JOG_RIGHT (GPIO21)",
+      "note_zh": "无按压及左、右、按下三态分别测通断与回中（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on SW1.3 (F.Cu, net JOG_RIGHT | GPIO: GPIO21). Status: PENDING."
+    },
+    {
+      "group": "AUX Port & Jog Switch",
+      "endpoint": "SW1 (F.Cu)",
+      "pin": "4",
+      "signal": "GND",
+      "note_zh": "无按压及左、右、按下三态分别测通断与回中（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on SW1.4 (F.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R2 (F.Cu)",
+      "pin": "1",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R2.1 (F.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R2 (F.Cu)",
+      "pin": "2",
+      "signal": "I2C_SDA (GPIO6)",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R2.2 (F.Cu, net I2C_SDA | GPIO: GPIO6). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R3 (F.Cu)",
+      "pin": "1",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R3.1 (F.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R3 (F.Cu)",
+      "pin": "2",
+      "signal": "I2C_SCL (GPIO7)",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R3.2 (F.Cu, net I2C_SCL | GPIO: GPIO7). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R4 (F.Cu)",
+      "pin": "1",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R4.1 (F.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R4 (F.Cu)",
+      "pin": "2",
+      "signal": "ESP_EN",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R4.2 (F.Cu, net ESP_EN). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R5 (F.Cu)",
+      "pin": "1",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R5.1 (F.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R5 (F.Cu)",
+      "pin": "2",
+      "signal": "JOG_PRESS (GPIO9)",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R5.2 (F.Cu, net JOG_PRESS | GPIO: GPIO9). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R6 (F.Cu)",
+      "pin": "1",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R6.1 (F.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R6 (F.Cu)",
+      "pin": "2",
+      "signal": "JOG_LEFT (GPIO20)",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R6.2 (F.Cu, net JOG_LEFT | GPIO: GPIO20). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R7 (F.Cu)",
+      "pin": "1",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R7.1 (F.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R7 (F.Cu)",
+      "pin": "2",
+      "signal": "JOG_RIGHT (GPIO21)",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R7.2 (F.Cu, net JOG_RIGHT | GPIO: GPIO21). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R8 (B.Cu)",
+      "pin": "1",
+      "signal": "AUX_CC1",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R8.1 (B.Cu, net AUX_CC1). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R8 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R8.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R9 (B.Cu)",
+      "pin": "1",
+      "signal": "AUX_CC2",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R9.1 (B.Cu, net AUX_CC2). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R9 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R9.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R10 (B.Cu)",
+      "pin": "1",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R10.1 (B.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R10 (B.Cu)",
+      "pin": "2",
+      "signal": "BUCK_FB",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R10.2 (B.Cu, net BUCK_FB). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R11 (B.Cu)",
+      "pin": "1",
+      "signal": "BUCK_FB",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R11.1 (B.Cu, net BUCK_FB). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R11 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R11.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R12 (B.Cu)",
+      "pin": "1",
+      "signal": "VIN_OR",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R12.1 (B.Cu, net VIN_OR). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R12 (B.Cu)",
+      "pin": "2",
+      "signal": "BUCK_EN",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R12.2 (B.Cu, net BUCK_EN). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R13 (B.Cu)",
+      "pin": "1",
+      "signal": "VBUS_IN",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R13.1 (B.Cu, net VBUS_IN). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R13 (B.Cu)",
+      "pin": "2",
+      "signal": "VBUS_SENSE",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R13.2 (B.Cu, net VBUS_SENSE). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R14 (B.Cu)",
+      "pin": "1",
+      "signal": "VBUS_SENSE",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R14.1 (B.Cu, net VBUS_SENSE). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R14 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R14.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R15 (B.Cu)",
+      "pin": "1",
+      "signal": "AUX_5V",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R15.1 (B.Cu, net AUX_5V). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "R15 (B.Cu)",
+      "pin": "2",
+      "signal": "VCONN_5V",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on R15.2 (B.Cu, net VCONN_5V). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C1 (B.Cu)",
+      "pin": "1",
+      "signal": "VIN_OR",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C1.1 (B.Cu, net VIN_OR). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C1 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C1.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C2 (B.Cu)",
+      "pin": "1",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C2.1 (B.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C2 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C2.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C3 (B.Cu)",
+      "pin": "1",
+      "signal": "BUCK_BST",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C3.1 (B.Cu, net BUCK_BST). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C3 (B.Cu)",
+      "pin": "2",
+      "signal": "BUCK_SW",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C3.2 (B.Cu, net BUCK_SW). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C4 (F.Cu)",
+      "pin": "1",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C4.1 (F.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C4 (F.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C4.2 (F.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C5 (B.Cu)",
+      "pin": "1",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C5.1 (B.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C5 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C5.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C6 (B.Cu)",
+      "pin": "1",
+      "signal": "ESP_EN",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C6.1 (B.Cu, net ESP_EN). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C6 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C6.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C7 (B.Cu)",
+      "pin": "1",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C7.1 (B.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C7 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C7.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C8 (B.Cu)",
+      "pin": "1",
+      "signal": "NET +3V3",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C8.1 (B.Cu, net NET +3V3). Status: PENDING."
+    },
+    {
+      "group": "Buck Power & Passives",
+      "endpoint": "C8 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "按图核对器件、极性、网络与邻脚绝缘（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on C8.2 (B.Cu, net GND). Status: PENDING."
+    },
+    {
+      "group": "Mounting Holes (NPTH)",
+      "endpoint": "H1 (F.Cu)",
+      "pin": "1",
+      "signal": "NPTH",
+      "note_zh": "量测直径、孔心及孔壁，核对非金属化（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on H1.1 (F.Cu, net NPTH). Status: PENDING."
+    },
+    {
+      "group": "Mounting Holes (NPTH)",
+      "endpoint": "H2 (F.Cu)",
+      "pin": "1",
+      "signal": "NPTH",
+      "note_zh": "量测直径、孔心及孔壁，核对非金属化（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on H2.1 (F.Cu, net NPTH). Status: PENDING."
+    },
+    {
+      "group": "Mounting Holes (NPTH)",
+      "endpoint": "H3 (F.Cu)",
+      "pin": "1",
+      "signal": "NPTH",
+      "note_zh": "量测直径、孔心及孔壁，核对非金属化（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on H3.1 (F.Cu, net NPTH). Status: PENDING."
+    },
+    {
+      "group": "Mounting Holes (NPTH)",
+      "endpoint": "H4 (F.Cu)",
+      "pin": "1",
+      "signal": "NPTH",
+      "note_zh": "量测直径、孔心及孔壁，核对非金属化（当前状态：待核）",
+      "note_en": "Unpowered continuity & datasheet check on H4.1 (F.Cu, net NPTH). Status: PENDING."
+    }
+  ],
+  "qc_gates": [
+    {
+      "gate": "00-HOLD",
+      "title_zh": "前置复核（制造与结构阻断停检）",
+      "title_en": "Pre-Fab & Mechanical Blockers (HARD HOLD)",
+      "criteria_zh": "【HOLD 禁止投板/禁止上电】1) 顶铜 Gerber（wattmeter-pd-F_Cu.gtl）D14 方形焊盘致 J1/J2/J4 检出 21 对异网相交（含 VBUS/GND 0.40 mm、J4 GND/3V3 0.70 mm 短接）；2) J3 背面封装与底壳承台存在干涉风险；3) 底壳 7.4 mm 厚于 M2×6 螺钉且上盖无受牙柱/沉头座，禁止强锁。须全部修订、原生 ERC/DRC + 独立 CAM 核验与断电测通断通过后方可解除。",
+      "criteria_en": "[HARD HOLD — DO NOT FAB OR POWER] 1) Top-copper Gerber (wattmeter-pd-F_Cu.gtl) has 21 cross-net pad overlaps on J1/J2/J4 (VBUS/GND 0.40 mm, J4 GND/3V3 0.70 mm shorts); 2) Rear J3 interferes with lower-shell ledge; 3) 7.4 mm lower shell exceeds 6 mm M2 screws with no upper threaded bosses. Revise PCB/enclosure and pass native ERC/DRC, CAM, and unpowered checks first.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "01",
+      "title_zh": "空载压降（5 / 9 / 15 / 20 / 28 V 五档）",
+      "title_en": "No-Load Voltage Drop (5 / 9 / 15 / 20 / 28 V)",
+      "criteria_zh": "仅限修订版通过 00 停检后执行：逐档保持 PD 协商且无外部负载，同步读取输入/输出电压计算 ΔV = (Vin − Vout)×1000 mV 并记录自耗电流（mA）；超限或异常掉压立即停测。",
+      "criteria_en": "Revised build only (after Gate 00 clearance): hold negotiated 5/9/15/20/28 V PDO with no external load, log ΔV = (Vin − Vout)×1000 mV and self-consumption (mA). Abort on abnormal drop.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "02",
+      "title_zh": "PD 诱骗与透传（5 / 9 / 15 / 20 / 28 V EPR）",
+      "title_en": "PD Trigger & Pass-Through (5 / 9 / 15 / 20 / 28 V EPR)",
+      "criteria_zh": "外部 PD 触发器按电源实际公布 PDO 从 5 V 逐级请求至 28 V EPR（禁止强送未声明档位），正反插分别核对合同、实压与透传状态；严禁使用笔记本电脑作首件负载。",
+      "criteria_en": "Request advertised 5/9/15/20/28 V EPR PDOs via an external PD trigger (never force unadvertised profiles), verifying both plug orientations, contract negotiation, and pass-through. Never use a laptop as first-article load.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "03",
+      "title_zh": "1.14\" ST7789V IPS 显示核验（五档电压）",
+      "title_en": "1.14\" ST7789V IPS Display Accuracy (5–28 V)",
+      "criteria_zh": "对照校准表计核对各档 V/A/W 数值、电流方向与刷新率，检查无缺行、闪屏或误差超限（源硬件为 1.14\" ST7789V IPS，非 OLED；渲染屏显 135.0 W 仅为演示）。",
+      "criteria_en": "Compare displayed V/A/W, current direction, and refresh against calibrated bench meters across 5–28 V; verify zero missing lines or flicker (hardware uses 1.14\" ST7789V IPS; rendered 135.0 W UI is demo only).",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "04",
+      "title_zh": "SW1 三向拨轮翻页（五档电压）",
+      "title_en": "SW1 3-Way Jog Switch Navigation (5–28 V)",
+      "criteria_zh": "各电压档下逐项验证左拨（GPIO20）、按下（GPIO9）、右拨（GPIO21）与释放回中，确认全程无槽口刮擦、连发、漏触或异常复位。",
+      "criteria_en": "Verify left (GPIO20), press (GPIO9), right (GPIO21), and center return across all five voltage profiles with no slot rubbing, bounce, missed clicks, or resets.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "05",
+      "title_zh": "5 A 持续温升试验（额定 140 W EPR 合同）",
+      "title_en": "5 A Thermal Soak Test (Rated 140 W EPR Contract)",
+      "criteria_zh": "仅在已获批准 5 A 合同、线缆具备匹配 E-Marker 且夹具/电子负载额定值充足时逐级加载；分时记录环境、J1、J2、R1（10 mΩ 2512）与壳体温度及最大温升 ΔT，异常升温/异味/掉协商立即断电。",
+      "criteria_en": "Step load only under an approved 5 A EPR contract with E-Marker cable and rated electronic load; log ambient, J1, J2, R1 (10 mΩ 2512), and enclosure temperatures plus max ΔT. Cut power immediately on abnormal heating or contract drop.",
+      "status": "bench_pending"
+    }
+  ],
+  "phase_files": [
+    {
+      "phase": "manufacturing",
+      "name": "Assembly_Plates.pdf",
+      "url": "docs/assembly/Assembly_Plates.pdf"
+    },
+    {
+      "phase": "product",
+      "name": "ASSEMBLY_GUIDE.md",
+      "url": "docs/assembly/ASSEMBLY_GUIDE.md"
+    }
+  ]
+}

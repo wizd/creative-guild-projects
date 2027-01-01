@@ -1057,15 +1057,26 @@ async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
       }
     }
 
+    const uploadedPhaseFiles = [];
+    if (Array.isArray(entry.phase_files)) {
+      for (const pf of entry.phase_files) {
+        if (!pf || !pf.phase || !pf.name || !pf.url) continue;
+        const up = await uploadEngineeringAsset('file', pf.url, slug, baseDirs);
+        if (!up.reused) uploadedFiles++;
+        uploadedPhaseFiles.push({ phase: pf.phase, name: String(pf.name).slice(0, 120), url: up.url });
+      }
+    }
+
     if (dryRun) {
       console.log(
-        `  [DRY SYNC OK] ${slug} | scenes=${rawSpec.scene_previews?.length || 0} | pcb=${rawSpec.pcb ? 'Y' : '-'} (imgs=${rawSpec.pcb?.images?.length || 0}, fab=${rawSpec.pcb?.fab_files?.length || 0}) | asm=${rawSpec.assembly_gallery?.length || 0} | routes=${rawSpec.wiring_routes?.length || 0} | pins=${rawSpec.pin_check?.length || 0} | qc=${rawSpec.qc_gates?.length || 0} | bom=${enhancedBom?.length || 0}`,
+        `  [DRY SYNC OK] ${slug} | scenes=${rawSpec.scene_previews?.length || 0} | pcb=${rawSpec.pcb ? 'Y' : '-'} (imgs=${rawSpec.pcb?.images?.length || 0}, fab=${rawSpec.pcb?.fab_files?.length || 0}) | asm=${rawSpec.assembly_gallery?.length || 0} | routes=${rawSpec.wiring_routes?.length || 0} | pins=${rawSpec.pin_check?.length || 0} | qc=${rawSpec.qc_gates?.length || 0} | phase_files=${uploadedPhaseFiles.length} | bom=${enhancedBom?.length || 0}`,
       );
       results.push({
         slug,
         dryRun: true,
         uploadedImages,
         uploadedFiles,
+        phaseFiles: uploadedPhaseFiles,
         bomCount: enhancedBom?.length || 0,
         engineering_spec: rawSpec,
       });
@@ -1084,9 +1095,40 @@ async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
     let syncedProject;
     let mode;
     if (existing) {
+      const mergedSpec = {
+        ...(existing.engineering_spec || {}),
+        ...rawSpec,
+      };
+
+      let mergedPhaseUpdates;
+      if (uploadedPhaseFiles.length > 0 && Array.isArray(existing.phases)) {
+        const touchedKeys = new Set(uploadedPhaseFiles.map((pf) => pf.phase));
+        mergedPhaseUpdates = existing.phases
+          .filter((p) => touchedKeys.has(p.key))
+          .map((p) => {
+            const files = Array.isArray(p.files) ? p.files.map((f) => ({ name: f.name, url: f.url })) : [];
+            for (const pf of uploadedPhaseFiles.filter((x) => x.phase === p.key)) {
+              const idx = files.findIndex((f) => f.name === pf.name);
+              if (idx >= 0) files[idx] = { name: pf.name, url: pf.url };
+              else files.push({ name: pf.name, url: pf.url });
+            }
+            const nextPhase = {
+              key: p.key,
+              status: p.status,
+              summary_zh: p.summary_zh || '',
+              summary_en: p.summary_en || '',
+              files,
+              assembly: Array.isArray(p.assembly) ? p.assembly : [],
+            };
+            if (p.model_url) nextPhase.model_url = p.model_url;
+            return nextPhase;
+          });
+      }
+
       const updatePayload = {
         project: slug,
-        engineering_spec: rawSpec,
+        engineering_spec: mergedSpec,
+        ...(mergedPhaseUpdates && mergedPhaseUpdates.length > 0 ? { phases: mergedPhaseUpdates } : {}),
         ...(enhancedBom ? { bom: enhancedBom } : {}),
       };
       const updated = await mcpCall('update_project', updatePayload);

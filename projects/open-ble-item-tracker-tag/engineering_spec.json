@@ -1,0 +1,332 @@
+{
+  "slug": "open-ble-item-tracker-tag",
+  "scene_previews": [
+    {
+      "url": "docs/scenes/scene_01_edc_desk.png",
+      "title_zh": "日常 EDC 桌面场景",
+      "title_en": "Everyday Carry (EDC) Desk Scene",
+      "caption_zh": "白哑光壳体、金属主环与小转接环配钥匙、笔记本与木质桌面；外观点亮与外观形态为设计渲染预览，不代表当前原版壳体已完成带电合壳验证。",
+      "caption_en": "Matte white enclosure with stainless split ring and adapter ring on a wood desk alongside keys and notebook. Visual preview only; original shell stackup remains on HOLD pending mechanical revision.",
+      "resolution": "2400×1350"
+    },
+    {
+      "url": "docs/scenes/scene_02_travel_luggage.png",
+      "title_zh": "差旅箱包挂接场景",
+      "title_en": "Travel Luggage Zipper Attachment",
+      "caption_zh": "橙色短挂绳与束套将标签固定于深色旅行箱拉片，展示出行防丢挂载姿态与高对比度识别效果。",
+      "caption_en": "Orange lanyard and cord lock attach the matte white tracker to a dark suitcase zipper pull, illustrating high-contrast luggage identification.",
+      "resolution": "2400×1350"
+    },
+    {
+      "url": "docs/scenes/scene_03_closeup_pairing.png",
+      "title_zh": "近距寻物与配对特写（界面示意）",
+      "title_en": "Close-Up Pairing & Proximity View (UI Demo)",
+      "caption_zh": "近距展示 D1 状态指示意图与手机端模拟雷达界面（0.3 m DEMO 仅为交互示意，不代表实测 BLE 测距精度）。",
+      "caption_en": "Close-up showing D1 status light intent alongside a simulated mobile radar UI (0.3 m DEMO is illustrative only and does not represent measured BLE ranging accuracy).",
+      "resolution": "2400×1350"
+    }
+  ],
+  "assembly_gallery": [
+    {
+      "step": 0,
+      "url": "docs/assembly/assembly_00_exploded_master.png",
+      "title_zh": "00 总装爆炸图与 01–08 零件索引",
+      "title_en": "00 Exploded Master & Parts Index (01–08)",
+      "caption_zh": "轴向展开下壳、CR2032 电池、Ø34 mm 圆形主板、MLT-8530 蜂鸣器、可选防尘圈（非原 BOM）、键帽、上壳与 Ø22 挂环；标明原版壳体叠层 HOLD 停检提示。",
+      "caption_en": "Axial exploded view of lower shell, CR2032 cell, Ø34 mm PCB, MLT-8530 buzzer, optional dust seal (not in original BOM), cap, lid, and Ø22 split ring, with original stackup HOLD warning.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 1,
+      "url": "docs/assembly/assembly_step_01_pcb_battery.png",
+      "title_zh": "01 空板定位、板背 J1 烧录与 CR2032 极性（H1 停检）",
+      "title_en": "01 Bare PCB Registration, Rear J1 SWD & CR2032 Polarity (H1 HOLD)",
+      "caption_zh": "双 Ø1.60 NPTH 对准 29.20 mm 销距，核对板背 5 针 J1 烧录与电池 + 面朝外；【HOLD】原腔总高 4.80 mm 无法容纳 7.20 mm 电池+主板+BZ1 叠层（电池超 2.20 mm、BZ1 超 0.20 mm），放行前须改壳或改布局。",
+      "caption_en": "Align dual Ø1.60 NPTH holes to 29.20 mm pin pitch, check rear 5-pin J1 SWD and CR2032 + face out. [HOLD] 4.80 mm cavity cannot fit the 7.20 mm cell+PCB+BZ1 stack (+2.20 mm cell / +0.20 mm BZ1 interference); revise before closure.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 2,
+      "url": "docs/assembly/assembly_step_02_button_seal.png",
+      "title_zh": "02 键帽偏心对位与止口余深核查（H2 停检）",
+      "title_en": "02 Central Cap Offset & Recess Seal Check (H2 HOLD)",
+      "caption_zh": "【HOLD】SW1 相对中心偏心 11.34 mm 且原壳中心下无活动通孔/传力机构；原止口槽深 0.60 mm 与上盖唇边 0.55 mm 仅余 0.05 mm，不得直接强加密封圈。",
+      "caption_en": "[HOLD] SW1 sits 11.34 mm off-center with a solid wall under the central cap (no actuator linkage). Recess depth (0.60 mm) minus lid lip (0.55 mm) leaves 0.05 mm — do not force an O-ring without a dedicated groove.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 3,
+      "url": "docs/assembly/assembly_step_03_shell_snap.png",
+      "title_zh": "03 对角扣合试装与挂环穿接（H3 停检 · 无螺钉）",
+      "title_en": "03 Diagonal Snap Closure & Ring Attachment (H3 HOLD · Screwless)",
+      "caption_zh": "无螺钉设计（扭矩 N/A）；【HOLD】上壳 4 处卡块内缘半径 16.07 mm 侵入 Ø34 mm 板边，6 处声位为实体凸台未贯通，需修订避让与声道后再按对角顺序试合。",
+      "caption_en": "Screwless snap-fit design (torque N/A). [HOLD] Four internal clip blocks reach radius 16.07 mm (intruding into Ø34 mm PCB) and six acoustic markers are unvented solid bosses; revise clearance and vents before trial closure.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 4,
+      "url": "docs/assembly/assembly_step_04_qc_sheet.png",
+      "title_zh": "04 三向正交尺寸基准与 H4 出厂质检卡",
+      "title_en": "04 Orthographic Dimensions & H4 Production QC Sheet",
+      "caption_zh": "顶/正/右三视图标注 Ø38.60 mm 壳径、45.50 mm 含耳总长、7.60 mm 壳厚、8.16 mm 含帽总厚及 Ø4.80 mm 名义挂耳孔；列出 H4 五项出厂待测项（外观/按键/BLE 0xFD7A/≥85 dB 响度目标/待机电流）。",
+      "caption_en": "Top/front/right orthographic views showing Ø38.60 mm body, 45.50 mm overall length, 7.60 mm shell / 8.16 mm cap thickness, and nominal Ø4.80 mm eyelet, plus H4 bench checks (visual, button, BLE 0xFD7A, ≥85 dB target, standby current).",
+      "resolution": "2400×1350"
+    }
+  ],
+  "pin_check": [
+    {
+      "group": "SWD / H0",
+      "endpoint": "J1 (B)",
+      "pin": "1",
+      "signal": "VDD",
+      "note_zh": "[H0] 映射 VTref · 坐标 −2.54 / +9.20 mm · 核对电平和探针供电模式，禁止双源（待实物核测）",
+      "note_en": "[H0] Map VTref · XY −2.54 / +9.20 mm · Verify level and single power source (Bench OPEN)"
+    },
+    {
+      "group": "SWD / H0",
+      "endpoint": "J1 (B)",
+      "pin": "2",
+      "signal": "SWDIO",
+      "note_zh": "[H0] 映射 U1.53 · 坐标 −1.27 / +9.20 mm · 断电通断与邻针隔离，读回设备 ID（待实物核测）",
+      "note_en": "[H0] Map U1.53 · XY −1.27 / +9.20 mm · Continuity, isolation and ID read (Bench OPEN)"
+    },
+    {
+      "group": "SWD / H0",
+      "endpoint": "J1 (B)",
+      "pin": "3",
+      "signal": "SWCLK",
+      "note_zh": "[H0] 映射 U1.52 · 坐标 0 / +9.20 mm · 核对时钟线与数据线无互换（待实物核测）",
+      "note_en": "[H0] Map U1.52 · XY 0 / +9.20 mm · Confirm clock and data are not swapped (Bench OPEN)"
+    },
+    {
+      "group": "SWD / H0",
+      "endpoint": "J1 (B)",
+      "pin": "4",
+      "signal": "NRESET",
+      "note_zh": "[H0] 映射 U1.39 · 坐标 1.27 / +9.20 mm · 核对复位配置、低有效和释放重启（待实物核测）",
+      "note_en": "[H0] Map U1.39 · XY 1.27 / +9.20 mm · Check configuration, active low and restart (Bench OPEN)"
+    },
+    {
+      "group": "SWD / H0",
+      "endpoint": "J1 (B)",
+      "pin": "5",
+      "signal": "GND",
+      "note_zh": "[H0] 映射 BT1.3 · 坐标 2.54 / +9.20 mm · 先共地，断电测连续性（待实物核测）",
+      "note_en": "[H0] Map BT1.3 · XY 2.54 / +9.20 mm · Common ground first, continuity unpowered (Bench OPEN)"
+    },
+    {
+      "group": "Power & Buzzer / H1",
+      "endpoint": "BT1 (B)",
+      "pin": "1 / .2",
+      "signal": "VBAT_RAW",
+      "note_zh": "[H1] 映射 Q1.3 · 坐标 ±11.60 / −3.50 mm · CR2032 正面 + 朝外，弹片接正极（待实物核测）",
+      "note_en": "[H1] Map Q1.3 · XY ±11.60 / −3.50 mm · Positive side out to clip (Bench OPEN)"
+    },
+    {
+      "group": "Power & Buzzer / H1",
+      "endpoint": "BT1 (B)",
+      "pin": "3",
+      "signal": "GND",
+      "note_zh": "[H1] 映射 J1.5 · 坐标 0 / −3.50 mm · 负面贴中心圆盘，无正负极短接（待实物核测）",
+      "note_en": "[H1] Map J1.5 · XY 0 / −3.50 mm · Negative to centre, no supply short (Bench OPEN)"
+    },
+    {
+      "group": "Power & Buzzer / H1",
+      "endpoint": "Q1 (F)",
+      "pin": "1 / .2 / .3",
+      "signal": "GND / VDD / VBAT_RAW",
+      "note_zh": "[H1] 映射 SI2301 · 坐标 −11.20 / −3.80 mm · 按实物数据表核管脚方向与防反接回路（待实物核测）",
+      "note_en": "[H1] Map SI2301 · XY −11.20 / −3.80 mm · Verify pinout and reverse protection (Bench OPEN)"
+    },
+    {
+      "group": "Power & Buzzer / H1",
+      "endpoint": "BZ1 (F)",
+      "pin": "1 / .2",
+      "signal": "VDD / BUZZ_DRV",
+      "note_zh": "[H1] 映射 L4.1 / .2 · 坐标 8.00 / −6.20 mm · MLT-8530，出音口向外，核对焊盘（待实物核测）",
+      "note_en": "[H1] Map L4.1 / .2 · XY 8.00 / −6.20 mm · Match pads and keep outlet clear (Bench OPEN)"
+    },
+    {
+      "group": "Power & Buzzer / H1",
+      "endpoint": "U1 (F)",
+      "pin": "11 → R3.1",
+      "signal": "BUZZ_PWM",
+      "note_zh": "[H1] 映射 P0.06 · 坐标 0 / +1.00 (U1) mm · 4 kHz PWM，经 R3、Q2 和 L4，勿把驱动节点接 GPIO（待实物核测）",
+      "note_en": "[H1] Map P0.06 · XY 0 / +1.00 (U1) mm · Verify drive path, do not tie output to GPIO (Bench OPEN)"
+    },
+    {
+      "group": "Power & Buzzer / H1",
+      "endpoint": "Q2 (F)",
+      "pin": "1 / .2 / .3",
+      "signal": "BUZZ_BASE / GND / BUZZ_DRV",
+      "note_zh": "[H1] 映射 R3.2 / GND / BZ1.2 · 坐标 1.60 / −8.80 mm · 按器件数据表核实基极、发射极和集电极（待实物核测）",
+      "note_en": "[H1] Map R3.2 / GND / BZ1.2 · XY 1.60 / −8.80 mm · Check B, E and C against vendor drawing (Bench OPEN)"
+    },
+    {
+      "group": "Button & LED / H2",
+      "endpoint": "SW1 (F)",
+      "pin": "1 / .2",
+      "signal": "BTN_USER",
+      "note_zh": "[H2] 映射 P0.11 · U1.19 · 坐标 −7.50 / −8.50 mm · 配置上拉后释放高、按下低、一次一事件（待实物核测）",
+      "note_en": "[H2] Map P0.11 · U1.19 · XY −7.50 / −8.50 mm · Pull-up high, low on press, one event (Bench OPEN)"
+    },
+    {
+      "group": "Button & LED / H2",
+      "endpoint": "SW1 (F)",
+      "pin": "3 / .4",
+      "signal": "GND",
+      "note_zh": "[H2] 映射 J1.5 · 坐标 −7.50 / −8.50 mm · 断电核同组导通，按下跨组导通（待实物核测）",
+      "note_en": "[H2] Map J1.5 · XY −7.50 / −8.50 mm · Check common pairs and closure when pressed (Bench OPEN)"
+    },
+    {
+      "group": "Button & LED / H2",
+      "endpoint": "R2 (F)",
+      "pin": "1 → .2",
+      "signal": "LED_STAT → LED_ANODE",
+      "note_zh": "[H2] 映射 P0.13 · U1.23 · 坐标 −1.80 / −10.20 mm · 核对 1 kΩ 串联电阻（待实物核测）",
+      "note_en": "[H2] Map P0.13 · U1.23 · XY −1.80 / −10.20 mm · Verify 1 kΩ in series (Bench OPEN)"
+    },
+    {
+      "group": "Button & LED / H2",
+      "endpoint": "D1 (F)",
+      "pin": "1 / .2",
+      "signal": "LED_ANODE / GND",
+      "note_zh": "[H2] 映射 R2.2 / GND · 坐标 −1.80 / −12.40 mm · 阳极 1、阴极 2，核实封装极性与亮灭（待实物核测）",
+      "note_en": "[H2] Map R2.2 / GND · XY −1.80 / −12.40 mm · Anode 1, cathode 2, check marking and on/off (Bench OPEN)"
+    }
+  ],
+  "qc_gates": [
+    {
+      "gate": "H0",
+      "title_zh": "来料与版本",
+      "title_en": "Incoming",
+      "criteria_zh": "【待实物台架验证 OPEN】版本一致无损伤｜方法：核对板、壳、固件、来料、孔位与毛刺",
+      "criteria_en": "[BENCH OPEN] Match revisions and inspect for damage | Method: Verify revisions, parts, holes and burrs",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H0",
+      "title_zh": "电气预检",
+      "title_en": "Preflight",
+      "criteria_zh": "【待实物台架验证 OPEN】无短路、无多源供电｜方法：PIN_CHECK 核对 J1 方向、网表及原厂管脚",
+      "criteria_en": "[BENCH OPEN] No shorts or parallel supplies | Method: Verify probe, netlist and vendor pinout",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H1",
+      "title_zh": "空板",
+      "title_en": "Bare board",
+      "criteria_zh": "【待实物台架验证 OPEN】Ø1.44｜方法：测销孔与止口",
+      "criteria_en": "[BENCH OPEN] Ø1.60, 29.20 pitch, Ø34.40 bore, no bow | Method: Gauge pins, holes and bore",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H1",
+      "title_zh": "电池与高度",
+      "title_en": "Battery stack",
+      "criteria_zh": "【设计停检 HOLD】正极 + 面朝外，板下 1.00 < 电池 3.20，需修订｜方法：测后腔、BT1、CR2032 和极性",
+      "criteria_en": "[DESIGN HOLD] Positive out, revise rear depth | Method: Check depth and polarity",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H1",
+      "title_zh": "蜂鸣器",
+      "title_en": "BZ1",
+      "criteria_zh": "【设计停检 HOLD】2.80 < 3.00 mm，需修订｜方法：测正面净高与焊后外形",
+      "criteria_en": "[DESIGN HOLD] Revise front clearance | Method: Gauge soldered height",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H1",
+      "title_zh": "烧录",
+      "title_en": "Programming",
+      "criteria_zh": "【待实物台架验证 OPEN】核对批准的目标固件｜方法：J1 读回设备与固件版本",
+      "criteria_en": "[BENCH OPEN] Approved hardware build matches | Method: Read ID and firmware",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H2",
+      "title_zh": "按键传动",
+      "title_en": "Actuator",
+      "criteria_zh": "【设计停检 HOLD】偏心 11.34 mm，需验证传动｜方法：核中心、传动与 D1 光路",
+      "criteria_en": "[DESIGN HOLD] Validate linkage for offset | Method: Check centre, linkage and light path",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H2",
+      "title_zh": "防尘圈",
+      "title_en": "Seal",
+      "criteria_zh": "【设计停检 HOLD】原止口余深 0.05 mm，不得直接加圈｜方法：独立压槽、无扭曲或签核取消",
+      "criteria_en": "[DESIGN HOLD] No seal in original recess | Method: Inspect groove and seating or approve omission",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H3",
+      "title_zh": "卡合",
+      "title_en": "Retention",
+      "criteria_zh": "【设计停检 HOLD】消除干涉，卡合可靠，声道畅通｜方法：核板边、声道与挂耳",
+      "criteria_en": "[DESIGN HOLD] Clear, retained and vented | Method: Check board edge, vents and eye",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H3",
+      "title_zh": "挂环",
+      "title_en": "Ring",
+      "criteria_zh": "【待实物台架验证 OPEN】无松脱、白化或毛刺，扭矩不适用｜方法：测净空并轻拉检查",
+      "criteria_en": "[BENCH OPEN] Secure, no whitening, torque N/A | Method: Gauge bore and tug",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H4",
+      "title_zh": "01 外观",
+      "title_en": "Seam",
+      "criteria_zh": "【待实物台架验证 OPEN】Ø38.60｜方法：记录直径、总长、壳厚、含键高和公差版号",
+      "criteria_en": "[BENCH OPEN] 45.50 / 7.60 / 8.16 mm nominal, flush seam | Method: Log dimensions and tolerance revision",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H4",
+      "title_zh": "02 按键",
+      "title_en": "Feel",
+      "criteria_zh": "【待实物台架验证 OPEN】无卡滞和连触｜方法：按压与释放并观察日志",
+      "criteria_en": "[BENCH OPEN] Returns freely, one event per press | Method: Press, release and inspect events",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H4",
+      "title_zh": "03 广播与配对",
+      "title_en": "BLE",
+      "criteria_zh": "【待实物台架验证 OPEN】分列实际配对状态和连接结果｜方法：真机扫描 0xFD7A，配对或授权连接，读回并重连",
+      "criteria_en": "[BENCH OPEN] Record pairing and link separately | Method: Scan, pair or authorize, read and reconnect",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H4",
+      "title_zh": "04 响度",
+      "title_en": "SPL",
+      "criteria_zh": "【待实物台架验证 OPEN】目标 ≥85 dB，方法签核后判定｜方法：4 kHz，轴向 10 cm，注明计权、底噪、电压",
+      "criteria_en": "[BENCH OPEN] Target ≥85 dB subject to signed method | Method: Log weighting, background and voltage",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H4",
+      "title_zh": "05 低功耗待机",
+      "title_en": "Idle",
+      "criteria_zh": "【待实物台架验证 OPEN】按批准平均电流限值，未定义不得放行｜方法：3 V, 2000 ms ADV，跨周期记录平均和峰值",
+      "criteria_en": "[BENCH OPEN] Require signed current limit in µA | Method: Average and peak over multiple cycles",
+      "status": "bench_pending"
+    }
+  ],
+  "phase_files": [
+    {
+      "phase": "manufacturing",
+      "name": "Assembly_Plates.pdf",
+      "url": "docs/assembly/Assembly_Plates.pdf"
+    },
+    {
+      "phase": "product",
+      "name": "ASSEMBLY_GUIDE.md",
+      "url": "docs/assembly/ASSEMBLY_GUIDE.md"
+    }
+  ]
+}
