@@ -2,7 +2,7 @@
 /**
  * Creative Guild — Idempotent MCP & Asset Ingestion CLI
  *
- * Publishes all 114 open-source MIT maker projects (#01-#114) from this repository to
+ * Publishes all 104 open-source MIT maker projects (#01-#104) from this repository to
  * https://guild.vcorp.ai strictly through:
  *   - POST /mcp        (whoami, upload_asset, upsert_project, list_projects, delete_project)
  *   - POST /api/assets (multipart/form-data for 3D models and deliverable files <= 50 MB)
@@ -49,10 +49,24 @@ const ALLOWED_FILE_EXTS = new Set([
 ]);
 const ALLOWED_IMAGE_EXTS = new Set(['.jpg', '.jpeg', '.png', '.webp', '.svg']);
 const MAX_IMAGE_BYTES = 15 * 1024 * 1024;
+const ALLOWED_CATEGORIES = new Set([
+  '3d-print',
+  'plush',
+  'electronics',
+  'mechanical',
+  'hybrid',
+  'online-service',
+]);
 
-// Canonical 114-project metadata aligned 1:1 with Batch 1 (#01-#32) + Batch 2 (#33-#64) + Batch 3 (#65-#114) manifests
+function assertAllowedCategory(category, context) {
+  if (!ALLOWED_CATEGORIES.has(category)) {
+    throw new Error(`Unsupported category "${category}" (${context}). Allowed: ${[...ALLOWED_CATEGORIES].join(', ')}`);
+  }
+}
+
+// Canonical 104-project metadata aligned 1:1 with Batch 1 (#01-#28) + Batch 2 (#29-#56) + Batch 3 (#57-#104) manifests
 const CATALOG = [
-  // Batch 1 (#01-#32)
+  // Batch 1 (#01-#28)
   { number: 1, batch: 1, slug: 'desktop-weather-station-case', title_zh: '参数化桌面气象站外壳', title_en: 'Parametric Desktop Weather Station Enclosure', category: '3d-print', difficulty: 2, cost_estimate: 45 },
   { number: 2, batch: 1, slug: 'modular-screw-organizer', title_zh: '模块化螺丝收纳盒', title_en: 'Modular Screw Organizer Box', category: '3d-print', difficulty: 1, cost_estimate: 3 },
   { number: 3, batch: 1, slug: 'mechanical-gear-clock', title_zh: '齿轮时钟机构', title_en: 'Mechanical Gear Clock Mechanism', category: '3d-print', difficulty: 4, cost_estimate: 10 },
@@ -63,112 +77,102 @@ const CATALOG = [
   { number: 8, batch: 1, slug: 'reversible-mood-octopus-plush', title_zh: '章鱼情绪翻转毛绒', title_en: 'Reversible Mood Octopus Plush', category: 'plush', difficulty: 3, cost_estimate: 15 },
   { number: 9, batch: 1, slug: 'mini-dino-doll-outfit', title_zh: '迷你恐龙娃衣套装', title_en: '20cm Mini Dino Doll Outfit Set', category: 'plush', difficulty: 2, cost_estimate: 12 },
   { number: 10, batch: 1, slug: 'pet-christmas-cape', title_zh: '宠物圣诞小披风', title_en: 'Pet Christmas Cape (Cat & Small Dog)', category: 'plush', difficulty: 2, cost_estimate: 15 },
-  { number: 11, batch: 1, slug: 'rocket-launchpad-papercraft', title_zh: '火箭发射台纸模', title_en: 'Rocket Launch Pad 3D Papercraft', category: 'papercraft', difficulty: 2, cost_estimate: 6 },
-  { number: 12, batch: 1, slug: 'chinese-dragon-boat-papercraft', title_zh: '中国龙船纸模', title_en: 'Chinese Dragon Boat 3D Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 8 },
-  { number: 13, batch: 1, slug: 'steampunk-airship-papercraft', title_zh: '蒸汽朋克飞艇纸模', title_en: 'Steampunk Airship AETHER Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 6 },
-  { number: 14, batch: 1, slug: 'mini-garden-cottage-papercraft', title_zh: '微缩花园小屋纸模', title_en: 'Miniature Garden Cottage 3D Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 6 },
-  { number: 15, batch: 1, slug: 'esp32-pomodoro-timer', title_zh: 'ESP32 桌面番茄钟', title_en: 'ESP32 Desktop Pomodoro Timer', category: 'electronics', difficulty: 3, cost_estimate: 45 },
-  { number: 16, batch: 1, slug: 'esp32-env-monitor', title_zh: 'ESP32 环境监测仪', title_en: 'ESP32 Environmental Monitor', category: 'electronics', difficulty: 3, cost_estimate: 85 },
-  { number: 17, batch: 1, slug: 'led-matrix-badge', title_zh: 'LED 矩阵徽章', title_en: '8x8 WS2812B LED Matrix Badge', category: 'electronics', difficulty: 4, cost_estimate: 75 },
-  { number: 18, batch: 1, slug: 'esp32-bluetooth-speaker', title_zh: 'ESP32 蓝牙音箱', title_en: 'ESP32 Bluetooth Stereo Speaker', category: 'electronics', difficulty: 4, cost_estimate: 91 },
-  { number: 19, batch: 1, slug: 'smart-companion-hardware', title_zh: '执行力小达人 V1', title_en: 'Action Hero V1 Desktop Companion', category: 'hybrid', difficulty: 5, cost_estimate: 176 },
-  { number: 20, batch: 1, slug: 'smart-plant-care-enclosure', title_zh: '智能植物养护器', title_en: 'Smart Plant Watering & Care Station', category: 'hybrid', difficulty: 3, cost_estimate: 50 },
-  { number: 21, batch: 1, slug: 'desktop-air-quality-lamp-enclosure', title_zh: '桌面空气质量灯', title_en: 'Desktop Air Quality Ambient Lamp', category: 'hybrid', difficulty: 3, cost_estimate: 85 },
-  { number: 22, batch: 1, slug: 'eink-weather-frame-enclosure', title_zh: '电子墨水天气屏', title_en: 'E-Ink Weather Display Frame', category: 'hybrid', difficulty: 3, cost_estimate: 95 },
-  { number: 23, batch: 1, slug: 'wifi-pixel-clock-enclosure', title_zh: 'WiFi 像素时钟', title_en: 'WiFi 16x16 Pixel Clock', category: 'hybrid', difficulty: 3, cost_estimate: 115 },
-  { number: 24, batch: 1, slug: 'mini-cyberpunk-mecha-armor', title_zh: '迷你赛博朋克机甲', title_en: 'Articulated Mini Cyberpunk Mech', category: 'hybrid', difficulty: 4, cost_estimate: 24 },
-  { number: 25, batch: 1, slug: 'family-task-board', title_zh: '家庭任务看板', title_en: 'Family Task Board (Next.js + ESP32-S3)', category: 'online-service', difficulty: 4, cost_estimate: 78 },
-  { number: 26, batch: 1, slug: 'pet-auto-feeder-enclosure', title_zh: '宠物自动喂食器', title_en: 'Smart Automatic Pet Feeder', category: 'online-service', difficulty: 3, cost_estimate: 80 },
-  { number: 27, batch: 1, slug: 'smart-doorbell-enclosure', title_zh: '智能门铃', title_en: 'ESP32-CAM Smart Video Doorbell', category: 'online-service', difficulty: 3, cost_estimate: 90 },
-  { number: 28, batch: 1, slug: 'garden-waterer-controller-box', title_zh: '远程花园浇水器', title_en: 'Remote 4-Zone Smart Garden Irrigator', category: 'online-service', difficulty: 3, cost_estimate: 120 },
-  { number: 29, batch: 1, slug: 'wooden-marble-run-track', title_zh: '木质弹珠轨道', title_en: 'Laser-Cut Wooden Marble Run Track', category: 'mechanical', difficulty: 3, cost_estimate: 20 },
-  { number: 30, batch: 1, slug: 'desktop-cam-automata', title_zh: '桌面机械凸轮自动机', title_en: 'TIDE Desktop Cam Automata (Whale & Waves)', category: 'mechanical', difficulty: 3, cost_estimate: 12 },
-  { number: 31, batch: 1, slug: 'iot-aquarium-controller-ip65-case', title_zh: '物联网鱼缸控制器', title_en: 'IoT Smart Aquarium Controller', category: 'hybrid', difficulty: 4, cost_estimate: 110 },
-  { number: 32, batch: 1, slug: 'modular-robot-chassis', title_zh: '模块化机器人底盘', title_en: 'Modular Dual-Layer Robot Chassis & Controller', category: 'hybrid', difficulty: 4, cost_estimate: 145 },
-  // Batch 2 (#33-#64)
-  { number: 33, batch: 2, slug: 'magnetic-grid-desk-dock', title_zh: '磁吸模块化桌面坞站系统（GridDock）', title_en: 'GridDock: Magnetic Modular Desk Rail & Accessory Dock', category: '3d-print', difficulty: 2, cost_estimate: 130 },
-  { number: 34, batch: 2, slug: 'foldable-pour-over-coffee-dripper', title_zh: '便携折叠手冲咖啡滤杯支架（PocketBrew）', title_en: 'PocketBrew: Collapsible Travel Pour-Over Coffee Stand', category: '3d-print', difficulty: 2, cost_estimate: 84 },
-  { number: 35, batch: 2, slug: 'mini-cyclone-workbench-dust-extractor', title_zh: '桌面迷你旋风吸尘与焊烟净化器（CycloneBench）', title_en: 'CycloneBench: Desktop Mini Cyclone Dust & Solder Fume Extractor', category: '3d-print', difficulty: 3, cost_estimate: 291 },
-  { number: 36, batch: 2, slug: 'cyberpunk-ramen-alley-booknook', title_zh: '赛博拉面微缩书立 Diorama（NeoRamen Nook）', title_en: 'NeoRamen Nook: Cyberpunk Ramen Alley 3D-Printable Book Nook', category: '3d-print', difficulty: 3, cost_estimate: 177 },
-  { number: 37, batch: 2, slug: 'telescopic-camping-lantern-shell', title_zh: '伸缩折叠户外露营灯与三脚架套件（CampMast）', title_en: 'CampMast: Telescopic Outdoor Camping Lantern & Tripod Kit', category: '3d-print', difficulty: 3, cost_estimate: 137 },
-  { number: 38, batch: 2, slug: 'pocket-precision-camera-slider', title_zh: '口袋级齿轮微距摄影滑轨与手机云台（MacroRail）', title_en: 'MacroRail: Pocket Geared Macro Photography Slider & Phone Rig', category: '3d-print', difficulty: 3, cost_estimate: 47 },
-  { number: 39, batch: 2, slug: 'weighted-calming-capybara-plush', title_zh: '重力安抚水豚毛绒抱枕（含可拆热敷内胆）', title_en: 'CalmCapy: Weighted Calming Capybara Comfort Plush with Removable Warm Pack', category: 'plush', difficulty: 2, cost_estimate: 93 },
-  { number: 40, batch: 2, slug: 'sprout-plant-pal-plush-set', title_zh: '可脱盆微笑多肉盆栽毛绒玩偶（SproutPal）', title_en: 'SproutPal: Removable Potted Succulent & Sprout Plush Set', category: 'plush', difficulty: 2, cost_estimate: 40 },
-  { number: 41, batch: 2, slug: 'convertible-travel-neck-pillow-shiba', title_zh: '柴犬拉链变形旅行护颈枕（ShibaFlip）', title_en: 'ShibaFlip: Convertible Zip-Up Shiba Inu Travel Neck Pillow Plush', category: 'plush', difficulty: 3, cost_estimate: 100 },
-  { number: 42, batch: 2, slug: 'pet-utility-raincoat-harness', title_zh: '中小型犬机能反光雨衣背带套装（RainPaws S/M）', title_en: 'RainPaws: Technical Waterproof Pet Raincoat & Harness Vest (S/M Sizes)', category: 'plush', difficulty: 3, cost_estimate: 209 },
-  { number: 43, batch: 2, slug: 'alchemist-library-paper-booknook', title_zh: '炼金术士古书房立体纸艺书立（Alchemist Nook）', title_en: "Alchemist's Library: Layered Shadow-Box 3D Papercraft Book Nook", category: 'papercraft', difficulty: 3, cost_estimate: 25 },
-  { number: 44, batch: 2, slug: 'origami-solar-space-telescope', title_zh: '折纸展开式深空望远镜纸模（OrigamiScope）', title_en: 'OrigamiScope: Deployable Hex-Mirror Space Telescope 3D Papercraft', category: 'papercraft', difficulty: 2, cost_estimate: 20 },
-  { number: 45, batch: 2, slug: 'kyoto-lantern-tea-house-papercraft', title_zh: '京都町家灯笼茶屋发光纸模（MachiyaGlow）', title_en: 'MachiyaGlow: Kyoto Lantern Tea House Illuminated 3D Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 13 },
-  { number: 46, batch: 2, slug: 'mechanical-owl-automaton-papercraft', title_zh: '几何机械发条猫头鹰立体纸模（Clockwork Owl）', title_en: 'Clockwork Owl: Low-Poly Geometric Articulated Owl 3D Papercraft', category: 'papercraft', difficulty: 3, cost_estimate: 11 },
-  { number: 47, batch: 2, slug: 'desk-planetarium-solar-orrery', title_zh: '手摇日地月三球仪精密行星齿轮模型（HelioOrrery）', title_en: 'HelioOrrery: Hand-Crank Sun-Earth-Moon Mechanical Orrery', category: 'mechanical', difficulty: 4, cost_estimate: 73 },
-  { number: 48, batch: 2, slug: 'sequential-escape-puzzle-box', title_zh: '七步机关密室解谜魔盒（ArcanaBox）', title_en: 'ArcanaBox: 7-Step Sequential Discovery Mechanical Puzzle Box', category: 'mechanical', difficulty: 4, cost_estimate: 29 },
-  { number: 49, batch: 2, slug: 'kinetic-helix-optical-illusion-spinner', title_zh: '桌面螺旋视错觉动能雕塑（HelixWave）', title_en: 'HelixWave: Kinetic Helix Optical Illusion Desktop Sculpture', category: 'mechanical', difficulty: 3, cost_estimate: 74 },
-  { number: 50, batch: 2, slug: 'micro-mechanical-split-flap-counter', title_zh: '纯机械手拨翻页计数牌（SplitFlap Counter）', title_en: 'SplitFlap Counter: 3-Digit Mechanical Split-Flap Desk Counter', category: 'mechanical', difficulty: 4, cost_estimate: 39 },
-  { number: 51, batch: 2, slug: 'rp2040-macro-pad-rotary-studio', title_zh: 'RP2040 12键热插拔双旋钮宏键盘（MacroDeck）', title_en: 'MacroDeck: RP2040 12-Key Hot-Swap Dual-Encoder Macro Pad', category: 'electronics', difficulty: 3, cost_estimate: 108 },
-  { number: 52, batch: 2, slug: 'pocket-midi-groovebox-synth', title_zh: '口袋级开源复音电子合成器（PocketSynth）', title_en: 'PocketSynth: Open-Source 4-Track Pocket Groovebox & MIDI Synth', category: 'electronics', difficulty: 4, cost_estimate: 117 },
-  { number: 53, batch: 2, slug: 'offline-usb-password-vault-key', title_zh: '离线硬件密码与双因素密钥管家（ZeroVault USB）', title_en: 'ZeroVault USB: Air-Gapped Hardware Password Vault & TOTP Key', category: 'electronics', difficulty: 3, cost_estimate: 50 },
-  { number: 54, batch: 2, slug: 'pocket-usb-pd-bench-power-supply', title_zh: '口袋 USB-PD 数控可调实验电源（MiniPSU）', title_en: 'MiniPSU: Pocket USB-PD Programmable Lab Power Supply (1–20V / 3A)', category: 'electronics', difficulty: 4, cost_estimate: 118 },
-  { number: 55, batch: 2, slug: 'lora-meshtastic-pocket-communicator', title_zh: '离网 LoRa 口袋加密对讲机（MeshDeck）', title_en: 'MeshDeck: Off-Grid LoRa Mesh Pocket Communicator (QWERTY + E-Ink)', category: 'hybrid', difficulty: 5, cost_estimate: 210 },
-  { number: 56, batch: 2, slug: 'literary-quote-epaper-desk-clock', title_zh: '文学名句水墨屏桌面时钟（QuoteClock）', title_en: 'QuoteClock: Literary Quote E-Paper Desk Clock', category: 'hybrid', difficulty: 4, cost_estimate: 202 },
-  { number: 57, batch: 2, slug: 'kinetic-morse-flipdot-notifier', title_zh: '翻片莫尔斯电码桌面提示器（MorseDot）', title_en: 'MorseDot: Kinetic Mechanical Flip-Dot & Morse Code Desk Notifier', category: 'hybrid', difficulty: 4, cost_estimate: 196 },
-  { number: 58, batch: 2, slug: 'contactless-mmwave-sleep-lamp', title_zh: '毫米波无接触助眠呼吸台灯（SleepHalo）', title_en: 'SleepHalo: Contactless mmWave Sleep & Circadian Bedside Lamp', category: 'hybrid', difficulty: 4, cost_estimate: 197 },
-  { number: 59, batch: 2, slug: 'wireless-midi-gesture-cube', title_zh: '无线姿态感应音乐魔方控制器（PipoCube）', title_en: 'PipoCube: Wireless IMU Gesture & Motion MIDI/OSC Controller', category: 'hybrid', difficulty: 4, cost_estimate: 103 },
-  { number: 60, batch: 2, slug: 'desktop-2axis-kinetic-sand-table', title_zh: '桌面迷你双轴磁力沙画禅意茶几（ZenSand Mini）', title_en: 'ZenSand Mini: Desktop 2-Axis Polar Kinetic Sand Art Table', category: 'hybrid', difficulty: 5, cost_estimate: 293 },
-  { number: 61, batch: 2, slug: 'ai-voice-canvas-epaper-frame', title_zh: '语音生成 6 色水墨艺术画框（VoiceCanvas）', title_en: 'VoiceCanvas: Voice-to-Art 6-Color E-Paper Smart Wall Canvas', category: 'online-service', difficulty: 4, cost_estimate: 547 },
-  { number: 62, batch: 2, slug: 'pocket-wifi-jtag-logic-analyzer', title_zh: 'WiFi 无线调试器与浏览器逻辑分析仪（AirProbe）', title_en: 'AirProbe: Wireless WiFi JTAG/SWD Debugger & Browser Logic Analyzer', category: 'online-service', difficulty: 4, cost_estimate: 40 },
-  { number: 63, batch: 2, slug: 'smart-coffee-roast-brew-scale', title_zh: '联网手冲咖啡流速称与云端风味日志（BrewFlow）', title_en: 'BrewFlow: Connected Pour-Over Coffee Flow Scale & Brew Journal', category: 'online-service', difficulty: 4, cost_estimate: 283 },
-  { number: 64, batch: 2, slug: 'selfhosted-smart-mailbox-package-guard', title_zh: '自托管智能信箱与快递传感枢纽（MailGuard）', title_en: 'MailGuard: Self-Hosted Smart Mailbox Sensor & Parcel Alert Hub', category: 'online-service', difficulty: 4, cost_estimate: 165 },
-  // Batch 3 (#65-#114)
-  { number: 65, batch: 3, slug: 'open-ble-item-tracker-tag', title_zh: "开源蓝牙防丢寻物标签（FindTag BLE）", title_en: "FindTag BLE: Open-Source Low-Power BLE Item Tracker & Proximity Beacon", category: 'electronics', difficulty: 3, cost_estimate: 37 },
-  { number: 66, batch: 3, slug: 'usbc-pd-power-meter-tester', title_zh: "USB-C PD 3.1 140W 功率计与线缆检测仪（WattMeter PD）", title_en: "WattMeter PD: Inline USB-C PD 3.1 (28V/5A) Power Meter & E-Marker Tester", category: 'electronics', difficulty: 3, cost_estimate: 90 },
-  { number: 67, batch: 3, slug: 'universal-battery-capacity-tester', title_zh: "四通道万能电池内阻与容量测试仪（CellCheck Pro）", title_en: "CellCheck Pro: 4-Channel Smart AA/AAA/18650 Battery Capacity & IR Analyzer", category: 'electronics', difficulty: 3, cost_estimate: 90 },
-  { number: 68, batch: 3, slug: 'ble-wifi-obd2-car-scanner', title_zh: "开源蓝牙/Wi-Fi 汽车 OBD2 故障诊断仪（AutoScan OBD2）", title_en: "AutoScan OBD2: Open-Source BLE/Wi-Fi CAN-Bus Car Diagnostic Scanner", category: 'electronics', difficulty: 3, cost_estimate: 38 },
-  { number: 69, batch: 3, slug: 'usbc-dual-host-kvm-switch', title_zh: "双主机桌面 USB-C/USB3 外设一键 KVM 切换器（KVM-Switch 2C）", title_en: "KVM-Switch 2C: Dual-Host 4-Port USB Peripheral Switch with Hotkey & OLED", category: 'electronics', difficulty: 4, cost_estimate: 85 },
-  { number: 70, batch: 3, slug: 'digital-white-noise-sleep-machine', title_zh: "无循环数字白噪音与风扇助眠仪（SoundCalm Mini）", title_en: "SoundCalm Mini: Non-Looping Procedural White/Pink/Brown Noise Sleep Machine", category: 'electronics', difficulty: 3, cost_estimate: 65 },
-  { number: 71, batch: 3, slug: 'usb-headphone-dac-amp', title_zh: "桌面 Hi-Fi USB-C 解码耳机放大器（HiFiDesk DAC）", title_en: "HiFiDesk DAC: 32-Bit/384kHz USB-C Audiophile Headphone DAC & Pre-Amp", category: 'electronics', difficulty: 4, cost_estimate: 268 },
-  { number: 72, batch: 3, slug: 'smart-pocket-digital-multimeter', title_zh: "口袋智能自动量程低压数字万用表（PocketMeter DMM）", title_en: "PocketMeter DMM: Safe Low-Voltage Auto-Ranging Smart Pocket Multimeter", category: 'electronics', difficulty: 4, cost_estimate: 103 },
-  { number: 73, batch: 3, slug: 'wifi-camera-streaming-tally-light', title_zh: "相机热靴与桌面 Wi-Fi 直播提示灯（AirTally OBS）", title_en: "AirTally OBS: Wireless Wi-Fi Camera Hot-Shoe & Desk OBS Tally Light", category: 'electronics', difficulty: 3, cost_estimate: 47 },
-  { number: 74, batch: 3, slug: 'universal-smart-ir-tv-remote-hub', title_zh: "360° 全向智能红外万能遥控中枢（IR-Blaster Hub）", title_en: "IR-Blaster Hub: 360-Degree Wi-Fi Universal Smart TV & AC IR Remote Hub", category: 'electronics', difficulty: 3, cost_estimate: 46 },
-  { number: 75, batch: 3, slug: 'smart-electric-precision-screwdriver-ctrl', title_zh: "智能定扭力电动精密螺丝刀驱动套件（SpinDrive Mini）", title_en: "SpinDrive Mini: Torque-Limiting Smart Electric Precision Screwdriver Controller", category: 'electronics', difficulty: 3, cost_estimate: 70 },
-  { number: 76, batch: 3, slug: 'bluetooth-car-fm-aux-transmitter', title_zh: "老车无损蓝牙转 FM/AUX 车载音频桥接器（FM-Link Car）", title_en: "FM-Link Car: Open-Source Bluetooth A2DP to Stereo FM/AUX Car Adapter & Voltage Monitor", category: 'electronics', difficulty: 3, cost_estimate: 97 },
-  { number: 77, batch: 3, slug: 'noaa-fm-emergency-weather-radio', title_zh: "太阳能应急气象波段收音机与信标（SolarAlert Radio）", title_en: "SolarAlert Radio: Open-Source FM/AM/NOAA Weather Band Emergency Solar Radio", category: 'electronics', difficulty: 4, cost_estimate: 138 },
-  { number: 78, batch: 3, slug: 'tof-digital-laser-distance-meter', title_zh: "口袋激光测距仪与电子水平尺（LaserTape Mini）", title_en: "LaserTape Mini: Pocket Time-of-Flight Laser Distance Meter & Digital Level", category: 'electronics', difficulty: 3, cost_estimate: 93 },
-  { number: 79, batch: 3, slug: 'smart-ultrasonic-cleaner-controller', title_zh: "智能除气定时超声波清洗机控制模组（CleanTimer Ultra）", title_en: "CleanTimer Ultra: Smart Degas/Sweep Digital Ultrasonic Cleaner Controller", category: 'electronics', difficulty: 4, cost_estimate: 123 },
-  { number: 80, batch: 3, slug: 'gravity-flip-productivity-cube-timer', title_zh: "重力翻转六面体专注计时魔方（StudyFocus Flip）", title_en: "StudyFocus Flip: Gravity-Flip 6-Face Haptic Productivity Cube Timer", category: 'electronics', difficulty: 3, cost_estimate: 93 },
-  { number: 81, batch: 3, slug: 'open-lcd-key-stream-deck', title_zh: "开源彩屏图标直播快捷键控台（StreamKey LCD）", title_en: "StreamKey LCD: 6-Key Color IPS Icon Macro Stream Deck", category: 'hybrid', difficulty: 4, cost_estimate: 145 },
-  { number: 82, batch: 3, slug: 'ambient-rgbic-tv-monitor-backlight', title_zh: "屏幕色彩同步 RGBIC 氛围背光灯控系统（BiasSync TV）", title_en: "BiasSync TV: Screen-Synced RGBIC Monitor & TV Ambient Backlight Kit", category: 'hybrid', difficulty: 4, cost_estimate: 207 },
-  { number: 83, batch: 3, slug: 'pan-tilt-ai-tracking-webcam-gimbal', title_zh: "AI 人脸追踪双轴桌面云台摄像头座（TrackCam AI）", title_en: "TrackCam AI: 2-Axis Pan-Tilt AI Auto-Tracking Desk Webcam Gimbal", category: 'hybrid', difficulty: 5, cost_estimate: 262 },
-  { number: 84, batch: 3, slug: 'open-esp32-retro-handheld-console', title_zh: "复古竖版开源掌上游戏机（PocketBit Retro）", title_en: "PocketBit Retro: Open-Source Vertical Pocket Retro Handheld Console (ESP32-S3)", category: 'hybrid', difficulty: 5, cost_estimate: 178 },
-  { number: 85, batch: 3, slug: 'wireless-smart-meat-bbq-thermometer', title_zh: "无线双探针智能烤肉烹饪温度计底座（RoastProbe BLE）", title_en: "RoastProbe BLE: Wireless Dual-Probe Smart Meat & BBQ Thermometer Hub", category: 'hybrid', difficulty: 4, cost_estimate: 221 },
-  { number: 86, batch: 3, slug: 'pocket-bluetooth-thermal-label-printer', title_zh: "口袋蓝牙无线热敏标签打印机（LabelSnap BT）", title_en: "LabelSnap BT: Pocket Wireless Bluetooth Thermal Label & QR Maker", category: 'hybrid', difficulty: 5, cost_estimate: 262 },
-  { number: 87, batch: 3, slug: 'studio-usb-condenser-mic-shockmount', title_zh: "桌面 USB 广播级电容麦克风与防震架（QuadMic USB）", title_en: "QuadMic USB: Studio USB-C Condenser Streaming Microphone with Tap-to-Mute & Shockmount", category: 'hybrid', difficulty: 4, cost_estimate: 378 },
-  { number: 88, batch: 3, slug: 'digital-portable-tire-pressure-inflator-gauge', title_zh: "无线数显定压停机胎压表与充气控制器（AirGauge Tire）", title_en: "AirGauge Tire: Digital Auto-Shutoff Portable Tire Pressure Gauge & Inflator Controller", category: 'hybrid', difficulty: 5, cost_estimate: 411 },
-  { number: 89, batch: 3, slug: 'matter-wifi-energy-monitoring-plug', title_zh: "自托管多路 DC/USB-PD 电量计量智能排插（SmartPlug Meter）", title_en: "SmartPlug Meter: Self-Hosted Multi-Channel USB-PD/DC Energy Monitoring Smart Strip", category: 'online-service', difficulty: 4, cost_estimate: 194 },
-  { number: 90, batch: 3, slug: 'wifi-water-leak-freeze-detector-hub', title_zh: "自托管厨卫漏水与低温防冻传感告警系统（AquaGuard Hub）", title_en: "AquaGuard Hub: Self-Hosted Wi-Fi Water Leak & Pipe Freeze Detector System", category: 'online-service', difficulty: 4, cost_estimate: 158 },
-  { number: 91, batch: 3, slug: 'open-smart-dial-thermostat-hub', title_zh: "开源旋钮圆形屏智能温控器（HaloThermostat）", title_en: "HaloThermostat: Open-Source Rotary-Bezel Smart Wall Thermostat & Comfort Hub", category: 'online-service', difficulty: 5, cost_estimate: 866 },
-  { number: 92, batch: 3, slug: 'wifi-touch-cloud-digital-photo-frame', title_zh: "零订阅家庭 Wi-Fi 云端电子相框（MemoFrame WiFi）", title_en: "MemoFrame WiFi: Zero-Subscription Self-Hosted Family Wi-Fi Digital Photo Frame", category: 'online-service', difficulty: 4, cost_estimate: 497 },
-  { number: 93, batch: 3, slug: 'local-privacy-baby-pet-monitor', title_zh: "零云端局域网隐私母婴与宠物看护仪（NurseryGuard Local）", title_en: "NurseryGuard Local: Zero-Cloud LAN Privacy Baby & Pet Video/Cry Monitor", category: 'online-service', difficulty: 4, cost_estimate: 342 },
-  { number: 94, batch: 3, slug: 'smart-desktop-gan-charging-hub-monitor', title_zh: "桌面 4 口智能 USB-C 功率分配与监控充电站（DockPower 140）", title_en: "DockPower 140: Smart 4-Port Desktop USB-C PD Charging Station & Telemetry Hub", category: 'online-service', difficulty: 5, cost_estimate: 417 },
-  { number: 95, batch: 3, slug: 'active-fan-laptop-cooling-riser', title_zh: "折叠主动双风扇笔记本散热增高架（AeroCool Stand）", title_en: "AeroCool Stand: Foldable 6-Angle Laptop Riser with Dual 80mm Fan Plenum", category: '3d-print', difficulty: 3, cost_estimate: 122 },
-  { number: 96, batch: 3, slug: 'magsafe-car-vent-dash-gimbal-mount', title_zh: "锁扣式 MagSafe 车载出风口与中控磁吸支架（MagVent Pro）", title_en: "MagVent Pro: Locking-Hook MagSafe Car Vent & Dashboard Ball-Joint Phone Mount", category: '3d-print', difficulty: 2, cost_estimate: 48 },
-  { number: 97, batch: 3, slug: 'dual-game-controller-headset-dock', title_zh: "双游戏手柄与头戴耳机一体化充电展示座（DualCharge Rig）", title_en: "DualCharge Rig: Dual Gamepad & Gaming Headset Desktop Charging Tower", category: '3d-print', difficulty: 2, cost_estimate: 210 },
-  { number: 98, batch: 3, slug: 'rugged-airtag-bike-collar-luggage-mounts', title_zh: "防丢器四合一隐蔽固定装甲套装（TagArmor Pack）", title_en: "TagArmor Pack: 4-in-1 Rugged Tracker Mount Kit (Bike, Pet Collar, Luggage, Magnetic)", category: '3d-print', difficulty: 2, cost_estimate: 35 },
-  { number: 99, batch: 3, slug: 'modular-underdesk-power-strip-cable-tray', title_zh: "模块化免打孔桌下排插与电源砖理线笼（BrickTidy Dock）", title_en: "BrickTidy Dock: Modular No-Drill Under-Desk Power Strip & Brick Management System", category: '3d-print', difficulty: 2, cost_estimate: 101 },
-  { number: 100, batch: 3, slug: 'wireless-earbuds-watch-travel-charging-valet', title_zh: "口袋折叠三合一差旅无线充电立架（EarPod Valet）", title_en: "EarPod Valet: Pocket Fold-Flat 3-in-1 Phone, Watch & Earbuds Travel Charging Stand", category: '3d-print', difficulty: 2, cost_estimate: 228 },
-  { number: 101, batch: 3, slug: 'desktop-studio-monitor-speaker-stands', title_zh: "15° 声学避震桌面监听音箱支架对（AcoustiTilt Pair）", title_en: "AcoustiTilt Pair: 15-Degree Acoustic Isolation Desktop Studio Monitor Speaker Stands", category: '3d-print', difficulty: 2, cost_estimate: 57 },
-  { number: 102, batch: 3, slug: 'sculpted-audiophile-headphone-amp-stand', title_zh: "雕塑感护头梁头戴耳机与耳放收纳支架（Headphone Arch）", title_en: "Headphone Arch: Contoured Headband-Saving Over-Ear Headphone & DAC Stand", category: '3d-print', difficulty: 2, cost_estimate: 40 },
-  { number: 103, batch: 3, slug: 'vertical-laptop-usbc-hub-dock-tower', title_zh: "立式双槽笔记本与 USB-C 扩展坞集成塔（DeskHub Tower）", title_en: "DeskHub Tower: Weighted Vertical Dual-Laptop & USB-C Hub Integration Dock", category: '3d-print', difficulty: 2, cost_estimate: 198 },
-  { number: 104, batch: 3, slug: 'modular-smartphone-vlog-cage-ringlight-mount', title_zh: "模块化手机电影摄影提笼与补光支架（CamRing Rig）", title_en: "CamRing Rig: Modular Dual-Handle Smartphone Cinema Vlog Cage & Accessory Mount", category: '3d-print', difficulty: 3, cost_estimate: 130 },
-  { number: 105, batch: 3, slug: 'low-profile-articulated-mic-webcam-boom-arm', title_zh: "低矮隐藏走线广播麦克风与摄像头悬臂架（BoomArm Studio）", title_en: "BoomArm Studio: Low-Profile Articulated Mic & Webcam Desk Boom Arm", category: 'mechanical', difficulty: 4, cost_estimate: 415 },
-  { number: 106, batch: 3, slug: 'mechanical-keyboard-switch-lubing-tester-station', title_zh: "机械键盘九轴试轴与 24 位润轴精密机械工作台（SwitchLab 9）", title_en: "SwitchLab 9: Mechanical Keyboard 9-Switch Tester, Dual Opener & 24-Slot Lubing Station", category: 'mechanical', difficulty: 3, cost_estimate: 59 },
-  { number: 107, batch: 3, slug: 'cinema-camera-lens-geared-follow-focus', title_zh: "电影镜头 0.8 模数行星齿轮跟焦器（FollowFocus Gear）", title_en: "FollowFocus Gear: 0.8-Mod Cinema Camera Lens Geared Follow Focus with A/B Hard Stops", category: 'mechanical', difficulty: 4, cost_estimate: 117 },
-  { number: 108, batch: 3, slug: 'counterbalanced-tablet-portable-monitor-stand', title_zh: "齿轮阻尼平板与便携显示器悬臂支架（VesaTilt Arm）", title_en: "VesaTilt Arm: Geared Friction-Clutch Cantilever Stand for Tablets & Portable Monitors", category: 'mechanical', difficulty: 4, cost_estimate: 490 },
-  { number: 109, batch: 3, slug: 'manual-gear-vinyl-record-cleaner-stand', title_zh: "手摇行星齿轮黑胶唱片湿洗机与晾干架（VinylSpin Clean）", title_en: "VinylSpin Clean: Hand-Cranked Geared Vinyl Record Wet-Washer & Folding Drying Rack", category: 'mechanical', difficulty: 4, cost_estimate: 385 },
-  { number: 110, batch: 3, slug: 'ergonomic-plush-tablet-ereader-pillow-stand', title_zh: "人体工学三视角平板与电子书靠枕支架（PillowTab Stand）", title_en: "PillowTab Stand: Ergonomic 3-Angle Plush Tablet, Kindle & Switch Lap Pillow Stand", category: 'plush', difficulty: 2, cost_estimate: 82 },
-  { number: 111, batch: 3, slug: 'padded-handheld-console-travel-pouch', title_zh: "绗缝加厚掌机防撞便携保护软包（DeckCozy Sleeve）", title_en: "DeckCozy Sleeve: Quilted Padded Travel Plush Pouch for Switch & Retro Handhelds", category: 'plush', difficulty: 3, cost_estimate: 64 },
-  { number: 112, batch: 3, slug: 'plush-tech-cable-charger-organizer-roll', title_zh: "蓬松云朵差旅数码充电与线材收纳卷（CableBuddy Roll）", title_en: "CableBuddy Roll: Padded Plush Tech Travel Cable, GaN Charger & Earbuds Organizer Roll", category: 'plush', difficulty: 2, cost_estimate: 70 },
-  { number: 113, batch: 3, slug: 'acoustic-passive-phone-amplifier-boombox-papercraft', title_zh: "复古手提音响被动声学手机扩音纸模（BoomHorn Retro）", title_en: "BoomHorn Retro: 1980s Boombox Passive Acoustic Smartphone Amplifier Papercraft", category: 'papercraft', difficulty: 2, cost_estimate: 15 },
-  { number: 114, batch: 3, slug: 'geometric-origami-smart-bulb-desk-lamp-shade', title_zh: "几何折纸智能彩灯桌面氛围灯罩纸模（OrigamiGlow Lamp）", title_en: "OrigamiGlow Lamp: Geometric Pleated Origami Shade for Smart LED Bulbs & Puck Lights", category: 'papercraft', difficulty: 3, cost_estimate: 115 },
+  { number: 11, batch: 1, slug: 'esp32-pomodoro-timer', title_zh: 'ESP32 桌面番茄钟', title_en: 'ESP32 Desktop Pomodoro Timer', category: 'electronics', difficulty: 3, cost_estimate: 45 },
+  { number: 12, batch: 1, slug: 'esp32-env-monitor', title_zh: 'ESP32 环境监测仪', title_en: 'ESP32 Environmental Monitor', category: 'electronics', difficulty: 3, cost_estimate: 85 },
+  { number: 13, batch: 1, slug: 'led-matrix-badge', title_zh: 'LED 矩阵徽章', title_en: '8x8 WS2812B LED Matrix Badge', category: 'electronics', difficulty: 4, cost_estimate: 75 },
+  { number: 14, batch: 1, slug: 'esp32-bluetooth-speaker', title_zh: 'ESP32 蓝牙音箱', title_en: 'ESP32 Bluetooth Stereo Speaker', category: 'electronics', difficulty: 4, cost_estimate: 91 },
+  { number: 15, batch: 1, slug: 'smart-companion-hardware', title_zh: '执行力小达人 V1', title_en: 'Action Hero V1 Desktop Companion', category: 'hybrid', difficulty: 5, cost_estimate: 176 },
+  { number: 16, batch: 1, slug: 'smart-plant-care-enclosure', title_zh: '智能植物养护器', title_en: 'Smart Plant Watering & Care Station', category: 'hybrid', difficulty: 3, cost_estimate: 50 },
+  { number: 17, batch: 1, slug: 'desktop-air-quality-lamp-enclosure', title_zh: '桌面空气质量灯', title_en: 'Desktop Air Quality Ambient Lamp', category: 'hybrid', difficulty: 3, cost_estimate: 85 },
+  { number: 18, batch: 1, slug: 'eink-weather-frame-enclosure', title_zh: '电子墨水天气屏', title_en: 'E-Ink Weather Display Frame', category: 'hybrid', difficulty: 3, cost_estimate: 95 },
+  { number: 19, batch: 1, slug: 'wifi-pixel-clock-enclosure', title_zh: 'WiFi 像素时钟', title_en: 'WiFi 16x16 Pixel Clock', category: 'hybrid', difficulty: 3, cost_estimate: 115 },
+  { number: 20, batch: 1, slug: 'mini-cyberpunk-mecha-armor', title_zh: '迷你赛博朋克机甲', title_en: 'Articulated Mini Cyberpunk Mech', category: 'hybrid', difficulty: 4, cost_estimate: 24 },
+  { number: 21, batch: 1, slug: 'family-task-board', title_zh: '家庭任务看板', title_en: 'Family Task Board (Next.js + ESP32-S3)', category: 'online-service', difficulty: 4, cost_estimate: 78 },
+  { number: 22, batch: 1, slug: 'pet-auto-feeder-enclosure', title_zh: '宠物自动喂食器', title_en: 'Smart Automatic Pet Feeder', category: 'online-service', difficulty: 3, cost_estimate: 80 },
+  { number: 23, batch: 1, slug: 'smart-doorbell-enclosure', title_zh: '智能门铃', title_en: 'ESP32-CAM Smart Video Doorbell', category: 'online-service', difficulty: 3, cost_estimate: 90 },
+  { number: 24, batch: 1, slug: 'garden-waterer-controller-box', title_zh: '远程花园浇水器', title_en: 'Remote 4-Zone Smart Garden Irrigator', category: 'online-service', difficulty: 3, cost_estimate: 120 },
+  { number: 25, batch: 1, slug: 'wooden-marble-run-track', title_zh: '木质弹珠轨道', title_en: 'Laser-Cut Wooden Marble Run Track', category: 'mechanical', difficulty: 3, cost_estimate: 20 },
+  { number: 26, batch: 1, slug: 'desktop-cam-automata', title_zh: '桌面机械凸轮自动机', title_en: 'TIDE Desktop Cam Automata (Whale & Waves)', category: 'mechanical', difficulty: 3, cost_estimate: 12 },
+  { number: 27, batch: 1, slug: 'iot-aquarium-controller-ip65-case', title_zh: '物联网鱼缸控制器', title_en: 'IoT Smart Aquarium Controller', category: 'hybrid', difficulty: 4, cost_estimate: 110 },
+  { number: 28, batch: 1, slug: 'modular-robot-chassis', title_zh: '模块化机器人底盘', title_en: 'Modular Dual-Layer Robot Chassis & Controller', category: 'hybrid', difficulty: 4, cost_estimate: 145 },
+  // Batch 2 (#29-#56)
+  { number: 29, batch: 2, slug: 'magnetic-grid-desk-dock', title_zh: '磁吸模块化桌面坞站系统（GridDock）', title_en: 'GridDock: Magnetic Modular Desk Rail & Accessory Dock', category: '3d-print', difficulty: 2, cost_estimate: 130 },
+  { number: 30, batch: 2, slug: 'foldable-pour-over-coffee-dripper', title_zh: '便携折叠手冲咖啡滤杯支架（PocketBrew）', title_en: 'PocketBrew: Collapsible Travel Pour-Over Coffee Stand', category: '3d-print', difficulty: 2, cost_estimate: 84 },
+  { number: 31, batch: 2, slug: 'mini-cyclone-workbench-dust-extractor', title_zh: '桌面迷你旋风吸尘与焊烟净化器（CycloneBench）', title_en: 'CycloneBench: Desktop Mini Cyclone Dust & Solder Fume Extractor', category: '3d-print', difficulty: 3, cost_estimate: 291 },
+  { number: 32, batch: 2, slug: 'cyberpunk-ramen-alley-booknook', title_zh: '赛博拉面微缩书立 Diorama（NeoRamen Nook）', title_en: 'NeoRamen Nook: Cyberpunk Ramen Alley 3D-Printable Book Nook', category: '3d-print', difficulty: 3, cost_estimate: 177 },
+  { number: 33, batch: 2, slug: 'telescopic-camping-lantern-shell', title_zh: '伸缩折叠户外露营灯与三脚架套件（CampMast）', title_en: 'CampMast: Telescopic Outdoor Camping Lantern & Tripod Kit', category: '3d-print', difficulty: 3, cost_estimate: 137 },
+  { number: 34, batch: 2, slug: 'pocket-precision-camera-slider', title_zh: '口袋级齿轮微距摄影滑轨与手机云台（MacroRail）', title_en: 'MacroRail: Pocket Geared Macro Photography Slider & Phone Rig', category: '3d-print', difficulty: 3, cost_estimate: 47 },
+  { number: 35, batch: 2, slug: 'weighted-calming-capybara-plush', title_zh: '重力安抚水豚毛绒抱枕（含可拆热敷内胆）', title_en: 'CalmCapy: Weighted Calming Capybara Comfort Plush with Removable Warm Pack', category: 'plush', difficulty: 2, cost_estimate: 93 },
+  { number: 36, batch: 2, slug: 'sprout-plant-pal-plush-set', title_zh: '可脱盆微笑多肉盆栽毛绒玩偶（SproutPal）', title_en: 'SproutPal: Removable Potted Succulent & Sprout Plush Set', category: 'plush', difficulty: 2, cost_estimate: 40 },
+  { number: 37, batch: 2, slug: 'convertible-travel-neck-pillow-shiba', title_zh: '柴犬拉链变形旅行护颈枕（ShibaFlip）', title_en: 'ShibaFlip: Convertible Zip-Up Shiba Inu Travel Neck Pillow Plush', category: 'plush', difficulty: 3, cost_estimate: 100 },
+  { number: 38, batch: 2, slug: 'pet-utility-raincoat-harness', title_zh: '中小型犬机能反光雨衣背带套装（RainPaws S/M）', title_en: 'RainPaws: Technical Waterproof Pet Raincoat & Harness Vest (S/M Sizes)', category: 'plush', difficulty: 3, cost_estimate: 209 },
+  { number: 39, batch: 2, slug: 'desk-planetarium-solar-orrery', title_zh: '手摇日地月三球仪精密行星齿轮模型（HelioOrrery）', title_en: 'HelioOrrery: Hand-Crank Sun-Earth-Moon Mechanical Orrery', category: 'mechanical', difficulty: 4, cost_estimate: 73 },
+  { number: 40, batch: 2, slug: 'sequential-escape-puzzle-box', title_zh: '七步机关密室解谜魔盒（ArcanaBox）', title_en: 'ArcanaBox: 7-Step Sequential Discovery Mechanical Puzzle Box', category: 'mechanical', difficulty: 4, cost_estimate: 29 },
+  { number: 41, batch: 2, slug: 'kinetic-helix-optical-illusion-spinner', title_zh: '桌面螺旋视错觉动能雕塑（HelixWave）', title_en: 'HelixWave: Kinetic Helix Optical Illusion Desktop Sculpture', category: 'mechanical', difficulty: 3, cost_estimate: 74 },
+  { number: 42, batch: 2, slug: 'micro-mechanical-split-flap-counter', title_zh: '纯机械手拨翻页计数牌（SplitFlap Counter）', title_en: 'SplitFlap Counter: 3-Digit Mechanical Split-Flap Desk Counter', category: 'mechanical', difficulty: 4, cost_estimate: 39 },
+  { number: 43, batch: 2, slug: 'rp2040-macro-pad-rotary-studio', title_zh: 'RP2040 12键热插拔双旋钮宏键盘（MacroDeck）', title_en: 'MacroDeck: RP2040 12-Key Hot-Swap Dual-Encoder Macro Pad', category: 'electronics', difficulty: 3, cost_estimate: 108 },
+  { number: 44, batch: 2, slug: 'pocket-midi-groovebox-synth', title_zh: '口袋级开源复音电子合成器（PocketSynth）', title_en: 'PocketSynth: Open-Source 4-Track Pocket Groovebox & MIDI Synth', category: 'electronics', difficulty: 4, cost_estimate: 117 },
+  { number: 45, batch: 2, slug: 'offline-usb-password-vault-key', title_zh: '离线硬件密码与双因素密钥管家（ZeroVault USB）', title_en: 'ZeroVault USB: Air-Gapped Hardware Password Vault & TOTP Key', category: 'electronics', difficulty: 3, cost_estimate: 50 },
+  { number: 46, batch: 2, slug: 'pocket-usb-pd-bench-power-supply', title_zh: '口袋 USB-PD 数控可调实验电源（MiniPSU）', title_en: 'MiniPSU: Pocket USB-PD Programmable Lab Power Supply (1–20V / 3A)', category: 'electronics', difficulty: 4, cost_estimate: 118 },
+  { number: 47, batch: 2, slug: 'lora-meshtastic-pocket-communicator', title_zh: '离网 LoRa 口袋加密对讲机（MeshDeck）', title_en: 'MeshDeck: Off-Grid LoRa Mesh Pocket Communicator (QWERTY + E-Ink)', category: 'hybrid', difficulty: 5, cost_estimate: 210 },
+  { number: 48, batch: 2, slug: 'literary-quote-epaper-desk-clock', title_zh: '文学名句水墨屏桌面时钟（QuoteClock）', title_en: 'QuoteClock: Literary Quote E-Paper Desk Clock', category: 'hybrid', difficulty: 4, cost_estimate: 202 },
+  { number: 49, batch: 2, slug: 'kinetic-morse-flipdot-notifier', title_zh: '翻片莫尔斯电码桌面提示器（MorseDot）', title_en: 'MorseDot: Kinetic Mechanical Flip-Dot & Morse Code Desk Notifier', category: 'hybrid', difficulty: 4, cost_estimate: 196 },
+  { number: 50, batch: 2, slug: 'contactless-mmwave-sleep-lamp', title_zh: '毫米波无接触助眠呼吸台灯（SleepHalo）', title_en: 'SleepHalo: Contactless mmWave Sleep & Circadian Bedside Lamp', category: 'hybrid', difficulty: 4, cost_estimate: 197 },
+  { number: 51, batch: 2, slug: 'wireless-midi-gesture-cube', title_zh: '无线姿态感应音乐魔方控制器（PipoCube）', title_en: 'PipoCube: Wireless IMU Gesture & Motion MIDI/OSC Controller', category: 'hybrid', difficulty: 4, cost_estimate: 103 },
+  { number: 52, batch: 2, slug: 'desktop-2axis-kinetic-sand-table', title_zh: '桌面迷你双轴磁力沙画禅意茶几（ZenSand Mini）', title_en: 'ZenSand Mini: Desktop 2-Axis Polar Kinetic Sand Art Table', category: 'hybrid', difficulty: 5, cost_estimate: 293 },
+  { number: 53, batch: 2, slug: 'ai-voice-canvas-epaper-frame', title_zh: '语音生成 6 色水墨艺术画框（VoiceCanvas）', title_en: 'VoiceCanvas: Voice-to-Art 6-Color E-Paper Smart Wall Canvas', category: 'online-service', difficulty: 4, cost_estimate: 547 },
+  { number: 54, batch: 2, slug: 'pocket-wifi-jtag-logic-analyzer', title_zh: 'WiFi 无线调试器与浏览器逻辑分析仪（AirProbe）', title_en: 'AirProbe: Wireless WiFi JTAG/SWD Debugger & Browser Logic Analyzer', category: 'online-service', difficulty: 4, cost_estimate: 40 },
+  { number: 55, batch: 2, slug: 'smart-coffee-roast-brew-scale', title_zh: '联网手冲咖啡流速称与云端风味日志（BrewFlow）', title_en: 'BrewFlow: Connected Pour-Over Coffee Flow Scale & Brew Journal', category: 'online-service', difficulty: 4, cost_estimate: 283 },
+  { number: 56, batch: 2, slug: 'selfhosted-smart-mailbox-package-guard', title_zh: '自托管智能信箱与快递传感枢纽（MailGuard）', title_en: 'MailGuard: Self-Hosted Smart Mailbox Sensor & Parcel Alert Hub', category: 'online-service', difficulty: 4, cost_estimate: 165 },
+  // Batch 3 (#57-#104)
+  { number: 57, batch: 3, slug: 'open-ble-item-tracker-tag', title_zh: "开源蓝牙防丢寻物标签（FindTag BLE）", title_en: "FindTag BLE: Open-Source Low-Power BLE Item Tracker & Proximity Beacon", category: 'electronics', difficulty: 3, cost_estimate: 37 },
+  { number: 58, batch: 3, slug: 'usbc-pd-power-meter-tester', title_zh: "USB-C PD 3.1 140W 功率计与线缆检测仪（WattMeter PD）", title_en: "WattMeter PD: Inline USB-C PD 3.1 (28V/5A) Power Meter & E-Marker Tester", category: 'electronics', difficulty: 3, cost_estimate: 90 },
+  { number: 59, batch: 3, slug: 'universal-battery-capacity-tester', title_zh: "四通道万能电池内阻与容量测试仪（CellCheck Pro）", title_en: "CellCheck Pro: 4-Channel Smart AA/AAA/18650 Battery Capacity & IR Analyzer", category: 'electronics', difficulty: 3, cost_estimate: 90 },
+  { number: 60, batch: 3, slug: 'ble-wifi-obd2-car-scanner', title_zh: "开源蓝牙/Wi-Fi 汽车 OBD2 故障诊断仪（AutoScan OBD2）", title_en: "AutoScan OBD2: Open-Source BLE/Wi-Fi CAN-Bus Car Diagnostic Scanner", category: 'electronics', difficulty: 3, cost_estimate: 38 },
+  { number: 61, batch: 3, slug: 'usbc-dual-host-kvm-switch', title_zh: "双主机桌面 USB-C/USB3 外设一键 KVM 切换器（KVM-Switch 2C）", title_en: "KVM-Switch 2C: Dual-Host 4-Port USB Peripheral Switch with Hotkey & OLED", category: 'electronics', difficulty: 4, cost_estimate: 85 },
+  { number: 62, batch: 3, slug: 'digital-white-noise-sleep-machine', title_zh: "无循环数字白噪音与风扇助眠仪（SoundCalm Mini）", title_en: "SoundCalm Mini: Non-Looping Procedural White/Pink/Brown Noise Sleep Machine", category: 'electronics', difficulty: 3, cost_estimate: 65 },
+  { number: 63, batch: 3, slug: 'usb-headphone-dac-amp', title_zh: "桌面 Hi-Fi USB-C 解码耳机放大器（HiFiDesk DAC）", title_en: "HiFiDesk DAC: 32-Bit/384kHz USB-C Audiophile Headphone DAC & Pre-Amp", category: 'electronics', difficulty: 4, cost_estimate: 268 },
+  { number: 64, batch: 3, slug: 'smart-pocket-digital-multimeter', title_zh: "口袋智能自动量程低压数字万用表（PocketMeter DMM）", title_en: "PocketMeter DMM: Safe Low-Voltage Auto-Ranging Smart Pocket Multimeter", category: 'electronics', difficulty: 4, cost_estimate: 103 },
+  { number: 65, batch: 3, slug: 'wifi-camera-streaming-tally-light', title_zh: "相机热靴与桌面 Wi-Fi 直播提示灯（AirTally OBS）", title_en: "AirTally OBS: Wireless Wi-Fi Camera Hot-Shoe & Desk OBS Tally Light", category: 'electronics', difficulty: 3, cost_estimate: 47 },
+  { number: 66, batch: 3, slug: 'universal-smart-ir-tv-remote-hub', title_zh: "360° 全向智能红外万能遥控中枢（IR-Blaster Hub）", title_en: "IR-Blaster Hub: 360-Degree Wi-Fi Universal Smart TV & AC IR Remote Hub", category: 'electronics', difficulty: 3, cost_estimate: 46 },
+  { number: 67, batch: 3, slug: 'smart-electric-precision-screwdriver-ctrl', title_zh: "智能定扭力电动精密螺丝刀驱动套件（SpinDrive Mini）", title_en: "SpinDrive Mini: Torque-Limiting Smart Electric Precision Screwdriver Controller", category: 'electronics', difficulty: 3, cost_estimate: 70 },
+  { number: 68, batch: 3, slug: 'bluetooth-car-fm-aux-transmitter', title_zh: "老车无损蓝牙转 FM/AUX 车载音频桥接器（FM-Link Car）", title_en: "FM-Link Car: Open-Source Bluetooth A2DP to Stereo FM/AUX Car Adapter & Voltage Monitor", category: 'electronics', difficulty: 3, cost_estimate: 97 },
+  { number: 69, batch: 3, slug: 'noaa-fm-emergency-weather-radio', title_zh: "太阳能应急气象波段收音机与信标（SolarAlert Radio）", title_en: "SolarAlert Radio: Open-Source FM/AM/NOAA Weather Band Emergency Solar Radio", category: 'electronics', difficulty: 4, cost_estimate: 138 },
+  { number: 70, batch: 3, slug: 'tof-digital-laser-distance-meter', title_zh: "口袋激光测距仪与电子水平尺（LaserTape Mini）", title_en: "LaserTape Mini: Pocket Time-of-Flight Laser Distance Meter & Digital Level", category: 'electronics', difficulty: 3, cost_estimate: 93 },
+  { number: 71, batch: 3, slug: 'smart-ultrasonic-cleaner-controller', title_zh: "智能除气定时超声波清洗机控制模组（CleanTimer Ultra）", title_en: "CleanTimer Ultra: Smart Degas/Sweep Digital Ultrasonic Cleaner Controller", category: 'electronics', difficulty: 4, cost_estimate: 123 },
+  { number: 72, batch: 3, slug: 'gravity-flip-productivity-cube-timer', title_zh: "重力翻转六面体专注计时魔方（StudyFocus Flip）", title_en: "StudyFocus Flip: Gravity-Flip 6-Face Haptic Productivity Cube Timer", category: 'electronics', difficulty: 3, cost_estimate: 93 },
+  { number: 73, batch: 3, slug: 'open-lcd-key-stream-deck', title_zh: "开源彩屏图标直播快捷键控台（StreamKey LCD）", title_en: "StreamKey LCD: 6-Key Color IPS Icon Macro Stream Deck", category: 'hybrid', difficulty: 4, cost_estimate: 145 },
+  { number: 74, batch: 3, slug: 'ambient-rgbic-tv-monitor-backlight', title_zh: "屏幕色彩同步 RGBIC 氛围背光灯控系统（BiasSync TV）", title_en: "BiasSync TV: Screen-Synced RGBIC Monitor & TV Ambient Backlight Kit", category: 'hybrid', difficulty: 4, cost_estimate: 207 },
+  { number: 75, batch: 3, slug: 'pan-tilt-ai-tracking-webcam-gimbal', title_zh: "AI 人脸追踪双轴桌面云台摄像头座（TrackCam AI）", title_en: "TrackCam AI: 2-Axis Pan-Tilt AI Auto-Tracking Desk Webcam Gimbal", category: 'hybrid', difficulty: 5, cost_estimate: 262 },
+  { number: 76, batch: 3, slug: 'open-esp32-retro-handheld-console', title_zh: "复古竖版开源掌上游戏机（PocketBit Retro）", title_en: "PocketBit Retro: Open-Source Vertical Pocket Retro Handheld Console (ESP32-S3)", category: 'hybrid', difficulty: 5, cost_estimate: 178 },
+  { number: 77, batch: 3, slug: 'wireless-smart-meat-bbq-thermometer', title_zh: "无线双探针智能烤肉烹饪温度计底座（RoastProbe BLE）", title_en: "RoastProbe BLE: Wireless Dual-Probe Smart Meat & BBQ Thermometer Hub", category: 'hybrid', difficulty: 4, cost_estimate: 221 },
+  { number: 78, batch: 3, slug: 'pocket-bluetooth-thermal-label-printer', title_zh: "口袋蓝牙无线热敏标签打印机（LabelSnap BT）", title_en: "LabelSnap BT: Pocket Wireless Bluetooth Thermal Label & QR Maker", category: 'hybrid', difficulty: 5, cost_estimate: 262 },
+  { number: 79, batch: 3, slug: 'studio-usb-condenser-mic-shockmount', title_zh: "桌面 USB 广播级电容麦克风与防震架（QuadMic USB）", title_en: "QuadMic USB: Studio USB-C Condenser Streaming Microphone with Tap-to-Mute & Shockmount", category: 'hybrid', difficulty: 4, cost_estimate: 378 },
+  { number: 80, batch: 3, slug: 'digital-portable-tire-pressure-inflator-gauge', title_zh: "无线数显定压停机胎压表与充气控制器（AirGauge Tire）", title_en: "AirGauge Tire: Digital Auto-Shutoff Portable Tire Pressure Gauge & Inflator Controller", category: 'hybrid', difficulty: 5, cost_estimate: 411 },
+  { number: 81, batch: 3, slug: 'matter-wifi-energy-monitoring-plug', title_zh: "自托管多路 DC/USB-PD 电量计量智能排插（SmartPlug Meter）", title_en: "SmartPlug Meter: Self-Hosted Multi-Channel USB-PD/DC Energy Monitoring Smart Strip", category: 'online-service', difficulty: 4, cost_estimate: 194 },
+  { number: 82, batch: 3, slug: 'wifi-water-leak-freeze-detector-hub', title_zh: "自托管厨卫漏水与低温防冻传感告警系统（AquaGuard Hub）", title_en: "AquaGuard Hub: Self-Hosted Wi-Fi Water Leak & Pipe Freeze Detector System", category: 'online-service', difficulty: 4, cost_estimate: 158 },
+  { number: 83, batch: 3, slug: 'open-smart-dial-thermostat-hub', title_zh: "开源旋钮圆形屏智能温控器（HaloThermostat）", title_en: "HaloThermostat: Open-Source Rotary-Bezel Smart Wall Thermostat & Comfort Hub", category: 'online-service', difficulty: 5, cost_estimate: 866 },
+  { number: 84, batch: 3, slug: 'wifi-touch-cloud-digital-photo-frame', title_zh: "零订阅家庭 Wi-Fi 云端电子相框（MemoFrame WiFi）", title_en: "MemoFrame WiFi: Zero-Subscription Self-Hosted Family Wi-Fi Digital Photo Frame", category: 'online-service', difficulty: 4, cost_estimate: 497 },
+  { number: 85, batch: 3, slug: 'local-privacy-baby-pet-monitor', title_zh: "零云端局域网隐私母婴与宠物看护仪（NurseryGuard Local）", title_en: "NurseryGuard Local: Zero-Cloud LAN Privacy Baby & Pet Video/Cry Monitor", category: 'online-service', difficulty: 4, cost_estimate: 342 },
+  { number: 86, batch: 3, slug: 'smart-desktop-gan-charging-hub-monitor', title_zh: "桌面 4 口智能 USB-C 功率分配与监控充电站（DockPower 140）", title_en: "DockPower 140: Smart 4-Port Desktop USB-C PD Charging Station & Telemetry Hub", category: 'online-service', difficulty: 5, cost_estimate: 417 },
+  { number: 87, batch: 3, slug: 'active-fan-laptop-cooling-riser', title_zh: "折叠主动双风扇笔记本散热增高架（AeroCool Stand）", title_en: "AeroCool Stand: Foldable 6-Angle Laptop Riser with Dual 80mm Fan Plenum", category: '3d-print', difficulty: 3, cost_estimate: 122 },
+  { number: 88, batch: 3, slug: 'magsafe-car-vent-dash-gimbal-mount', title_zh: "锁扣式 MagSafe 车载出风口与中控磁吸支架（MagVent Pro）", title_en: "MagVent Pro: Locking-Hook MagSafe Car Vent & Dashboard Ball-Joint Phone Mount", category: '3d-print', difficulty: 2, cost_estimate: 48 },
+  { number: 89, batch: 3, slug: 'dual-game-controller-headset-dock', title_zh: "双游戏手柄与头戴耳机一体化充电展示座（DualCharge Rig）", title_en: "DualCharge Rig: Dual Gamepad & Gaming Headset Desktop Charging Tower", category: '3d-print', difficulty: 2, cost_estimate: 210 },
+  { number: 90, batch: 3, slug: 'rugged-airtag-bike-collar-luggage-mounts', title_zh: "防丢器四合一隐蔽固定装甲套装（TagArmor Pack）", title_en: "TagArmor Pack: 4-in-1 Rugged Tracker Mount Kit (Bike, Pet Collar, Luggage, Magnetic)", category: '3d-print', difficulty: 2, cost_estimate: 35 },
+  { number: 91, batch: 3, slug: 'modular-underdesk-power-strip-cable-tray', title_zh: "模块化免打孔桌下排插与电源砖理线笼（BrickTidy Dock）", title_en: "BrickTidy Dock: Modular No-Drill Under-Desk Power Strip & Brick Management System", category: '3d-print', difficulty: 2, cost_estimate: 101 },
+  { number: 92, batch: 3, slug: 'wireless-earbuds-watch-travel-charging-valet', title_zh: "口袋折叠三合一差旅无线充电立架（EarPod Valet）", title_en: "EarPod Valet: Pocket Fold-Flat 3-in-1 Phone, Watch & Earbuds Travel Charging Stand", category: '3d-print', difficulty: 2, cost_estimate: 228 },
+  { number: 93, batch: 3, slug: 'desktop-studio-monitor-speaker-stands', title_zh: "15° 声学避震桌面监听音箱支架对（AcoustiTilt Pair）", title_en: "AcoustiTilt Pair: 15-Degree Acoustic Isolation Desktop Studio Monitor Speaker Stands", category: '3d-print', difficulty: 2, cost_estimate: 57 },
+  { number: 94, batch: 3, slug: 'sculpted-audiophile-headphone-amp-stand', title_zh: "雕塑感护头梁头戴耳机与耳放收纳支架（Headphone Arch）", title_en: "Headphone Arch: Contoured Headband-Saving Over-Ear Headphone & DAC Stand", category: '3d-print', difficulty: 2, cost_estimate: 40 },
+  { number: 95, batch: 3, slug: 'vertical-laptop-usbc-hub-dock-tower', title_zh: "立式双槽笔记本与 USB-C 扩展坞集成塔（DeskHub Tower）", title_en: "DeskHub Tower: Weighted Vertical Dual-Laptop & USB-C Hub Integration Dock", category: '3d-print', difficulty: 2, cost_estimate: 198 },
+  { number: 96, batch: 3, slug: 'modular-smartphone-vlog-cage-ringlight-mount', title_zh: "模块化手机电影摄影提笼与补光支架（CamRing Rig）", title_en: "CamRing Rig: Modular Dual-Handle Smartphone Cinema Vlog Cage & Accessory Mount", category: '3d-print', difficulty: 3, cost_estimate: 130 },
+  { number: 97, batch: 3, slug: 'low-profile-articulated-mic-webcam-boom-arm', title_zh: "低矮隐藏走线广播麦克风与摄像头悬臂架（BoomArm Studio）", title_en: "BoomArm Studio: Low-Profile Articulated Mic & Webcam Desk Boom Arm", category: 'mechanical', difficulty: 4, cost_estimate: 415 },
+  { number: 98, batch: 3, slug: 'mechanical-keyboard-switch-lubing-tester-station', title_zh: "机械键盘九轴试轴与 24 位润轴精密机械工作台（SwitchLab 9）", title_en: "SwitchLab 9: Mechanical Keyboard 9-Switch Tester, Dual Opener & 24-Slot Lubing Station", category: 'mechanical', difficulty: 3, cost_estimate: 59 },
+  { number: 99, batch: 3, slug: 'cinema-camera-lens-geared-follow-focus', title_zh: "电影镜头 0.8 模数行星齿轮跟焦器（FollowFocus Gear）", title_en: "FollowFocus Gear: 0.8-Mod Cinema Camera Lens Geared Follow Focus with A/B Hard Stops", category: 'mechanical', difficulty: 4, cost_estimate: 117 },
+  { number: 100, batch: 3, slug: 'counterbalanced-tablet-portable-monitor-stand', title_zh: "齿轮阻尼平板与便携显示器悬臂支架（VesaTilt Arm）", title_en: "VesaTilt Arm: Geared Friction-Clutch Cantilever Stand for Tablets & Portable Monitors", category: 'mechanical', difficulty: 4, cost_estimate: 490 },
+  { number: 101, batch: 3, slug: 'manual-gear-vinyl-record-cleaner-stand', title_zh: "手摇行星齿轮黑胶唱片湿洗机与晾干架（VinylSpin Clean）", title_en: "VinylSpin Clean: Hand-Cranked Geared Vinyl Record Wet-Washer & Folding Drying Rack", category: 'mechanical', difficulty: 4, cost_estimate: 385 },
+  { number: 102, batch: 3, slug: 'ergonomic-plush-tablet-ereader-pillow-stand', title_zh: "人体工学三视角平板与电子书靠枕支架（PillowTab Stand）", title_en: "PillowTab Stand: Ergonomic 3-Angle Plush Tablet, Kindle & Switch Lap Pillow Stand", category: 'plush', difficulty: 2, cost_estimate: 82 },
+  { number: 103, batch: 3, slug: 'padded-handheld-console-travel-pouch', title_zh: "绗缝加厚掌机防撞便携保护软包（DeckCozy Sleeve）", title_en: "DeckCozy Sleeve: Quilted Padded Travel Plush Pouch for Switch & Retro Handhelds", category: 'plush', difficulty: 3, cost_estimate: 64 },
+  { number: 104, batch: 3, slug: 'plush-tech-cable-charger-organizer-roll', title_zh: "蓬松云朵差旅数码充电与线材收纳卷（CableBuddy Roll）", title_en: "CableBuddy Roll: Padded Plush Tech Travel Cable, GaN Charger & Earbuds Organizer Roll", category: 'plush', difficulty: 2, cost_estimate: 70 },
 ];
 
 // Supplemental real-cost BOM breakdowns for JLCPCB/LCSC part-only BOMs (sourced from each project's REPORT.md)
@@ -374,16 +378,6 @@ function parseBomFromCsv(slug, csvPath) {
       continue;
     }
 
-    // #13 & #14 papercraft
-    if (hdr[0] === '项目') {
-      const is13 = hdr[1] === '类别';
-      const name = is13 ? `${r[2]} (${r[3]})`.slice(0, 115) : `${r[1]} (${r[2]})`.slice(0, 115);
-      const qty = Math.max(0.01, numVal(is13 ? r[4] : r[3], 1));
-      const unit = (is13 ? r[5] : r[4] || 'pcs').slice(0, 20);
-      const up = Math.max(0, numVal(is13 ? r[6] : r[5], 0));
-      if (up > 0) items.push({ name_zh: name, name_en: name, qty, unit, unit_price: up });
-      continue;
-    }
 
     // #19: category,designator,part_name,spec,...,qty,unit_price_cny_100,...
     if (hdr[0] === 'category' && hdr[2] === 'part_name') {
@@ -445,7 +439,7 @@ function pickModels(projDir) {
     .map((n) => path.join(modelsRoot, n))
     .filter((f) => fs.statSync(f).isFile() && fs.statSync(f).size <= 25_000_000);
   const topGlbs = topFiles.filter((f) => f.toLowerCase().endsWith('.glb'));
-  const preferredGlbOrder = ['assembly.glb', 'model.glb', 'draped.glb', 'model_inflated.glb', 'CG11.glb', 'dragon_boat.glb', 'Aether_13.glb', 'Creative_Guild_14.glb'];
+  const preferredGlbOrder = ['assembly.glb', 'model.glb', 'draped.glb', 'model_inflated.glb'];
   let glb = null;
   for (const pref of preferredGlbOrder) {
     const hit = topGlbs.find((f) => path.basename(f) === pref);
@@ -498,8 +492,8 @@ function pickDeliverableFiles(projDir, excludePaths) {
   // Category-relevant key deliverables
   addFirst((f) => /gerber.*\.zip$/i.test(f));
   addFirst((f) => /schematic\.pdf$/i.test(f) || /family_board\.pdf$/i.test(f));
-  addFirst((f) => /papercraft_a4_color\.pdf$/i.test(f) || /patterns_a4_1to1\.pdf$/i.test(f));
-  addFirst((f) => /papercraft_a4_coloring\.pdf$/i.test(f) || /patterns_aama\.dxf$/i.test(f));
+  addFirst((f) => /patterns_a4_1to1\.pdf$/i.test(f));
+  addFirst((f) => /patterns_aama\.dxf$/i.test(f));
   addFirst((f) => /parts\.3mf$/i.test(f));
   addFirst((f) => /\.pdf$/i.test(f));
   addFirst((f) => /\.dxf$/i.test(f));
@@ -560,17 +554,6 @@ function buildPhases(entry, projDir, uploadedAssets) {
         { title_zh: '100% 实际大小打印并校验标尺', title_en: 'Print at 100% scale & check ruler', body_zh: '打印 A4 1:1 纸样（关闭缩放），实测页底 100 mm 校准尺误差 ≤ 0.5 mm 后再裁布。', body_en: 'Print the 1:1 A4 pattern at 100% scale (no fit-to-page) and verify the 100 mm calibration bar before cutting fabric.' },
         { title_zh: '按毛向排料裁剪与对位标记', title_en: 'Cut along nap direction & notch marks', body_zh: '严格沿纸格箭头标注的毛绒顺毛方向排版裁剪，保留 5–7 mm 缝份并标注对位刀口。', body_en: 'Align pattern grain/nap arrows on plush fleece before cutting, preserving seam allowances and alignment notches.' },
         { title_zh: '车缝拼合、翻面与定型', title_en: 'Sew, turn right-side out & finish', body_zh: '参照 docs/assembly-guide.md 与缝制步骤图依次车缝合片、留返口翻面、填充或缝合软魔术贴。', body_en: 'Follow docs/assembly-guide.md and the sewing step diagram to stitch panels, turn out, stuff or attach low-profile Velcro.' },
-      ],
-    },
-    'papercraft': {
-      design: ['完成低多边形立体结构建模与视觉分色贴图，提供可交互 3D GLB 预览。', 'Completed low-poly 3D structural design and color mapping with interactive GLB preview.'],
-      prototype: ['完成刚体 0 重叠展平、山/谷折线区分与全套编号粘接舌片拓扑校验。', 'Verified zero-overlap rigid unfolding, mountain/valley fold markings, and numbered glue-tab pairing.'],
-      manufacturing: ['交付 300 DPI A4 全彩直打版与黑白亲子涂色版双 PDF，适配 160–200 g/m² 哑光白卡纸。', 'Provides 300 DPI A4 full-color and black-and-white coloring PDFs tailored for 160–200 gsm matte cardstock.'],
-      product: ['完整 MIT 开源立体纸模套件，含单页拼装图与低成本材料清单（约 ¥6–¥8）。', 'Complete MIT 3D papercraft kit with assembly chart and low-cost material list (~6–8 CNY).'],
-      assembly: [
-        { title_zh: '100% 原比例打印卡纸', title_en: 'Print on 180 gsm cardstock at 100%', body_zh: '选用 160–200 g/m² A4 哑光白卡纸，按实际大小单面打印全彩版或涂色版，核对 50 mm 校准尺。', body_en: 'Print color or coloring pages single-sided at 100% scale on 160–200 gsm matte cardstock and check the 50 mm scale bar.' },
-        { title_zh: '压痕折线与精细裁剪', title_en: 'Score fold lines & cut cleanly', body_zh: '用直尺配合无墨圆珠笔沿虚线（山折）和点划线（谷折）预压折痕，再沿实线轮廓裁剪。', body_en: 'Pre-score mountain (dashed) and valley (dash-dot) lines with a ruler and stylus before cutting solid outer lines.' },
-        { title_zh: '按编号粘接舌片拼装', title_en: 'Glue matching numbered tabs', body_zh: '使用白乳胶薄涂舌片，按 docs/assembly-guide.md 顺序逐组粘合对应编号并静置定型。', body_en: 'Apply thin PVA white glue to numbered tabs and join matching pairs step-by-step per docs/assembly-guide.md.' },
       ],
     },
     'electronics': {
@@ -977,6 +960,7 @@ async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
   for (const { entry, manifestDir, projDir: explicitProjDir } of items) {
     const slug = entry.slug;
     if (!slug) throw new Error('Each engineering sync entry must specify "slug"');
+    if (entry.category) assertAllowedCategory(entry.category, `--sync-engineering ${slug}`);
     const projDir = explicitProjDir || (fs.existsSync(path.join(PROJECTS_DIR, slug)) ? path.join(PROJECTS_DIR, slug) : manifestDir);
     const baseDirs = [manifestDir, projDir, path.join(projDir, 'hardware'), path.join(projDir, 'docs')];
 
@@ -1116,6 +1100,7 @@ async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
       if ((!titleZh && !titleEn) || !category) {
         throw new Error(`Project "${slug}" does not exist on server yet; provide title_zh/title_en and category or ingest base project first.`);
       }
+      assertAllowedCategory(category, `--sync-engineering ${slug}`);
       const upserted = await mcpCall('upsert_project', {
         slug,
         ...(titleZh ? { title_zh: titleZh } : {}),
@@ -1182,24 +1167,69 @@ async function main() {
     const allProjects = [];
     let offset = 0;
     let total = 0;
-    let counts = null;
     while (true) {
       const page = await mcpCall('list_projects', { limit: 100, offset }, '');
       total = page.total;
-      counts = page.counts;
       const batch = page.projects || [];
       allProjects.push(...batch);
       if (batch.length < 100 || allProjects.length >= total) break;
       offset += batch.length;
     }
+    const restRes = await fetch(`${API_URL}/api/projects?limit=1`);
+    if (!restRes.ok) throw new Error(`GET /api/projects?limit=1 failed with HTTP ${restRes.status}`);
+    const restJson = await restRes.json();
+    const counts = restJson.counts || {};
+    const countKeys = Object.keys(counts).sort();
+    const expectedCountKeys = [...ALLOWED_CATEGORIES].sort();
+    const expectedCounts = Object.fromEntries(expectedCountKeys.map((k) => [k, 0]));
+    for (const entry of CATALOG) expectedCounts[entry.category] = (expectedCounts[entry.category] || 0) + 1;
+
     const slugs = new Set(allProjects.map((p) => p.slug));
     const expected = new Set(CATALOG.map((c) => c.slug));
     const missing = [...expected].filter((s) => !slugs.has(s));
     const extra = [...slugs].filter((s) => !expected.has(s));
     const samplesLeft = LEGACY_SAMPLE_SLUGS.filter((s) => slugs.has(s));
-    const summary = { total, fetched: allProjects.length, unique: slugs.size, expected: CATALOG.length, missing, extra, samplesLeft, counts };
+    const disallowedCategoriesInProjects = [...new Set(allProjects.map((p) => p.category).filter((c) => !ALLOWED_CATEGORIES.has(c)))];
+    const disallowedCountKeys = countKeys.filter((k) => !ALLOWED_CATEGORIES.has(k));
+    const papercraftCount = allProjects.filter((p) => p.category === 'papercraft').length;
+    const papercraftInCounts = Object.hasOwn(counts, 'papercraft');
+    const countsMatch =
+      countKeys.length === expectedCountKeys.length &&
+      expectedCountKeys.every((k) => counts[k] === expectedCounts[k]);
+
+    const summary = {
+      total,
+      restTotal: restJson.total,
+      fetched: allProjects.length,
+      unique: slugs.size,
+      expected: CATALOG.length,
+      missing,
+      extra,
+      samplesLeft,
+      papercraftCount,
+      papercraftInCounts,
+      disallowedCategoriesInProjects,
+      disallowedCountKeys,
+      counts,
+      expectedCounts,
+      countsMatch,
+    };
     console.log(JSON.stringify(summary, null, 2));
-    if (total !== CATALOG.length || slugs.size !== CATALOG.length || missing.length || extra.length || samplesLeft.length) process.exit(1);
+    if (
+      total !== CATALOG.length ||
+      restJson.total !== CATALOG.length ||
+      slugs.size !== CATALOG.length ||
+      missing.length ||
+      extra.length ||
+      samplesLeft.length ||
+      papercraftCount !== 0 ||
+      papercraftInCounts ||
+      disallowedCategoriesInProjects.length ||
+      disallowedCountKeys.length ||
+      !countsMatch
+    ) {
+      process.exit(1);
+    }
     return;
   }
 
@@ -1248,6 +1278,7 @@ async function main() {
   const results = [];
 
   for (const entry of targets) {
+    assertAllowedCategory(entry.category, `catalog ${entry.slug}`);
     const projDir = path.join(PROJECTS_DIR, entry.slug);
     if (!fs.existsSync(projDir)) throw new Error(`Missing project dir: ${projDir}`);
 
@@ -1352,3 +1383,4 @@ main().catch((err) => {
   console.error('INGEST ERROR:', err?.message || err);
   process.exit(1);
 });
+
