@@ -140,7 +140,7 @@
   ],
   "pin_check": [
     {
-      "group": "00-HOLD · U1 RF Keepout Conflict (6 Pins)",
+      "group": "00-HOLD · U1 RF 禁区 (6)",
       "endpoint": "U1 (B.Cu)",
       "pin": "14",
       "signal": "USB_DP",
@@ -148,7 +148,7 @@
       "note_en": "[RF KEEPOUT HOLD] Pad center falls inside ESP32_ANTENNA_KEEPOUT (X 10.50–18.00, Y 25.50–44.50 mm) — DO NOT FAB/POWER. XY (10.55, 26.4) mm (B.Cu) · intent GPIO20 · seg=0/via=0. Re-verify WROOM footprint & native DRC. Status: HOLD."
     },
     {
-      "group": "00-HOLD · U1 RF Keepout Conflict (6 Pins)",
+      "group": "00-HOLD · U1 RF 禁区 (6)",
       "endpoint": "U1 (B.Cu)",
       "pin": "15",
       "signal": "PWR_SENSE",
@@ -156,7 +156,7 @@
       "note_en": "[RF KEEPOUT HOLD] Pad center falls inside ESP32_ANTENNA_KEEPOUT (X 10.50–18.00, Y 25.50–44.50 mm) — DO NOT FAB/POWER. XY (11.65, 26.4) mm (B.Cu) · intent GPIO9 · seg=0/via=0. Re-verify WROOM footprint & native DRC. Status: HOLD."
     },
     {
-      "group": "00-HOLD · U1 RF Keepout Conflict (6 Pins)",
+      "group": "00-HOLD · U1 RF 禁区 (6)",
       "endpoint": "U1 (B.Cu)",
       "pin": "16",
       "signal": "LCD_CS",
@@ -164,7 +164,7 @@
       "note_en": "[RF KEEPOUT HOLD] Pad center falls inside ESP32_ANTENNA_KEEPOUT (X 10.50–18.00, Y 25.50–44.50 mm) — DO NOT FAB/POWER. XY (12.75, 26.4) mm (B.Cu) · intent GPIO10 · seg=1/via=1. Re-verify WROOM footprint & native DRC. Status: HOLD."
     },
     {
-      "group": "00-HOLD · U1 RF Keepout Conflict (6 Pins)",
+      "group": "00-HOLD · U1 RF 禁区 (6)",
       "endpoint": "U1 (B.Cu)",
       "pin": "17",
       "signal": "LCD_MOSI",
@@ -172,7 +172,7 @@
       "note_en": "[RF KEEPOUT HOLD] Pad center falls inside ESP32_ANTENNA_KEEPOUT (X 10.50–18.00, Y 25.50–44.50 mm) — DO NOT FAB/POWER. XY (12.75, 43.6) mm (B.Cu) · intent GPIO11 · seg=1/via=1. Re-verify WROOM footprint & native DRC. Status: HOLD."
     },
     {
-      "group": "00-HOLD · U1 RF Keepout Conflict (6 Pins)",
+      "group": "00-HOLD · U1 RF 禁区 (6)",
       "endpoint": "U1 (B.Cu)",
       "pin": "18",
       "signal": "LCD_SCLK",
@@ -180,7 +180,7 @@
       "note_en": "[RF KEEPOUT HOLD] Pad center falls inside ESP32_ANTENNA_KEEPOUT (X 10.50–18.00, Y 25.50–44.50 mm) — DO NOT FAB/POWER. XY (11.65, 43.6) mm (B.Cu) · intent GPIO12 · seg=1/via=1. Re-verify WROOM footprint & native DRC. Status: HOLD."
     },
     {
-      "group": "00-HOLD · U1 RF Keepout Conflict (6 Pins)",
+      "group": "00-HOLD · U1 RF 禁区 (6)",
       "endpoint": "U1 (B.Cu)",
       "pin": "19",
       "signal": "LCD_DC",
@@ -188,7 +188,7 @@
       "note_en": "[RF KEEPOUT HOLD] Pad center falls inside ESP32_ANTENNA_KEEPOUT (X 10.50–18.00, Y 25.50–44.50 mm) — DO NOT FAB/POWER. XY (10.55, 43.6) mm (B.Cu) · intent GPIO13 · seg=1/via=1. Re-verify WROOM footprint & native DRC. Status: HOLD."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "1",
       "signal": "GND",
@@ -196,7 +196,7 @@
       "note_en": "XY (-3.75, 26.4) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on U1.1 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "2",
       "signal": "+3V3",
@@ -204,7 +204,7 @@
       "note_en": "XY (-2.65, 26.4) mm (B.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on U1.2 (net +3V3) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "3",
       "signal": "ESP_EN",
@@ -212,7 +212,7 @@
       "note_en": "XY (-1.55, 26.4) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.3 (net ESP_EN) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "4",
       "signal": "I2S_BCLK",
@@ -220,7 +220,7 @@
       "note_en": "XY (-0.45, 26.4) mm (B.Cu) · intent GPIO4 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.4 (net I2S_BCLK) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "5",
       "signal": "I2S_LRCK",
@@ -228,7 +228,7 @@
       "note_en": "XY (0.65, 26.4) mm (B.Cu) · intent GPIO5 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.5 (net I2S_LRCK) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "6",
       "signal": "I2S_DOUT",
@@ -236,7 +236,7 @@
       "note_en": "XY (1.75, 26.4) mm (B.Cu) · intent GPIO6 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.6 (net I2S_DOUT) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "7",
       "signal": "HP_DET",
@@ -244,7 +244,7 @@
       "note_en": "XY (2.85, 26.4) mm (B.Cu) · intent GPIO7 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.7 (net HP_DET) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "8",
       "signal": "LED_STAT",
@@ -252,7 +252,7 @@
       "note_en": "XY (3.95, 26.4) mm (B.Cu) · intent GPIO15 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.8 (net LED_STAT) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "9",
       "signal": "UART_TX",
@@ -260,7 +260,7 @@
       "note_en": "XY (5.05, 26.4) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.9 (net UART_TX) before power-on; E3 review 100-ohm GND load. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "10",
       "signal": "UART_RX",
@@ -268,7 +268,7 @@
       "note_en": "XY (6.15, 26.4) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.10 (net UART_RX) before power-on; E3 review 100-ohm GND load. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "11",
       "signal": "BTN_INT",
@@ -276,7 +276,7 @@
       "note_en": "XY (7.25, 26.4) mm (B.Cu) · intent GPIO18 · seg=2/via=1. Verify datasheet pinout, continuity & isolation on U1.11 (net BTN_INT) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "12",
       "signal": "BAT_ADC",
@@ -284,7 +284,7 @@
       "note_en": "XY (8.35, 26.4) mm (B.Cu) · intent GPIO8 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.12 (net BAT_ADC) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "13",
       "signal": "USB_DN",
@@ -292,7 +292,7 @@
       "note_en": "XY (9.45, 26.4) mm (B.Cu) · intent GPIO19 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.13 (net USB_DN) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "20",
       "signal": "LCD_RST",
@@ -300,7 +300,7 @@
       "note_en": "XY (9.45, 43.6) mm (B.Cu) · intent GPIO14 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on U1.20 (net LCD_RST) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "21",
       "signal": "LCD_BL_PWM",
@@ -308,7 +308,7 @@
       "note_en": "XY (8.35, 43.6) mm (B.Cu) · intent GPIO21 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on U1.21 (net LCD_BL_PWM) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "22",
       "signal": "I2C_SDA",
@@ -316,7 +316,7 @@
       "note_en": "XY (7.25, 43.6) mm (B.Cu) · intent GPIO47 · seg=2/via=1. Verify datasheet pinout, continuity & isolation on U1.22 (net I2C_SDA) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "23",
       "signal": "I2C_SCL",
@@ -324,7 +324,7 @@
       "note_en": "XY (6.15, 43.6) mm (B.Cu) · intent GPIO48 · seg=2/via=1. Verify datasheet pinout, continuity & isolation on U1.23 (net I2C_SCL) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "24",
       "signal": "ESP_BOOT",
@@ -332,7 +332,7 @@
       "note_en": "XY (5.05, 43.6) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.24 (net ESP_BOOT) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "25",
       "signal": "SD_CLK",
@@ -340,7 +340,7 @@
       "note_en": "XY (3.95, 43.6) mm (B.Cu) · intent GPIO38 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.25 (net SD_CLK) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "26",
       "signal": "SD_MOSI",
@@ -348,7 +348,7 @@
       "note_en": "XY (2.85, 43.6) mm (B.Cu) · intent GPIO39 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.26 (net SD_MOSI) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "27",
       "signal": "SD_MISO",
@@ -356,7 +356,7 @@
       "note_en": "XY (1.75, 43.6) mm (B.Cu) · intent GPIO40 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.27 (net SD_MISO) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "28",
       "signal": "SD_CS",
@@ -364,7 +364,7 @@
       "note_en": "XY (0.65, 43.6) mm (B.Cu) · intent GPIO41 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.28 (net SD_CS) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "29",
       "signal": "VOL_A",
@@ -372,7 +372,7 @@
       "note_en": "XY (-0.45, 43.6) mm (B.Cu) · intent GPIO1 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.29 (net VOL_A) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "group": "U1 ESP32-S3 Core/IO",
       "endpoint": "U1 (B.Cu)",
       "pin": "30",
       "signal": "VOL_B",
@@ -380,7 +380,7 @@
       "note_en": "XY (-1.55, 43.6) mm (B.Cu) · intent GPIO2 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.30 (net VOL_B) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "group": "J_LCD 18P IPS FPC",
       "endpoint": "J_LCD (F.Cu)",
       "pin": "1",
       "signal": "GND",
@@ -388,7 +388,7 @@
       "note_en": "XY (-4.25, -4.9) mm (F.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_LCD.1 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "group": "J_LCD 18P IPS FPC",
       "endpoint": "J_LCD (F.Cu)",
       "pin": "2",
       "signal": "+3V3",
@@ -396,7 +396,7 @@
       "note_en": "XY (-3.75, -4.9) mm (F.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on J_LCD.2 (net +3V3) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "group": "J_LCD 18P IPS FPC",
       "endpoint": "J_LCD (F.Cu)",
       "pin": "3",
       "signal": "+3V3",
@@ -404,7 +404,7 @@
       "note_en": "XY (-3.25, -4.9) mm (F.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on J_LCD.3 (net +3V3) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "group": "J_LCD 18P IPS FPC",
       "endpoint": "J_LCD (F.Cu)",
       "pin": "4",
       "signal": "LCD_RST",
@@ -412,7 +412,7 @@
       "note_en": "XY (-2.75, -4.9) mm (F.Cu) · intent GPIO14 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_LCD.4 (net LCD_RST) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "group": "J_LCD 18P IPS FPC",
       "endpoint": "J_LCD (F.Cu)",
       "pin": "5",
       "signal": "LCD_CS",
@@ -420,7 +420,7 @@
       "note_en": "XY (-2.25, -4.9) mm (F.Cu) · intent GPIO10 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_LCD.5 (net LCD_CS) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "group": "J_LCD 18P IPS FPC",
       "endpoint": "J_LCD (F.Cu)",
       "pin": "6",
       "signal": "LCD_DC",
@@ -428,7 +428,7 @@
       "note_en": "XY (-1.75, -4.9) mm (F.Cu) · intent GPIO13 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_LCD.6 (net LCD_DC) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "group": "J_LCD 18P IPS FPC",
       "endpoint": "J_LCD (F.Cu)",
       "pin": "7",
       "signal": "LCD_SCLK",
@@ -436,7 +436,7 @@
       "note_en": "XY (-1.25, -4.9) mm (F.Cu) · intent GPIO12 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_LCD.7 (net LCD_SCLK) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "group": "J_LCD 18P IPS FPC",
       "endpoint": "J_LCD (F.Cu)",
       "pin": "8",
       "signal": "LCD_MOSI",
@@ -444,7 +444,7 @@
       "note_en": "XY (-0.75, -4.9) mm (F.Cu) · intent GPIO11 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_LCD.8 (net LCD_MOSI) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "group": "J_LCD 18P IPS FPC",
       "endpoint": "J_LCD (F.Cu)",
       "pin": "9",
       "signal": "GND",
@@ -452,7 +452,7 @@
       "note_en": "XY (-0.25, -4.9) mm (F.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_LCD.9 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "group": "J_LCD 18P IPS FPC",
       "endpoint": "J_LCD (F.Cu)",
       "pin": "10",
       "signal": "+3V3",
@@ -460,7 +460,7 @@
       "note_en": "XY (0.25, -4.9) mm (F.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on J_LCD.10 (net +3V3) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "group": "J_LCD 18P IPS FPC",
       "endpoint": "J_LCD (F.Cu)",
       "pin": "11",
       "signal": "LCD_BL_K",
@@ -468,7 +468,7 @@
       "note_en": "XY (0.75, -4.9) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_LCD.11 (net LCD_BL_K) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "group": "J_LCD 18P IPS FPC",
       "endpoint": "J_LCD (F.Cu)",
       "pin": "12",
       "signal": "GND",
@@ -476,7 +476,7 @@
       "note_en": "XY (1.25, -4.9) mm (F.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_LCD.12 (net GND) before power-on (Note: pins 12–18 all GND; M1 check ~0.65 mm projection overlap with IPS bottom). Status: HOLD/Pending."
     },
     {
-      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "group": "J_USB & F1 (USB-C)",
       "endpoint": "J_USB (B.Cu)",
       "pin": "A1",
       "signal": "GND",
@@ -484,7 +484,7 @@
       "note_en": "XY (-3.2, -48.0) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_USB.A1 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "group": "J_USB & F1 (USB-C)",
       "endpoint": "J_USB (B.Cu)",
       "pin": "A4",
       "signal": "VBUS_RAW",
@@ -492,7 +492,7 @@
       "note_en": "XY (-2.2, -48.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on J_USB.A4 (net VBUS_RAW) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "group": "J_USB & F1 (USB-C)",
       "endpoint": "J_USB (B.Cu)",
       "pin": "A5",
       "signal": "USB_CC1",
@@ -500,7 +500,7 @@
       "note_en": "XY (-1.2, -48.0) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_USB.A5 (net USB_CC1) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "group": "J_USB & F1 (USB-C)",
       "endpoint": "J_USB (B.Cu)",
       "pin": "A6",
       "signal": "USB_DP_RAW",
@@ -508,7 +508,7 @@
       "note_en": "XY (-0.4, -48.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on J_USB.A6 (net USB_DP_RAW) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "group": "J_USB & F1 (USB-C)",
       "endpoint": "J_USB (B.Cu)",
       "pin": "A7",
       "signal": "USB_DN_RAW",
@@ -516,7 +516,7 @@
       "note_en": "XY (0.4, -48.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on J_USB.A7 (net USB_DN_RAW) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "group": "J_USB & F1 (USB-C)",
       "endpoint": "J_USB (B.Cu)",
       "pin": "B5",
       "signal": "USB_CC2",
@@ -524,7 +524,7 @@
       "note_en": "XY (1.2, -48.0) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_USB.B5 (net USB_CC2) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "group": "J_USB & F1 (USB-C)",
       "endpoint": "J_USB (B.Cu)",
       "pin": "B4",
       "signal": "VBUS_RAW",
@@ -532,7 +532,7 @@
       "note_en": "XY (2.2, -48.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on J_USB.B4 (net VBUS_RAW) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "group": "J_USB & F1 (USB-C)",
       "endpoint": "J_USB (B.Cu)",
       "pin": "B1",
       "signal": "GND",
@@ -540,7 +540,7 @@
       "note_en": "XY (3.2, -48.0) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_USB.B1 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "group": "J_USB & F1 (USB-C)",
       "endpoint": "F1 (B.Cu)",
       "pin": "1",
       "signal": "VBUS_RAW",
@@ -548,7 +548,7 @@
       "note_en": "XY (5.4, -41.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on F1.1 (net VBUS_RAW) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "group": "J_USB & F1 (USB-C)",
       "endpoint": "F1 (B.Cu)",
       "pin": "2",
       "signal": "+5V_VBUS",
@@ -556,7 +556,7 @@
       "note_en": "XY (7.6, -41.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on F1.2 (net +5V_VBUS) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "J_BAT (B.Cu)",
       "pin": "1",
       "signal": "VBAT",
@@ -564,7 +564,7 @@
       "note_en": "XY (11.0, 10.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on J_BAT.1 (net VBAT) before power-on; E3 notice: 2P header lacks dedicated NTC pin — keep disconnected until protection approved. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "J_BAT (B.Cu)",
       "pin": "2",
       "signal": "GND",
@@ -572,7 +572,7 @@
       "note_en": "XY (13.0, 10.0) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_BAT.2 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "U2 (B.Cu)",
       "pin": "1",
       "signal": "+5V_VBUS",
@@ -580,7 +580,7 @@
       "note_en": "XY (-4.7, 11.905) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on U2.1 (net +5V_VBUS) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "U2 (B.Cu)",
       "pin": "2",
       "signal": "CHG_LED1",
@@ -588,7 +588,7 @@
       "note_en": "XY (-4.7, 10.635) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U2.2 (net CHG_LED1) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "U2 (B.Cu)",
       "pin": "3",
       "signal": "GND",
@@ -596,7 +596,7 @@
       "note_en": "XY (-4.7, 9.365) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on U2.3 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "U2 (B.Cu)",
       "pin": "5",
       "signal": "IP_KEY",
@@ -604,7 +604,7 @@
       "note_en": "XY (0.7, 8.095) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U2.5 (net IP_KEY) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "U2 (B.Cu)",
       "pin": "6",
       "signal": "VBAT",
@@ -612,7 +612,7 @@
       "note_en": "XY (0.7, 9.365) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on U2.6 (net VBAT) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "U2 (B.Cu)",
       "pin": "7",
       "signal": "IP_SW",
@@ -620,7 +620,7 @@
       "note_en": "XY (0.7, 10.635) mm (B.Cu) · seg=1/via=0. Verify datasheet pinout, continuity & isolation on U2.7 (net IP_SW) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "U2 (B.Cu)",
       "pin": "8",
       "signal": "+5V_SYS",
@@ -628,7 +628,7 @@
       "note_en": "XY (0.7, 11.905) mm (B.Cu) · seg=0/via=2. Verify datasheet pinout, continuity & isolation on U2.8 (net +5V_SYS) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "U3 (B.Cu)",
       "pin": "1",
       "signal": "+5V_SYS",
@@ -636,7 +636,7 @@
       "note_en": "XY (-19.2, 10.95) mm (B.Cu) · seg=0/via=2. Verify datasheet pinout, continuity & isolation on U3.1 (net +5V_SYS) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "U3 (B.Cu)",
       "pin": "2",
       "signal": "GND",
@@ -644,7 +644,7 @@
       "note_en": "XY (-19.2, 10.0) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on U3.2 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "U3 (B.Cu)",
       "pin": "3",
       "signal": "BUCK_SW",
@@ -652,7 +652,7 @@
       "note_en": "XY (-19.2, 9.05) mm (B.Cu) · seg=1/via=0. Verify datasheet pinout, continuity & isolation on U3.3 (net BUCK_SW) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "U3 (B.Cu)",
       "pin": "4",
       "signal": "+5V_SYS",
@@ -660,7 +660,7 @@
       "note_en": "XY (-16.8, 9.05) mm (B.Cu) · seg=0/via=2. Verify datasheet pinout, continuity & isolation on U3.4 (net +5V_SYS) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "group": "Power (J_BAT/U2/U3)",
       "endpoint": "U3 (B.Cu)",
       "pin": "5",
       "signal": "BUCK_FB",
@@ -668,7 +668,7 @@
       "note_en": "XY (-16.8, 10.95) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U3.5 (net BUCK_FB) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "group": "J_SD MicroSD SPI",
       "endpoint": "J_SD (B.Cu)",
       "pin": "2",
       "signal": "SD_CS",
@@ -676,7 +676,7 @@
       "note_en": "XY (12.95, -47.8) mm (B.Cu) · intent GPIO41 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_SD.2 (net SD_CS) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "group": "J_SD MicroSD SPI",
       "endpoint": "J_SD (B.Cu)",
       "pin": "3",
       "signal": "SD_MOSI",
@@ -684,7 +684,7 @@
       "note_en": "XY (14.05, -47.8) mm (B.Cu) · intent GPIO39 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_SD.3 (net SD_MOSI) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "group": "J_SD MicroSD SPI",
       "endpoint": "J_SD (B.Cu)",
       "pin": "4",
       "signal": "+3V3",
@@ -692,7 +692,7 @@
       "note_en": "XY (15.15, -47.8) mm (B.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on J_SD.4 (net +3V3) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "group": "J_SD MicroSD SPI",
       "endpoint": "J_SD (B.Cu)",
       "pin": "5",
       "signal": "SD_CLK",
@@ -700,7 +700,7 @@
       "note_en": "XY (16.25, -47.8) mm (B.Cu) · intent GPIO38 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_SD.5 (net SD_CLK) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "group": "J_SD MicroSD SPI",
       "endpoint": "J_SD (B.Cu)",
       "pin": "6",
       "signal": "GND",
@@ -708,7 +708,7 @@
       "note_en": "XY (17.35, -47.8) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_SD.6 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "group": "J_SD MicroSD SPI",
       "endpoint": "J_SD (B.Cu)",
       "pin": "7",
       "signal": "SD_MISO",
@@ -716,7 +716,7 @@
       "note_en": "XY (18.45, -47.8) mm (B.Cu) · intent GPIO40 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_SD.7 (net SD_MISO) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "group": "J_SD MicroSD SPI",
       "endpoint": "J_SD (B.Cu)",
       "pin": "CD",
       "signal": "SD_CD",
@@ -724,7 +724,7 @@
       "note_en": "XY (20.65, -47.8) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_SD.CD (net SD_CD) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "J_AUDIO (B.Cu)",
       "pin": "1",
       "signal": "GND",
@@ -732,7 +732,7 @@
       "note_en": "XY (-20.4, -40.1) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_AUDIO.1 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "J_AUDIO (B.Cu)",
       "pin": "2",
       "signal": "HP_L",
@@ -740,7 +740,7 @@
       "note_en": "XY (-15.6, -42.1) mm (B.Cu) · seg=1/via=0. Verify datasheet pinout, continuity & isolation on J_AUDIO.2 (net HP_L) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "J_AUDIO (B.Cu)",
       "pin": "3",
       "signal": "HP_R",
@@ -748,7 +748,7 @@
       "note_en": "XY (-15.6, -45.1) mm (B.Cu) · seg=1/via=0. Verify datasheet pinout, continuity & isolation on J_AUDIO.3 (net HP_R) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "J_AUDIO (B.Cu)",
       "pin": "4",
       "signal": "HP_DET",
@@ -756,7 +756,7 @@
       "note_en": "XY (-20.4, -45.1) mm (B.Cu) · intent GPIO7 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_AUDIO.4 (net HP_DET) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "J_SPK (F.Cu)",
       "pin": "1",
       "signal": "SPK_P",
@@ -764,7 +764,7 @@
       "note_en": "XY (20.975, -43.1) mm (F.Cu) · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_SPK.1 (net SPK_P) before power-on; [M2 CLEARANCE HOLD] Concentric with speaker seal (21.6, -43.1), only 1.50 mm nominal clearance above PCB. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "J_SPK (F.Cu)",
       "pin": "2",
       "signal": "SPK_N",
@@ -772,7 +772,7 @@
       "note_en": "XY (22.225, -43.1) mm (F.Cu) · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_SPK.2 (net SPK_N) before power-on; [M2 CLEARANCE HOLD] Concentric with speaker seal (21.6, -43.1), only 1.50 mm nominal clearance above PCB. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U4 (B.Cu)",
       "pin": "1",
       "signal": "I2S_DOUT",
@@ -780,7 +780,7 @@
       "note_en": "XY (25.0, -40.6) mm (B.Cu) · intent GPIO6 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U4.1 (net I2S_DOUT) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U4 (B.Cu)",
       "pin": "2",
       "signal": "GND",
@@ -788,7 +788,7 @@
       "note_en": "XY (25.0, -41.0) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on U4.2 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U4 (B.Cu)",
       "pin": "4",
       "signal": "AMP_SD",
@@ -796,7 +796,7 @@
       "note_en": "XY (25.0, -41.8) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U4.4 (net AMP_SD) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U4 (B.Cu)",
       "pin": "7",
       "signal": "+5V_SYS",
@@ -804,7 +804,7 @@
       "note_en": "XY (25.0, -43.0) mm (B.Cu) · seg=0/via=2. Verify datasheet pinout, continuity & isolation on U4.7 (net +5V_SYS) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U4 (B.Cu)",
       "pin": "9",
       "signal": "SPK_P",
@@ -812,7 +812,7 @@
       "note_en": "XY (28.0, -43.4) mm (B.Cu) · seg=1/via=1. Verify datasheet pinout, continuity & isolation on U4.9 (net SPK_P) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U4 (B.Cu)",
       "pin": "10",
       "signal": "SPK_N",
@@ -820,7 +820,7 @@
       "note_en": "XY (28.0, -43.0) mm (B.Cu) · seg=1/via=1. Verify datasheet pinout, continuity & isolation on U4.10 (net SPK_N) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U4 (B.Cu)",
       "pin": "14",
       "signal": "I2S_LRCK",
@@ -828,7 +828,7 @@
       "note_en": "XY (28.0, -41.4) mm (B.Cu) · intent GPIO5 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U4.14 (net I2S_LRCK) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U4 (B.Cu)",
       "pin": "16",
       "signal": "I2S_BCLK",
@@ -836,7 +836,7 @@
       "note_en": "XY (28.0, -40.6) mm (B.Cu) · intent GPIO4 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U4.16 (net I2S_BCLK) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U5 (B.Cu)",
       "pin": "1",
       "signal": "+3V3",
@@ -844,7 +844,7 @@
       "note_en": "XY (-12.5, -33.275) mm (B.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on U5.1 (net +3V3) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U5 (B.Cu)",
       "pin": "2",
       "signal": "DAC_CAPP",
@@ -852,7 +852,7 @@
       "note_en": "XY (-12.5, -33.925) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.2 (net DAC_CAPP) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U5 (B.Cu)",
       "pin": "3",
       "signal": "GND",
@@ -860,7 +860,7 @@
       "note_en": "XY (-12.5, -34.575) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on U5.3 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U5 (B.Cu)",
       "pin": "4",
       "signal": "DAC_CAPN",
@@ -868,7 +868,7 @@
       "note_en": "XY (-12.5, -35.225) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.4 (net DAC_CAPN) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U5 (B.Cu)",
       "pin": "5",
       "signal": "DAC_VNEG",
@@ -876,7 +876,7 @@
       "note_en": "XY (-12.5, -35.875) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.5 (net DAC_VNEG) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U5 (B.Cu)",
       "pin": "6",
       "signal": "DAC_OUTL",
@@ -884,7 +884,7 @@
       "note_en": "XY (-12.5, -36.525) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.6 (net DAC_OUTL) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U5 (B.Cu)",
       "pin": "7",
       "signal": "DAC_OUTR",
@@ -892,7 +892,7 @@
       "note_en": "XY (-12.5, -37.175) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.7 (net DAC_OUTR) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U5 (B.Cu)",
       "pin": "13",
       "signal": "I2S_BCLK",
@@ -900,7 +900,7 @@
       "note_en": "XY (-6.5, -37.825) mm (B.Cu) · intent GPIO4 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.13 (net I2S_BCLK) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U5 (B.Cu)",
       "pin": "14",
       "signal": "I2S_DOUT",
@@ -908,7 +908,7 @@
       "note_en": "XY (-6.5, -37.175) mm (B.Cu) · intent GPIO6 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.14 (net I2S_DOUT) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "U5 (B.Cu)",
       "pin": "15",
       "signal": "I2S_LRCK",
@@ -916,7 +916,7 @@
       "note_en": "XY (-6.5, -36.525) mm (B.Cu) · intent GPIO5 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.15 (net I2S_LRCK) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "Q1 (B.Cu)",
       "pin": "1",
       "signal": "HP_DET",
@@ -924,7 +924,7 @@
       "note_en": "XY (25.55, -47.4) mm (B.Cu) · intent GPIO7 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on Q1.1 (net HP_DET) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "Q1 (B.Cu)",
       "pin": "2",
       "signal": "GND",
@@ -932,7 +932,7 @@
       "note_en": "XY (27.45, -47.4) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on Q1.2 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "group": "Audio (SPK/HP/U4/U5)",
       "endpoint": "Q1 (B.Cu)",
       "pin": "3",
       "signal": "AMP_SD",
@@ -940,7 +940,7 @@
       "note_en": "XY (26.5, -45.6) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on Q1.3 (net AMP_SD) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "1",
       "signal": "BTN_INT",
@@ -948,7 +948,7 @@
       "note_en": "XY (-4.0, -15.925) mm (F.Cu) · intent GPIO18 · seg=2/via=1. Verify datasheet pinout, continuity & isolation on U7.1 (net BTN_INT) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "2",
       "signal": "GND",
@@ -956,7 +956,7 @@
       "note_en": "XY (-4.0, -16.575) mm (F.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on U7.2 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "4",
       "signal": "BTN_UP",
@@ -964,7 +964,7 @@
       "note_en": "XY (-4.0, -17.875) mm (F.Cu) · seg=3/via=0. Verify datasheet pinout, continuity & isolation on U7.4 (net BTN_UP) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "5",
       "signal": "BTN_DOWN",
@@ -972,7 +972,7 @@
       "note_en": "XY (-4.0, -18.525) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.5 (net BTN_DOWN) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "6",
       "signal": "BTN_LEFT",
@@ -980,7 +980,7 @@
       "note_en": "XY (-4.0, -19.175) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.6 (net BTN_LEFT) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "7",
       "signal": "BTN_RIGHT",
@@ -988,7 +988,7 @@
       "note_en": "XY (-4.0, -19.825) mm (F.Cu) · seg=1/via=0. Verify datasheet pinout, continuity & isolation on U7.7 (net BTN_RIGHT) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "8",
       "signal": "BTN_A",
@@ -996,7 +996,7 @@
       "note_en": "XY (-4.0, -20.475) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.8 (net BTN_A) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "9",
       "signal": "BTN_B",
@@ -1004,7 +1004,7 @@
       "note_en": "XY (-4.0, -21.125) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.9 (net BTN_B) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "10",
       "signal": "BTN_X",
@@ -1012,7 +1012,7 @@
       "note_en": "XY (-4.0, -21.775) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.10 (net BTN_X) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "11",
       "signal": "BTN_Y",
@@ -1020,7 +1020,7 @@
       "note_en": "XY (-4.0, -22.425) mm (F.Cu) · seg=1/via=0. Verify datasheet pinout, continuity & isolation on U7.11 (net BTN_Y) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "13",
       "signal": "BTN_SELECT",
@@ -1028,7 +1028,7 @@
       "note_en": "XY (2.0, -23.075) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.13 (net BTN_SELECT) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "14",
       "signal": "BTN_MENU",
@@ -1036,7 +1036,7 @@
       "note_en": "XY (2.0, -22.425) mm (F.Cu) · seg=3/via=0. Verify datasheet pinout, continuity & isolation on U7.14 (net BTN_MENU) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "15",
       "signal": "BTN_START",
@@ -1044,7 +1044,7 @@
       "note_en": "XY (2.0, -21.775) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.15 (net BTN_START) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "16",
       "signal": "BTN_L1",
@@ -1052,7 +1052,7 @@
       "note_en": "XY (2.0, -21.125) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.16 (net BTN_L1) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "17",
       "signal": "BTN_L2",
@@ -1060,7 +1060,7 @@
       "note_en": "XY (2.0, -20.475) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.17 (net BTN_L2) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "18",
       "signal": "BTN_R1",
@@ -1068,7 +1068,7 @@
       "note_en": "XY (2.0, -19.825) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.18 (net BTN_R1) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "19",
       "signal": "BTN_R2",
@@ -1076,7 +1076,7 @@
       "note_en": "XY (2.0, -19.175) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.19 (net BTN_R2) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "20",
       "signal": "SD_CD",
@@ -1084,7 +1084,7 @@
       "note_en": "XY (2.0, -18.525) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.20 (net SD_CD) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "22",
       "signal": "I2C_SCL",
@@ -1092,7 +1092,7 @@
       "note_en": "XY (2.0, -17.225) mm (F.Cu) · intent GPIO48 · seg=2/via=1. Verify datasheet pinout, continuity & isolation on U7.22 (net I2C_SCL) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "23",
       "signal": "I2C_SDA",
@@ -1100,7 +1100,7 @@
       "note_en": "XY (2.0, -16.575) mm (F.Cu) · intent GPIO47 · seg=2/via=1. Verify datasheet pinout, continuity & isolation on U7.23 (net I2C_SDA) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "U7 (F.Cu)",
       "pin": "24",
       "signal": "+3V3",
@@ -1108,7 +1108,7 @@
       "note_en": "XY (2.0, -15.925) mm (F.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on U7.24 (net +3V3) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "ENC_VOL (B.Cu)",
       "pin": "A",
       "signal": "VOL_A",
@@ -1116,7 +1116,7 @@
       "note_en": "XY (-18.2, 48.0) mm (B.Cu) · intent GPIO1 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on ENC_VOL.A (net VOL_A) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "ENC_VOL (B.Cu)",
       "pin": "C",
       "signal": "GND",
@@ -1124,7 +1124,7 @@
       "note_en": "XY (-16.0, 48.0) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on ENC_VOL.C (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "ENC_VOL (B.Cu)",
       "pin": "B",
       "signal": "VOL_B",
@@ -1132,7 +1132,7 @@
       "note_en": "XY (-13.8, 48.0) mm (B.Cu) · intent GPIO2 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on ENC_VOL.B (net VOL_B) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "SW_PWR (B.Cu)",
       "pin": "1",
       "signal": "PWR_KEY_SW",
@@ -1140,7 +1140,7 @@
       "note_en": "XY (14.3, 47.3) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on SW_PWR.1 (net PWR_KEY_SW) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "SW_PWR (B.Cu)",
       "pin": "2",
       "signal": "GND",
@@ -1148,7 +1148,7 @@
       "note_en": "XY (17.7, 47.3) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on SW_PWR.2 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "Q2 (F.Cu)",
       "pin": "1",
       "signal": "LCD_BL_PWM",
@@ -1156,7 +1156,7 @@
       "note_en": "XY (10.05, -4.4) mm (F.Cu) · intent GPIO21 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on Q2.1 (net LCD_BL_PWM) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "Q2 (F.Cu)",
       "pin": "2",
       "signal": "GND",
@@ -1164,7 +1164,7 @@
       "note_en": "XY (11.95, -4.4) mm (F.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on Q2.2 (net GND) before power-on. Status: HOLD/Pending."
     },
     {
-      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "group": "Controls (U7/ENC/PWR)",
       "endpoint": "Q2 (F.Cu)",
       "pin": "3",
       "signal": "LCD_BL_D",
