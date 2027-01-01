@@ -1,0 +1,19 @@
+{
+  "project": "CellCheck Pro (universal-battery-capacity-tester)",
+  "board_dimensions_mm": {
+    "width": 118.0,
+    "height": 76.0,
+    "layers": 2
+  },
+  "component_count": 87,
+  "bom_populated_parts": 83,
+  "net_count": 67,
+  "routed_segments": 336,
+  "static_erc_errors": 0,
+  "static_drc_errors": 0,
+  "erc_details": [],
+  "drc_details": [],
+  "kicad_cli_available": false,
+  "kicad_cli_note": "kicad-cli is not installed in the opus-dev Linux sandbox; structural S-expression, connectivity ERC, courtyard/clearance DRC, and Gerber/BOM/CPL checks were executed by hardware/scripts/generate_and_verify_hardware.py. Run locally on KiCad 8/9: `kicad-cli sch erc hardware/kicad/cellcheck-pro.kicad_sch` and `kicad-cli pcb drc hardware/kicad/cellcheck-pro.kicad_pcb`.",
+  "pass": true
+}

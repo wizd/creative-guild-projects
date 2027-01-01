@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FM-Link Car · 车载调频与 RDS 配置器</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230ea5e9'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='800' fill='%2304131c'%3EFM%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">FM</div>
+      <div>
+        <h1>FM-Link Car Configurator</h1>
+        <p class="subtitle">老车无损蓝牙 A2DP 转 FM/AUX 桥接器 &amp; 电瓶健康配置台 · Open-Source MIT</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span id="connection-badge" class="badge" data-mode="offline-sim">Offline Simulator Ready</span>
+      <button id="btn-webserial" class="btn btn-primary" type="button">连接 USB-C 硬件</button>
+      <button id="btn-export-json" class="btn btn-ghost" type="button">导出配置 JSON</button>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <!-- Left Column: Live Hardware OLED Simulator & Battery Health -->
+    <section class="card card-sim">
+      <div class="card-head">
+        <h2>硬件离线模拟面板 · 1.3" OLED &amp; 盲操旋钮</h2>
+        <span class="tag">ESP32 + PCM5102A</span>
+      </div>
+
+      <div class="oled-bezel" aria-label="1.3 inch SH1106 OLED Simulator">
+        <div class="oled-row oled-top">
+          <span id="oled-mode">BT A2DP · ST · EQ+3dB</span>
+          <span id="oled-vol">VOL 78%</span>
+        </div>
+        <div id="oled-freq" class="oled-freq">88.1 MHz</div>
+        <div id="oled-track" class="oled-track">▶ Midnight Highway - Synthwave FM</div>
+        <div class="oled-row oled-bottom">
+          <span id="oled-rds">RDS: FM-LINK</span>
+          <span id="oled-batt">14.2V OK</span>
+        </div>
+      </div>
+
+      <div class="knob-panel">
+        <div class="knob-label">EC11 盲操旋钮模拟（行车免低头）</div>
+        <div class="knob-buttons">
+          <button id="knob-prev" class="btn btn-sm" type="button" title="三击上一曲">⏮ 上一曲</button>
+          <button id="knob-play" class="btn btn-sm btn-accent" type="button" title="单击播放/暂停">⏯ 播放/暂停</button>
+          <button id="knob-next" class="btn btn-sm" type="button" title="双击下一曲">⏭ 下一曲</button>
+          <button id="knob-preset" class="btn btn-sm" type="button" title="长按切换预设">↻ 切换预设</button>
+        </div>
+      </div>
+
+      <hr class="divider" />
+
+      <div class="card-head">
+        <h2>12V / 24V 电瓶健康诊断表</h2>
+        <span id="batt-system-badge" class="tag">12V SYSTEM</span>
+      </div>
+      <div class="batt-readout">
+        <span id="batt-voltage-val" class="batt-num">14.2 V</span>
+        <div id="batt-state-banner" class="batt-banner ok" data-state="CHARGING_OK">
+          发电机充电健康 · ALTERNATOR CHARGING OK
+        </div>
+      </div>
+      <label class="slider-label" for="batt-slider">
+        <span>电瓶输入电压模拟 (9.0V – 32.0V · 11:1 ADC 分压)</span>
+      </label>
+      <input id="batt-slider" type="range" min="9.0" max="32.0" step="0.1" value="14.2" />
+      <div class="quick-volt-btns">
+        <button id="btn-batt-low" class="btn btn-xs btn-danger-soft" type="button">欠压 11.5V</button>
+        <button id="btn-batt-normal" class="btn btn-xs" type="button">正常发电 14.2V</button>
+        <button id="btn-batt-over" class="btn btn-xs btn-danger-soft" type="button">过压 15.1V</button>
+        <button id="btn-batt-24v" class="btn btn-xs" type="button">24V 货车 27.6V</button>
+      </div>
+    </section>
+
+    <!-- Center/Right Top: Visual FM Spectrum & 3-Slot Blank Channel Preset Table -->
+    <section class="card card-fm">
+      <div class="card-head">
+        <h2>可视化 FM 频谱与 3 组空白频道预设表</h2>
+        <div class="inline-controls">
+          <select id="spectrum-profile" aria-label="RF Environment Profile">
+            <option value="metro">城市密集频谱 (Metro)</option>
+            <option value="suburb">高速/郊区频谱 (Suburb)</option>
+            <option value="clean">空旷测试环境 (Clean)</option>
+          </select>
+          <button id="btn-scan-clear" class="btn btn-primary btn-sm" type="button">⚡ 一键推荐 3 组空白频点</button>
+        </div>
+      </div>
+
+      <div class="tuner-bar">
+        <button id="btn-freq-down" class="btn btn-step" type="button" aria-label="Decrease 0.1 MHz">−0.1</button>
+        <div class="tuner-readout">
+          <span id="freq-display" class="tuner-mhz">88.1</span>
+          <span class="tuner-unit">MHz</span>
+        </div>
+        <button id="btn-freq-up" class="btn btn-step" type="button" aria-label="Increase 0.1 MHz">+0.1</button>
+        <span id="channel-quality" class="pill pill-good">CLEAN CHANNEL</span>
+      </div>
+
+      <input id="freq-slider" type="range" min="87500" max="108000" step="100" value="88100" aria-label="FM Frequency Slider" />
+
+      <div class="spectrum-wrap">
+        <canvas id="spectrum-canvas" height="172"></canvas>
+      </div>
+
+      <div class="preset-grid" aria-label="3-Slot Blank Frequency Presets">
+        <div id="preset-btn-0" class="preset-card active" role="button" tabindex="0">
+          <div class="preset-head">
+            <span class="preset-slot">PRESET P1</span>
+            <button id="preset-save-0" class="btn-save-slot" type="button">存为当前</button>
+          </div>
+          <div id="preset-freq-0" class="preset-freq">88.1 MHz</div>
+          <div id="preset-noise-0" class="preset-noise">Blank · Quiet</div>
+        </div>
+        <div id="preset-btn-1" class="preset-card" role="button" tabindex="0">
+          <div class="preset-head">
+            <span class="preset-slot">PRESET P2</span>
+            <button id="preset-save-1" class="btn-save-slot" type="button">存为当前</button>
+          </div>
+          <div id="preset-freq-1" class="preset-freq">97.9 MHz</div>
+          <div id="preset-noise-1" class="preset-noise">Blank · Quiet</div>
+        </div>
+        <div id="preset-btn-2" class="preset-card" role="button" tabindex="0">
+          <div class="preset-head">
+            <span class="preset-slot">PRESET P3</span>
+            <button id="preset-save-2" class="btn-save-slot" type="button">存为当前</button>
+          </div>
+          <div id="preset-freq-2" class="preset-freq">107.7 MHz</div>
+          <div id="preset-noise-2" class="preset-noise">Blank · Quiet</div>
+        </div>
+      </div>
+
+      <div class="reg-grid">
+        <div class="reg-box">
+          <div class="reg-title">QN8027 实时寄存器 (I2C 0x2C · ≤10 nW ERP)</div>
+          <div class="reg-vals">
+            <span>CH=<strong id="qn-ch">242</strong></span>
+            <span>0x00=<strong id="qn-r00">0x20</strong></span>
+            <span>0x01=<strong id="qn-r01">0xF2</strong></span>
+            <span>0x02=<strong id="qn-r02">0x39</strong></span>
+            <span>0x04(PAC)=<strong id="qn-r04">0x28</strong></span>
+          </div>
+        </div>
+        <div class="reg-box">
+          <div class="reg-title">KT0803L 兼容寄存器映射</div>
+          <div class="reg-vals">
+            <span>CHSEL=<strong id="kt-chsel">1762</strong></span>
+            <span>0x00=<strong id="kt-r00">0x71</strong></span>
+            <span>0x01=<strong id="kt-r01">0x1B</strong></span>
+            <span>0x02=<strong id="kt-r02">0x83</strong></span>
+            <span>0x04(EQ)=<strong id="kt-r04">0x01</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Left/Center: RDS Text Customizer -->
+    <section class="card card-rds">
+      <div class="card-head">
+        <h2>RDS 电台文本广播自定义 (Group 0A / 2A)</h2>
+        <label class="switch-inline">
+          <input id="rds-enabled-toggle" type="checkbox" checked />
+          <span>启用 RDS</span>
+        </label>
+      </div>
+
+      <div class="headunit-preview">
+        <div class="hu-label">原车收音机屏幕 RDS 预览</div>
+        <div class="hu-screen">
+          <span id="rds-ps-preview" class="hu-ps">FM-LINK </span>
+          <span id="rds-rt-preview" class="hu-rt">FM-Link Car Open-Source Bluetooth A2DP</span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label for="rds-ps-input">电台名称 PS (最多 8 ASCII 字符) <span id="rds-ps-count" class="muted">8/8</span></label>
+        <input id="rds-ps-input" type="text" maxlength="8" placeholder="FM-LINK" />
+      </div>
+      <div class="form-row">
+        <label for="rds-rt-input">滚动文本 RT (最多 64 ASCII 字符) <span id="rds-rt-count" class="muted">38/64</span></label>
+        <input id="rds-rt-input" type="text" maxlength="64" placeholder="Now Playing - Bluetooth A2DP" />
+      </div>
+      <div class="rds-footer">
+        <label class="switch-inline">
+          <input id="rds-mirror-toggle" type="checkbox" />
+          <span>自动同步蓝牙 AVRCP 歌名到 RDS RT</span>
+        </label>
+        <button id="btn-apply-rds" class="btn btn-primary btn-sm" type="button">写入 RDS 配置</button>
+      </div>
+    </section>
+
+    <!-- Bottom Right: Bass Boost EQ, AUX Ground-Loop Isolation & Protocol Log -->
+    <section class="card card-eq">
+      <div class="card-head">
+        <h2>低音增强 EQ &amp; 3.5mm 隔离 AUX 路由</h2>
+        <span id="eq-status-badge" class="tag">LOW (+3 dB)</span>
+      </div>
+
+      <div class="control-grid">
+        <label class="toggle-tile">
+          <input id="bass-boost-toggle" type="checkbox" checked />
+          <span><strong>低音增强 EQ 开关</strong><small>针对老车原厂扬声器低频补偿</small></span>
+        </label>
+        <label class="select-tile">
+          <span>低音增益档位</span>
+          <select id="bass-level-select">
+            <option value="1" selected>+3 dB (柔和低频)</option>
+            <option value="2">+6 dB (深沉重低音)</option>
+            <option value="3">+9 dB (影院超重低音)</option>
+          </select>
+        </label>
+        <label class="toggle-tile">
+          <input id="stereo-toggle" type="checkbox" checked />
+          <span><strong>立体声 FM 导频</strong><small>19kHz 立体声 / 单声道抗干扰</small></span>
+        </label>
+        <label class="select-tile">
+          <span>地区预加重标准</span>
+          <select id="preemphasis-select">
+            <option value="50" selected>50 µs (中国 / 欧洲 / 澳洲)</option>
+            <option value="75">75 µs (北美 / 韩国)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="aux-box">
+        <div class="aux-row">
+          <label for="output-mode-select">音频输出策略</label>
+          <select id="output-mode-select">
+            <option value="AUTO_AUX" selected>插入 AUX 自动静音 FM (推荐)</option>
+            <option value="FM_AND_AUX">FM + 3.5mm AUX 同步输出</option>
+            <option value="FM_ONLY">仅微功率 FM 输出</option>
+            <option value="AUX_ONLY">仅 3.5mm 隔离 AUX 输出</option>
+          </select>
+        </div>
+        <label class="switch-inline">
+          <input id="aux-plugged-toggle" type="checkbox" />
+          <span>模拟插入 3.5mm AUX 线（B600 变压器隔离消除电流啸叫）</span>
+        </label>
+        <div id="audio-route-badge" class="route-pill">Stereo Micro-Power FM TX Active (&lt;=10 nW ERP)</div>
+      </div>
+
+      <div class="log-head">WebSerial JSON 协议实时监视器 (115200 8N1)</div>
+      <pre id="serial-log" class="serial-log"></pre>
+    </section>
+  </main>
+
+  <script type="module" src="/dist/client/app.js"></script>
+</body>
+</html>

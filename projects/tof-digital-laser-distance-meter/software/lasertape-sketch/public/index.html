@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LaserTape Mini — WebBLE/WebSerial 测量笔记与 2D 户型草图工具</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="laser-dot"></span>
+      <div>
+        <h1>LaserTape Mini Sketch</h1>
+        <p class="subtitle">WebBLE / WebSerial ToF 测距笔记 · 2D 毫米标注户型草图 · 双轴电子水平尺</p>
+      </div>
+    </div>
+    <div class="toolbar">
+      <span id="conn-status" class="status-pill" data-transport="offline-sim">Offline Simulator Ready</span>
+      <button id="btn-webble" class="btn btn-primary" type="button">Connect WebBLE</button>
+      <button id="btn-webserial" class="btn btn-secondary" type="button">Connect WebSerial</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Left Column: Hardware Mirror + Digital Bubble Level + Simulator -->
+    <aside class="panel sidebar">
+      <section class="card">
+        <div class="card-head">
+          <h2>1.14" IPS 竖屏实时镜像</h2>
+          <span id="screen-batt" class="mono muted">91%</span>
+        </div>
+        <div class="device-screen">
+          <div class="screen-top">
+            <span id="screen-mode" class="chip">SINGLE</span>
+            <span id="screen-datum" class="chip chip-accent">REAR +88mm</span>
+          </div>
+          <div id="screen-dist" class="screen-reading">4800 mm</div>
+          <div id="screen-dist-sub" class="screen-sub">4.800 m</div>
+          <div class="screen-footer">
+            <span>VL53L4CX 940nm Class 1</span>
+            <span>BLE 5.0</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>双轴电子气泡水平仪 (±0.1°)</h2>
+          <span id="bubble-lock" class="badge badge-ok">LEVEL LOCKED (±0.5°)</span>
+        </div>
+        <div class="bubble-wrap">
+          <div class="bubble-dial">
+            <div class="crosshair-h"></div>
+            <div class="crosshair-v"></div>
+            <div class="center-ring"></div>
+            <div id="bubble-dot" class="bubble-dot locked"></div>
+          </div>
+          <div class="bubble-stats">
+            <div><span class="muted">Pitch (俯仰)</span><strong id="bubble-pitch" class="mono">+0.1°</strong></div>
+            <div><span class="muted">Roll (横滚)</span><strong id="bubble-roll" class="mono">-0.2°</strong></div>
+            <div><span class="muted">IMU</span><strong class="mono">ICM-42688-P</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>离线模拟测距演示</h2>
+          <span class="chip">DEMO</span>
+        </div>
+        <div class="form-group">
+          <label for="preset-select">户型演示场景</label>
+          <div class="inline-row">
+            <select id="preset-select"></select>
+            <button id="btn-run-demo" class="btn btn-accent" type="button">Run Demo Room</button>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="datum-select">机身基准</label>
+            <select id="datum-select">
+              <option value="rear" selected>后端基准 (+88mm)</option>
+              <option value="front">前端基准 (0mm)</option>
+              <option value="tripod">中心基准 (+44mm)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mode-select">测量模式</label>
+            <select id="mode-select">
+              <option value="single" selected>单次测距</option>
+              <option value="continuous">连续追踪</option>
+              <option value="area">矩形面积</option>
+              <option value="volume">长方体体积</option>
+              <option value="pythagoras_single">勾股测高</option>
+              <option value="level">水平气泡</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="sim-distance">模拟原始测距: <strong id="sim-dist-label" class="mono">3112 mm</strong></label>
+          <input id="sim-distance" type="range" min="100" max="5900" step="10" value="3112" />
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="sim-pitch">Pitch: <strong id="sim-pitch-label" class="mono">0.1°</strong></label>
+            <input id="sim-pitch" type="range" min="-15" max="15" step="0.1" value="0.1" />
+          </div>
+          <div class="form-group">
+            <label for="sim-roll">Roll: <strong id="sim-roll-label" class="mono">-0.2°</strong></label>
+            <input id="sim-roll" type="range" min="-15" max="15" step="0.1" value="-0.2" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>下一面墙绘制方向</label>
+          <div class="heading-grid">
+            <button type="button" class="btn btn-sm" data-heading="0">0° → 东</button>
+            <button type="button" class="btn btn-sm" data-heading="90">90° ↓ 南</button>
+            <button type="button" class="btn btn-sm" data-heading="180">180° ← 西</button>
+            <button type="button" class="btn btn-sm" data-heading="270">270° ↑ 北</button>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button id="btn-capture" class="btn btn-primary" type="button">Capture Wall (采点绘图)</button>
+          <button id="btn-continuous" class="btn btn-secondary" type="button">Start Live Stream</button>
+        </div>
+      </section>
+    </aside>
+
+    <!-- Right Column: 2D Floor Plan Canvas + Quick Calc + Notes & Export -->
+    <section class="main-col">
+      <div class="card canvas-card">
+        <div class="canvas-bar">
+          <div class="inline-row">
+            <label for="room-name-input" class="sr-only">Room Name</label>
+            <input id="room-name-input" class="room-input" value="L-Shaped Living Room (客厅 L 型户型)" />
+            <select id="unit-select" aria-label="Display unit">
+              <option value="mm" selected>mm (毫米)</option>
+              <option value="m">m (米)</option>
+              <option value="in">in (英寸)</option>
+            </select>
+          </div>
+          <div class="inline-row">
+            <button id="btn-autoclose" class="btn btn-sm btn-secondary" type="button">Auto-Close</button>
+            <button id="btn-undo" class="btn btn-sm btn-secondary" type="button">Undo</button>
+            <button id="btn-clear" class="btn btn-sm btn-danger" type="button">Clear</button>
+            <button id="btn-export-svg" class="btn btn-sm btn-accent" type="button">Export SVG</button>
+            <button id="btn-export-csv" class="btn btn-sm btn-primary" type="button">Export CSV</button>
+          </div>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi"><span class="muted">墙段数 Walls</span><strong id="kpi-walls" class="mono">0</strong></div>
+          <div class="kpi"><span class="muted">多边形面积 Area</span><strong id="kpi-area" class="mono accent-blue">0.00 m²</strong></div>
+          <div class="kpi"><span class="muted">周长 Perimeter</span><strong id="kpi-perimeter" class="mono">0.00 m</strong></div>
+          <div class="kpi"><span class="muted">闭合误差 Closure</span><strong id="kpi-gap" class="mono accent-green">0 mm</strong></div>
+          <div class="kpi"><span class="muted">近2墙面积 / 3墙体积 / 勾股</span><strong class="mono"><span id="quick-area">—</span> · <span id="quick-vol">—</span> · <span id="quick-pyth">—</span></strong></div>
+        </div>
+
+        <div id="canvas-host" class="canvas-host"></div>
+      </div>
+
+      <div class="card notes-card">
+        <div class="card-head">
+          <h2>测量笔记与墙段明细表 (Measurement Log)</h2>
+          <span class="muted">点击备注列可直接编辑墙名并同步到 SVG/CSV 导出</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>墙体备注 Label</th>
+                <th>实测长度 Length</th>
+                <th>方向 Dir</th>
+                <th>基准 Datum</th>
+                <th>倾角 Pitch / Roll</th>
+              </tr>
+            </thead>
+            <tbody id="notes-tbody"></tbody>
+          </table>
+        </div>
+        <details class="export-details">
+          <summary>查看最近一次导出的 SVG / CSV 源码预览</summary>
+          <textarea id="export-preview" readonly rows="5" placeholder="点击 Export SVG 或 Export CSV 后在此预览导出内容..."></textarea>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/app/main.js"></script>
+</body>
+</html>

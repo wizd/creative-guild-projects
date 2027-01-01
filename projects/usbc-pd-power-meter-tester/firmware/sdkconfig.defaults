@@ -1,0 +1,14 @@
+# WattMeter PD — ESP32-C3 ESP-IDF v5.2+ Default Configuration
+CONFIG_IDF_TARGET="esp32c3"
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_160=y
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+
+# Native USB-Serial-JTAG for 100Hz WebSerial binary telemetry (J3 Aux USB-C)
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+
+# FreeRTOS 1000Hz tick for deterministic 10ms (100Hz) sampling cadence
+CONFIG_FREERTOS_HZ=1000
+
+# Optimize for deterministic real-time DSP and small flash footprint
+CONFIG_COMPILER_OPTIMIZATION_PERF=y

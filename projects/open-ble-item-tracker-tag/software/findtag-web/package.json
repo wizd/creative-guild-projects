@@ -1,0 +1,19 @@
+{
+  "name": "findtag-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FindTag BLE WebBluetooth Proximity Radar & Offline Dual-Tag Simulator (Creative Guild #65, MIT)",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --exclude tests/e2e/**"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.2.0",
+    "vitest": "^3.1.1"
+  }
+}

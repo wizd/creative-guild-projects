@@ -1,0 +1,16 @@
+item,spec,qty,unit,unit_price_cny,subtotal_cny,source_note
+44x44mm 2-Layer Mainboard PCB,FR-4 1.6mm HASL Lead-Free Matte Black (studyfocus-flip-gerbers.zip),1,pcs,4.00,4.00,嘉立创打样 5片20元折合单片4元
+RP2040 Microcontroller,QFN-56 Dual-Core ARM Cortex-M0+ (LCSC C2040),1,pcs,5.50,5.50,立创商城/淘宝散买
+W25Q16JVSSIQ QSPI Flash,16Mbit / 2MB SOIC-8 NOR Flash (LCSC C179173),1,pcs,1.80,1.80,立创商城/淘宝散买
+LIS3DH 3-Axis Accelerometer,LGA-16 Ultra-Low-Power MEMS I2C + INT1 Wake (LCSC C15134),1,pcs,4.80,4.80,立创商城/淘宝散买
+DRV2605LDGS Haptic Driver,VSSOP-10 I2C LRA/ERM Smart Haptic Driver (LCSC C527464),1,pcs,9.50,9.50,立创商城/淘宝散买
+1.28-inch Circular IPS/OLED Display,240x240 GC9A01 SPI Circular Display Module (or 0.96in I2C OLED alt),1,pcs,24.00,24.00,淘宝/1688 电子模块散买
+8mm Coin LRA Linear Resonant Actuator,0832 175Hz/235Hz Z-Axis Haptic Motor with Adhesive,1,pcs,6.50,6.50,淘宝/1688 散买
+600mAh 3.7V Protected LiPo Battery,602535 Li-Polymer Cell with Built-in PCM & JST-PH 2.0mm Plug,1,pcs,12.00,12.00,淘宝/1688 航模电池散买
+USB-C 16-Pin Receptacle & ESD/PTC Protection,TYPE-C-31-M-12 + USBLC6-2SC6 + 500mA 1206 PTC Fuse,1,set,2.20,2.20,立创商城基础/扩展库
+LiPo Charger & Power-Path IC Set,TP4056 ESOP-8 + AO3401A P-MOSFET + SS14 + ME6211C33M5G LDO,1,set,3.20,3.20,立创商城基础库
+MLT-5020 SMD Passive Buzzer & Mute Switch,5x5mm Passive Piezo + 2N7002 + MSK12C02 SPDT Slide Switch,1,set,2.80,2.80,立创商城/淘宝散买
+WS2812B-2020 LED & 12MHz Crystal & Tactile Switch,WS2812B-2020 + 12MHz 3225 XTAL + TS-1187A + JST Connectors,1,set,3.50,3.50,立创商城散买
+0603 SMD Resistors & Capacitors Kit,12x Resistors (5.1k/27R/4.7k/4k/10k/100k/1k) + 10x MLCC Caps,1,set,2.50,2.50,立创商城基础库/淘宝样书
+3D Printed 56mm Chamfered Cube Enclosure,Matte PLA/PETG Body + Lid (~42g filament studyfocus-body/lid.stl),1,set,8.50,8.50,自打PLA耗材约4元或嘉立创三维猴SLA约18元
+M2.5x6mm Screws & Heat-Set Inserts + Silicone Feet,4x M2.5 Brass Inserts + 4x M2.5 Countersunk Screws + Rubber Pads,1,set,2.20,2.20,淘宝五金件散买

@@ -1,0 +1,20 @@
+{
+  "name": "kvm-switch-2c-companion",
+  "version": "1.0.0",
+  "description": "Cross-platform WebSerial & Node CLI Companion for KVM-Switch 2C (Dual-Host 4-Port USB Peripheral Switch)",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "kvm-cli": "./dist/src/cli.js"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.json && node scripts/copy-assets.mjs",
+    "start": "node dist/src/cli.js serve --port 4173",
+    "test": "pnpm run build && node --test dist/tests/companion.test.js",
+    "e2e": "pnpm run build && node tests/e2e.spec.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

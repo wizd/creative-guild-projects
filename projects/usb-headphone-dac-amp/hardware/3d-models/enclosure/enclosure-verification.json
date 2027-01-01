@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "stl_meshes": [
+    {
+      "name": "hifidesk-chassis-bottom.stl",
+      "ok": true,
+      "triangles": 620,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "unpaired_directed_edges": 0,
+      "volume_mm3": 36231.7,
+      "bbox_mm": [
+        98.0,
+        74.0,
+        20.45
+      ]
+    },
+    {
+      "name": "hifidesk-chassis-top.stl",
+      "ok": true,
+      "triangles": 120,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "unpaired_directed_edges": 0,
+      "volume_mm3": 100781.98,
+      "bbox_mm": [
+        98.0,
+        74.0,
+        14.85
+      ]
+    },
+    {
+      "name": "hifidesk-front-plate.stl",
+      "ok": true,
+      "triangles": 16,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "unpaired_directed_edges": 0,
+      "volume_mm3": 6337.07,
+      "bbox_mm": [
+        91.0,
+        3.2,
+        23.0
+      ]
+    },
+    {
+      "name": "hifidesk-volume-knob.stl",
+      "ok": true,
+      "triangles": 732,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "unpaired_directed_edges": 0,
+      "volume_mm3": 12069.37,
+      "bbox_mm": [
+        30.6,
+        30.6,
+        18.7
+      ]
+    },
+    {
+      "name": "hifidesk-assembly.stl",
+      "ok": true,
+      "triangles": 2220,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "unpaired_directed_edges": 0,
+      "volume_mm3": 157032.6,
+      "bbox_mm": [
+        98.0,
+        99.2,
+        35.4
+      ]
+    }
+  ],
+  "glb": {
+    "file": "hifidesk-assembly.glb",
+    "ok": true,
+    "bytes": 165784,
+    "meshes": 8,
+    "materials": 8
+  }
+}

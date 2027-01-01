@@ -1,0 +1,116 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.15,
+        "copper_line_width": 0.25,
+        "silk_line_width": 0.12
+      },
+      "rules": {
+        "min_clearance": 0.15,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.25,
+        "min_track_width": 0.15,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.45
+      }
+    },
+    "layer_presets": []
+  },
+  "meta": {
+    "filename": "cellcheck-pro.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "name": "Power_5V",
+        "clearance": 0.25,
+        "track_width": 0.8,
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      },
+      {
+        "name": "Load_1A",
+        "clearance": 0.3,
+        "track_width": 1.2,
+        "via_diameter": 1.0,
+        "via_drill": 0.5
+      },
+      {
+        "name": "Kelvin_Sense",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.5,
+        "via_drill": 0.25
+      }
+    ],
+    "netclass_assignments": {
+      "+5V": [
+        "Power_5V"
+      ],
+      "+5V_RAW": [
+        "Power_5V"
+      ],
+      "+3V3": [
+        "Power_5V"
+      ],
+      "GND": [
+        "Power_5V"
+      ],
+      "BATT_POS1": [
+        "Load_1A"
+      ],
+      "BATT_POS2": [
+        "Load_1A"
+      ],
+      "BATT_POS3": [
+        "Load_1A"
+      ],
+      "BATT_POS4": [
+        "Load_1A"
+      ],
+      "ISENSE_CH1": [
+        "Load_1A"
+      ],
+      "ISENSE_CH2": [
+        "Load_1A"
+      ],
+      "ISENSE_CH3": [
+        "Load_1A"
+      ],
+      "ISENSE_CH4": [
+        "Load_1A"
+      ],
+      "ADC_CH1": [
+        "Kelvin_Sense"
+      ],
+      "ADC_CH2": [
+        "Kelvin_Sense"
+      ],
+      "ADC_CH3": [
+        "Kelvin_Sense"
+      ],
+      "ADC_CH4": [
+        "Kelvin_Sense"
+      ]
+    }
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "37f58c5b-6fe8-5085-a0ac-82e5feb05b4b",
+      "Root"
+    ]
+  ]
+}

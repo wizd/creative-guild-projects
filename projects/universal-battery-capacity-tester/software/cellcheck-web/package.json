@@ -1,0 +1,21 @@
+{
+  "name": "cellcheck-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CellCheck Pro 4-Channel Battery Health & Discharge Curve Comparison Panel (WebSerial + Offline Demo)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "check": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "playwright": "^1.52.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}

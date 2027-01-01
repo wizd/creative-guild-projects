@@ -1,0 +1,19 @@
+idf_component_register(
+    SRCS
+        "app_main.cpp"
+        "led_rmt.c"
+        "battery_adc.c"
+        "nvs_config.c"
+        "net_service.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        airtally_core
+        driver
+        esp_adc
+        esp_wifi
+        esp_event
+        esp_http_server
+        nvs_flash
+        lwip
+)

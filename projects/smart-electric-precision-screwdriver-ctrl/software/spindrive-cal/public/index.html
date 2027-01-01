@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpinDrive Mini — Torque Calibration &amp; Telemetry Workbench</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">SD</div>
+      <div>
+        <h1>SpinDrive Mini <span class="sub">Torque Calibrator</span></h1>
+        <p class="subtitle">RP2040 · DRV8837C · INA180A1 (0.10&Omega; / 20V/V) · MIT Open Hardware</p>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <span id="batteryPill" class="pill-stat">14500 Li-Ion 3.98V · 78%</span>
+      <span id="modeBadge" class="badge badge-sim">OFFLINE SIMULATOR</span>
+      <button id="simModeBtn" class="btn btn-ghost" type="button">Offline Sim</button>
+      <button id="connectBtn" class="btn btn-primary" type="button">Connect WebSerial</button>
+    </div>
+  </header>
+
+  <div id="statusBanner" class="status-banner" data-tone="ok" role="status">
+    Offline physics simulator active — calibrate 3-tier stall thresholds or run test fastening cycles.
+  </div>
+
+  <main class="grid">
+    <!-- LEFT COLUMN: 3-TIER TORQUE CALIBRATION -->
+    <section class="panel cal-panel" aria-labelledby="calHeading">
+      <div class="panel-header">
+        <h2 id="calHeading">3-Tier Electronic Torque Calibration</h2>
+        <span class="meta">NVM CRC32</span>
+      </div>
+
+      <div class="tier-selector" role="group" aria-label="Active Torque Tier">
+        <button id="tierBtn1" class="tier-btn active" type="button" aria-pressed="true">
+          <span class="tier-tag">T1</span>
+          <span class="tier-name">0.05 N·m</span>
+          <span class="tier-desc">Phone / M1.4</span>
+        </button>
+        <button id="tierBtn2" class="tier-btn" type="button" aria-pressed="false">
+          <span class="tier-tag">T2</span>
+          <span class="tier-name">0.15 N·m</span>
+          <span class="tier-desc">Laptop / M2.0</span>
+        </button>
+        <button id="tierBtn3" class="tier-btn" type="button" aria-pressed="false">
+          <span class="tier-tag">T3</span>
+          <span class="tier-name">0.30 N·m</span>
+          <span class="tier-desc">Chassis / M2.5</span>
+        </button>
+      </div>
+
+      <div class="sliders">
+        <div class="thresh-row">
+          <div class="thresh-head">
+            <label for="threshInput1">Tier 1 Stall Threshold (Delicate)</label>
+            <span id="threshNm1" class="nm-readout">0.044 N·m</span>
+          </div>
+          <div class="thresh-controls">
+            <input id="threshSlider1" type="range" min="150" max="600" step="5" value="250" aria-label="Tier 1 slider" />
+            <div class="input-unit">
+              <input id="threshInput1" type="number" min="150" max="1550" step="5" value="250" />
+              <span>mA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="thresh-row">
+          <div class="thresh-head">
+            <label for="threshInput2">Tier 2 Stall Threshold (Precision)</label>
+            <span id="threshNm2" class="nm-readout">0.148 N·m</span>
+          </div>
+          <div class="thresh-controls">
+            <input id="threshSlider2" type="range" min="300" max="1100" step="5" value="650" aria-label="Tier 2 slider" />
+            <div class="input-unit">
+              <input id="threshInput2" type="number" min="150" max="1550" step="5" value="650" />
+              <span>mA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="thresh-row">
+          <div class="thresh-head">
+            <label for="threshInput3">Tier 3 Stall Threshold (High)</label>
+            <span id="threshNm3" class="nm-readout">0.304 N·m</span>
+          </div>
+          <div class="thresh-controls">
+            <input id="threshSlider3" type="range" min="600" max="1550" step="5" value="1250" aria-label="Tier 3 slider" />
+            <div class="input-unit">
+              <input id="threshInput3" type="number" min="150" max="1550" step="5" value="1250" />
+              <span>mA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p id="validationMsg" class="validation-msg" hidden></p>
+
+      <div class="btn-row">
+        <button id="applyThreshBtn" class="btn btn-accent" type="button">Apply to Device</button>
+        <button id="resetDefaultsBtn" class="btn btn-ghost" type="button">Factory Defaults</button>
+      </div>
+
+      <div class="timing-spec">
+        <div><span>Soft-Start Ramp</span><strong>80 ms (25%→100%)</strong></div>
+        <div><span>Inrush Blanking</span><strong>60 ms</strong></div>
+        <div><span>Stall Debounce</span><strong>25 ms</strong></div>
+        <div><span>Brake + Relief</span><strong>40 ms + 22 ms REV</strong></div>
+      </div>
+    </section>
+
+    <!-- RIGHT TOP: LIVE CURRENT & TORQUE OSCILLOSCOPE -->
+    <section class="panel wave-panel" aria-labelledby="waveHeading">
+      <div class="panel-header">
+        <h2 id="waveHeading">Tightening Current &amp; Torque Waveform</h2>
+        <div class="legend">
+          <span class="leg"><i class="dot dot-filt"></i>Filtered mA</span>
+          <span class="leg"><i class="dot dot-raw"></i>Raw ADC</span>
+          <span class="leg"><i class="dot dot-th"></i>Stall Limit</span>
+        </div>
+      </div>
+
+      <div class="bench-bar">
+        <label class="select-wrap" for="profileSelect">
+          <span>Sim Load Profile</span>
+          <select id="profileSelect"></select>
+        </label>
+        <div class="bench-btns">
+          <button id="driveFwdBtn" class="btn btn-primary" type="button">&#9654; Drive FWD</button>
+          <button id="driveRevBtn" class="btn btn-ghost" type="button">&#9664; Drive REV</button>
+          <button id="clearWaveBtn" class="btn btn-ghost" type="button">Clear</button>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <span>Last Cycle State</span>
+          <strong id="kpiState" class="mono">IDLE</strong>
+        </div>
+        <div class="kpi-box">
+          <span>Peak Filtered Current</span>
+          <strong id="kpiPeakMa" class="mono">0.0 mA</strong>
+        </div>
+        <div class="kpi-box">
+          <span>Trip / Peak Torque</span>
+          <strong id="kpiTripNm" class="mono">0.000 N·m</strong>
+        </div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="waveformCanvas" width="760" height="290" aria-label="Motor tightening current waveform"></canvas>
+      </div>
+    </section>
+
+    <!-- RIGHT BOTTOM: USAGE ANALYTICS & DRIVE LOG -->
+    <section class="panel stats-panel" aria-labelledby="statsHeading">
+      <div class="panel-header">
+        <h2 id="statsHeading">Usage Statistics &amp; Fastening Counter</h2>
+        <div class="btn-row compact">
+          <button id="exportCsvBtn" class="btn btn-ghost" type="button">Export CSV</button>
+          <button id="exportJsonBtn" class="btn btn-ghost" type="button">Export JSON</button>
+          <button id="resetStatsBtn" class="btn btn-danger" type="button">Reset Stats</button>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-cards">
+          <div class="stat-card highlight">
+            <span>Cumulative Screws Driven</span>
+            <strong id="kpiTotalScrews" class="mono">0</strong>
+          </div>
+          <div class="stat-card">
+            <span>Stall Protections</span>
+            <strong id="kpiStalls" class="mono">0</strong>
+          </div>
+          <div class="stat-card">
+            <span>Hard OC Trips</span>
+            <strong id="kpiOcFaults" class="mono">0</strong>
+          </div>
+        </div>
+
+        <div class="tier-dist">
+          <h3>Screws by Torque Tier</h3>
+          <div class="dist-row">
+            <span>T1 · 0.05 N·m</span>
+            <div class="bar-track"><div id="tierBar1" class="bar-fill t1" style="width:0%"></div></div>
+            <strong id="tierCount1" class="mono">0</strong>
+          </div>
+          <div class="dist-row">
+            <span>T2 · 0.15 N·m</span>
+            <div class="bar-track"><div id="tierBar2" class="bar-fill t2" style="width:0%"></div></div>
+            <strong id="tierCount2" class="mono">0</strong>
+          </div>
+          <div class="dist-row">
+            <span>T3 · 0.30 N·m</span>
+            <div class="bar-track"><div id="tierBar3" class="bar-fill t3" style="width:0%"></div></div>
+            <strong id="tierCount3" class="mono">0</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Dir</th>
+              <th>Tier</th>
+              <th>Peak Current</th>
+              <th>Torque</th>
+              <th>Protection Outcome</th>
+            </tr>
+          </thead>
+          <tbody id="logBody">
+            <tr><td colspan="6" class="empty-row">No fastening cycles recorded yet.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

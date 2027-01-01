@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "summary": {
+    "component_count": 72,
+    "mounting_holes": 4,
+    "net_count": 74,
+    "routed_segments": 68,
+    "min_track_width_mm": 0.2,
+    "board_dimensions_mm": [
+      92.0,
+      68.0
+    ],
+    "copper_layers": 4,
+    "courtyard_overlaps": 0,
+    "floating_nets": 0,
+    "gerber_files_verified": 13,
+    "kicad_cli_available": false,
+    "note": "Verified by deterministic KiCad 8/9 S-expression, ERC-equivalent, DRC-equivalent, and RS-274X Gerber/BOM/CPL checker. Run `kicad-cli sch erc` and `kicad-cli pcb drc` in KiCad 8/9 for GUI/EDA native sign-off."
+  }
+}

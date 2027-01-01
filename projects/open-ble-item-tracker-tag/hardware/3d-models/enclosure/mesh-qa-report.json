@@ -1,0 +1,149 @@
+{
+  "ok": true,
+  "overall_dimensions_mm": {
+    "disc_diameter": 38.6,
+    "length_with_keyring_eyelet": 45.5,
+    "thickness": 7.6,
+    "pcb_cavity_diameter": 34.4,
+    "pcb_target_diameter": 34.0,
+    "keyring_hole_diameter": 4.8,
+    "wall_thickness_nominal": 1.4
+  },
+  "glb": {
+    "bytes": 139504,
+    "nodes": 5,
+    "materials": 5
+  },
+  "parts": [
+    {
+      "name": "FindTag_TopShell",
+      "vertices": 1182,
+      "triangles": 2316,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "degenerate_triangles": 0,
+      "watertight": true,
+      "volume_cm3": 1.932,
+      "bbox_mm": {
+        "size_x": 38.6,
+        "size_y": 39.6,
+        "size_z": 5.34,
+        "min": [
+          -19.3,
+          -19.3,
+          -1.5
+        ],
+        "max": [
+          19.3,
+          20.3,
+          3.84
+        ]
+      }
+    },
+    {
+      "name": "FindTag_BottomShell",
+      "vertices": 1094,
+      "triangles": 2176,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "degenerate_triangles": 0,
+      "watertight": true,
+      "volume_cm3": 1.9149,
+      "bbox_mm": {
+        "size_x": 38.6,
+        "size_y": 38.6,
+        "size_z": 3.8,
+        "min": [
+          -19.3,
+          -19.3,
+          -3.8
+        ],
+        "max": [
+          19.3,
+          19.3,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "FindTag_ButtonCap",
+      "vertices": 146,
+      "triangles": 288,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "degenerate_triangles": 0,
+      "watertight": true,
+      "volume_cm3": 0.0535,
+      "bbox_mm": {
+        "size_x": 11.0,
+        "size_y": 11.0,
+        "size_z": 0.62,
+        "min": [
+          -5.5,
+          -5.5,
+          3.74
+        ],
+        "max": [
+          5.5,
+          5.5,
+          4.36
+        ]
+      }
+    },
+    {
+      "name": "FindTag_KeyringEyelet",
+      "vertices": 288,
+      "triangles": 576,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "degenerate_triangles": 0,
+      "watertight": true,
+      "volume_cm3": 0.1611,
+      "bbox_mm": {
+        "size_x": 9.6,
+        "size_y": 9.6,
+        "size_z": 3.2,
+        "min": [
+          -4.8,
+          16.6,
+          -1.6
+        ],
+        "max": [
+          4.8,
+          26.2,
+          1.6
+        ]
+      }
+    },
+    {
+      "name": "FindTag_PCB_34mm",
+      "vertices": 130,
+      "triangles": 256,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "degenerate_triangles": 0,
+      "watertight": true,
+      "volume_cm3": 0.9065,
+      "bbox_mm": {
+        "size_x": 34.0,
+        "size_y": 34.0,
+        "size_z": 1.0,
+        "min": [
+          -17.0,
+          -17.0,
+          -1.1
+        ],
+        "max": [
+          17.0,
+          17.0,
+          -0.1
+        ]
+      }
+    }
+  ]
+}

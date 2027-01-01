@@ -1,0 +1,225 @@
+{
+  "stl_file": "hardware/enclosure/cellcheck-pro-dock.stl",
+  "stl_bytes": 41484,
+  "glb_file": "hardware/enclosure/cellcheck-pro-dock.glb",
+  "glb_bytes": 124956,
+  "all_parts_watertight": true,
+  "parts": [
+    {
+      "name": "dock_body_charcoal",
+      "vertices": 472,
+      "triangles": 828,
+      "volume_mm3": 369503.18,
+      "degenerate_triangles": 0,
+      "non_manifold_edges": 0,
+      "winding_errors": 0,
+      "watertight": true,
+      "bbox_mm": {
+        "x": [
+          -66.4,
+          66.4
+        ],
+        "y": [
+          -2.2,
+          92.0
+        ],
+        "z": [
+          0.0,
+          52.44
+        ]
+      }
+    },
+    {
+      "name": "pcb_fr4_green",
+      "vertices": 8,
+      "triangles": 12,
+      "volume_mm3": 14348.8,
+      "degenerate_triangles": 0,
+      "non_manifold_edges": 0,
+      "winding_errors": 0,
+      "watertight": true,
+      "bbox_mm": {
+        "x": [
+          -59.0,
+          59.0
+        ],
+        "y": [
+          6.0,
+          79.83
+        ],
+        "z": [
+          23.03,
+          44.25
+        ]
+      }
+    },
+    {
+      "name": "oled_1_3_sh1106",
+      "vertices": 8,
+      "triangles": 12,
+      "volume_mm3": 2736.0,
+      "degenerate_triangles": 0,
+      "non_manifold_edges": 0,
+      "winding_errors": 0,
+      "watertight": true,
+      "bbox_mm": {
+        "x": [
+          37.5,
+          57.5
+        ],
+        "y": [
+          18.97,
+          54.73
+        ],
+        "z": [
+          28.52,
+          41.51
+        ]
+      }
+    },
+    {
+      "name": "power_resistors_5w",
+      "vertices": 32,
+      "triangles": 48,
+      "volume_mm3": 2519.4,
+      "degenerate_triangles": 0,
+      "non_manifold_edges": 0,
+      "winding_errors": 0,
+      "watertight": true,
+      "bbox_mm": {
+        "x": [
+          -54.5,
+          31.5
+        ],
+        "y": [
+          69.24,
+          77.0
+        ],
+        "z": [
+          41.92,
+          49.11
+        ]
+      }
+    },
+    {
+      "name": "metal_contacts_shield",
+      "vertices": 80,
+      "triangles": 120,
+      "volume_mm3": 3159.0,
+      "degenerate_triangles": 0,
+      "non_manifold_edges": 0,
+      "winding_errors": 0,
+      "watertight": true,
+      "bbox_mm": {
+        "x": [
+          -51.0,
+          53.0
+        ],
+        "y": [
+          7.45,
+          87.4
+        ],
+        "z": [
+          25.74,
+          52.09
+        ]
+      }
+    },
+    {
+      "name": "cell_ch1_18650_liion",
+      "vertices": 50,
+      "triangles": 96,
+      "volume_mm3": 13333.32,
+      "degenerate_triangles": 0,
+      "non_manifold_edges": 0,
+      "winding_errors": 0,
+      "watertight": true,
+      "bbox_mm": {
+        "x": [
+          -55.0,
+          -37.0
+        ],
+        "y": [
+          8.97,
+          64.82
+        ],
+        "z": [
+          27.03,
+          58.14
+        ]
+      }
+    },
+    {
+      "name": "cell_ch2_aa_nimh",
+      "vertices": 50,
+      "triangles": 96,
+      "volume_mm3": 7515.11,
+      "degenerate_triangles": 0,
+      "non_manifold_edges": 0,
+      "winding_errors": 0,
+      "watertight": true,
+      "bbox_mm": {
+        "x": [
+          -30.1,
+          -15.9
+        ],
+        "y": [
+          12.37,
+          62.41
+        ],
+        "z": [
+          27.68,
+          53.82
+        ]
+      }
+    },
+    {
+      "name": "cell_ch3_18650_lifepo4",
+      "vertices": 50,
+      "triangles": 96,
+      "volume_mm3": 13333.32,
+      "degenerate_triangles": 0,
+      "non_manifold_edges": 0,
+      "winding_errors": 0,
+      "watertight": true,
+      "bbox_mm": {
+        "x": [
+          -9.0,
+          9.0
+        ],
+        "y": [
+          8.97,
+          64.82
+        ],
+        "z": [
+          27.03,
+          58.14
+        ]
+      }
+    },
+    {
+      "name": "cell_ch4_aa_alkaline",
+      "vertices": 50,
+      "triangles": 96,
+      "volume_mm3": 7515.11,
+      "degenerate_triangles": 0,
+      "non_manifold_edges": 0,
+      "winding_errors": 0,
+      "watertight": true,
+      "bbox_mm": {
+        "x": [
+          15.9,
+          30.1
+        ],
+        "y": [
+          12.37,
+          62.41
+        ],
+        "z": [
+          27.68,
+          53.82
+        ]
+      }
+    }
+  ]
+}

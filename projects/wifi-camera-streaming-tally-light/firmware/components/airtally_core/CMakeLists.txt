@@ -1,0 +1,9 @@
+idf_component_register(
+    SRCS
+        "src/sha256.c"
+        "src/obs_ws_v5.c"
+        "src/vmix_proto.c"
+        "src/tally_engine.c"
+    INCLUDE_DIRS
+        "include"
+)

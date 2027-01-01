@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KVM-Switch 2C — Dual-Host USB Peripheral Switch Companion</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">2C</div>
+        <div>
+          <h1>KVM-Switch 2C</h1>
+          <p class="subtitle">双主机 4 口桌面 USB-C/USB3 外设切换伴侣 · RP2040 + TS3USB30E + HD3SS3212</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="mode-pill" class="pill pill-demo" data-testid="mode-pill">离线演示模式</span>
+        <button id="btn-webserial" class="btn btn-outline" type="button" data-testid="btn-webserial">
+          连接 WebSerial 硬件
+        </button>
+        <button id="btn-toggle-top" class="btn btn-primary" type="button" data-testid="btn-toggle-top">
+          一键切换主机 (Alt+S)
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Dashboard Grid -->
+    <main class="grid">
+      <!-- Left Column: Dual Host Cards + Safe FSM Pipeline -->
+      <section class="panel host-panel">
+        <div class="panel-header">
+          <h2>双主机切换控制台</h2>
+          <span class="hotkey-hint">快捷键：<kbd>Alt+1</kbd> Host A · <kbd>Alt+2</kbd> Host B · <kbd>Alt+S</kbd> 切换</span>
+        </div>
+
+        <div class="hosts-row">
+          <!-- Host A Card -->
+          <article id="card-host-a" class="host-card active-a" data-testid="card-host-a">
+            <div class="host-card-head">
+              <span class="led led-amber" id="led-a"></span>
+              <span class="host-tag">HOST A · USB-C UPSTREAM 1</span>
+              <span class="host-state-badge" id="badge-a">ACTIVE</span>
+            </div>
+            <div class="alias-row">
+              <input id="input-alias-a" class="alias-input" type="text" maxlength="24" value="MacBook 工作" aria-label="Host A 别名" data-testid="input-alias-a" />
+              <button id="btn-save-alias-a" class="btn btn-sm" type="button" data-testid="btn-save-alias-a">保存</button>
+            </div>
+            <button id="btn-select-a" class="btn btn-host btn-host-a" type="button" data-testid="btn-select-a">
+              切换到 Host A
+            </button>
+          </article>
+
+          <!-- Center Mechanical Switch Button Visual -->
+          <div class="center-switch">
+            <button id="btn-big-switch" class="mech-key" type="button" title="机械一键切换 (Alt+S)" data-testid="btn-big-switch">
+              <span class="mech-key-cap">
+                <span class="mech-icon">⇄</span>
+                <span class="mech-label">SWITCH</span>
+              </span>
+            </button>
+            <div class="fsm-mini-status" id="fsm-state-label" data-testid="fsm-state-label">IDLE</div>
+          </div>
+
+          <!-- Host B Card -->
+          <article id="card-host-b" class="host-card" data-testid="card-host-b">
+            <div class="host-card-head">
+              <span class="led led-cyan" id="led-b"></span>
+              <span class="host-tag">HOST B · USB-C UPSTREAM 2</span>
+              <span class="host-state-badge" id="badge-b">STANDBY</span>
+            </div>
+            <div class="alias-row">
+              <input id="input-alias-b" class="alias-input" type="text" maxlength="24" value="台式游戏" aria-label="Host B 别名" data-testid="input-alias-b" />
+              <button id="btn-save-alias-b" class="btn btn-sm" type="button" data-testid="btn-save-alias-b">保存</button>
+            </div>
+            <button id="btn-select-b" class="btn btn-host btn-host-b" type="button" data-testid="btn-select-b">
+              切换到 Host B
+            </button>
+          </article>
+        </div>
+
+        <!-- Safe Break-Before-Make FSM Pipeline -->
+        <div class="fsm-box">
+          <div class="fsm-box-head">
+            <span>安全断电-延迟-重枚举时序（防 USB 控制器挂死）</span>
+            <span id="fsm-timing-summary" class="mono">80 + 120 + 40 + 60 = 300 ms</span>
+          </div>
+          <div class="fsm-steps">
+            <div class="fsm-step" data-step="DISCONNECT_VBUS"><strong>1. 断电复位</strong><span>VBUS OFF</span></div>
+            <div class="fsm-step" data-step="ISOLATE_MUX"><strong>2. 隔离放电</strong><span>MUX Hi-Z</span></div>
+            <div class="fsm-step" data-step="SWITCH_SELECT"><strong>3. 切换通路</strong><span>SEL Flip</span></div>
+            <div class="fsm-step" data-step="REENUMERATE"><strong>4. 重枚举</strong><span>VBUS ON</span></div>
+          </div>
+          <div class="progress-track">
+            <div id="fsm-progress-bar" class="progress-fill" style="width: 100%"></div>
+          </div>
+          <div class="signals-strip">
+            <span class="sig-chip" id="sig-vbus">VBUS_EN: HIGH</span>
+            <span class="sig-chip" id="sig-oe">MUX_OE: ENABLED</span>
+            <span class="sig-chip" id="sig-rst">HUB_RST_N: RUN</span>
+            <span class="sig-chip" id="sig-sel">MUX_SEL: HOST A</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column: 0.91" OLED Live Mirror + Stats -->
+      <section class="panel oled-panel">
+        <div class="panel-header">
+          <h2>0.91" OLED 实时像素镜像</h2>
+          <span class="mono">SSD1306 · 128×32</span>
+        </div>
+
+        <div class="oled-bezel">
+          <canvas id="oled-canvas" width="256" height="64" aria-label="0.91英寸OLED实时画面" data-testid="oled-canvas"></canvas>
+          <div class="oled-leds">
+            <span class="oled-led-item"><i id="bezel-led-a" class="led led-amber on"></i> A</span>
+            <span class="oled-led-item"><i id="bezel-led-b" class="led led-cyan"></i> B</span>
+            <span class="oled-led-item"><i id="bezel-led-fault" class="led led-red"></i> FAULT</span>
+          </div>
+        </div>
+
+        <!-- Telemetry Counters -->
+        <div class="stats-grid">
+          <div class="stat-tile">
+            <span class="stat-label">累计切换次数</span>
+            <strong id="stat-total" class="stat-value" data-testid="stat-total">0</strong>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-label">切至 Host A</span>
+            <strong id="stat-toa" class="stat-value accent-a" data-testid="stat-toa">0</strong>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-label">切至 Host B</span>
+            <strong id="stat-tob" class="stat-value accent-b" data-testid="stat-tob">0</strong>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-label">过流保护触发</span>
+            <strong id="stat-faults" class="stat-value accent-red" data-testid="stat-faults">0</strong>
+          </div>
+        </div>
+
+        <!-- Protection Test Controls -->
+        <div class="fault-bar">
+          <button id="btn-sim-fault" class="btn btn-danger-outline btn-sm" type="button" data-testid="btn-sim-fault">
+            模拟过流保护 (OC_FAULT)
+          </button>
+          <button id="btn-reset-fault" class="btn btn-sm" type="button" data-testid="btn-reset-fault">
+            复位恢复 (RESET)
+          </button>
+        </div>
+      </section>
+
+      <!-- Bottom Left: 4 Downstream USB Ports -->
+      <section class="panel ports-panel">
+        <div class="panel-header">
+          <h2>4 路下行外设端口 &amp; SY6280 限流监控</h2>
+          <span class="mono">Aux 5V/3A · 1.0A/Port</span>
+        </div>
+        <div id="ports-grid" class="ports-grid" data-testid="ports-grid"></div>
+      </section>
+
+      <!-- Bottom Right: Switch History + Interactive CDC Terminal -->
+      <section class="panel terminal-panel">
+        <div class="panel-header">
+          <h2>USB-CDC 命令行与切换日志</h2>
+          <span class="mono">115200 8N1</span>
+        </div>
+        <div id="history-list" class="history-list" data-testid="history-list">
+          <div class="empty-hint">暂无切换记录，点击上方按钮或按 Alt+S 开始体验。</div>
+        </div>
+        <form id="cdc-form" class="cdc-form" data-testid="cdc-form">
+          <input id="cdc-input" class="cdc-input mono" type="text" placeholder="输入命令：PING / STATUS / SWITCH TOGGLE / ALIAS A Studio" data-testid="cdc-input" />
+          <button class="btn btn-sm btn-primary" type="submit" data-testid="btn-cdc-send">发送</button>
+        </form>
+        <pre id="cdc-output" class="cdc-output mono" data-testid="cdc-output">&gt; Ready (Offline Demo Mode). Type HELP for commands.</pre>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>KVM-Switch 2C · Creative Guild Open-Source Hardware (MIT License) · 100% Original Design</span>
+      <a href="/model.glb" download="kvm_switch_2c_assembly.glb">下载 3D 外壳模型 (.glb)</a>
+    </footer>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

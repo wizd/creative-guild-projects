@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "generator": "trimesh+manifold3d exact CSG",
+  "pcb_envelope_mm": [
+    52.0,
+    108.0,
+    1.6
+  ],
+  "outer_envelope_with_bumper_mm": [
+    66.4,
+    126.4,
+    25.1
+  ],
+  "parts": {
+    "top_shell": {
+      "watertight": true,
+      "winding_consistent": true,
+      "faces": 2796,
+      "vertices": 1382,
+      "volume_mm3": 25613.82,
+      "extents_mm": {
+        "x": 62.0,
+        "y": 122.0,
+        "z": 12.0
+      }
+    },
+    "bottom_shell": {
+      "watertight": true,
+      "winding_consistent": true,
+      "faces": 2296,
+      "vertices": 1136,
+      "volume_mm3": 31325.54,
+      "extents_mm": {
+        "x": 62.0,
+        "y": 122.0,
+        "z": 13.0
+      }
+    },
+    "buttons": {
+      "watertight": true,
+      "winding_consistent": true,
+      "faces": 564,
+      "vertices": 288,
+      "volume_mm3": 840.01,
+      "extents_mm": {
+        "x": 37.6,
+        "y": 12.6,
+        "z": 5.6
+      }
+    },
+    "anti_slip_bumper": {
+      "watertight": true,
+      "winding_consistent": true,
+      "faces": 1234,
+      "vertices": 615,
+      "volume_mm3": 21152.49,
+      "extents_mm": {
+        "x": 66.4,
+        "y": 126.4,
+        "z": 25.1
+      }
+    }
+  }
+}

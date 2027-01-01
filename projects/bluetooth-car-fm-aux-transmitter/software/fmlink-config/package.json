@@ -1,0 +1,14 @@
+{
+  "name": "fmlink-config",
+  "version": "1.0.0",
+  "description": "FM-Link Car Browser FM Frequency, RDS, EQ & Battery Diagnostics Configurator (Offline Simulator + WebSerial)",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "node --test tests/protocol.test.mjs",
+    "start": "node dist/server.js",
+    "e2e": "node tests/e2e.spec.mjs"
+  }
+}

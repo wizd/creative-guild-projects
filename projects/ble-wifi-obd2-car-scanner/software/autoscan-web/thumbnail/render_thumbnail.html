@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>AutoScan OBD2 — Creative Guild Cover</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 1600px;
+      height: 900px;
+      overflow: hidden;
+      background: radial-gradient(circle at 22% 24%, #152746 0%, #0a1222 52%, #060a14 100%);
+      color: #f1f5f9;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans SC", Inter, sans-serif;
+      position: relative;
+    }
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .canvas {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      padding: 54px 66px;
+      display: grid;
+      grid-template-columns: 1.02fr 0.98fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .pill-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      background: rgba(42, 159, 214, 0.14);
+      border: 1px solid rgba(42, 159, 214, 0.45);
+      color: #e2e8f0;
+    }
+    .pill.mit {
+      background: rgba(38, 166, 125, 0.16);
+      border-color: rgba(38, 166, 125, 0.48);
+    }
+    h1 {
+      font-size: 56px;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+    }
+    h1 span {
+      color: #2a9fd6;
+    }
+    .subtitle {
+      font-size: 22px;
+      color: #94a3b8;
+      margin-bottom: 28px;
+      line-height: 1.4;
+    }
+    .dongle-stage {
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.92), rgba(8, 13, 26, 0.96));
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 22px;
+      padding: 26px 28px;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.45);
+    }
+    .spec-chips {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .chip {
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .chip-k { font-size: 12px; color: #94a3b8; margin-bottom: 3px; }
+    .chip-v { font-size: 15px; font-weight: 700; color: #f1f5f9; font-family: ui-monospace, monospace; }
+
+    /* Right HUD mockup */
+    .hud-frame {
+      background: #0b1222;
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      border-radius: 24px;
+      padding: 24px 26px;
+      box-shadow: 0 32px 72px rgba(0, 0, 0, 0.55);
+    }
+    .hud-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+      margin-bottom: 20px;
+    }
+    .hud-title { font-size: 17px; font-weight: 700; }
+    .hud-leds { display: flex; gap: 12px; font-size: 13px; color: #94a3b8; }
+    .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; }
+    .gauges {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .g-box {
+      background: #0f172a;
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 16px;
+      padding: 14px 10px 10px;
+      text-align: center;
+    }
+    .g-lbl { font-size: 13px; font-weight: 600; color: #cbd5e1; margin-bottom: 6px; }
+    .pids-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .p-card {
+      background: #0f172a;
+      border: 1px solid rgba(148, 163, 184, 0.15);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+    .p-k { font-size: 11px; color: #94a3b8; }
+    .p-v { font-size: 20px; font-weight: 700; font-family: ui-monospace, monospace; margin-top: 2px; }
+    .dtc-box {
+      background: #0f172a;
+      border: 1px solid rgba(239, 68, 68, 0.36);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .dtc-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+    .dtc-id { font-family: ui-monospace, monospace; font-size: 18px; font-weight: 800; }
+    .dtc-sev {
+      background: rgba(239, 68, 68, 0.16);
+      border: 1px solid rgba(239, 68, 68, 0.48);
+      color: #fecaca;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .dtc-zh { font-size: 15px; font-weight: 700; margin-bottom: 2px; }
+    .dtc-en { font-size: 13px; color: #94a3b8; }
+    .footer-note {
+      margin-top: 16px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <div class="canvas">
+    <!-- Left Column: Brand + Original Hardware Isometric Illustration -->
+    <div>
+      <div class="pill-row">
+        <span class="pill">CREATIVE GUILD · ELECTRONICS #68</span>
+        <span class="pill mit">100% MIT OPEN HARDWARE</span>
+      </div>
+      <h1>AutoScan <span>OBD2</span></h1>
+      <p class="subtitle">开源蓝牙/Wi-Fi 汽车 OBD-II 故障诊断与实时行车仪表棒<br/>Open-Source BLE/Wi-Fi CAN-Bus Car Diagnostic Scanner</p>
+
+      <div class="dongle-stage">
+        <svg viewBox="0 0 640 310" width="100%" height="auto">
+          <defs>
+            <linearGradient id="shellGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2c3a50"/>
+              <stop offset="55%" stop-color="#172234"/>
+              <stop offset="100%" stop-color="#0d1422"/>
+            </linearGradient>
+            <linearGradient id="pcbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0f2922"/>
+              <stop offset="100%" stop-color="#091a16"/>
+            </linearGradient>
+            <linearGradient id="goldPin" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#fbbf24"/>
+              <stop offset="100%" stop-color="#b45309"/>
+            </linearGradient>
+          </defs>
+
+          <!-- OBD-II Dongle Ribbed Shell (Left) -->
+          <g transform="translate(26, 26)">
+            <!-- J1962 Connector Collar -->
+            <polygon points="10,72 68,54 68,186 10,168" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+            <!-- 16-pin brass pins -->
+            <g fill="url(#goldPin)">
+              <rect x="20" y="84" width="14" height="6" rx="2"/>
+              <rect x="20" y="96" width="14" height="6" rx="2"/>
+              <rect x="20" y="108" width="14" height="6" rx="2"/>
+              <rect x="20" y="120" width="14" height="6" rx="2"/>
+              <rect x="20" y="132" width="14" height="6" rx="2"/>
+              <rect x="20" y="144" width="14" height="6" rx="2"/>
+              <rect x="40" y="84" width="14" height="6" rx="2"/>
+              <rect x="40" y="96" width="14" height="6" rx="2"/>
+              <rect x="40" y="108" width="14" height="6" rx="2"/>
+              <rect x="40" y="120" width="14" height="6" rx="2"/>
+              <rect x="40" y="132" width="14" height="6" rx="2"/>
+              <rect x="40" y="144" width="14" height="6" rx="2"/>
+            </g>
+
+            <!-- Main Ribbed Protective Body -->
+            <rect x="66" y="42" width="214" height="156" rx="18" fill="url(#shellGrad)" stroke="#475569" stroke-width="2.2"/>
+            <!-- Anti-slip Grip Ribs -->
+            <g stroke="#334155" stroke-width="4" stroke-linecap="round">
+              <line x1="100" y1="54" x2="100" y2="186"/>
+              <line x1="114" y1="54" x2="114" y2="186"/>
+              <line x1="128" y1="54" x2="128" y2="186"/>
+              <line x1="142" y1="54" x2="142" y2="186"/>
+            </g>
+            <!-- Pull-tab rear cap -->
+            <rect x="276" y="36" width="22" height="168" rx="8" fill="#334155" stroke="#64748b" stroke-width="2"/>
+            <!-- Status LED Light Pipes -->
+            <circle cx="172" cy="96" r="8" fill="#22c55e"/>
+            <circle cx="172" cy="96" r="14" fill="#22c55e" opacity="0.22"/>
+            <text x="190" y="101" fill="#cbd5e1" font-size="12" font-family="ui-monospace, monospace">PWR 3V3</text>
+
+            <circle cx="172" cy="124" r="8" fill="#f59e0b"/>
+            <circle cx="172" cy="124" r="14" fill="#f59e0b" opacity="0.22"/>
+            <text x="190" y="129" fill="#cbd5e1" font-size="12" font-family="ui-monospace, monospace">CAN 500k</text>
+
+            <circle cx="172" cy="152" r="8" fill="#2a9fd6"/>
+            <circle cx="172" cy="152" r="14" fill="#2a9fd6" opacity="0.25"/>
+            <text x="190" y="157" fill="#cbd5e1" font-size="12" font-family="ui-monospace, monospace">BLE/Wi-Fi</text>
+
+            <text x="172" y="232" text-anchor="middle" fill="#94a3b8" font-size="13" font-family="ui-monospace, monospace">PETG Anti-Slip Shell (STL / GLB)</text>
+          </g>
+
+          <!-- Exploded 48x38mm KiCad PCB Preview (Right) -->
+          <g transform="translate(362, 34)">
+            <rect x="0" y="16" width="248" height="196" rx="12" fill="url(#pcbGrad)" stroke="#26a67d" stroke-width="2"/>
+            <!-- ESP32-C3-MINI-1 -->
+            <rect x="82" y="28" width="84" height="86" rx="5" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+            <rect x="92" y="34" width="64" height="22" fill="#0f172a" stroke="#2a9fd6" stroke-width="1" stroke-dasharray="3 2"/>
+            <text x="124" y="49" text-anchor="middle" fill="#7dd3fc" font-size="10" font-family="ui-monospace, monospace">ANT KEEPOUT</text>
+            <text x="124" y="84" text-anchor="middle" fill="#f1f5f9" font-size="11.5" font-weight="700" font-family="ui-monospace, monospace">ESP32-C3</text>
+            <text x="124" y="100" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="ui-monospace, monospace">TWAI+BLE5</text>
+
+            <!-- Automotive 12V Buck + SMBJ18A TVS -->
+            <rect x="14" y="122" width="64" height="44" rx="4" fill="#1e293b" stroke="#d47030" stroke-width="1.5"/>
+            <text x="46" y="141" text-anchor="middle" fill="#f1f5f9" font-size="10" font-weight="700" font-family="ui-monospace, monospace">MP2451</text>
+            <text x="46" y="156" text-anchor="middle" fill="#fdba74" font-size="9.5" font-family="ui-monospace, monospace">12V→3.3V</text>
+
+            <!-- SN65HVD230 CAN Transceiver -->
+            <rect x="166" y="122" width="68" height="44" rx="4" fill="#1e293b" stroke="#8e76db" stroke-width="1.5"/>
+            <text x="200" y="141" text-anchor="middle" fill="#f1f5f9" font-size="10" font-weight="700" font-family="ui-monospace, monospace">HVD230</text>
+            <text x="200" y="156" text-anchor="middle" fill="#c4b5fd" font-size="9.5" font-family="ui-monospace, monospace">CAN + ESD</text>
+
+            <!-- J1962 pads -->
+            <g fill="#f59e0b">
+              <circle cx="42" cy="192" r="4"/><circle cx="66" cy="192" r="4"/><circle cx="90" cy="192" r="4"/>
+              <circle cx="114" cy="192" r="4"/><circle cx="138" cy="192" r="4"/><circle cx="162" cy="192" r="4"/>
+              <circle cx="186" cy="192" r="4"/><circle cx="210" cy="192" r="4"/>
+            </g>
+            <text x="124" y="236" text-anchor="middle" fill="#94a3b8" font-size="13" font-family="ui-monospace, monospace">48 × 38 mm KiCad 8/9 PCB</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="spec-chips">
+        <div class="chip">
+          <div class="chip-k">Hardware / 硬件平台</div>
+          <div class="chip-v">ESP32-C3 + HVD230</div>
+        </div>
+        <div class="chip">
+          <div class="chip-k">Protection / 车规保护</div>
+          <div class="chip-v">SMBJ18A + SS34 + PPTC</div>
+        </div>
+        <div class="chip">
+          <div class="chip-k">Protocol / 诊断协议</div>
+          <div class="chip-v">ISO 15765-4 · ELM327</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Dark Automotive HUD Cluster Showcase -->
+    <div class="hud-frame">
+      <div class="hud-bar">
+        <div class="hud-title">AutoScan Web HUD · 车载实时仪表与 DTC 诊断台</div>
+        <div class="hud-leds">
+          <span><i class="dot" style="background:#22c55e"></i>PWR</span>
+          <span><i class="dot" style="background:#f59e0b"></i>CAN</span>
+          <span><i class="dot" style="background:#2a9fd6"></i>BLE</span>
+        </div>
+      </div>
+
+      <div class="gauges">
+        <!-- RPM Gauge -->
+        <div class="g-box">
+          <div class="g-lbl">发动机转速 RPM</div>
+          <svg viewBox="0 0 180 148" width="100%">
+            <path d="M 32 122 A 64 64 0 1 1 148 122" fill="none" stroke="#1e293b" stroke-width="11" stroke-linecap="round"/>
+            <path d="M 32 122 A 64 64 0 0 1 92 24" fill="none" stroke="#2a9fd6" stroke-width="11" stroke-linecap="round"/>
+            <line x1="90" y1="88" x2="90" y2="38" stroke="#f1f5f9" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="90" cy="88" r="5" fill="#0f172a" stroke="#f1f5f9" stroke-width="2"/>
+            <text x="90" y="124" text-anchor="middle" fill="#f1f5f9" font-size="25" font-weight="800" font-family="ui-monospace, monospace">2480</text>
+            <text x="90" y="141" text-anchor="middle" fill="#94a3b8" font-size="11">RPM · 010C</text>
+          </svg>
+        </div>
+
+        <!-- Coolant Gauge -->
+        <div class="g-box">
+          <div class="g-lbl">冷却液水温 Coolant</div>
+          <svg viewBox="0 0 180 148" width="100%">
+            <path d="M 32 122 A 64 64 0 1 1 148 122" fill="none" stroke="#1e293b" stroke-width="11" stroke-linecap="round"/>
+            <path d="M 32 122 A 64 64 0 0 1 114 31" fill="none" stroke="#d47030" stroke-width="11" stroke-linecap="round"/>
+            <line x1="90" y1="88" x2="112" y2="44" stroke="#f1f5f9" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="90" cy="88" r="5" fill="#0f172a" stroke="#f1f5f9" stroke-width="2"/>
+            <text x="90" y="124" text-anchor="middle" fill="#f1f5f9" font-size="25" font-weight="800" font-family="ui-monospace, monospace">90</text>
+            <text x="90" y="141" text-anchor="middle" fill="#94a3b8" font-size="11">°C · 0105</text>
+          </svg>
+        </div>
+
+        <!-- Battery Gauge -->
+        <div class="g-box">
+          <div class="g-lbl">电瓶电压 Battery</div>
+          <svg viewBox="0 0 180 148" width="100%">
+            <path d="M 32 122 A 64 64 0 1 1 148 122" fill="none" stroke="#1e293b" stroke-width="11" stroke-linecap="round"/>
+            <path d="M 32 122 A 64 64 0 0 1 136 52" fill="none" stroke="#26a67d" stroke-width="11" stroke-linecap="round"/>
+            <line x1="90" y1="88" x2="128" y2="58" stroke="#f1f5f9" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="90" cy="88" r="5" fill="#0f172a" stroke="#f1f5f9" stroke-width="2"/>
+            <text x="90" y="124" text-anchor="middle" fill="#f1f5f9" font-size="25" font-weight="800" font-family="ui-monospace, monospace">14.2</text>
+            <text x="90" y="141" text-anchor="middle" fill="#94a3b8" font-size="11">V · ADC/0142</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="pids-row">
+        <div class="p-card"><div class="p-k">车速 Speed</div><div class="p-v">108 <span style="font-size:12px;color:#94a3b8">km/h</span></div></div>
+        <div class="p-card"><div class="p-k">节气门 TPS</div><div class="p-v">28.4 <span style="font-size:12px;color:#94a3b8">%</span></div></div>
+        <div class="p-card"><div class="p-k">进气 MAP</div><div class="p-v">58 <span style="font-size:12px;color:#94a3b8">kPa</span></div></div>
+        <div class="p-card"><div class="p-k">燃油修正 STFT</div><div class="p-v">+1.6 <span style="font-size:12px;color:#94a3b8">%</span></div></div>
+      </div>
+
+      <div class="dtc-box">
+        <div class="dtc-top">
+          <span class="dtc-id">P0300 · Mode 03 DTC</span>
+          <span class="dtc-sev">■ 严重 CRITICAL</span>
+        </div>
+        <div class="dtc-zh">检测到随机/多缸失火 — 中英双语故障百科 &amp; KOEO 安全清码</div>
+        <div class="dtc-en">Random/Multiple Cylinder Misfire Detected · WebBLE / Wi-Fi / Offline Simulator</div>
+      </div>
+
+      <div class="footer-note">
+        <span>KiCad 8/9 · Gerber · JLCPCB BOM/CPL · STL/GLB</span>
+        <span>ESP-IDF C/C++ · TypeScript Web HUD · MIT</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

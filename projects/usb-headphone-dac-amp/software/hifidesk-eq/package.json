@@ -1,0 +1,14 @@
+{
+  "name": "hifidesk-eq",
+  "version": "1.0.0",
+  "description": "HiFiDesk DAC Browser 10-Band Parametric EQ & Hardware Sync Studio (MIT)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "NODE_PATH=/opt/dev-tools/node_modules node scripts/build.mjs --check",
+    "build": "NODE_PATH=/opt/dev-tools/node_modules node scripts/build.mjs",
+    "test:unit": "NODE_PATH=/opt/dev-tools/node_modules node scripts/build.mjs && node --test tests/unit.test.mjs",
+    "serve": "node scripts/dev-server.mjs",
+    "test:e2e": "NODE_PATH=/opt/dev-tools/node_modules node tests/e2e.spec.mjs"
+  }
+}

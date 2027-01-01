@@ -1,0 +1,17 @@
+{
+  "name": "lasertape-sketch",
+  "version": "1.0.0",
+  "description": "LaserTape Mini WebBLE/WebSerial Measurement Notes & 2D Floor Plan Sketch Tool",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/copy_assets.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "pnpm run build && node --test dist/tests/unit.test.js",
+    "start": "pnpm run build && node dist/src/server.js",
+    "test:e2e": "pnpm run build && node tests/e2e.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

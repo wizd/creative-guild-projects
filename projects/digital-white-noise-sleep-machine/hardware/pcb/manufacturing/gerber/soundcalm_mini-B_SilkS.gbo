@@ -1,0 +1,10 @@
+G04 SoundCalm Mini - Bottom Silkscreen*
+%TF.FileFunction,Legend,Bot*%
+%TF.GenerationSoftware,CreativeGuild,SoundCalmGerberExport,1.0*%
+%FSLAX46Y46*%
+%MOMM*%
+%LPD*%
+%ADD10C,0.1200*%
+D10*
+G01*
+M02*

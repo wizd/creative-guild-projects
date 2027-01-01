@@ -1,0 +1,20 @@
+{
+  "name": "airtally-console",
+  "version": "1.0.0",
+  "description": "AirTally OBS Multi-Camera Wi-Fi Tally Director & Offline 4-Cam Studio Simulator",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.client.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.client.json --noEmit",
+    "start": "node dist/src/cli.js",
+    "test": "npm run build && node --test dist/tests/protocol.test.js",
+    "e2e": "NODE_PATH=/opt/dev-tools/node_modules node tests/e2e.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}

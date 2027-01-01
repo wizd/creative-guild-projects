@@ -1,0 +1,9 @@
+idf_component_register(
+    SRCS
+        "src/isotp.c"
+        "src/obd2_pid.c"
+        "src/obd2_dtc.c"
+        "src/elm327.c"
+    INCLUDE_DIRS
+        "include"
+)

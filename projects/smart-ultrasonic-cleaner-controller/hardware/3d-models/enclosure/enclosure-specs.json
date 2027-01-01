@@ -1,0 +1,138 @@
+{
+  "ok": true,
+  "stl_file": "cleantimer-front-panel.stl",
+  "stl_bytes": 50084,
+  "glb_file": "cleantimer-front-panel.glb",
+  "glb_bytes": 78796,
+  "parts_count": 12,
+  "total_triangles": 1000,
+  "all_parts_watertight_manifold": true,
+  "bounding_box_mm": {
+    "x_width": 110.4,
+    "y_depth": 68.0,
+    "z_height": 56.86
+  },
+  "panel_slope_deg": 20.0,
+  "pcb_cavity_fit_mm": [
+    96.0,
+    48.0
+  ],
+  "solid_envelope_volume_cm3": 276.9,
+  "recommended_print_settings": {
+    "material": "PETG or ABS (matte dark slate)",
+    "wall_loops": 4,
+    "infill_pct": 25,
+    "layer_height_mm": 0.2,
+    "estimated_hollow_shell_mass_g": 45.0
+  },
+  "parts": [
+    {
+      "triangles": 24,
+      "volume_mm3": 249215.49,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "watertight": true,
+      "name": "MainShell_PETG"
+    },
+    {
+      "triangles": 16,
+      "volume_mm3": 2754.0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "watertight": true,
+      "name": "SplashDripHood_PETG"
+    },
+    {
+      "triangles": 16,
+      "volume_mm3": 2520.0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "watertight": true,
+      "name": "OLEDBezel_Frame"
+    },
+    {
+      "triangles": 16,
+      "volume_mm3": 679.68,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "watertight": true,
+      "name": "OLEDWindow_Acrylic"
+    },
+    {
+      "triangles": 144,
+      "volume_mm3": 1033.42,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "watertight": true,
+      "name": "EncoderCollar_Seal"
+    },
+    {
+      "triangles": 432,
+      "volume_mm3": 4158.54,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "watertight": true,
+      "name": "RotaryKnob_Aluminum"
+    },
+    {
+      "triangles": 16,
+      "volume_mm3": 14476.8,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "watertight": true,
+      "name": "BaseGasket_Silicone"
+    },
+    {
+      "triangles": 144,
+      "volume_mm3": 26.03,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "watertight": true,
+      "name": "LED_Ultrasonic"
+    },
+    {
+      "triangles": 144,
+      "volume_mm3": 26.03,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "watertight": true,
+      "name": "LED_Heater"
+    },
+    {
+      "triangles": 16,
+      "volume_mm3": 285.6,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "watertight": true,
+      "name": "USBC_Grommet"
+    },
+    {
+      "triangles": 16,
+      "volume_mm3": 864.0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "watertight": true,
+      "name": "RearGland_SSR"
+    },
+    {
+      "triangles": 16,
+      "volume_mm3": 864.0,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "orientation_mismatches": 0,
+      "watertight": true,
+      "name": "RearGland_Sensors"
+    }
+  ]
+}

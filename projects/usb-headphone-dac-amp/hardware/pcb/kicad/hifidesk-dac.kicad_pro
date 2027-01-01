@@ -1,0 +1,90 @@
+{
+  "board": {
+    "3dviewports": [],
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.1,
+        "copper_line_width": 0.2,
+        "copper_text_size_h": 1.0,
+        "copper_text_size_v": 1.0
+      },
+      "rules": {
+        "min_clearance": 0.15,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.25,
+        "min_silk_clearance": 0.15,
+        "min_through_hole_diameter": 0.3,
+        "min_track_width": 0.15,
+        "min_via_annular_width": 0.125,
+        "min_via_diameter": 0.5
+      },
+      "track_widths": [
+        0.0,
+        0.2,
+        0.25,
+        0.3,
+        0.4,
+        0.5
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        }
+      ]
+    },
+    "layer_presets": []
+  },
+  "meta": {
+    "filename": "hifidesk-dac.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "name": "USB_Diff90",
+        "clearance": 0.15,
+        "track_width": 0.25,
+        "diff_pair_gap": 0.18,
+        "diff_pair_width": 0.25
+      },
+      {
+        "name": "Audio_Analog",
+        "clearance": 0.25,
+        "track_width": 0.3,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "name": "Power_Rail",
+        "clearance": 0.2,
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      }
+    ]
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "b7c68942-e673-526b-8852-71572ac72eec",
+      "Root"
+    ]
+  ],
+  "text_variables": {
+    "PROJECT_NAME": "HiFiDesk DAC",
+    "PROJECT_SLUG": "usb-headphone-dac-amp",
+    "BOARD_SIZE": "92x68mm 4L JLC04161H-7628",
+    "LICENSE": "MIT (Creative Guild Contributors 2026)"
+  }
+}

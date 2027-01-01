@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "checker": "pocketmeter-dmm-independent-sexpr-verifier (kicad-cli not installed in sandbox)",
+  "board_dimensions_mm": {
+    "width": 52.0,
+    "height": 108.0
+  },
+  "counts": {
+    "schematic_components": 71,
+    "pcb_footprints": 71,
+    "unique_nets": 57,
+    "routed_segments": 223,
+    "bom_designators": 67,
+    "cpl_designators": 67,
+    "gerber_files": 8
+  },
+  "erc_error_count": 0,
+  "drc_error_count": 0,
+  "mfg_error_count": 0,
+  "erc_errors": [],
+  "drc_errors": [],
+  "mfg_errors": []
+}

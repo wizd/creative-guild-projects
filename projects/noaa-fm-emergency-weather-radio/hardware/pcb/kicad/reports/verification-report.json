@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "checker": "solaralert_static_erc_drc_v1",
+  "kicad_cli_executed": false,
+  "note": "kicad-cli is not installed in opus-dev sandbox; static S-expression ERC/DRC/Gerber/BOM-CPL verifier passed with 0 errors.",
+  "errors_count": 0,
+  "errors": [],
+  "schematic": {
+    "symbols": 67,
+    "unique_nets": 59,
+    "total_pin_connections": 237,
+    "single_pin_nets": 0
+  },
+  "pcb": {
+    "board_width_mm": 112.0,
+    "board_height_mm": 64.0,
+    "footprints": 71,
+    "segments": 234,
+    "min_trace_width_mm": 0.25,
+    "vias": 52
+  },
+  "fabrication": {
+    "gerber_files": 8,
+    "jlc_smt_parts": 58
+  }
+}

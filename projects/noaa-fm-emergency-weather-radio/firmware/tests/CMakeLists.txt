@@ -1,0 +1,6 @@
+add_executable(test_solaralert_firmware test_solaralert_firmware.cpp)
+target_link_libraries(test_solaralert_firmware PRIVATE solaralert_core)
+if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+    target_compile_options(test_solaralert_firmware PRIVATE -Wall -Wextra -Werror -std=c++17)
+endif()
+add_test(NAME solaralert_firmware_unit_tests COMMAND test_solaralert_firmware)

@@ -1,0 +1,177 @@
+{
+  "generator": "parametric-python-mesh-builder",
+  "cad_engine_note": "Generated directly in Python (Blender/OpenSCAD not installed in sandbox); verified 2-manifold watertight.",
+  "glb_file": "airtally-assembly.glb",
+  "glb_bytes": 75568,
+  "all_parts_watertight": true,
+  "parts": [
+    {
+      "name": "airtally-body",
+      "vertices": 208,
+      "triangles": 384,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "signed_volume_mm3": 11776.54,
+      "bbox_min_mm": [
+        -26.0,
+        -9.5,
+        0.0
+      ],
+      "bbox_max_mm": [
+        26.9,
+        11.2,
+        48.6
+      ],
+      "dimensions_mm": [
+        52.9,
+        20.7,
+        48.6
+      ],
+      "watertight": true
+    },
+    {
+      "name": "airtally-front-diffuser",
+      "vertices": 52,
+      "triangles": 96,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "signed_volume_mm3": 6358.63,
+      "bbox_min_mm": [
+        -22.6,
+        8.2,
+        9.2
+      ],
+      "bbox_max_mm": [
+        22.6,
+        12.6,
+        44.4
+      ],
+      "dimensions_mm": [
+        45.2,
+        4.4,
+        35.2
+      ],
+      "watertight": true
+    },
+    {
+      "name": "airtally-rear-cover",
+      "vertices": 32,
+      "triangles": 64,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "signed_volume_mm3": 3938.26,
+      "bbox_min_mm": [
+        -25.6,
+        -11.6,
+        6.2
+      ],
+      "bbox_max_mm": [
+        25.6,
+        -9.5,
+        47.4
+      ],
+      "dimensions_mm": [
+        51.2,
+        2.1,
+        41.2
+      ],
+      "watertight": true
+    },
+    {
+      "name": "airtally-rear-diffuser",
+      "vertices": 34,
+      "triangles": 64,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "signed_volume_mm3": 438.94,
+      "bbox_min_mm": [
+        -10.8,
+        -11.4,
+        22.0
+      ],
+      "bbox_max_mm": [
+        10.8,
+        -9.2,
+        31.6
+      ],
+      "dimensions_mm": [
+        21.6,
+        2.2,
+        9.6
+      ],
+      "watertight": true
+    },
+    {
+      "name": "tripod-nut-1-4-20",
+      "vertices": 48,
+      "triangles": 96,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "signed_volume_mm3": 397.6,
+      "bbox_min_mm": [
+        -6.409,
+        -5.55,
+        -0.4
+      ],
+      "bbox_max_mm": [
+        6.409,
+        5.55,
+        4.8
+      ],
+      "dimensions_mm": [
+        12.817,
+        11.1,
+        5.2
+      ],
+      "watertight": true
+    },
+    {
+      "name": "side-controls-metal",
+      "vertices": 54,
+      "triangles": 96,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "signed_volume_mm3": 116.36,
+      "bbox_min_mm": [
+        -27.4,
+        -2.7,
+        17.4
+      ],
+      "bbox_max_mm": [
+        27.7,
+        2.2,
+        38.6
+      ],
+      "dimensions_mm": [
+        55.1,
+        4.9,
+        21.2
+      ],
+      "watertight": true
+    },
+    {
+      "name": "mainboard-pcb-46x36",
+      "vertices": 18,
+      "triangles": 32,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "signed_volume_mm3": 2629.6,
+      "bbox_min_mm": [
+        -23.0,
+        1.2,
+        8.8
+      ],
+      "bbox_max_mm": [
+        23.0,
+        2.8,
+        44.8
+      ],
+      "dimensions_mm": [
+        46.0,
+        1.6,
+        36.0
+      ],
+      "watertight": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+cmake_minimum_required(VERSION 3.16)
+
+if(DEFINED ENV{IDF_PATH})
+    include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+    project(solaralert_radio)
+else()
+    project(solaralert_radio_host C CXX)
+    enable_testing()
+    add_subdirectory(components/solaralert_core)
+    add_subdirectory(tests)
+endif()

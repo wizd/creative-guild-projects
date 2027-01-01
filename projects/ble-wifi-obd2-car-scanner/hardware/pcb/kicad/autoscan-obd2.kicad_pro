@@ -1,0 +1,94 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.15,
+        "copper_line_width": 0.2,
+        "copper_text_size_h": 1.0,
+        "copper_text_size_v": 1.0,
+        "silk_line_width": 0.15,
+        "silk_text_size_h": 0.8,
+        "silk_text_size_v": 0.8
+      },
+      "rules": {
+        "min_clearance": 0.15,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.25,
+        "min_silk_clearance": 0.1,
+        "min_through_hole_diameter": 0.3,
+        "min_track_width": 0.15,
+        "min_via_annular_width": 0.15,
+        "min_via_diameter": 0.6
+      }
+    },
+    "layer_presets": []
+  },
+  "meta": {
+    "filename": "autoscan-obd2.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "clearance": 0.15,
+        "name": "Default",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.25,
+        "name": "Power_12V",
+        "track_width": 0.6,
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.25,
+        "name": "CAN_DIFF_120R",
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      }
+    ],
+    "netclass_assignments": {
+      "VBAT_12V": [
+        "Power_12V"
+      ],
+      "VBAT_FUSED": [
+        "Power_12V"
+      ],
+      "VBAT_PROT": [
+        "Power_12V"
+      ],
+      "+3V3": [
+        "Power_12V"
+      ],
+      "CAN_H": [
+        "CAN_DIFF_120R"
+      ],
+      "CAN_L": [
+        "CAN_DIFF_120R"
+      ],
+      "CAN_H_EXT": [
+        "CAN_DIFF_120R"
+      ],
+      "CAN_L_EXT": [
+        "CAN_DIFF_120R"
+      ]
+    }
+  },
+  "schematic": {
+    "annotate_start_num": 1,
+    "drawing": {
+      "default_line_thickness": 0.1524
+    },
+    "erc": {
+      "meta": {
+        "version": 0
+      }
+    }
+  }
+}

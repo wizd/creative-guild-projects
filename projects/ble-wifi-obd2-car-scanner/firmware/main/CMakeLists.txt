@@ -1,0 +1,16 @@
+idf_component_register(
+    SRCS
+        "app_main.c"
+        "twai_hal.c"
+        "ble_wifi_bridge.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        obd2_core
+        driver
+        esp_adc
+        esp_wifi
+        esp_netif
+        nvs_flash
+        bt
+)

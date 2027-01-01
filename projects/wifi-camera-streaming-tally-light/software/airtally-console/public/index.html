@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AirTally OBS — Multi-Camera Wi-Fi Tally Director Console</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-beacon" id="global-beacon"></div>
+        <div>
+          <h1>AirTally OBS <span class="badge-ver">v1.0 MIT</span></h1>
+          <p class="subtitle">Wireless ESP32-C3 Dual-Sided Camera Hot-Shoe &amp; Desk Tally Director</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span class="conn-pill" id="conn-status-pill" data-testid="conn-status-pill">Connecting...</span>
+        <button class="btn btn-secondary" id="btn-scan-lan" data-testid="btn-scan-lan" type="button">
+          Scan LAN Lamps
+        </button>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <!-- Broadcast Switcher Control Bar -->
+      <section class="panel switcher-panel">
+        <div class="panel-head">
+          <h2>Multi-Camera Director Bus (PGM / PVW)</h2>
+          <div class="studio-flag-group">
+            <button class="flag-btn" id="btn-flag-live" data-testid="btn-flag-live" type="button">ON AIR STREAM</button>
+            <button class="flag-btn" id="btn-flag-rec" data-testid="btn-flag-rec" type="button">REC (BLUE)</button>
+            <button class="flag-btn" id="btn-flag-mute" data-testid="btn-flag-mute" type="button">MIC MUTE (AMBER)</button>
+          </div>
+        </div>
+
+        <div class="bus-layout">
+          <div class="bus-rows">
+            <div class="bus-row">
+              <span class="bus-label pgm-label">PGM</span>
+              <div class="bus-buttons" id="pgm-bus"></div>
+            </div>
+            <div class="bus-row">
+              <span class="bus-label pvw-label">PVW</span>
+              <div class="bus-buttons" id="pvw-bus"></div>
+            </div>
+          </div>
+          <div class="cut-zone">
+            <button class="btn-cut" id="btn-cut" data-testid="btn-cut" type="button">
+              <span class="cut-title">CUT</span>
+              <span class="cut-sub">Swap PVW ↔ PGM</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4-Camera (up to CAM8) Tally Lamps Wall -->
+      <section class="panel lamps-panel">
+        <div class="panel-head">
+          <h2>Discovered AirTally Lamps <span class="count-chip" id="lamp-count" data-testid="lamp-count">0</span></h2>
+          <span class="legend">
+            <i class="dot dot-red"></i>PGM Live
+            <i class="dot dot-green"></i>PVW Next
+            <i class="dot dot-blue"></i>Recording
+            <i class="dot dot-amber"></i>Mute Alert
+          </span>
+        </div>
+        <div class="lamps-grid" id="lamps-grid" data-testid="lamps-grid"></div>
+      </section>
+
+      <!-- OBS WebSocket v5 / vMix Bridge Configuration + Live Protocol Log -->
+      <section class="panel bottom-split">
+        <div class="config-col">
+          <div class="panel-head">
+            <h2>OBS WebSocket v5 / vMix Connection</h2>
+          </div>
+          <form id="conn-form" class="conn-form" data-testid="conn-form">
+            <label>
+              <span>Protocol Mode</span>
+              <select id="cfg-mode" data-testid="cfg-mode">
+                <option value="simulator">Offline 4-Cam Studio Simulator</option>
+                <option value="obs_v5">OBS Studio WebSocket v5 (SHA-256)</option>
+                <option value="vmix">vMix TCP (:8099) / HTTP XML</option>
+              </select>
+            </label>
+            <div class="form-row-2">
+              <label>
+                <span>Host / IP</span>
+                <input id="cfg-host" data-testid="cfg-host" type="text" placeholder="192.168.10.10" />
+              </label>
+              <label>
+                <span>Port</span>
+                <input id="cfg-port" data-testid="cfg-port" type="number" min="1" max="65535" value="4455" />
+              </label>
+            </div>
+            <label>
+              <span>OBS WS v5 Password (Write-only, SHA-256 salted)</span>
+              <input id="cfg-pass" data-testid="cfg-pass" type="password" placeholder="Leave blank if unchanged or no auth" autocomplete="off" />
+            </label>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit" data-testid="btn-save-conn">Save &amp; Apply</button>
+              <span class="save-hint" id="conn-save-msg" data-testid="conn-save-msg"></span>
+            </div>
+          </form>
+        </div>
+
+        <div class="log-col">
+          <div class="panel-head">
+            <h2>Live Protocol &amp; Discovery Stream</h2>
+            <span class="hw-chip">46×36mm ESP32-C3 · 8× WS2812B-2020</span>
+          </div>
+          <div class="log-feed" id="log-feed" data-testid="log-feed"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

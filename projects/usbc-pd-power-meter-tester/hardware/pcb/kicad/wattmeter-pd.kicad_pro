@@ -1,0 +1,67 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.1,
+        "copper_line_width": 0.2
+      },
+      "rules": {
+        "min_clearance": 0.127,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_track_width": 0.127,
+        "min_via_annular_width": 0.125,
+        "min_via_diameter": 0.45
+      }
+    },
+    "layer_presets": []
+  },
+  "meta": {
+    "filename": "wattmeter-pd.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "clearance": 0.15,
+        "name": "Default",
+        "track_width": 0.2,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.25,
+        "name": "VBUS_5A_EPR",
+        "track_width": 4.0,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.15,
+        "diff_pair_gap": 0.16,
+        "diff_pair_width": 0.22,
+        "name": "USB_DIFF_90",
+        "track_width": 0.22,
+        "via_diameter": 0.5,
+        "via_drill": 0.25
+      }
+    ],
+    "netclass_assignments": {
+      "VBUS_IN": "VBUS_5A_EPR",
+      "VBUS_OUT": "VBUS_5A_EPR",
+      "USB_DP": "USB_DIFF_90",
+      "USB_DN": "USB_DIFF_90",
+      "AUX_USB_DP": "USB_DIFF_90",
+      "AUX_USB_DN": "USB_DIFF_90"
+    }
+  },
+  "schematic": {
+    "drawing": {
+      "default_line_thickness": 6.0
+    },
+    "meta": {
+      "version": 1
+    }
+  }
+}

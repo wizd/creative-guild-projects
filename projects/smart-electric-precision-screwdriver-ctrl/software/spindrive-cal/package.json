@@ -1,0 +1,15 @@
+{
+  "name": "spindrive-cal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SpinDrive Mini Browser Torque Calibration & Telemetry Analytics Workbench (WebSerial + Offline Simulator)",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/protocol.test.mjs",
+    "serve": "node server.mjs",
+    "e2e": "node tests/e2e.spec.mjs"
+  }
+}

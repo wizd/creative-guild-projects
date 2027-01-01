@@ -1,0 +1,206 @@
+{
+  "ok": true,
+  "generator": "pure_python_parametric_mesh_v1",
+  "note": "Generated directly in Python alongside matching OpenSCAD source; every part verified watertight and manifold.",
+  "parts": {
+    "front": {
+      "triangles": 368,
+      "volume_cm3": 225.34,
+      "watertight": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "degenerate_triangles": 0,
+      "bbox_mm": {
+        "x": [
+          -67.0,
+          67.0
+        ],
+        "y": [
+          -38.0,
+          38.0
+        ],
+        "z": [
+          0.1,
+          24.0
+        ]
+      }
+    },
+    "back": {
+      "triangles": 224,
+      "volume_cm3": 231.63,
+      "watertight": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "degenerate_triangles": 0,
+      "bbox_mm": {
+        "x": [
+          -67.0,
+          67.0
+        ],
+        "y": [
+          -38.0,
+          38.0
+        ],
+        "z": [
+          -23.6,
+          -0.1
+        ]
+      }
+    },
+    "bumper": {
+      "triangles": 1280,
+      "volume_cm3": 111.14,
+      "watertight": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "degenerate_triangles": 0,
+      "bbox_mm": {
+        "x": [
+          -72.0,
+          72.0
+        ],
+        "y": [
+          -43.0,
+          66.2
+        ],
+        "z": [
+          -23.8,
+          23.8
+        ]
+      }
+    },
+    "solar": {
+      "triangles": 64,
+      "volume_cm3": 7.29,
+      "watertight": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "degenerate_triangles": 0,
+      "bbox_mm": {
+        "x": [
+          -47.5,
+          47.5
+        ],
+        "y": [
+          -27.5,
+          27.5
+        ],
+        "z": [
+          -24.4,
+          -23.0
+        ]
+      }
+    },
+    "metal": {
+      "triangles": 800,
+      "volume_cm3": 6.87,
+      "watertight": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "degenerate_triangles": 0,
+      "bbox_mm": {
+        "x": [
+          -68.5,
+          71.0
+        ],
+        "y": [
+          -23.5,
+          120.0
+        ],
+        "z": [
+          -11.2,
+          34.0
+        ]
+      }
+    },
+    "oled": {
+      "triangles": 16,
+      "volume_cm3": 0.32,
+      "watertight": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "degenerate_triangles": 0,
+      "bbox_mm": {
+        "x": [
+          -1.5,
+          25.5
+        ],
+        "y": [
+          6.5,
+          21.5
+        ],
+        "z": [
+          23.7,
+          24.5
+        ]
+      }
+    },
+    "sos_red": {
+      "triangles": 176,
+      "volume_cm3": 0.38,
+      "watertight": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "degenerate_triangles": 0,
+      "bbox_mm": {
+        "x": [
+          -6.6,
+          69.8
+        ],
+        "y": [
+          -20.6,
+          -4.6
+        ],
+        "z": [
+          -1.4,
+          26.2
+        ]
+      }
+    },
+    "accents": {
+      "triangles": 416,
+      "volume_cm3": 0.76,
+      "watertight": true,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "degenerate_triangles": 0,
+      "bbox_mm": {
+        "x": [
+          6.2,
+          71.8
+        ],
+        "y": [
+          -21.4,
+          20.6
+        ],
+        "z": [
+          -8.6,
+          25.2
+        ]
+      }
+    }
+  },
+  "assembly": {
+    "triangles": 3344,
+    "volume_cm3": 583.74,
+    "watertight": true,
+    "boundary_edges": 0,
+    "non_manifold_edges": 0,
+    "degenerate_triangles": 0,
+    "bbox_mm": {
+      "x": [
+        -72.0,
+        72.0
+      ],
+      "y": [
+        -43.0,
+        120.0
+      ],
+      "z": [
+        -24.4,
+        34.0
+      ]
+    }
+  },
+  "glb_bytes": 245272
+}

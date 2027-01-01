@@ -1,0 +1,63 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.15,
+        "copper_line_width": 0.25
+      },
+      "rules": {
+        "min_clearance": 0.2,
+        "min_copper_edge_clearance": 0.5,
+        "min_hole_clearance": 0.25,
+        "min_track_width": 0.2,
+        "min_via_annular_width": 0.15,
+        "min_via_diameter": 0.5
+      }
+    },
+    "layer_presets": []
+  },
+  "meta": {
+    "filename": "cleantimer-ultra.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "clearance": 0.2,
+        "name": "Default",
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.3,
+        "name": "SELV_PWR",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      },
+      {
+        "clearance": 0.5,
+        "name": "ISO_SSR_OUT",
+        "track_width": 0.6,
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      }
+    ],
+    "netclass_assignments": {
+      "+5V": "SELV_PWR",
+      "+3V3": "SELV_PWR",
+      "VBUS_5V": "SELV_PWR",
+      "GND": "SELV_PWR",
+      "ISO_US_PLUS": "ISO_SSR_OUT",
+      "ISO_US_MINUS": "ISO_SSR_OUT",
+      "ISO_HT_PLUS": "ISO_SSR_OUT",
+      "ISO_HT_MINUS": "ISO_SSR_OUT"
+    }
+  },
+  "schematic": {
+    "meta": {
+      "version": 1
+    }
+  }
+}

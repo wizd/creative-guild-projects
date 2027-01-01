@@ -1,0 +1,9 @@
+idf_component_register(
+    SRCS
+        "src/kalman_filter.c"
+        "src/geometry_calc.c"
+        "src/level_bubble.c"
+        "src/ble_protocol.c"
+    INCLUDE_DIRS
+        "include"
+)

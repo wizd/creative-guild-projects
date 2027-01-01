@@ -1,0 +1,21 @@
+{
+  "tool": "fm-link-car static S-expression & geometric ERC/DRC verifier (kicad-cli absent in microVM)",
+  "board_mm": {
+    "width": 72.0,
+    "height": 48.0,
+    "layers": 4
+  },
+  "components_count": 56,
+  "mounting_holes_count": 4,
+  "nets_count": 36,
+  "tracks_count": 166,
+  "min_track_width_mm": 0.25,
+  "adc_36v_clamped_v": 3.2727,
+  "erc_error_count": 0,
+  "drc_error_count": 0,
+  "warning_count": 0,
+  "erc_errors": [],
+  "drc_errors": [],
+  "warnings": [],
+  "status": "PASS"
+}

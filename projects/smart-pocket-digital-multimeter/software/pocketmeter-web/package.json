@@ -1,0 +1,22 @@
+{
+  "name": "pocketmeter-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PocketMeter DMM — Browser Smart Multimeter Large-Screen Telemetry Logger (WebSerial + Offline Simulator)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "test:e2e": "node tests/run-e2e.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "playwright": "^1.50.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "vitest": "^2.1.8"
+  }
+}

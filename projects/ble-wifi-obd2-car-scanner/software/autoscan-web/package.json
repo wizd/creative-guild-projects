@@ -1,0 +1,19 @@
+{
+  "name": "autoscan-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AutoScan OBD2 — Open-Source Dark Automotive HUD & Bilingual DTC Diagnostic Console (MIT)",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,21 @@
+item,spec,qty,unit,unit_price_cny,subtotal_cny,source_note
+ESP32-C3-MINI-1-N4,RISC-V 160MHz 4MB Flash BLE 5.0 USB-Serial MCU (LCSC C2934560),1,pcs,11.50,11.50,立创商城/淘宝散买
+ADS1115IDGSR,16-bit 860SPS I2C Differential ADC MSOP-10 (LCSC C37593),1,pcs,9.80,9.80,立创商城/嘉立创SMT
+TMUX1204DCKR,4:1 Low-Leakage CMOS Analog Mux VSSOP-10 (LCSC C2684369),2,pcs,3.60,7.20,立创商城/嘉立创SMT
+MCP6002-I/SN,Dual RRIO Op-Amp SOIC-8 (LCSC C7377),1,pcs,2.10,2.10,立创商城/嘉立创SMT
+REF3030AIDBZR,3.000V 0.2% Precision Voltage Reference SOT-23 (LCSC C39711),1,pcs,3.40,3.40,立创商城/嘉立创SMT
+INA180A1IDBVR,20V/V Current Sense Amplifier SOT-23-5 (LCSC C181414),1,pcs,2.80,2.80,立创商城/嘉立创SMT
+SN74LVC1G17DBVR,Single Schmitt Trigger Buffer SOT-23-5 (LCSC C7842),1,pcs,0.45,0.45,立创商城基础库
+TP4056 + DW01A + FS8205A,500mA LiPo Charger & Battery Protection IC Set,1,set,1.60,1.60,立创商城/嘉立创基础库
+ME6211C33M5G-N + USBLC6-2SC6,3.3V 500mA Low-Noise LDO + USB ESD Array,1,set,1.15,1.15,立创商城基础库
+Precision 0.1% Thin-Film Resistor Kit,0805 0.1% (1.00M / 90.9k / 100k / 10.0k / 1.00k),7,pcs,0.35,2.45,立创商城精密电阻
+Current Sense Shunt & PTC Polyfuse,2512 0.100R 1% 1W Shunt + 1812 MF-MSMF200/24 2A PTC,1,set,2.20,2.20,立创商城/淘宝
+Protection & Passives Pack,SMBJ36A TVS + 2x BAT54S + 2N7002 + 0603 R/C/LEDs,1,lot,3.50,3.50,立创商城基础库
+MLT-7525 SMD Buzzer,7.5x7.5mm 4kHz Magnetic Continuity Buzzer (LCSC C94599),1,pcs,1.40,1.40,立创商城/淘宝
+1.47-inch IPS TFT Display Module,172x320 ST7789V3 SPI High-Brightness Color Screen,1,pcs,14.50,14.50,淘宝/1688模组
+USB-C 16P Receptacle + 3x Tactile Switches,TYPE-C-31-M-12 + 3x TS-1187A + JST-PH-2P Header,1,set,2.40,2.40,立创商城/淘宝
+4mm Shrouded Safety Banana Jacks,Red / Black / Amber PCB-Mount 4mm Safety Sockets,3,pcs,1.80,5.40,淘宝/1688仪器配件
+603048 3.7V 1000mAh LiPo Battery,With JST-PH-2.0 Connector & Built-in Protection Board,1,pcs,11.00,11.00,淘宝/1688锂电池
+Custom 2-Layer FR4 PCB (108x52mm),1.6mm HASL/ENIG Matte Black/Green (JLCPCB 5pcs prorated),1,pcs,4.00,4.00,嘉立创打样(5片¥20均摊)
+3D-Printed Clamshell + Anti-Slip Bumper,PLA+/PETG Matte Charcoal Shell + TPU Amber Bumper & Keys,1,set,7.50,7.50,自打耗材/三维猴代打
+Silicone 4mm Test Lead Probes + M2.5 Hardware,Soft Silicone 10A 4mm Probes + 4x M2.5x12 Screws & Inserts,1,set,8.80,8.80,淘宝/1688表笔与紧固件

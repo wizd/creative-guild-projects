@@ -1,0 +1,21 @@
+{
+  "erc_errors": [],
+  "erc_warnings": [],
+  "drc_errors": [],
+  "drc_warnings": [],
+  "metrics": {
+    "board_mm": "58.0 x 28.0",
+    "layers": 4,
+    "copper_weight": "2oz outer / 0.5oz inner",
+    "total_components": 46,
+    "populated_smt_components": 42,
+    "unique_nets": 37,
+    "vias": 28,
+    "vbus_max_rating": "28V / 5A (140W EPR)",
+    "shunt_dissipation_at_5a_w": 0.25,
+    "gerber_layer_files": 13,
+    "erc_error_count": 0,
+    "drc_error_count": 0,
+    "verification_method": "Deterministic Python KiCad S-expr / electrical / geometric validator (native kicad-cli not installed in sandbox)"
+  }
+}

@@ -1,0 +1,21 @@
+item,spec,qty,unit,unit_price_cny,subtotal_cny,source_note
+Slim Pen PCB (2-Layer FR-4),105.0×14.5mm 1.0mm Matte Black HASL Lead-Free (5pcs min order amortized/single DIY),1,pcs,5.00,5.00,嘉立创 JLCPCB 打样（5片¥20折合单片约¥4–5，支持免费券）
+RP2040 MCU,QFN-56 7×7mm Dual-Core Cortex-M0+ 133MHz (LCSC C2040),1,pcs,4.80,4.80,立创商城 / 淘宝散买
+W25Q16JVUXIQ QSPI Flash,16Mbit (2MB) USON-8 2×3mm NOR Flash (LCSC C2843335),1,pcs,1.40,1.40,立创商城 / 嘉立创 SMT 基础/扩展库
+12MHz SMD Crystal,SMD-3225 4-Pin 10ppm + 2×22pF 0402 load caps (LCSC C9002),1,set,0.65,0.65,立创商城
+DRV8837C H-Bridge Motor Driver,WSON-8 2×2mm 1.8A Low-Voltage DC Motor Driver (LCSC C92483),1,pcs,2.80,2.80,立创商城 / 淘宝（TI 原装或国产兼容）
+INA180A1IDBVR Current Sense Amp,SOT-23-5 Gain 20V/V High-Side Current Shunt Monitor (LCSC C2649811),1,pcs,2.60,2.60,立创商城（0.10Ω采样实现 2.0V/A）
+0.10Ω Precision Shunt Resistor,1206 1% 0.5W Current Sense Resistor (LCSC C25122),1,pcs,0.35,0.35,立创商城
+TP4056 Li-Ion Charger IC,SOP-8-EP 1S Linear Charger + 2.4kΩ PROG (500mA limit) (LCSC C16581),1,pcs,0.55,0.55,立创商城 / 淘宝
+DW01A + FS8205A BMS Protection,SOT-23-6 + TSSOP-8 1S Li-Ion Overcharge/Discharge/OC Protection (C351410/C16052),1,set,0.75,0.75,立创商城
+ME6211C33M5G 3.3V LDO,SOT-23-5 3.3V 500mA Low-Iq High-PSRR Regulator (LCSC C82942),1,pcs,0.45,0.45,立创商城
+USB Type-C 16-Pin Receptacle,TYPE-C-31-M-12 2.0 + USBLC6-2SC6 ESD Diode (C165948/C7519),1,set,1.45,1.45,立创商城
+Tactile Micro-Switches (FWD/REV/MODE/BOOT),2× Side-Actuated EVPBF + 2× Top PTS810 SMD Tactile Switches (C318888/C318884),4,pcs,0.55,2.20,立创商城 / 淘宝
+Front 3× Warm-White 3000K Ring LEDs + AO3400A,3× 0603 3000K High-CRI LEDs + AO3400A N-MOSFET + 3× 33Ω Ballast (C2290/C20917),1,set,1.20,1.20,立创商城
+Status LEDs & SMD Passives Kit,3× 0603 Ice-Blue + 1× Red Charge LED + 0402/0603 R/C Decoupling Assortment,1,kit,2.50,2.50,立创商城 / 样片本
+N20 Full-Metal Gear DC Motor,3.7V–6V 150RPM High-Torque N20 Mini Gearmotor (D-Shaft 3mm),1,pcs,11.50,11.50,淘宝 / 1688 精密减速电机直供
+H4 (4mm) Magnetic Bit Chuck Coupler,3mm D-Shaft to 4mm (H4) Hex Brass/Steel Coupler with Inner Magnet,1,pcs,5.80,5.80,淘宝 / 1688（适配标准4mm精密批头）
+14500 3.7V Li-Ion Cylindrical Cell,800mAh Flat/Button-Top High-Drain (≥3C) 14500 Lithium Cell + Spring Contacts,1,pcs,8.50,8.50,淘宝品牌电芯（亿纬/力神/松下拆机）
+3D Printed Hex Handle + Magnetic Tail Cap,PETG/ABS Matte Charcoal 0.16mm Layer (spindrive_hex_handle_body.stl + tailcap.stl),1,set,6.50,6.50,自备FDM/光固化打印或三维猴/嘉立创3D打印
+N52 Neodymium Disc Magnet,Ø6×2mm Strong Magnet for Tail Cap H4 Bit Storage,1,pcs,0.60,0.60,淘宝 / 1688 强磁散买
+S2 Tool-Steel 4mm (H4) Precision Bit Set,PH000 / PH00 / PH0 / T2 / T5 / SL1.5 (6-piece starter pack),1,set,9.90,9.90,淘宝 / 1688 S2 合金钢批头
