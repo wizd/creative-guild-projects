@@ -1,0 +1,16 @@
+G04 AquaGuard Hub Sensor Node Rev B — Copper,L2,Bot*
+%FSLAX46Y46*%
+%MOMM*%
+%TF.GenerationSoftware,CreativeGuild,AquaGuardGen,2.0*%
+%TF.FileFunction,Copper,L2,Bot*%
+%LPD*%
+%ADD10C,0.200000*%
+%ADD11C,0.400000*%
+%ADD12C,0.700000*%
+%ADD13C,12.000000*%
+%ADD14C,2.000000*%
+%ADD15C,1.200000*%
+D12*
+X105200000Y118700000D03*
+X94800000Y118700000D03*
+M02*

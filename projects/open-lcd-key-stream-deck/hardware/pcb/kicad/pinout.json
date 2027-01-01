@@ -1,0 +1,54 @@
+{
+  "mcu": "ESP32-S3-WROOM-1-N16R8",
+  "flash_mb": 16,
+  "psram_mb": 8,
+  "usb": {
+    "dp": 20,
+    "dm": 19
+  },
+  "spi_display": {
+    "mosi": 11,
+    "sclk": 12,
+    "miso": 13,
+    "cs0_ips": 10,
+    "dc": 14,
+    "rst": 21,
+    "bl_pwm": 47
+  },
+  "six_screen_cs": [
+    10,
+    9,
+    8,
+    18,
+    17,
+    16
+  ],
+  "key_matrix": {
+    "rows": [
+      4,
+      5
+    ],
+    "cols": [
+      6,
+      7,
+      15
+    ],
+    "anti_ghosting_diodes": "6x 1N4148W (D2..D7)"
+  },
+  "captouch_i2c": {
+    "sda": 41,
+    "scl": 42,
+    "irq": 40,
+    "rst": 39
+  },
+  "page_controls": {
+    "page_left": 1,
+    "page_right": 2
+  },
+  "status": {
+    "boot_btn": 0,
+    "status_led": 48,
+    "uart_tx": 43,
+    "uart_rx": 44
+  }
+}

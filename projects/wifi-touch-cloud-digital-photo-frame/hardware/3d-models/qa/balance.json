@@ -1,0 +1,106 @@
+{
+  "notes": "Assumed mass model; uniform effective density per printed solid. No cable, finger load, heat, shock, warp or slip.",
+  "assumptions": {
+    "polymer_g_cm3": 1.27,
+    "effective_fractions": [
+      0.55,
+      0.97,
+      0.95,
+      0.65
+    ],
+    "panel_g": 145,
+    "pcb_with_connections_g": [
+      11,
+      42
+    ],
+    "misc_g": 18
+  },
+  "poses": [
+    {
+      "orientation": "landscape",
+      "desk_xy_support_hull_mm": [
+        [
+          -92.0,
+          3.17908
+        ],
+        [
+          92.0,
+          3.17908
+        ],
+        [
+          46.25,
+          64.24417
+        ],
+        [
+          19.75,
+          64.24417
+        ]
+      ],
+      "checks": [
+        {
+          "board_g": 11,
+          "mass_g": 370.61,
+          "centroid_mm": [
+            1.066,
+            12.442,
+            64.334
+          ],
+          "nearest_support_edge_mm": 9.263
+        },
+        {
+          "board_g": 42,
+          "mass_g": 401.61,
+          "centroid_mm": [
+            -1.255,
+            12.609,
+            64.392
+          ],
+          "nearest_support_edge_mm": 9.43
+        }
+      ]
+    },
+    {
+      "orientation": "portrait",
+      "desk_xy_support_hull_mm": [
+        [
+          -59.0,
+          3.17908
+        ],
+        [
+          59.0,
+          3.17908
+        ],
+        [
+          13.25,
+          64.24417
+        ],
+        [
+          -13.25,
+          64.24417
+        ]
+      ],
+      "checks": [
+        {
+          "board_g": 11,
+          "mass_g": 370.61,
+          "centroid_mm": [
+            0.076,
+            19.608,
+            95.376
+          ],
+          "nearest_support_edge_mm": 16.429
+        },
+        {
+          "board_g": 42,
+          "mass_g": 401.61,
+          "centroid_mm": [
+            0.07,
+            20.299,
+            97.702
+          ],
+          "nearest_support_edge_mm": 17.12
+        }
+      ]
+    }
+  ]
+}

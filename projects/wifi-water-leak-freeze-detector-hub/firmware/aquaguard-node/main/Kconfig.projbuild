@@ -1,0 +1,23 @@
+menu "AquaGuard Hub Node Configuration"
+
+config AQUAGUARD_DEVICE_ID
+    string "Device ID"
+    default "node-kitchen-01"
+
+config AQUAGUARD_WIFI_SSID
+    string "Wi-Fi SSID (provision via menuconfig or NVS; never commit credentials)"
+    default ""
+
+config AQUAGUARD_WIFI_PASSWORD
+    string "Wi-Fi Password (provision via menuconfig or NVS; never commit credentials)"
+    default ""
+
+config AQUAGUARD_SERVER_URL
+    string "Self-Hosted AquaGuard Server Telemetry Endpoint"
+    default "http://192.168.1.100:8080/api/v1/ingest/telemetry"
+
+config AQUAGUARD_DEVICE_SECRET
+    string "Per-Device HMAC-SHA256 Signing Secret (provision via NVS/menuconfig)"
+    default ""
+
+endmenu

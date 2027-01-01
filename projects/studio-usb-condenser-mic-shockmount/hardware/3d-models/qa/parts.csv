@@ -1,0 +1,105 @@
+part,plate,material,vertices,triangles,x_mm,y_mm,z_mm,volume_mm3,bad_edges,self_pairs
+B01 Isolation pad,D_elastomer,03 Black elastomer,864,1728,124.0,124.0,2.0,23419.689,0,0
+B02 Ballast,E_metal,04 Obsidian anodised,1344,2688,135.0,135.0,8.0,112065.7346,0,0
+B03 Saucer,A_base,01 Ink blue satin,1728,3456,136.0,136.0,7.0,92555.25,0,0
+B04 Copper seam,F_trim,08 Copper,1152,2304,135.9,135.9,0.92,169.9941,0,0
+B05 Recess bezel,F_trim,02 Gunmetal,768,1536,41.0,41.0,1.2,607.428,0,0
+B06 Plinth,A_base,04 Obsidian anodised,1296,2592,32.0,32.0,20.0,7377.0977,0,0
+B07 Plinth band,F_trim,08 Copper,864,1728,29.6,29.6,2.0,53.6452,0,0
+B08 3_8 stud,reference,06 Titanium,386,768,18.0,18.0,32.15,2565.0475,0,0
+B09 5_8 socket,reference,02 Gunmetal,672,1344,23.4,23.4,31.6,3936.4278,0,0
+B10 3_8 reducer,reference,08 Copper,384,768,15.86,15.86,24.0,3023.722,0,0
+B11 Dust seal,D_elastomer,04 Obsidian anodised,482,960,20.8,20.8,6.7,1447.148,0,0
+Y01 Arc fork,B_fork,01 Ink blue satin,4007,8022,130.0,27.0,107.5,70076.4473,0,0
+Y02 L Friction,D_elastomer,03 Black elastomer,480,960,3.6,16.6,16.6,688.5551,0,0
+Y03 L Seat,F_trim,04 Obsidian anodised,576,1152,1.6,23.4,23.4,642.0654,0,0
+Y04 L Pivot screw,reference,08 Copper,1154,2304,27.7,21.7883,21.7883,2284.5065,0,0
+Y05 L Button,F_trim,04 Obsidian anodised,386,768,0.95,17.6,17.6,224.279,0,0
+Y06 L Index,reference,02 Gunmetal,320,640,0.1,10.6,10.6,1.0947,0,0
+Y07 L Drive,reference,02 Gunmetal,26,48,0.23,6.3,5.4559,5.7977,0,0
+Y08 L Hex,reference,03 Black elastomer,14,24,0.06,3.8,3.2909,0.5628,0,0
+Y02 R Friction,D_elastomer,03 Black elastomer,480,960,3.6,16.6,16.6,688.5551,0,0
+Y03 R Seat,F_trim,04 Obsidian anodised,576,1152,1.6,23.4,23.4,642.0654,0,0
+Y04 R Pivot screw,reference,08 Copper,1154,2304,27.7,21.7883,21.7883,2284.5065,0,0
+Y05 R Button,F_trim,04 Obsidian anodised,386,768,0.95,17.6,17.6,224.279,0,0
+Y06 R Index,reference,02 Gunmetal,320,640,0.1,10.6,10.6,1.0947,0,0
+Y07 R Drive,reference,02 Gunmetal,26,48,0.23,6.3,5.4559,5.7977,0,0
+Y08 R Hex,reference,03 Black elastomer,14,24,0.06,3.8,3.2909,0.5628,0,0
+S03 Thread seat -1,reference,13 Contact,192,384,8.7,7.0,7.0,160.7867,0,0
+S03 Thread seat 1,reference,13 Contact,192,384,8.7,7.0,7.0,160.7867,0,0
+S04 Grip liner,D_elastomer,03 Black elastomer,864,1728,52.8,52.8,34.8,2291.18,0,0
+S05 Cord 1a,reference,09 Signal orange,1380,2756,26.1694,10.7121,48.4959,721.6527,0,0
+S06 Guide 1a0,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S06 Guide 1a1,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S05 Cord 1b,reference,09 Signal orange,1380,2756,10.7121,26.1694,48.4959,721.6528,0,0
+S06 Guide 1b0,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S06 Guide 1b1,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S05 Cord 2a,reference,09 Signal orange,1380,2756,10.7121,26.1694,48.4959,721.6528,0,0
+S06 Guide 2a0,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S06 Guide 2a1,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S05 Cord 2b,reference,09 Signal orange,1380,2756,26.1694,10.7121,48.4959,721.6527,0,0
+S06 Guide 2b0,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S06 Guide 2b1,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S05 Cord 3a,reference,09 Signal orange,1380,2756,26.1694,10.7121,48.4959,721.6528,0,0
+S06 Guide 3a0,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S06 Guide 3a1,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S05 Cord 3b,reference,09 Signal orange,1380,2756,10.7121,26.1694,48.4959,721.653,0,0
+S06 Guide 3b0,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S06 Guide 3b1,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3594,0,0
+S05 Cord 4a,reference,09 Signal orange,1380,2756,10.7121,26.1694,48.4959,721.653,0,0
+S06 Guide 4a0,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S06 Guide 4a1,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3594,0,0
+S05 Cord 4b,reference,09 Signal orange,1380,2756,26.1694,10.7121,48.4959,721.6528,0,0
+S06 Guide 4b0,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S06 Guide 4b1,F_trim,02 Gunmetal,240,480,5.68,5.68,1.35,21.3593,0,0
+S01 Orbit,C_suspension,04 Obsidian anodised,2294,4628,104.8,105.9984,12.0,33995.8428,0,0
+S02 Cradle,C_suspension,01 Ink blue satin,1904,3840,66.8,66.8,36.0,44783.4785,0,0
+S07 Cuff 40.4,F_trim,02 Gunmetal,1296,2592,67.3,67.3,1.2,60.1436,0,0
+S07 Cuff 70.4,F_trim,02 Gunmetal,1296,2592,67.3,67.3,1.2,60.1437,0,0
+M01 Barrel,G_housing,01 Ink blue satin,3116,6240,52.0,52.0,78.0,34494.2948,0,0
+M02 Gain drum,G_housing,04 Obsidian anodised,3242,6480,51.5,51.4686,16.0,31950.4185,0,0
+M03 Drag gasket,D_elastomer,03 Black elastomer,864,1728,47.6,47.6,2.0,3472.2972,0,0
+M04 Gain edge,F_trim,08 Copper,864,1728,48.2,48.2,0.85,36.8491,0,0
+M05 Shaft,reference,06 Titanium,130,256,6.0,6.0,15.0,423.434,0,0
+M06 Encoder,reference,02 Gunmetal,152,300,12.0,9.0,9.0,960.5281,0,0
+M07 Neck trim,F_trim,08 Copper,864,1728,52.0,52.0,0.8,58.294,0,0
+M08 Gain divisions,reference,05 Porcelain ink,200,300,45.547,13.5268,2.4,1.9563,0,0
+M09 Pointer,reference,09 Signal orange,8,12,1.35,0.17,10.8,2.4786,0,0
+M10 Quadmic logotype,reference,05 Porcelain ink,150,264,23.3162,2.8927,3.85,5.5999,0,0
+M11 Level mark,reference,09 Signal orange,32,48,5.7681,0.3072,4.4,1.5477,0,0
+I01 USB C bezel,reference,06 Titanium,152,304,10.8,7.7849,5.25,131.6112,0,0
+I02 USB C tongue,reference,03 Black elastomer,76,148,6.8,6.7141,0.77,29.2586,0,0
+I03 USB module,reference,04 Obsidian anodised,152,300,10.0,11.2,6.4,712.7547,0,0
+I04 TRS bushing,reference,08 Copper,432,864,6.8,8.7028,6.8,203.4704,0,0
+I05 Monitor module,reference,03 Black elastomer,152,300,8.5,10.0,8.5,716.3576,0,0
+I08 M2 spacer -15 26,reference,13 Contact,192,384,4.2,5.0,4.2,53.0965,0,0
+I09 M2 screw -15 26,reference,06 Titanium,202,400,3.76,9.8,3.76,40.729,0,0
+I08 M2 spacer -15 118,reference,13 Contact,192,384,4.2,5.0,4.2,53.0964,0,0
+I09 M2 screw -15 118,reference,06 Titanium,202,400,3.76,9.8,3.76,40.7291,0,0
+I07 Spine -15,H_carrier,02 Gunmetal,168,340,4.4,1.9,101.0,829.9748,0,0
+I17 Rail foot -15,H_carrier,01 Ink blue satin,26,48,4.4,5.864,30.0,548.3949,0,0
+I08 M2 spacer 15 26,reference,13 Contact,192,384,4.2,5.0,4.2,53.0965,0,0
+I09 M2 screw 15 26,reference,06 Titanium,202,400,3.76,9.8,3.76,40.729,0,0
+I08 M2 spacer 15 118,reference,13 Contact,192,384,4.2,5.0,4.2,53.0964,0,0
+I09 M2 screw 15 118,reference,06 Titanium,202,400,3.76,9.8,3.76,40.7291,0,0
+I07 Spine 15,H_carrier,02 Gunmetal,168,340,4.4,1.9,101.0,829.9748,0,0
+I17 Rail foot 15,H_carrier,01 Ink blue satin,26,48,4.4,5.864,30.0,548.3949,0,0
+I06 Main PCB 36x100,reference,12 Soldermask,328,668,36.0,1.6,100.0,5733.5252,0,0
+I10 Codec,reference,04 Obsidian anodised,152,300,10.0,1.6,10.0,157.5827,0,0
+I11 Header 0,reference,13 Contact,152,300,3.0,3.0,5.0,43.9934,0,0
+I11 Header 1,reference,13 Contact,152,300,3.0,3.0,5.0,43.9934,0,0
+I11 Header 2,reference,13 Contact,152,300,3.0,3.0,5.0,43.9934,0,0
+I11 Header 3,reference,13 Contact,152,300,3.0,3.0,5.0,43.9934,0,0
+I11 Header 4,reference,13 Contact,152,300,3.0,3.0,5.0,43.9934,0,0
+I12 Transducer shelf,H_carrier,02 Gunmetal,152,300,34.0,15.0,3.0,1521.5047,0,0
+I13 Capsule saddle,H_carrier,03 Black elastomer,1112,2224,31.0,9.0,30.0,3775.9297,0,0
+I14 Capsule 25,reference,13 Contact,386,768,25.0,15.5,25.0,7583.7521,0,0
+I15 Diaphragm,reference,07 Warm palladium,194,384,22.0,0.25,22.0,94.9665,0,0
+I16 Capsule sleeve,reference,03 Black elastomer,384,768,25.4,8.8,25.4,139.2373,0,0
+M12 Perforated lattice,J_grille,07 Warm palladium,26640,59760,51.68,51.68,65.0,5367.6059,0,0
+M13 Pop filter,D_elastomer,10 Charcoal foam,576,1152,49.04,49.04,65.0,21672.9845,0,0
+M14 Crown,G_housing,01 Ink blue satin,2112,4224,52.0,52.0,6.45,3948.5318,0,0
+M15 Light pipe,K_optics,11 Mint live,1344,2688,45.8,45.8,4.0,1203.7207,0,0
+M16 Touch dish,G_housing,04 Obsidian anodised,1346,2688,41.3,41.3,3.85,4368.8771,0,0
+M17 Capacitive electrode,reference,13 Contact,194,384,35.0,35.0,0.6,576.8674,0,0
+M18 Mute glyph,reference,05 Porcelain ink,282,536,10.66,12.0,0.075,2.8368,0,0

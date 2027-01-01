@@ -1,0 +1,499 @@
+{
+  "project": "SmartPlug Meter",
+  "number": 89,
+  "batch": 3,
+  "slug": "matter-wifi-energy-monitoring-plug",
+  "category": "online-service",
+  "phase": 1,
+  "revision": "1.0",
+  "license": "MIT",
+  "units": "mm",
+  "coordinates": {
+    "origin": "bottom center of bare enclosure",
+    "x": "right",
+    "y": "rear",
+    "z": "up",
+    "front": "-Y",
+    "ui": "rotate local plane about X by tilt_deg then translate by [0,0,plane_origin_z]"
+  },
+  "enclosure": {
+    "size_mm": [
+      156.0,
+      58.0,
+      32.0
+    ],
+    "tilt_deg": 4.0,
+    "plane_origin_z": 30.051728,
+    "wall": 2.6,
+    "base": 3.0,
+    "cover_normal_thickness": 3.1,
+    "parting_z": 23.6,
+    "corner_r": 7.0,
+    "rail_clearance": 0.28,
+    "excludes": "external adhesive pads, wall screws and cables"
+  },
+  "pcb": {
+    "size_mm": [
+      144.0,
+      46.0
+    ],
+    "thickness": 1.6,
+    "bottom_z": 9.0,
+    "center_xy": [
+      0,
+      0
+    ],
+    "mount_count": 4,
+    "fastener": "M3x14 low head, insert OD 4.6 L6 flush in deck",
+    "pitch_mm": [
+      136.0,
+      38.0
+    ],
+    "holes_xy": [
+      [
+        -68.0,
+        -19.0
+      ],
+      [
+        -68.0,
+        19.0
+      ],
+      [
+        68.0,
+        -19.0
+      ],
+      [
+        68.0,
+        19.0
+      ]
+    ],
+    "npth_d": 3.5,
+    "keepout_radius": 5,
+    "boss_od": 8.6,
+    "tray_bore": 3.5,
+    "counterbore_d_depth": [
+      6.6,
+      2.25
+    ],
+    "insert_pilot_d_depth": [
+      4.5,
+      9.0
+    ],
+    "min_clearance_to_wall_along_axes": [
+      3.4,
+      3.4
+    ],
+    "underside_keepout": "No protrusions over both keyhole hoods or within mounting disks. General underside height <= 4.5."
+  },
+  "connectors": [
+    {
+      "id": "OUT1",
+      "interface": "USB-C PD",
+      "axis_out": [
+        0,
+        -1,
+        0
+      ],
+      "center": [
+        -25.5,
+        -29.0,
+        12.4
+      ],
+      "hole": {
+        "profile": "rounded_rectangle",
+        "wh": [
+          14.0,
+          7.6
+        ],
+        "r": 3.5,
+        "pocket_wh": [
+          16.8,
+          10.4
+        ],
+        "pocket_r": 4.9,
+        "plug_test_wh_r": [
+          12.4,
+          6.4,
+          3.0
+        ]
+      }
+    },
+    {
+      "id": "OUT2",
+      "interface": "USB-C PD",
+      "axis_out": [
+        0,
+        -1,
+        0
+      ],
+      "center": [
+        1.5,
+        -29.0,
+        12.4
+      ],
+      "hole": {
+        "profile": "rounded_rectangle",
+        "wh": [
+          14.0,
+          7.6
+        ],
+        "r": 3.5,
+        "pocket_wh": [
+          16.8,
+          10.4
+        ],
+        "pocket_r": 4.9,
+        "plug_test_wh_r": [
+          12.4,
+          6.4,
+          3.0
+        ]
+      }
+    },
+    {
+      "id": "OUT3",
+      "interface": "DC 5.5x2.1 mm",
+      "axis_out": [
+        0,
+        -1,
+        0
+      ],
+      "center": [
+        28.5,
+        -29.0,
+        15.6
+      ],
+      "hole": {
+        "profile": "circle",
+        "diameter": 11.4,
+        "pocket_d": 13.6,
+        "plug_test_d": 10.4
+      }
+    },
+    {
+      "id": "OUT4",
+      "interface": "DC 5.5x2.1 mm",
+      "axis_out": [
+        0,
+        -1,
+        0
+      ],
+      "center": [
+        55.5,
+        -29.0,
+        15.6
+      ],
+      "hole": {
+        "profile": "circle",
+        "diameter": 11.4,
+        "pocket_d": 13.6,
+        "plug_test_d": 10.4
+      }
+    },
+    {
+      "id": "DC_IN",
+      "interface": "DC 5.5x2.5 mm, center positive, 24 V 5 A max design target",
+      "center": [
+        78.0,
+        -8.2,
+        15.6
+      ],
+      "axis_out": [
+        1,
+        0,
+        0
+      ],
+      "hole": {
+        "profile": "circle",
+        "diameter": 11.4,
+        "pocket_d": 13.6,
+        "plug_test_d": 10.4
+      }
+    },
+    {
+      "id": "PD_IN",
+      "interface": "USB-C PD sink, negotiated only, <=24 V",
+      "center": [
+        78.0,
+        8.2,
+        12.4
+      ],
+      "axis_out": [
+        1,
+        0,
+        0
+      ],
+      "hole": {
+        "profile": "rounded_rectangle",
+        "wh": [
+          14.0,
+          7.6
+        ],
+        "r": 3.5,
+        "pocket_wh": [
+          16.8,
+          10.4
+        ],
+        "pocket_r": 4.9,
+        "plug_test_wh_r": [
+          12.4,
+          6.4,
+          3.0
+        ]
+      }
+    }
+  ],
+  "connector_rules": {
+    "pocket_depth": 0.72,
+    "face_setback": 2.9,
+    "front_edge_overhang": 3.1,
+    "right_edge_overhang": 3.1,
+    "output_variant": "DC5521 selected, not XT30",
+    "test_housing_width_depth_height": {
+      "C": [
+        10.6,
+        10,
+        3.6
+      ],
+      "DC": [
+        10.6,
+        13,
+        10
+      ]
+    }
+  },
+  "channels": [
+    {
+      "id": 1,
+      "output": "OUT1",
+      "switch_center_xy": [
+        -25.5,
+        0
+      ],
+      "button_local_xy": [
+        -25.5,
+        0
+      ],
+      "indicator": "diffusing ring, two bicolor LEDs",
+      "suggested_led_xy": [
+        [
+          -32.5,
+          0
+        ],
+        [
+          -18.5,
+          0
+        ]
+      ],
+      "led_tip_z_max": 23.0
+    },
+    {
+      "id": 2,
+      "output": "OUT2",
+      "switch_center_xy": [
+        1.5,
+        0
+      ],
+      "button_local_xy": [
+        1.5,
+        0
+      ],
+      "indicator": "diffusing ring, two bicolor LEDs",
+      "suggested_led_xy": [
+        [
+          -5.5,
+          0
+        ],
+        [
+          8.5,
+          0
+        ]
+      ],
+      "led_tip_z_max": 23.0
+    },
+    {
+      "id": 3,
+      "output": "OUT3",
+      "switch_center_xy": [
+        28.5,
+        0
+      ],
+      "button_local_xy": [
+        28.5,
+        0
+      ],
+      "indicator": "diffusing ring, two bicolor LEDs",
+      "suggested_led_xy": [
+        [
+          21.5,
+          0
+        ],
+        [
+          35.5,
+          0
+        ]
+      ],
+      "led_tip_z_max": 23.0
+    },
+    {
+      "id": 4,
+      "output": "OUT4",
+      "switch_center_xy": [
+        55.5,
+        0
+      ],
+      "button_local_xy": [
+        55.5,
+        0
+      ],
+      "indicator": "diffusing ring, two bicolor LEDs",
+      "suggested_led_xy": [
+        [
+          48.5,
+          0
+        ],
+        [
+          62.5,
+          0
+        ]
+      ],
+      "led_tip_z_max": 23.0
+    }
+  ],
+  "button": {
+    "bore": 18.6,
+    "core_d": 18.0,
+    "cap_d": 15.0,
+    "flange_d": 21.6,
+    "radial_gap": 0.3,
+    "rest_flange_gap": 0.73845,
+    "switch_over_pcb": 14.0,
+    "assumed_stroke": 0.3,
+    "contact": "rounded plunger, confirm height on actual switch"
+  },
+  "display": {
+    "type": "0.96 inch OLED, total power",
+    "center_local_xy": [
+      -54.5,
+      0
+    ],
+    "aperture_wh": [
+      23.6,
+      13.4
+    ],
+    "aperture_r": 1.4,
+    "lens_wht": [
+      32.0,
+      22.0,
+      1.5
+    ],
+    "lens_r": 3.0,
+    "pocket_depth": 1.7,
+    "pocket_gap_each": 0.25,
+    "module_test_wht": [
+      27,
+      27,
+      4
+    ],
+    "adhesive": 0.2
+  },
+  "feet": {
+    "centers_xy": [
+      [
+        -54.0,
+        -19.0
+      ],
+      [
+        -54.0,
+        19.0
+      ],
+      [
+        54.0,
+        -19.0
+      ],
+      [
+        54.0,
+        19.0
+      ]
+    ],
+    "pocket_d": 10.4,
+    "depth": 0.8,
+    "pad_d_t": [
+      10,
+      1.5
+    ]
+  },
+  "keyholes": {
+    "entry_xy": [
+      [
+        -43.0,
+        -4.5
+      ],
+      [
+        43.0,
+        -4.5
+      ]
+    ],
+    "seat_xy": [
+      [
+        -43.0,
+        4.5
+      ],
+      [
+        43.0,
+        4.5
+      ]
+    ],
+    "pitch": 86.0,
+    "entry_d": 8.6,
+    "slot_w": 4.4,
+    "hood_wh": [
+      13.0,
+      22.0
+    ],
+    "hood_top_z": 7.5,
+    "head_cavity_h": 3.0,
+    "test_head_d_t": [
+      7.5,
+      2.4
+    ],
+    "test_shank": 3.5,
+    "wall_up": "+Y",
+    "slide_enclosure": "-Y"
+  },
+  "louvers": {
+    "faces": [
+      "-X",
+      "+Y"
+    ],
+    "groups": [
+      2,
+      6
+    ],
+    "rows": 3,
+    "length": 16.0,
+    "cut_h": 2.45,
+    "pitch_z": 5.6,
+    "ramp_deg": 51.0,
+    "end_land": 0.83,
+    "group_pitch": 20.0,
+    "midwall_first_z": 6.6
+  },
+  "power": {
+    "type": "isolated SELV only",
+    "dc_v_range": [
+      5,
+      24
+    ],
+    "max_dc_input_a_target": 5,
+    "mains_allowed": false,
+    "inputs": "choose one, interlock and reverse blocking required",
+    "requirements": [
+      "input fuse / current limit",
+      "per-output OCP and thermal cutoff",
+      "negotiate PD before higher voltage",
+      "verify connector rating, insulation and temperature before power"
+    ]
+  },
+  "status": "Mechanical prototype only. No electrical qualification. Mock dimensions are test gauges, not vendor footprints."
+}

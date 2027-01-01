@@ -1,0 +1,522 @@
+{
+  "units": "mm",
+  "projections": [
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A01_Dock",
+      "b": "B01_Tray"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A10_N52",
+      "b": "B10_Keeper"
+    },
+    {
+      "ok": true,
+      "overlap": 8.0,
+      "min_overlap": 5,
+      "axis": "x",
+      "a": "A01_Dock",
+      "b": "A10_N52"
+    },
+    {
+      "ok": true,
+      "overlap": 8.0,
+      "min_overlap": 5,
+      "axis": "x",
+      "a": "B01_Tray",
+      "b": "B10_Keeper"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A11_N52",
+      "b": "B11_Keeper"
+    },
+    {
+      "ok": true,
+      "overlap": 8.0,
+      "min_overlap": 5,
+      "axis": "x",
+      "a": "A01_Dock",
+      "b": "A11_N52"
+    },
+    {
+      "ok": true,
+      "overlap": 8.0,
+      "min_overlap": 5,
+      "axis": "x",
+      "a": "B01_Tray",
+      "b": "B11_Keeper"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A12_N52",
+      "b": "B12_Keeper"
+    },
+    {
+      "ok": true,
+      "overlap": 8.0,
+      "min_overlap": 5,
+      "axis": "x",
+      "a": "A01_Dock",
+      "b": "A12_N52"
+    },
+    {
+      "ok": true,
+      "overlap": 8.0,
+      "min_overlap": 5,
+      "axis": "x",
+      "a": "B01_Tray",
+      "b": "B12_Keeper"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A13_N52",
+      "b": "B13_Keeper"
+    },
+    {
+      "ok": true,
+      "overlap": 8.0,
+      "min_overlap": 5,
+      "axis": "x",
+      "a": "A01_Dock",
+      "b": "A13_N52"
+    },
+    {
+      "ok": true,
+      "overlap": 8.0,
+      "min_overlap": 5,
+      "axis": "x",
+      "a": "B01_Tray",
+      "b": "B13_Keeper"
+    },
+    {
+      "ok": true,
+      "overlap": 2.2,
+      "min_overlap": 2.19,
+      "axis": "z",
+      "a": "A01_Dock",
+      "b": "A20_Index"
+    },
+    {
+      "ok": true,
+      "overlap": 2.8,
+      "min_overlap": 2.79,
+      "axis": "z",
+      "a": "A20_Index",
+      "b": "B01_Tray"
+    },
+    {
+      "ok": true,
+      "overlap": 2.2,
+      "min_overlap": 2.19,
+      "axis": "z",
+      "a": "A01_Dock",
+      "b": "A21_Index"
+    },
+    {
+      "ok": true,
+      "overlap": 2.8,
+      "min_overlap": 2.79,
+      "axis": "z",
+      "a": "A21_Index",
+      "b": "B01_Tray"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A02_Terminal",
+      "b": "A03_Header"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A01_Dock",
+      "b": "A03_Header"
+    },
+    {
+      "ok": true,
+      "overlap": 1.2,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A02_Terminal",
+      "b": "A30_Clamp"
+    },
+    {
+      "ok": true,
+      "overlap": 1.2,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A02_Terminal",
+      "b": "A31_Clamp"
+    },
+    {
+      "ok": true,
+      "overlap": 1.2,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A02_Terminal",
+      "b": "A32_Clamp"
+    },
+    {
+      "ok": true,
+      "overlap": 1.2,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A02_Terminal",
+      "b": "A33_Clamp"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A40_Pin",
+      "b": "A03_Header"
+    },
+    {
+      "ok": true,
+      "overlap": 3.45,
+      "min_overlap": 3.44,
+      "axis": "z",
+      "a": "A40_Pin",
+      "b": "C02_Receptacle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A41_Pin",
+      "b": "A03_Header"
+    },
+    {
+      "ok": true,
+      "overlap": 3.45,
+      "min_overlap": 3.44,
+      "axis": "z",
+      "a": "A41_Pin",
+      "b": "C02_Receptacle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A42_Pin",
+      "b": "A03_Header"
+    },
+    {
+      "ok": true,
+      "overlap": 3.45,
+      "min_overlap": 3.44,
+      "axis": "z",
+      "a": "A42_Pin",
+      "b": "C02_Receptacle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "A43_Pin",
+      "b": "A03_Header"
+    },
+    {
+      "ok": true,
+      "overlap": 3.45,
+      "min_overlap": 3.44,
+      "axis": "z",
+      "a": "A43_Pin",
+      "b": "C02_Receptacle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B02_Breathing_collar",
+      "b": "B01_Tray"
+    },
+    {
+      "ok": true,
+      "overlap": 0.65,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B03_Hall_pair",
+      "b": "B02_Breathing_collar"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B04_Journal",
+      "b": "B02_Breathing_collar"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B02_Breathing_collar",
+      "b": "B05_Thrust_rear"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B06_Thermal_fence",
+      "b": "B01_Tray"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B07_Sensor_island",
+      "b": "B01_Tray"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B07_Sensor_island",
+      "b": "B08_RH"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B06_Thermal_fence",
+      "b": "B09_Insulator"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "C02_Receptacle",
+      "b": "C01_PCB_72"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B20_Spacer",
+      "b": "B01_Tray"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B20_Spacer",
+      "b": "C01_PCB_72"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B21_Spacer",
+      "b": "B01_Tray"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B21_Spacer",
+      "b": "C01_PCB_72"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B22_Spacer",
+      "b": "B01_Tray"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B22_Spacer",
+      "b": "C01_PCB_72"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B23_Spacer",
+      "b": "B01_Tray"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "B23_Spacer",
+      "b": "C01_PCB_72"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "C03_Panel_cradle",
+      "b": "C01_PCB_72"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "C04_Controller",
+      "b": "C01_PCB_72"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "C01_PCB_72",
+      "b": "C10_IC"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "C01_PCB_72",
+      "b": "C11_IC"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "C05_Optical_baffle",
+      "b": "C01_PCB_72"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "C03_Panel_cradle",
+      "b": "C06_IPS"
+    },
+    {
+      "ok": true,
+      "overlap": 1.2,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "D01_Fluted_bezel",
+      "b": "D02_Encoder_96P"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "D01_Fluted_bezel",
+      "b": "B05_Thrust_rear"
+    },
+    {
+      "ok": true,
+      "overlap": 0.25,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "D01_Fluted_bezel",
+      "b": "D03_Thrust_front"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "E01_Fascia",
+      "b": "B04_Journal"
+    },
+    {
+      "ok": true,
+      "overlap": 1.7,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "E01_Fascia",
+      "b": "C06_IPS"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "E01_Fascia",
+      "b": "C05_Optical_baffle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "E02_IR_pass",
+      "b": "C05_Optical_baffle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "E03_Cover_glass",
+      "b": "C06_IPS"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "T01_86_trim",
+      "b": "A01_Dock"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -1e-05,
+      "axis": "z",
+      "a": "T02_US_trim",
+      "b": "A01_Dock"
+    }
+  ],
+  "transforms": {
+    "ok": true,
+    "checked": 50,
+    "issues": []
+  }
+}

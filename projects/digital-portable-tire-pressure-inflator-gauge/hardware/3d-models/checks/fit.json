@@ -1,0 +1,362 @@
+{
+  "size_HWD_mm": [
+    136.0,
+    78.0,
+    46.0
+  ],
+  "tests": 486,
+  "interference_mm3": [],
+  "distances_mm": {
+    "battery": {
+      "tray": 0.8,
+      "divider": 2.3,
+      "cover": 4.3738,
+      "glass": 12.3138,
+      "bezel": 10.75,
+      "PCB": 6.7
+    },
+    "pump": {
+      "tray": 0.7,
+      "divider": 0.7,
+      "cover": 4.993,
+      "glass": 13.4915,
+      "bezel": 9.15,
+      "PCB": 5.1
+    },
+    "PCB": {
+      "tray": 6.3334,
+      "divider": 0.0,
+      "cover": 0.75,
+      "glass": 4.0138,
+      "bezel": 2.45
+    },
+    "LCD": {
+      "tray": 19.265,
+      "divider": 6.1964,
+      "cover": 3.3287,
+      "glass": 0.2,
+      "bezel": 0.3929,
+      "PCB": 2.1964
+    },
+    "head2": {
+      "tray": 9.3941,
+      "divider": 1.6,
+      "cover": 1.6233,
+      "glass": 46.6774,
+      "bezel": 43.3189,
+      "PCB": 0.0
+    },
+    "fitting_nut": {
+      "tray": 0.0,
+      "divider": 2.8,
+      "cover": 5.2,
+      "glass": 27.1501,
+      "bezel": 18.8301,
+      "PCB": 30.4631
+    }
+  },
+  "parts": {
+    "badge": {
+      "STEP_mm3": 610.441,
+      "STL_mm3": 610.421,
+      "watertight": true,
+      "one_solid": true
+    },
+    "bezel": {
+      "STEP_mm3": 8103.644,
+      "STL_mm3": 8103.354,
+      "watertight": true,
+      "one_solid": true
+    },
+    "cover": {
+      "STEP_mm3": 24006.242,
+      "STL_mm3": 24004.848,
+      "watertight": true,
+      "one_solid": true
+    },
+    "divider": {
+      "STEP_mm3": 17531.845,
+      "STL_mm3": 17531.545,
+      "watertight": true,
+      "one_solid": true
+    },
+    "glass": {
+      "STEP_mm3": 2118.157,
+      "STL_mm3": 2118.13,
+      "watertight": true,
+      "one_solid": true
+    },
+    "grip_left": {
+      "STEP_mm3": 3090.339,
+      "STL_mm3": 3090.185,
+      "watertight": true,
+      "one_solid": true
+    },
+    "grip_right": {
+      "STEP_mm3": 3090.339,
+      "STL_mm3": 3090.185,
+      "watertight": true,
+      "one_solid": true
+    },
+    "guard_left_high": {
+      "STEP_mm3": 909.849,
+      "STL_mm3": 909.66,
+      "watertight": true,
+      "one_solid": true
+    },
+    "guard_left_low": {
+      "STEP_mm3": 909.849,
+      "STL_mm3": 909.66,
+      "watertight": true,
+      "one_solid": true
+    },
+    "guard_right_high": {
+      "STEP_mm3": 909.849,
+      "STL_mm3": 909.66,
+      "watertight": true,
+      "one_solid": true
+    },
+    "guard_right_low": {
+      "STEP_mm3": 909.849,
+      "STL_mm3": 909.66,
+      "watertight": true,
+      "one_solid": true
+    },
+    "keeper": {
+      "STEP_mm3": 3301.146,
+      "STL_mm3": 3301.722,
+      "watertight": true,
+      "one_solid": true
+    },
+    "lamp": {
+      "STEP_mm3": 320.175,
+      "STL_mm3": 320.146,
+      "watertight": true,
+      "one_solid": true
+    },
+    "minus": {
+      "STEP_mm3": 2417.596,
+      "STL_mm3": 2417.236,
+      "watertight": true,
+      "one_solid": true
+    },
+    "mode": {
+      "STEP_mm3": 2403.147,
+      "STL_mm3": 2402.787,
+      "watertight": true,
+      "one_solid": true
+    },
+    "plus": {
+      "STEP_mm3": 2411.259,
+      "STL_mm3": 2410.899,
+      "watertight": true,
+      "one_solid": true
+    },
+    "power": {
+      "STEP_mm3": 2404.515,
+      "STL_mm3": 2404.163,
+      "watertight": true,
+      "one_solid": true
+    },
+    "tray": {
+      "STEP_mm3": 52861.238,
+      "STL_mm3": 52857.249,
+      "watertight": true,
+      "one_solid": true
+    }
+  },
+  "layout_bounds_mm": [
+    [
+      10.0,
+      9.0,
+      0.0
+    ],
+    [
+      238.0,
+      250.4,
+      37.0
+    ]
+  ],
+  "layout_xy": {
+    "tray": [
+      [
+        12.0,
+        9.0
+      ],
+      [
+        85.2,
+        145.0
+      ]
+    ],
+    "cover": [
+      [
+        91.2,
+        9.0
+      ],
+      [
+        164.4,
+        145.0
+      ]
+    ],
+    "divider": [
+      [
+        170.4,
+        9.0
+      ],
+      [
+        238.0,
+        139.0
+      ]
+    ],
+    "grip_left": [
+      [
+        10.0,
+        153.0
+      ],
+      [
+        29.0,
+        248.0
+      ]
+    ],
+    "grip_right": [
+      [
+        35.0,
+        153.0
+      ],
+      [
+        54.0,
+        248.0
+      ]
+    ],
+    "bezel": [
+      [
+        62.0,
+        153.0
+      ],
+      [
+        118.0,
+        196.0
+      ]
+    ],
+    "glass": [
+      [
+        124.0,
+        153.0
+      ],
+      [
+        161.0,
+        191.5
+      ]
+    ],
+    "lamp": [
+      [
+        167.0,
+        153.0
+      ],
+      [
+        188.0,
+        162.0
+      ]
+    ],
+    "badge": [
+      [
+        194.0,
+        153.0
+      ],
+      [
+        237.0,
+        163.0
+      ]
+    ],
+    "minus": [
+      [
+        62.0,
+        203.0
+      ],
+      [
+        88.4,
+        222.4
+      ]
+    ],
+    "plus": [
+      [
+        94.4,
+        203.0
+      ],
+      [
+        120.8,
+        222.4
+      ]
+    ],
+    "mode": [
+      [
+        126.8,
+        203.0
+      ],
+      [
+        153.2,
+        222.4
+      ]
+    ],
+    "power": [
+      [
+        159.2,
+        203.0
+      ],
+      [
+        185.6,
+        222.4
+      ]
+    ],
+    "keeper": [
+      [
+        191.6,
+        203.0
+      ],
+      [
+        203.6,
+        216.4
+      ]
+    ],
+    "guard_left_high": [
+      [
+        62.0,
+        227.0
+      ],
+      [
+        67.3794,
+        250.4
+      ]
+    ],
+    "guard_left_low": [
+      [
+        73.3794,
+        227.0
+      ],
+      [
+        78.7587,
+        250.4
+      ]
+    ],
+    "guard_right_high": [
+      [
+        84.7587,
+        227.0
+      ],
+      [
+        90.1381,
+        250.4
+      ]
+    ],
+    "guard_right_low": [
+      [
+        96.1381,
+        227.0
+      ],
+      [
+        101.5174,
+        250.4
+      ]
+    ]
+  }
+}

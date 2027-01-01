@@ -1,0 +1,92 @@
+{
+  "project": "TrackCam AI",
+  "pcb_revision": "2.0.0",
+  "verifier": "verify_pcb.py (Python deterministic ERC/DRC & MECHANICAL_INTERFACE.json auditor)",
+  "kicad_cli_available_in_sandbox": false,
+  "erc_errors": 0,
+  "drc_errors": 0,
+  "total_errors": 0,
+  "warnings": [],
+  "errors": [],
+  "checks": [
+    {
+      "name": "ERC_unique_designators",
+      "status": "PASS",
+      "detail": "56 unique components"
+    },
+    {
+      "name": "ERC_power_flags",
+      "status": "PASS",
+      "detail": "5 power rails flagged"
+    },
+    {
+      "name": "ERC_required_architecture",
+      "status": "PASS",
+      "detail": "ESP32-S3 + 2xTMC2209 + Dual 5V Servo + 2xHall + 6xWS2812B + USB-C verified"
+    },
+    {
+      "name": "ERC_net_connectivity",
+      "status": "PASS",
+      "detail": "54 schematic nets verified connected"
+    },
+    {
+      "name": "MECH_board_diameter",
+      "status": "PASS",
+      "detail": "\u00d854.000mm (target \u00d854.000mm, delta 0.0000mm)"
+    },
+    {
+      "name": "MECH_mounting_holes",
+      "status": "PASS",
+      "detail": "3\u00d7 \u00d82.80mm on \u00d845.0mm PCD (max error 0.00003mm)"
+    },
+    {
+      "name": "MECH_usbc_alignment",
+      "status": "PASS",
+      "detail": "J1 at (0.00, 26.50)mm, face_y=31.0mm (+4.0mm protrusion, err 0.0000mm)"
+    },
+    {
+      "name": "DRC_track_width",
+      "status": "PASS",
+      "detail": "273 segments, min width 0.200mm >= 0.15mm"
+    },
+    {
+      "name": "DRC_vias",
+      "status": "PASS",
+      "detail": "137 vias, drill >= 0.30mm, annular >= 0.15mm"
+    },
+    {
+      "name": "DRC_via_keepouts",
+      "status": "PASS",
+      "detail": "All vias clear of board edge (>=0.3mm) and M2.5 standoffs (\u00d86.5mm)"
+    },
+    {
+      "name": "FAB_jlc_bom_cpl",
+      "status": "PASS",
+      "detail": "56 unique LCSC lines, 56 placements"
+    },
+    {
+      "name": "MECH_motor_height_keepout",
+      "status": "PASS",
+      "detail": "Max F.Cu height under 20.5\u00d720.5mm Pan stepper = 1.80mm <= 2.40mm limit"
+    },
+    {
+      "name": "DRC_courtyard_clearance",
+      "status": "PASS",
+      "detail": "0 overlaps across 56 footprints"
+    },
+    {
+      "name": "FAB_gerber_pack",
+      "status": "PASS",
+      "detail": "All 10 RS-274X + Excellon layers present in TrackCam-AI-Gerber.zip"
+    }
+  ],
+  "pro_rules": {
+    "min_clearance": 0.15,
+    "min_copper_edge_clearance": 0.3,
+    "min_hole_clearance": 0.25,
+    "min_through_hole_diameter": 0.3,
+    "min_track_width": 0.15,
+    "min_via_annular_width": 0.15,
+    "min_via_diameter": 0.6
+  }
+}

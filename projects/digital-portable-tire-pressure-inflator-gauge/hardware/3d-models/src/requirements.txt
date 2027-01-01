@@ -1,0 +1,11 @@
+# Versions used for the standalone pipeline, Python 3.11 on Linux
+cadquery==2.8.0
+cadquery-ocp==7.9.3.1.1
+trimesh==5.2.0
+numpy==2.4.6
+lxml==6.1.3
+ezdxf==1.4.5
+# Optional studio.py
+scipy==1.17.1
+Pillow==13.0.0
+numba==0.68.1

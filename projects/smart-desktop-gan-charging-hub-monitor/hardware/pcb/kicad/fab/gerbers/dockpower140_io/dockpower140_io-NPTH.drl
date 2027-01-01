@@ -1,0 +1,12 @@
+M48
+; DockPower 140 Excellon Drill — dockpower140_io NPTH
+METRIC,TZ
+T1C2.300
+%
+G90
+G05
+T1
+X3.600Y15.800
+X30.500Y15.800
+T0
+M30

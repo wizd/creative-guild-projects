@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AquaGuard Hub · 自托管厨卫漏水与低温防冻安防中心</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="drop-mark" aria-hidden="true">
+        <svg viewBox="0 0 36 36" width="32" height="32">
+          <circle cx="18" cy="18" r="16" fill="#0d253f" stroke="#14b8a6" stroke-width="2.5"/>
+          <path d="M18 8 C18 8 11 16.5 11 21.5 A7 7 0 0 0 25 21.5 C25 16.5 18 8 18 8 Z" fill="#14b8a6"/>
+        </svg>
+      </div>
+      <div>
+        <h1>AquaGuard Hub</h1>
+        <p class="subtitle">自托管厨卫漏水与低温防冻传感告警中心 · Self-Hosted Home Safety</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span id="sse-badge" class="pill pill-live"><span class="dot"></span> 实时守护中</span>
+      <button id="btn-open-device-modal" class="btn btn-primary" type="button">+ 新增探头</button>
+    </div>
+  </header>
+
+  <div id="alert-banner" class="alert-banner hidden" role="alert"></div>
+
+  <main class="container">
+    <!-- KPI Row -->
+    <section class="kpi-grid" aria-label="系统概览指标">
+      <article class="kpi-card">
+        <span class="kpi-label">在线探头 / Online Probes</span>
+        <strong id="kpi-online" class="kpi-value">-- / --</strong>
+        <span class="kpi-sub">24h 心跳守望 · &lt;15µA 待机</span>
+      </article>
+      <article class="kpi-card" id="kpi-card-alerts">
+        <span class="kpi-label">活跃告警 / Active Alerts</span>
+        <strong id="kpi-alerts" class="kpi-value">0</strong>
+        <span id="kpi-alerts-breakdown" class="kpi-sub">漏水 0 · 结冰 0 · 低电 0 · 离线 0</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">最低管路温度 / Min Temp</span>
+        <strong id="kpi-temp" class="kpi-value">-- °C</strong>
+        <span class="kpi-sub">SHT40 防冻阈值 &lt; 3.0°C</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">最低电池电量 / Min Battery</span>
+        <strong id="kpi-bat" class="kpi-value">-- %</strong>
+        <span class="kpi-sub">2×AAA / 14500 双方案监测</span>
+      </article>
+    </section>
+
+    <!-- One-Click Drill Simulator Bar -->
+    <section class="panel drill-panel" aria-label="一键安全演练中心">
+      <div class="panel-head">
+        <div>
+          <h2>一键模拟漏水与告警演练 · Drill Simulator</h2>
+          <p class="muted">全链路走真实 HMAC-SHA256 签名遥测入库、SSE 实时广播与 Webhook 推送引擎</p>
+        </div>
+      </div>
+      <div class="drill-buttons">
+        <button class="btn btn-danger" data-drill="leak_floor" type="button">💧 模拟厨房底探针漏水</button>
+        <button class="btn btn-danger-outline" data-drill="leak_drip" type="button">🚿 模拟厨房顶部滴水</button>
+        <button class="btn btn-ice" data-drill="freeze" type="button">❄️ 模拟地下室 1.8°C 结冰</button>
+        <button class="btn btn-warn" data-drill="low_battery" type="button">🔋 模拟洗衣机低电 (14%)</button>
+        <button class="btn btn-muted" data-drill="offline" type="button">📡 模拟卫生间探头失联</button>
+        <button class="btn btn-ok" data-drill="clear" type="button">✅ 演练复位 · 全部恢复正常</button>
+      </div>
+    </section>
+
+    <!-- Main Two-Column Floorplan + Probe Inspector -->
+    <section class="main-grid">
+      <div class="panel floorplan-panel">
+        <div class="panel-head">
+          <div>
+            <h2>家庭平面多区域探头总览 · Home Floorplan</h2>
+            <p class="muted">点击任意探头节点查看实时温湿度曲线、电压与远程静音控制</p>
+          </div>
+          <div class="legend">
+            <span class="leg"><i class="sw sw-ok"></i>正常</span>
+            <span class="leg"><i class="sw sw-leak"></i>漏水</span>
+            <span class="leg"><i class="sw sw-freeze"></i>结冰</span>
+            <span class="leg"><i class="sw sw-warn"></i>低电/离线</span>
+          </div>
+        </div>
+        <div class="floorplan-wrap">
+          <svg id="floorplan-svg" viewBox="0 0 800 440" role="img" aria-label="家庭厨卫与地下室平面分布图">
+            <defs>
+              <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e2e8f0" stroke-width="0.7"/>
+              </pattern>
+            </defs>
+            <rect x="0" y="0" width="800" height="440" rx="14" fill="#f8fafc"/>
+            <rect x="0" y="0" width="800" height="440" rx="14" fill="url(#grid)"/>
+
+            <!-- Room 1: Kitchen -->
+            <rect x="28" y="26" width="356" height="186" rx="10" fill="#ffffff" stroke="#0d253f" stroke-width="2.2"/>
+            <text x="46" y="54" class="room-title">厨房水槽区 · Kitchen Sink</text>
+            <rect x="46" y="68" width="90" height="42" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2"/>
+            <text x="58" y="93" class="room-meta">双槽下水管</text>
+
+            <!-- Room 2: Laundry -->
+            <rect x="416" y="26" width="356" height="186" rx="10" fill="#ffffff" stroke="#0d253f" stroke-width="2.2"/>
+            <text x="434" y="54" class="room-title">阳台洗衣房 · Laundry Washer</text>
+            <rect x="650" y="68" width="96" height="58" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
+            <circle cx="698" cy="97" r="18" fill="none" stroke="#475569" stroke-width="1.8"/>
+            <text x="673" y="142" class="room-meta">滚筒洗衣机</text>
+
+            <!-- Room 3: Basement -->
+            <rect x="28" y="232" width="356" height="182" rx="10" fill="#f0f9ff" stroke="#0d253f" stroke-width="2.2"/>
+            <text x="46" y="260" class="room-title">地下室主水阀间 · Basement Valve</text>
+            <path d="M46 376 H356" stroke="#0284c7" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+            <text x="46" y="396" class="room-meta">DN25 主进水管（冬季低温重点防冻）</text>
+
+            <!-- Room 4: Master Bathroom -->
+            <rect x="416" y="232" width="356" height="182" rx="10" fill="#ffffff" stroke="#0d253f" stroke-width="2.2"/>
+            <text x="434" y="260" class="room-title">主卫生间 · Master Bathroom</text>
+            <rect x="654" y="276" width="92" height="114" rx="8" fill="#ecfeff" stroke="#0891b2" stroke-width="1.2"/>
+            <text x="676" y="336" class="room-meta">淋浴 / 地漏</text>
+
+            <!-- Central Plumbing Spine -->
+            <path d="M384 120 H416 M384 320 H416 M206 212 V232 M594 212 V232" stroke="#14b8a6" stroke-width="3" stroke-dasharray="6,4"/>
+
+            <!-- Dynamic Probe Pins Layer -->
+            <g id="floorplan-pins"></g>
+          </svg>
+        </div>
+
+        <div id="device-cards" class="device-cards"></div>
+      </div>
+
+      <!-- Right Column: Selected Device Inspector + Active Alerts -->
+      <div class="side-stack">
+        <section class="panel" aria-label="选中探头详情">
+          <div class="panel-head">
+            <h2 id="inspector-title">探头详情 · Probe Inspector</h2>
+            <button id="btn-mute-device" class="btn btn-sm btn-secondary" type="button">🔕 远程静音 15 分钟</button>
+          </div>
+          <div id="inspector-body" class="inspector-body">
+            <p class="muted">点击左侧平面图或卡片查看探头实时参数与趋势。</p>
+          </div>
+        </section>
+
+        <section class="panel" aria-label="四级告警与事件时间线">
+          <div class="panel-head">
+            <h2>四级告警队列 · Alerts</h2>
+            <span id="alert-count-chip" class="chip">0 活跃</span>
+          </div>
+          <div id="alerts-list" class="alerts-list"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Multi-Channel Webhook Adapter Panel -->
+    <section class="panel webhook-panel" aria-label="多通道 Webhook 告警推送适配器">
+      <div class="panel-head">
+        <div>
+          <h2>多通道 Webhook 推送适配器 · Feishu / Telegram / Discord / Email</h2>
+          <p class="muted">触发漏水、结冰、低电或失联告警时自动并发投递并记录审计日志</p>
+        </div>
+      </div>
+      <div class="webhook-grid">
+        <form id="webhook-form" class="webhook-form">
+          <h3>新增通知通道</h3>
+          <label>
+            通道名称
+            <input name="name" type="text" placeholder="例如：家庭安防飞书群" required />
+          </label>
+          <label>
+            适配器类型
+            <select name="provider" id="webhook-provider">
+              <option value="feishu">飞书机器人 (Feishu / Lark Interactive Card)</option>
+              <option value="telegram">Telegram Bot API</option>
+              <option value="discord">Discord Webhook Embed</option>
+              <option value="email">Email Webhook (Resend / Mailgun / HTTP)</option>
+              <option value="custom">通用自定义 JSON Webhook</option>
+            </select>
+          </label>
+          <label>
+            Webhook Endpoint URL
+            <input name="url" type="url" placeholder="https://open.feishu.cn/open-apis/bot/v2/hook/..." required />
+          </label>
+          <label id="extra-config-wrap">
+            <span>附加参数 (JSON，可选：如 <code>{"chat_id":"12345"}</code> 或 <code>{"to":"ops@example.com"}</code>)</span>
+            <input name="config_text" type="text" placeholder='{}' />
+          </label>
+          <button class="btn btn-primary" type="submit">保存通知通道</button>
+          <p id="webhook-form-msg" class="form-msg" aria-live="polite"></p>
+        </form>
+
+        <div class="webhook-lists">
+          <h3>已配置通道 (<span id="webhook-count">0</span>)</h3>
+          <div id="webhooks-list" class="list-stack"></div>
+
+          <h3 class="mt-md">最近推送投递审计日志</h3>
+          <div id="deliveries-list" class="deliveries-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Add Device Modal -->
+  <div id="device-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="device-modal-title">
+    <div class="modal-card">
+      <div class="panel-head">
+        <h2 id="device-modal-title">注册新探头 · Register Probe</h2>
+        <button id="btn-close-device-modal" class="btn btn-sm btn-secondary" type="button">关闭</button>
+      </div>
+      <form id="device-form" class="webhook-form">
+        <label>
+          设备 ID（与 ESP-IDF <code>CONFIG_AQUAGUARD_DEVICE_ID</code> 一致）
+          <input name="id" type="text" placeholder="node-garage-01" pattern="[a-zA-Z0-9_-]{3,40}" required />
+        </label>
+        <label>
+          房间名称 / Room Label
+          <input name="room_label" type="text" placeholder="车库热水器 · Garage Heater" required />
+        </label>
+        <div class="row-2">
+          <label>
+            电池配置
+            <select name="battery_type">
+              <option value="2xAAA">2×AAA 碱性串联（推荐）</option>
+              <option value="14500">1×14500 带保护板锂电</option>
+            </select>
+          </label>
+          <label>
+            低温防冻阈值 (°C)
+            <input name="freeze_threshold_c" type="number" step="0.5" value="3.0" required />
+          </label>
+        </div>
+        <div class="row-2">
+          <label>
+            平面图 X (%)
+            <input name="x_pct" type="number" min="5" max="95" value="50" required />
+          </label>
+          <label>
+            平面图 Y (%)
+            <input name="y_pct" type="number" min="5" max="95" value="50" required />
+          </label>
+        </div>
+        <button class="btn btn-primary" type="submit">创建探头并生成 HMAC 密钥</button>
+        <div id="device-secret-box" class="secret-box hidden"></div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span>AquaGuard Hub · Creative Guild Batch 3 #90 · MIT Open Source (Copyright 2026 Creative Guild Contributors)</span>
+    <span>Phase 1 Ø56mm 机械接口对齐 · ESP32-C3 &lt;15µA + SHT40 + Node 22 SQLite</span>
+  </footer>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

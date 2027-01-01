@@ -1,0 +1,32 @@
+{
+  "2xAAA": {
+    "solids": 40,
+    "pairs": 780,
+    "bbox_candidates": 72,
+    "max_overlap_mm3": 0,
+    "conflicts": {},
+    "distances_mm": {
+      "sensor_pcb": 4.3,
+      "puck_base": 0.25,
+      "puck_piezo": 2.14,
+      "M3_probe_1": 6.1938,
+      "M3_probe_2": 6.1938,
+      "M3_probe_3": 9.6835
+    }
+  },
+  "14500": {
+    "solids": 39,
+    "pairs": 741,
+    "bbox_candidates": 71,
+    "max_overlap_mm3": 0,
+    "conflicts": {},
+    "distances_mm": {
+      "sensor_pcb": 0.3,
+      "puck_base": 0.25,
+      "puck_piezo": 5.4501,
+      "M3_probe_1": 10.0127,
+      "M3_probe_2": 10.0127,
+      "M3_probe_3": 13.4683
+    }
+  }
+}

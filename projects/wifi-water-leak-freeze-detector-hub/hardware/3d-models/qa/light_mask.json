@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "errors": 0,
+ "warnings": 0,
+ "parts": [
+  {
+   "name": "light_mask",
+   "size_mm": [
+    28.4,
+    28.39,
+    1.6
+   ],
+   "watertight": true,
+   "triangles": 9100,
+   "volume_cm3": 0.837,
+   "bodies": 1,
+   "fits_bed": true,
+   "wall_mm": {
+    "min": 1.85,
+    "p5": 6.24,
+    "median": 8.13,
+    "thin_share": 0.0
+   },
+   "overhang_mm2": 0.0,
+   "bed_contact_mm2": 524.1,
+   "issues": []
+  }
+ ],
+ "fit": []
+}

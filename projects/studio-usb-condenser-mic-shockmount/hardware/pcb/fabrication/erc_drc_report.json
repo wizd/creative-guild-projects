@@ -1,0 +1,122 @@
+{
+  "project": "QuadMic USB R2.0",
+  "validator": "quadmic-eda-static-verifier (Python 3)",
+  "native_kicad_cli_executed": false,
+  "native_kicad_cli_note": "kicad-cli is not installed in the opus-dev Linux microVM sandbox; run hardware/pcb/verify_kicad_cli.sh on a KiCad 8/9 workstation for native ERC/DRC sign-off.",
+  "board_mm": {
+    "width": 36.0,
+    "height": 100.0,
+    "thickness": 1.6,
+    "layers": 4
+  },
+  "component_count_total": 69,
+  "smt_component_count": 65,
+  "net_count": 67,
+  "trace_count": 201,
+  "via_count": 116,
+  "gerber_and_drill_files": [
+    "quadmic-usb-B_Cu.gbl",
+    "quadmic-usb-B_Mask.gbs",
+    "quadmic-usb-B_Paste.gbp",
+    "quadmic-usb-B_SilkS.gbo",
+    "quadmic-usb-Edge_Cuts.gm1",
+    "quadmic-usb-F_Cu.gtl",
+    "quadmic-usb-F_Mask.gts",
+    "quadmic-usb-F_Paste.gtp",
+    "quadmic-usb-F_SilkS.gto",
+    "quadmic-usb-In1_Cu.g1",
+    "quadmic-usb-In2_Cu.g2",
+    "quadmic-usb-NPTH.drl",
+    "quadmic-usb-PTH.drl"
+  ],
+  "mechanical_alignment": [
+    {
+      "check": "board_width_mm",
+      "expected": 36.0,
+      "actual": 36.0,
+      "pass": true
+    },
+    {
+      "check": "board_height_mm",
+      "expected": 100.0,
+      "actual": 100.0,
+      "pass": true
+    },
+    {
+      "check": "mounting_holes_4x_M2",
+      "expected": [
+        [
+          3,
+          4
+        ],
+        [
+          33,
+          4
+        ],
+        [
+          3,
+          96
+        ],
+        [
+          33,
+          96
+        ]
+      ],
+      "actual": [
+        [
+          3.0,
+          4.0
+        ],
+        [
+          33.0,
+          4.0
+        ],
+        [
+          3.0,
+          96.0
+        ],
+        [
+          33.0,
+          96.0
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "check": "rear_io_spacing_mm",
+      "expected": 15.0,
+      "actual": 15.0,
+      "pass": true
+    },
+    {
+      "check": "rear_usbc_center_xy",
+      "expected": [
+        25.5,
+        93.0
+      ],
+      "actual": [
+        25.5,
+        93.0
+      ],
+      "pass": true
+    },
+    {
+      "check": "rear_trs_center_xy",
+      "expected": [
+        10.5,
+        93.0
+      ],
+      "actual": [
+        10.5,
+        93.0
+      ],
+      "pass": true
+    }
+  ],
+  "erc_error_count": 0,
+  "erc_errors": [],
+  "drc_error_count": 0,
+  "drc_errors": [],
+  "gerber_syntax_ok": true,
+  "overall_pass": true
+}

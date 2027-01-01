@@ -1,0 +1,43 @@
+Comment,Designator,Footprint,LCSC Part #,Quantity,Description
+ESP32-S3-WROOM-1-N16R8,U1,RF_Module:ESP32-S3-WROOM-1,C2913202,1,ESP32-S3 Wi-Fi/BLE MCU Module 16MB Flash 8MB Octal PSRAM
+USB_C_16P,J1,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,C2765186,1,USB-C 16-Pin Top-Mount Receptacle (center Z=+2.0mm above PCB)
+USBLC6-2SC6,U2,Package_TO_SOT_SMD:SOT-23-6,C7519,1,USB 2.0 Low-Capacitance ESD Protection Array
+5.1k,R1,Resistor_SMD:R_0603_1608Metric,C23186,1,USB-C CC1 5.1k 1% Pull-down
+5.1k,R2,Resistor_SMD:R_0603_1608Metric,C23186,1,USB-C CC2 5.1k 1% Pull-down
+500mA_PPTC,F1,Fuse:Fuse_1206_3216Metric,C70067,1,500mA 6V Resettable PPTC Polyfuse (SELV current limit)
+SS34,D1,Diode_SMD:D_SMA,C8678,1,3A 40V Schottky Reverse-Current Protection Diode
+ME6211C33M5G,U3,Package_TO_SOT_SMD:SOT-23-5,C82942,1,3.3V 500mA Low-Dropout Voltage Regulator
+10uF,C1,Capacitor_SMD:C_0805_2012Metric,C15850,1,5V Bus Bulk Capacitor 10uF 16V
+100nF,C2,Capacitor_SMD:C_0603_1608Metric,C14663,1,5V Bus High-Freq Decoupling 100nF
+10uF,C3,Capacitor_SMD:C_0805_2012Metric,C15850,1,3.3V Rail Bulk Capacitor 10uF 16V
+100nF,C4,Capacitor_SMD:C_0603_1608Metric,C14663,1,3.3V Rail Decoupling 100nF
+10uF,C5,Capacitor_SMD:C_0805_2012Metric,C15850,1,ESP32-S3 3.3V Bulk Capacitor 10uF
+100nF,C6,Capacitor_SMD:C_0603_1608Metric,C14663,1,ESP32-S3 3.3V Decoupling 100nF
+10k,R3,Resistor_SMD:R_0603_1608Metric,C25804,1,ESP32-S3 EN Pull-up 10k
+1uF,C7,Capacitor_SMD:C_0603_1608Metric,C15849,1,ESP32-S3 EN Power-On Reset Capacitor 1uF
+10k,R4,Resistor_SMD:R_0603_1608Metric,C25804,1,ESP32-S3 GPIO0 BOOT Pull-up 10k
+AO3400A,Q1,Package_TO_SOT_SMD:SOT-23,C20917,1,30V 5.7A N-Channel MOSFET for IPS Backlight PWM
+10k,R7,Resistor_SMD:R_0603_1608Metric,C25804,1,Backlight MOSFET Gate Pull-down 10k
+22R,R8,Resistor_SMD:R_0603_1608Metric,C23345,1,Backlight MOSFET Gate Series Damping 22R
+FPC_18P_IPS,J2,Connector_FFC-FPC:Hirose_FH12-18S-0.5SH_1x18-1MP_P0.50mm_Horizontal,C2856804,1,"18-Pin 0.5mm FPC Connector for 3.5"" 480x320 SPI IPS Display"
+FPC_14P_SIX_LCD,J3,Connector_FFC-FPC:Hirose_FH12-14S-0.5SH_1x14-1MP_P0.50mm_Horizontal,C2856802,1,"14-Pin 0.5mm FFC Expansion Bus for 6x 0.85"" GC9107 Displays"
+FPC_6P_CAPTOUCH,J5,Connector_FFC-FPC:Hirose_FH12-6S-0.5SH_1x06-1MP_P0.50mm_Horizontal,C2856795,1,6-Pin 0.5mm FPC for I2C Capacitive Touch Overlay
+4.7k,R9,Resistor_SMD:R_0603_1608Metric,C23162,1,I2C SDA 4.7k Pull-up
+4.7k,R10,Resistor_SMD:R_0603_1608Metric,C23162,1,I2C SCL 4.7k Pull-up
+CONN_12P_KEYMAT,J4,Connector_JST:JST_GH_BM12B-GHS-TBT_1x12-1MP_P1.25mm_Vertical,C160394,1,12-Pin 1.25mm Connector for 2x3 Anti-Ghosting Key Matrix
+1N4148W,D2,Diode_SMD:D_SOD-123,C81598,1,Key 1 Anti-Ghosting Matrix Diode
+1N4148W,D3,Diode_SMD:D_SOD-123,C81598,1,Key 2 Anti-Ghosting Matrix Diode
+1N4148W,D4,Diode_SMD:D_SOD-123,C81598,1,Key 3 Anti-Ghosting Matrix Diode
+1N4148W,D5,Diode_SMD:D_SOD-123,C81598,1,Key 4 Anti-Ghosting Matrix Diode
+1N4148W,D6,Diode_SMD:D_SOD-123,C81598,1,Key 5 Anti-Ghosting Matrix Diode
+1N4148W,D7,Diode_SMD:D_SOD-123,C81598,1,Key 6 Anti-Ghosting Matrix Diode
+1k,R11,Resistor_SMD:R_0603_1608Metric,C21190,1,Page-Left Capacitive Electrode Series Protection 1k
+1k,R12,Resistor_SMD:R_0603_1608Metric,C21190,1,Page-Right Capacitive Electrode Series Protection 1k
+CONN_4P_PAGE,J6,Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical,C160389,1,4-Pin 1.25mm Connector for 2x Bottom Page Controls (Prev/Next)
+BOOT,SW1,Button_Switch_SMD:SW_SPST_TS42,C318884,1,BOOT (GPIO0) SMD Tactile Switch
+RST,SW2,Button_Switch_SMD:SW_SPST_TS42,C318884,1,RESET (EN) SMD Tactile Switch
+PWR_GREEN,LED1,LED_SMD:LED_0603_1608Metric,C72043,1,3.3V Power Status LED (Green)
+1k,R5,Resistor_SMD:R_0603_1608Metric,C21190,1,Power LED Current-Limiting Resistor 1k
+ACT_AMBER,LED2,LED_SMD:LED_0603_1608Metric,C72038,1,Activity/USB Status LED (Amber)
+1k,R6,Resistor_SMD:R_0603_1608Metric,C21190,1,Status LED Current-Limiting Resistor 1k
+UART0_DBG,J7,Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical,C160389,1,4-Pin UART0 Serial Console / Factory Flash Header

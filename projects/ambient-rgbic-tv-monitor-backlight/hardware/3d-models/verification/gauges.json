@@ -1,0 +1,246 @@
+{
+  "body_mm": [
+    84.0,
+    54.0,
+    24.0
+  ],
+  "mounted_mm": [
+    116.0,
+    63.0,
+    30.65
+  ],
+  "n_parts": 20,
+  "plate_bounds_mm": [
+    [
+      11.0,
+      20.0,
+      0.0
+    ],
+    [
+      245.0,
+      216.0915,
+      26.0
+    ]
+  ],
+  "min_plate_gap_mm": 3.8,
+  "gauges_intersection_mm3": {
+    "PCB": 0.0,
+    "board_loading": 0.0,
+    "USB_plug_through": 0.0,
+    "DC_plug_through": 0.0,
+    "SM_tail_0": 0.0,
+    "SM_tail_1": 0.0,
+    "screw_clear_-33_-18": 0.0,
+    "pilot_-33_-18": 0.0,
+    "screw_clear_-33_18": 0.0,
+    "pilot_-33_18": 0.0,
+    "screw_clear_33_-18": 0.0,
+    "pilot_33_-18": 0.0,
+    "screw_clear_33_18": 0.0,
+    "pilot_33_18": 0.0,
+    "slide_Y_45": 0.0,
+    "slide_Y_36": 0.0,
+    "slide_Y_29": 0.0,
+    "slide_Y_22": 0.0,
+    "slide_Y_15": 0.0,
+    "slide_Y_8": 0.0,
+    "slide_Y_1": 0.0,
+    "slide_Y_0": 0.0,
+    "slide_Y_-0.3": 0.0,
+    "VESA_-50": 0.0,
+    "head_-50": 0.0,
+    "VESA_-37.5": 0.0,
+    "head_-37.5": 0.0,
+    "VESA_37.5": 0.0,
+    "head_37.5": 0.0,
+    "VESA_50": 0.0,
+    "head_50": 0.0,
+    "post_tube": 0.0,
+    "pedestal_wire": 0.0,
+    "clip_feed_0": 0.0,
+    "clip_feed_1": 0.0,
+    "strip_sweep": 0.0
+  },
+  "exchange": {
+    "shell": {
+      "STEP_mm3": 32232.52,
+      "STL_mm3": 32231.521,
+      "GLB_mm3": 32231.521,
+      "plate_xy": [
+        11,
+        20
+      ]
+    },
+    "cover": {
+      "STEP_mm3": 13244.426,
+      "STL_mm3": 13243.732,
+      "GLB_mm3": 13243.732,
+      "plate_xy": [
+        99,
+        20
+      ]
+    },
+    "foot_1": {
+      "STEP_mm3": 24278.976,
+      "STL_mm3": 24272.253,
+      "GLB_mm3": 24272.254,
+      "plate_xy": [
+        187,
+        20
+      ]
+    },
+    "dock": {
+      "STEP_mm3": 29021.808,
+      "STL_mm3": 29021.708,
+      "GLB_mm3": 29021.708,
+      "plate_xy": [
+        11,
+        78
+      ]
+    },
+    "foot_2": {
+      "STEP_mm3": 24278.976,
+      "STL_mm3": 24272.253,
+      "GLB_mm3": 24272.254,
+      "plate_xy": [
+        131,
+        78
+      ]
+    },
+    "corner_1": {
+      "STEP_mm3": 5404.072,
+      "STL_mm3": 5404.055,
+      "GLB_mm3": 5404.057,
+      "plate_xy": [
+        193,
+        78
+      ]
+    },
+    "corner_2": {
+      "STEP_mm3": 5404.072,
+      "STL_mm3": 5404.055,
+      "GLB_mm3": 5404.057,
+      "plate_xy": [
+        11,
+        136
+      ]
+    },
+    "corner_3": {
+      "STEP_mm3": 5404.072,
+      "STL_mm3": 5404.055,
+      "GLB_mm3": 5404.057,
+      "plate_xy": [
+        58,
+        136
+      ]
+    },
+    "corner_4": {
+      "STEP_mm3": 5404.072,
+      "STL_mm3": 5404.055,
+      "GLB_mm3": 5404.057,
+      "plate_xy": [
+        105,
+        136
+      ]
+    },
+    "optic": {
+      "STEP_mm3": 663.165,
+      "STL_mm3": 663.077,
+      "GLB_mm3": 663.077,
+      "plate_xy": [
+        216,
+        136
+      ]
+    },
+    "lead_A": {
+      "STEP_mm3": 537.492,
+      "STL_mm3": 537.492,
+      "GLB_mm3": 537.491,
+      "plate_xy": [
+        230,
+        136
+      ]
+    },
+    "lead_B": {
+      "STEP_mm3": 537.492,
+      "STL_mm3": 537.492,
+      "GLB_mm3": 537.491,
+      "plate_xy": [
+        230,
+        154
+      ]
+    },
+    "rail_1": {
+      "STEP_mm3": 6890.606,
+      "STL_mm3": 6890.587,
+      "GLB_mm3": 6890.589,
+      "plate_xy": [
+        152,
+        136
+      ]
+    },
+    "rail_2": {
+      "STEP_mm3": 6890.606,
+      "STL_mm3": 6890.587,
+      "GLB_mm3": 6890.589,
+      "plate_xy": [
+        152,
+        155
+      ]
+    },
+    "rail_3": {
+      "STEP_mm3": 6890.606,
+      "STL_mm3": 6890.587,
+      "GLB_mm3": 6890.587,
+      "plate_xy": [
+        11,
+        183
+      ]
+    },
+    "rail_4": {
+      "STEP_mm3": 6890.606,
+      "STL_mm3": 6890.587,
+      "GLB_mm3": 6890.587,
+      "plate_xy": [
+        75,
+        183
+      ]
+    },
+    "rail_5": {
+      "STEP_mm3": 6890.606,
+      "STL_mm3": 6890.587,
+      "GLB_mm3": 6890.589,
+      "plate_xy": [
+        139,
+        183
+      ]
+    },
+    "rail_6": {
+      "STEP_mm3": 6890.606,
+      "STL_mm3": 6890.587,
+      "GLB_mm3": 6890.589,
+      "plate_xy": [
+        11,
+        202
+      ]
+    },
+    "rail_7": {
+      "STEP_mm3": 6890.606,
+      "STL_mm3": 6890.587,
+      "GLB_mm3": 6890.587,
+      "plate_xy": [
+        75,
+        202
+      ]
+    },
+    "rail_8": {
+      "STEP_mm3": 6890.606,
+      "STL_mm3": 6890.587,
+      "GLB_mm3": 6890.587,
+      "plate_xy": [
+        139,
+        202
+      ]
+    }
+  }
+}

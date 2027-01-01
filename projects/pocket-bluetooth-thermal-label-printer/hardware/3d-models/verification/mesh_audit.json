@@ -1,0 +1,2289 @@
+{
+ "objects": {
+  "A01_Keel": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 22248.4661,
+   "size_mm": [
+    106.0,
+    84.0,
+    24.86
+   ],
+   "triangles": 15768,
+   "material": [
+    "02 Fjord • glass-filled nylon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "H01_HingePin": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 284.1793,
+   "size_mm": [
+    68.52,
+    2.3,
+    2.3
+   ],
+   "triangles": 1276,
+   "material": [
+    "06 Inox"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "A03_Seal": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 111.717,
+   "size_mm": [
+    104.94,
+    75.97,
+    0.49
+   ],
+   "triangles": 492,
+   "material": [
+    "03 Carbon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "A02_Crown": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 20451.5377,
+   "size_mm": [
+    106.0,
+    84.0,
+    24.86
+   ],
+   "triangles": 13970,
+   "material": [
+    "01 Porcelain • matte PC",
+    "15 Silkscreen"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "C01_Gauge": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 485.088,
+   "size_mm": [
+    48.0,
+    8.0,
+    1.32
+   ],
+   "triangles": 1676,
+   "material": [
+    "14 Smoked lens",
+    "18 Scale"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "C02_Key": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 319.3467,
+   "size_mm": [
+    13.76,
+    13.76,
+    2.18
+   ],
+   "triangles": 4092,
+   "material": [
+    "03 Carbon",
+    "16 Power"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "C03_Ferrule": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 115.3676,
+   "size_mm": [
+    18.06,
+    18.06,
+    1.57
+   ],
+   "triangles": 3072,
+   "material": [
+    "03 Carbon"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "C04_Halo": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 28.5146,
+   "size_mm": [
+    16.58,
+    16.58,
+    0.79
+   ],
+   "triangles": 5120,
+   "material": [
+    "08 Seafoam • lightpipe"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "C05_FlexSwitch": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 423.823,
+   "size_mm": [
+    19.0,
+    19.0,
+    1.86
+   ],
+   "triangles": 1324,
+   "material": [
+    "12 Mask"
+   ],
+   "print_part": false,
+   "moving": true
+  },
+  "C06_Throat": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 785.0472,
+   "size_mm": [
+    67.65,
+    3.61,
+    6.05
+   ],
+   "triangles": 2108,
+   "material": [
+    "03 Carbon"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "C07_Inox40T": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 55.8,
+   "size_mm": [
+    60.0,
+    0.5,
+    2.19
+   ],
+   "triangles": 328,
+   "material": [
+    "06 Inox"
+   ],
+   "print_part": false,
+   "moving": true
+  },
+  "D01_Tower_L": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 1030.1271,
+   "size_mm": [
+    3.3,
+    15.8,
+    19.98
+   ],
+   "triangles": 300,
+   "material": [
+    "02 Fjord • glass-filled nylon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "D01_Tower_R": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 1030.1271,
+   "size_mm": [
+    3.3,
+    15.8,
+    19.98
+   ],
+   "triangles": 300,
+   "material": [
+    "02 Fjord • glass-filled nylon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "D02_HeadAdapter": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 3071.5254,
+   "size_mm": [
+    76.0,
+    15.8,
+    2.58
+   ],
+   "triangles": 300,
+   "material": [
+    "03 Carbon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "D03_ThermalLine": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 253.5595,
+   "size_mm": [
+    61.28,
+    6.14,
+    0.68
+   ],
+   "triangles": 300,
+   "material": [
+    "06 Inox"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "D04_FPC": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 61.4361,
+   "size_mm": [
+    59.91,
+    3.34,
+    0.31
+   ],
+   "triangles": 300,
+   "material": [
+    "07 Nickel bronze"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "D05_Platten": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 2598.1905,
+   "size_mm": [
+    61.0,
+    8.0,
+    8.0
+   ],
+   "triangles": 5120,
+   "material": [
+    "04 Elastomer"
+   ],
+   "print_part": false,
+   "moving": true
+  },
+  "D06_Axle": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 480.3126,
+   "size_mm": [
+    71.84,
+    2.92,
+    2.92
+   ],
+   "triangles": 252,
+   "material": [
+    "06 Inox"
+   ],
+   "print_part": false,
+   "moving": true
+  },
+  "D07_Shoe_L": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 264.35,
+   "size_mm": [
+    5.37,
+    7.86,
+    7.74
+   ],
+   "triangles": 564,
+   "material": [
+    "05 Persimmon"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "D08_Return_L": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 5.286,
+   "size_mm": [
+    3.62,
+    3.62,
+    3.63
+   ],
+   "triangles": 3092,
+   "material": [
+    "06 Inox"
+   ],
+   "print_part": false,
+   "moving": true
+  },
+  "D09_SpringCap_L": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 55.0455,
+   "size_mm": [
+    6.7,
+    8.0,
+    1.04
+   ],
+   "triangles": 300,
+   "material": [
+    "02 Fjord • glass-filled nylon"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "D10_Stop_L0": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 114.4218,
+   "size_mm": [
+    5.86,
+    2.7142,
+    13.72
+   ],
+   "triangles": 512,
+   "material": [
+    "02 Fjord • glass-filled nylon"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "D10_Stop_L1": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 114.4218,
+   "size_mm": [
+    5.86,
+    2.7142,
+    13.72
+   ],
+   "triangles": 512,
+   "material": [
+    "02 Fjord • glass-filled nylon"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "D07_Shoe_R": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 264.35,
+   "size_mm": [
+    5.37,
+    7.86,
+    7.74
+   ],
+   "triangles": 564,
+   "material": [
+    "05 Persimmon"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "D08_Return_R": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 3.9757,
+   "size_mm": [
+    3.62,
+    3.62,
+    1.92
+   ],
+   "triangles": 3092,
+   "material": [
+    "06 Inox"
+   ],
+   "print_part": false,
+   "moving": true
+  },
+  "D09_SpringCap_R": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 55.0454,
+   "size_mm": [
+    6.7,
+    8.0,
+    1.04
+   ],
+   "triangles": 300,
+   "material": [
+    "02 Fjord • glass-filled nylon"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "D10_Stop_R0": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 101.2964,
+   "size_mm": [
+    5.86,
+    2.7142,
+    12.05
+   ],
+   "triangles": 516,
+   "material": [
+    "02 Fjord • glass-filled nylon"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "D10_Stop_R1": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 101.2964,
+   "size_mm": [
+    5.86,
+    2.7142,
+    12.05
+   ],
+   "triangles": 516,
+   "material": [
+    "02 Fjord • glass-filled nylon"
+   ],
+   "print_part": true,
+   "moving": true
+  },
+  "R01_Cradle_L": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 1209.6769,
+   "size_mm": [
+    6.6,
+    11.6,
+    18.62
+   ],
+   "triangles": 472,
+   "material": [
+    "02 Fjord • glass-filled nylon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "R01_Cradle_R": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 1209.6769,
+   "size_mm": [
+    6.6,
+    11.6,
+    18.62
+   ],
+   "triangles": 472,
+   "material": [
+    "02 Fjord • glass-filled nylon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "R02_Mandrel": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 2230.055,
+   "size_mm": [
+    90.64,
+    5.6,
+    5.6
+   ],
+   "triangles": 1916,
+   "material": [
+    "06 Inox"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "R03_Flange_L": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 1083.5533,
+   "size_mm": [
+    1.64,
+    34.36,
+    34.36
+   ],
+   "triangles": 12620,
+   "material": [
+    "05 Persimmon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "R04_Friction_L": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 315.0916,
+   "size_mm": [
+    4.0,
+    11.58,
+    11.58
+   ],
+   "triangles": 3840,
+   "material": [
+    "03 Carbon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "R03_Flange_R": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 1083.5533,
+   "size_mm": [
+    1.64,
+    34.36,
+    34.36
+   ],
+   "triangles": 12620,
+   "material": [
+    "05 Persimmon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "R04_Friction_R": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 315.0916,
+   "size_mm": [
+    4.0,
+    11.58,
+    11.58
+   ],
+   "triangles": 3840,
+   "material": [
+    "03 Carbon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "R05_Core": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 4305.5665,
+   "size_mm": [
+    50.0,
+    12.12,
+    12.12
+   ],
+   "triangles": 1024,
+   "material": [
+    "11 Kraft"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "R06_Roll50": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 56973.6706,
+   "size_mm": [
+    50.0,
+    40.0,
+    40.0
+   ],
+   "triangles": 7680,
+   "material": [
+    "10 Stock"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "E02_Screw_LF": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 31.0528,
+   "size_mm": [
+    4.44,
+    4.44,
+    5.49
+   ],
+   "triangles": 1556,
+   "material": [
+    "06 Inox"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "E02_Screw_LB": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 31.0528,
+   "size_mm": [
+    4.44,
+    4.44,
+    5.49
+   ],
+   "triangles": 1556,
+   "material": [
+    "06 Inox"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "E02_Screw_RF": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 31.0528,
+   "size_mm": [
+    4.44,
+    4.44,
+    5.49
+   ],
+   "triangles": 1556,
+   "material": [
+    "06 Inox"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "E02_Screw_RB": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 31.0528,
+   "size_mm": [
+    4.44,
+    4.44,
+    5.49
+   ],
+   "triangles": 1556,
+   "material": [
+    "06 Inox"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "E01_PCB_window": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 5203.7328,
+   "size_mm": [
+    92.0,
+    68.0,
+    1.2
+   ],
+   "triangles": 1726,
+   "material": [
+    "12 Mask"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "E03_Isolator": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 6166.263,
+   "size_mm": [
+    68.7,
+    21.48,
+    10.96
+   ],
+   "triangles": 544,
+   "material": [
+    "04 Elastomer"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "E04_18650_2000": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 17004.7234,
+   "size_mm": [
+    65.14,
+    18.24,
+    18.24
+   ],
+   "triangles": 2556,
+   "material": [
+    "09 PVC jacket"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "E05_Tab_L": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 16.8828,
+   "size_mm": [
+    0.26,
+    9.1,
+    9.1
+   ],
+   "triangles": 252,
+   "material": [
+    "07 Nickel bronze"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "E05_Tab_R": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 16.8828,
+   "size_mm": [
+    0.26,
+    9.1,
+    9.1
+   ],
+   "triangles": 252,
+   "material": [
+    "07 Nickel bronze"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "U01_PortBoot": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 78.2375,
+   "size_mm": [
+    3.06,
+    11.48,
+    5.48
+   ],
+   "triangles": 3360,
+   "material": [
+    "03 Carbon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "U02_USB_C": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 44.8788,
+   "size_mm": [
+    6.76,
+    8.98,
+    3.5
+   ],
+   "triangles": 676,
+   "material": [
+    "06 Inox"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "U03_Tongue": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 24.0296,
+   "size_mm": [
+    5.8,
+    6.54,
+    0.65
+   ],
+   "triangles": 300,
+   "material": [
+    "04 Elastomer"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "U04_SocketSeat": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 215.3946,
+   "size_mm": [
+    5.4,
+    10.7,
+    3.76
+   ],
+   "triangles": 300,
+   "material": [
+    "03 Carbon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "U05_PortBack": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 40.2779,
+   "size_mm": [
+    1.09,
+    9.2,
+    4.08
+   ],
+   "triangles": 300,
+   "material": [
+    "03 Carbon"
+   ],
+   "print_part": false,
+   "moving": false
+  },
+  "U06_Push": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 262.4696,
+   "size_mm": [
+    3.65,
+    14.06,
+    6.36
+   ],
+   "triangles": 3028,
+   "material": [
+    "05 Persimmon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "U07_Catch": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 170.8307,
+   "size_mm": [
+    2.93,
+    5.4,
+    21.62
+   ],
+   "triangles": 48,
+   "material": [
+    "04 Elastomer"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "U08_FlexSeat": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 20.2961,
+   "size_mm": [
+    4.24,
+    7.0,
+    0.7
+   ],
+   "triangles": 300,
+   "material": [
+    "03 Carbon"
+   ],
+   "print_part": true,
+   "moving": false
+  },
+  "X01_Example": {
+   "self_pairs": 0,
+   "nonmanifold_edges": 0,
+   "nonmanifold_vertices": 0,
+   "zero_area": 0,
+   "volume_mm3": 381.0489,
+   "size_mm": [
+    50.0,
+    50.0543,
+    27.2647
+   ],
+   "triangles": 780,
+   "material": [
+    "10 Stock",
+    "17 Thermal"
+   ],
+   "print_part": false,
+   "moving": false
+  }
+ },
+ "failed": [],
+ "poses": [
+  {
+   "degrees": 0,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 1485,
+   "intersections": {}
+  },
+  {
+   "degrees": 90,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 1431,
+   "intersections": {}
+  },
+  {
+   "degrees": 0,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 1431,
+   "intersections": {}
+  },
+  {
+   "degrees": 0,
+   "width": 15,
+   "release_mm": 0,
+   "pairs": 1431,
+   "intersections": {}
+  },
+  {
+   "degrees": 0,
+   "width": 50,
+   "release_mm": 1.95,
+   "pairs": 1431,
+   "intersections": {}
+  },
+  {
+   "degrees": 1,
+   "width": 50,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 2,
+   "width": 50,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 3,
+   "width": 50,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 4,
+   "width": 50,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 5,
+   "width": 50,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 6,
+   "width": 50,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 7,
+   "width": 50,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 8,
+   "width": 50,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 9,
+   "width": 50,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 10,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 11,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 12,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 13,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 14,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 15,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 16,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 17,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 18,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 19,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 20,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 21,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 22,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 23,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 24,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 25,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 26,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 27,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 28,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 29,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 30,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 31,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 32,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 33,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 34,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 35,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 36,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 37,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 38,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 39,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 40,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 41,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 42,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 43,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 44,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 45,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 46,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 47,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 48,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 49,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 50,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 51,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 52,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 53,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 54,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 55,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 56,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 57,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 58,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 59,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 60,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 61,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 62,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 63,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 64,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 65,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 66,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 67,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 68,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 69,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 70,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 71,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 72,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 73,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 74,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 75,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 76,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 77,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 78,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 79,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 80,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 81,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 82,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 83,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 84,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 85,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 86,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 87,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 88,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 89,
+   "width": 50,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 1,
+   "width": 58,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 2,
+   "width": 58,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 3,
+   "width": 58,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 4,
+   "width": 58,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 5,
+   "width": 58,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 6,
+   "width": 58,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 7,
+   "width": 58,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 8,
+   "width": 58,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 9,
+   "width": 58,
+   "release_mm": 1.95,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 10,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 11,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 12,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 13,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 14,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 15,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 16,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 17,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 18,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 19,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 20,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 21,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 22,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 23,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 24,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 25,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 26,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 27,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 28,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 29,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 30,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 31,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 32,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 33,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 34,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 35,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 36,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 37,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 38,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 39,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 40,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 41,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 42,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 43,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 44,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 45,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 46,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 47,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 48,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 49,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 50,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 51,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 52,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 53,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 54,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 55,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 56,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 57,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 58,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 59,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 60,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 61,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 62,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 63,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 64,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 65,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 66,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 67,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 68,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 69,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 70,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 71,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 72,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 73,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 74,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 75,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 76,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 77,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 78,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 79,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 80,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 81,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 82,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 83,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 84,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 85,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 86,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 87,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 88,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 89,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 916,
+   "intersections": {}
+  },
+  {
+   "degrees": 90,
+   "width": 58,
+   "release_mm": 0,
+   "pairs": 1431,
+   "intersections": {}
+  }
+ ]
+}

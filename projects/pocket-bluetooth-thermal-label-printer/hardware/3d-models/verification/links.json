@@ -1,0 +1,42 @@
+[
+ {
+  "ok": true,
+  "overlap": 68.52,
+  "min_overlap": 5,
+  "axis": "x",
+  "a": "H01_HingePin",
+  "b": "A01_Keel"
+ },
+ {
+  "ok": true,
+  "overlap": 68.52,
+  "min_overlap": 5,
+  "axis": "x",
+  "a": "H01_HingePin",
+  "b": "A02_Crown"
+ },
+ {
+  "ok": true,
+  "overlap": 92.0,
+  "min_overlap": 5,
+  "axis": "x",
+  "a": "A01_Keel",
+  "b": "E01_PCB_window"
+ },
+ {
+  "ok": true,
+  "overlap": 61.0,
+  "min_overlap": 5,
+  "axis": "x",
+  "a": "D06_Axle",
+  "b": "D05_Platten"
+ },
+ {
+  "ok": true,
+  "overlap": 50.0,
+  "min_overlap": 5,
+  "axis": "x",
+  "a": "R02_Mandrel",
+  "b": "R06_Roll50"
+ }
+]

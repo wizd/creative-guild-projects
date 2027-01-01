@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuadMic USB — Studio Vocal DSP Mixer & Broadcast Monitor</title>
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div>
+          <h1>QUADMIC USB <span class="badge-rev">R2.0 · 48kHz / 24-bit</span></h1>
+          <p class="subtitle">桌面广播级电容麦实时人声 DSP 调音台 · Studio Vocal DSP Mixer &amp; RGB Controller</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="source-group" role="group" aria-label="Audio Source">
+          <button id="btn-source-sim" class="btn btn-primary" type="button">▶ 模拟人声试听 / Vocal Sim</button>
+          <button id="btn-source-mic" class="btn" type="button">🎙 实时麦克风 / Live Mic</button>
+          <label class="btn btn-file" for="input-wav-file">📂 载入 WAV</label>
+          <input id="input-wav-file" type="file" accept=".wav,audio/wav" hidden />
+          <button id="btn-stop" class="btn btn-ghost" type="button">⏹ 停止</button>
+        </div>
+
+        <div class="device-group">
+          <button id="btn-monitor-audio" class="btn" type="button" aria-pressed="false">🎧 浏览器试听: 关</button>
+          <button id="btn-connect-serial" class="btn btn-accent" type="button">🔌 连接硬件 / WebSerial</button>
+          <span id="device-status" class="status-pill status-virtual">虚拟硬件模式 · Virtual</span>
+        </div>
+      </div>
+    </header>
+
+    <div id="notice-banner" class="notice-banner" role="status" aria-live="polite">
+      点击「模拟人声试听」即可体验 80Hz 低切滤除敲桌轰鸣、软拐点压缩防爆麦、降噪门与 0 噼啪声拍击静音；也可接入本地麦克风或通过 WebSerial 同步 ESP32-S3 实体设备。
+    </div>
+
+    <main class="studio-grid">
+      <!-- LEFT: Top Crown Tap-to-Mute + 12-LED RGB Ring + Gain Dial -->
+      <section class="panel panel-crown" aria-label="Top Crown & RGB Ring">
+        <div class="panel-header">
+          <h2>顶部触控静音与 12 颗 RGB 环灯</h2>
+          <span class="tag">TTP223 · WS2812B × 12</span>
+        </div>
+
+        <div id="led-ring-mount" class="crown-mount"></div>
+        <p class="hint-text">点击顶盖或按 <kbd>M</kbd> 键切换 15ms 零噼啪声平滑静音</p>
+
+        <div class="control-block">
+          <label class="field-label">拾音环灯颜色 / Live RGB Color</label>
+          <div class="swatch-row" role="group" aria-label="RGB Color Presets">
+            <button type="button" class="swatch active" data-rgb="#5ef2c8" title="薄荷青 Mint Cyan" style="--sw:#5ef2c8">薄荷青</button>
+            <button type="button" class="swatch" data-rgb="#ffe4b5" title="暖白 Warm White" style="--sw:#ffe4b5">暖白</button>
+            <button type="button" class="swatch" data-rgb="#d4b483" title="香槟金 Champagne" style="--sw:#d4b483">香槟金</button>
+            <button type="button" class="swatch" data-rgb="#60a5fa" title="冰蓝 Ice Blue" style="--sw:#60a5fa">冰蓝</button>
+            <input id="input-rgb-custom" type="color" value="#5ef2c8" aria-label="Custom RGB Hex" class="color-picker" />
+          </div>
+        </div>
+
+        <div class="control-row-2">
+          <div class="control-block">
+            <label class="field-label" for="select-mute-led">静音灯态 / Mute State</label>
+            <select id="select-mute-led" class="select-input">
+              <option value="red" selected>红灯警示 (Red)</option>
+              <option value="off">全灭静音 (Off)</option>
+              <option value="amber">琥珀柔和 (Amber)</option>
+            </select>
+          </div>
+          <div class="control-block">
+            <div class="slider-head">
+              <label class="field-label" for="slider-bright">亮度 / Bright</label>
+              <span id="val-bright" class="mono-val">80%</span>
+            </div>
+            <input id="slider-bright" type="range" min="10" max="100" step="5" value="80" />
+          </div>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="control-block">
+          <div class="slider-head">
+            <label class="field-label" for="slider-gain">底端增益旋钮 / M02 Gain Dial</label>
+            <span id="val-gain" class="mono-val">+6.0 dB</span>
+          </div>
+          <input id="slider-gain" type="range" min="-12" max="36" step="0.5" value="6" />
+          <div class="tick-labels"><span>-12 dB</span><span>0 dB</span><span>+18 dB</span><span>+36 dB</span></div>
+        </div>
+
+        <div class="control-row-2">
+          <div class="control-block">
+            <div class="slider-head">
+              <label class="field-label" for="slider-mon-mix">耳返混音</label>
+              <span id="val-mon-mix" class="mono-val">50% Mic</span>
+            </div>
+            <input id="slider-mon-mix" type="range" min="0" max="100" step="5" value="50" />
+          </div>
+          <div class="control-block">
+            <div class="slider-head">
+              <label class="field-label" for="slider-hp-vol">监听音量</label>
+              <span id="val-hp-vol" class="mono-val">65%</span>
+            </div>
+            <input id="slider-hp-vol" type="range" min="0" max="100" step="5" value="65" />
+          </div>
+        </div>
+      </section>
+
+      <!-- CENTER: Broadcast VU Meters & Live Spectrum -->
+      <section class="panel panel-meters" aria-label="Broadcast Level Meters">
+        <div class="panel-header">
+          <h2>播客级实时 VU / PPM 电平与频谱</h2>
+          <div class="meter-actions">
+            <span id="badge-gate-state" class="mini-badge badge-ok">GATE OPEN</span>
+            <span id="badge-clip-state" class="mini-badge badge-ok">0 CLIP</span>
+            <button id="btn-reset-peak" type="button" class="btn btn-xs">重置峰值 / Reset Peak</button>
+          </div>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-tile">
+            <span class="kpi-label">输入 RMS / Raw In</span>
+            <strong id="kpi-in-rms" class="kpi-num">-∞ dB</strong>
+          </div>
+          <div class="kpi-tile">
+            <span class="kpi-label">广播输出 / Broadcast</span>
+            <strong id="kpi-out-peak" class="kpi-num">-∞ dB</strong>
+          </div>
+          <div class="kpi-tile">
+            <span class="kpi-label">峰值保持 / Peak Hold</span>
+            <strong id="kpi-peak-hold" class="kpi-num">-∞ dB</strong>
+          </div>
+          <div class="kpi-tile">
+            <span class="kpi-label">压缩衰减 / Comp GR</span>
+            <strong id="kpi-gr" class="kpi-num">0.0 dB</strong>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-legend">
+            <span><i class="swatch-dot" style="background:#3b82f6"></i>Raw Input</span>
+            <span><i class="swatch-dot" style="background:#0d9488"></i>Broadcast Out (Limiter -1dBFS)</span>
+            <span><i class="swatch-dot" style="background:#d97706"></i>Compressor Gain Reduction</span>
+            <span><i class="swatch-dot" style="background:#e11d48"></i>Clip Alert</span>
+          </div>
+          <canvas id="canvas-vu" class="vu-canvas" aria-label="Broadcast VU Meter"></canvas>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-legend">
+            <span><i class="swatch-dot" style="background:#0d9488"></i>Live Spectrum (20Hz–16kHz)</span>
+            <span><i class="swatch-dot" style="background:#d97706"></i>Butterworth HPF Transfer Curve</span>
+          </div>
+          <canvas id="canvas-spectrum" class="spectrum-canvas" aria-label="Live Frequency Spectrum"></canvas>
+        </div>
+
+        <div class="protocol-card">
+          <div class="panel-header compact">
+            <h3>ESP32-S3 USB CDC 同步协议帧</h3>
+            <span class="tag">115200 / USB-CDC JSON</span>
+          </div>
+          <pre id="protocol-log" class="protocol-log" aria-live="off"></pre>
+        </div>
+      </section>
+
+      <!-- RIGHT: Vocal DSP Rack -->
+      <section class="panel panel-dsp" aria-label="Vocal DSP Chain">
+        <div class="panel-header">
+          <h2>硬件级人声 DSP 链路</h2>
+          <span class="tag">48kHz · Zero-Clip</span>
+        </div>
+
+        <!-- Polar Pattern -->
+        <div class="dsp-module">
+          <div class="module-head">
+            <div>
+              <h3>拾音指向 / Polar Pattern</h3>
+              <p class="module-desc">V02 双 MEMS 阵列心形抑噪 / 全向会议切换</p>
+            </div>
+            <div class="segmented" role="group" aria-label="Polar Pattern">
+              <button id="btn-polar-cardioid" type="button" class="seg-btn active" data-polar="cardioid">心形 Cardioid</button>
+              <button id="btn-polar-omni" type="button" class="seg-btn" data-polar="omni">全向 Omni</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 80 Hz High-Pass Filter -->
+        <div class="dsp-module">
+          <div class="module-head">
+            <div>
+              <h3>高通低切 / High-Pass Filter</h3>
+              <p class="module-desc">滤除敲键盘、桌面共振与空调低频轰鸣</p>
+            </div>
+            <label class="toggle">
+              <input id="toggle-hpf" type="checkbox" checked />
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <div class="segmented" role="group" aria-label="HPF Cutoff Frequency">
+            <button type="button" class="seg-btn hpf-hz-btn" data-hz="60">60 Hz</button>
+            <button type="button" class="seg-btn hpf-hz-btn active" data-hz="80">80 Hz (默认)</button>
+            <button type="button" class="seg-btn hpf-hz-btn" data-hz="120">120 Hz</button>
+          </div>
+        </div>
+
+        <!-- Soft-Knee Vocal Compressor -->
+        <div class="dsp-module">
+          <div class="module-head">
+            <div>
+              <h3>人声压缩与防爆麦 / Vocal Comp</h3>
+              <p class="module-desc">软拐点动态压缩 + -1.0 dBFS 砖墙限幅</p>
+            </div>
+            <label class="toggle">
+              <input id="toggle-comp" type="checkbox" checked />
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+
+          <div class="preset-row">
+            <button type="button" class="btn btn-xs comp-preset" data-preset="gentle">轻柔人声</button>
+            <button type="button" class="btn btn-xs comp-preset active" data-preset="podcast">播客广播</button>
+            <button type="button" class="btn btn-xs comp-preset" data-preset="punch">游戏连麦防爆</button>
+          </div>
+
+          <div class="control-block">
+            <div class="slider-head">
+              <label for="slider-comp-thresh">阈值 / Threshold</label>
+              <span id="val-comp-thresh" class="mono-val">-18.0 dB</span>
+            </div>
+            <input id="slider-comp-thresh" type="range" min="-36" max="-6" step="1" value="-18" />
+          </div>
+
+          <div class="control-block">
+            <div class="slider-head">
+              <label for="slider-comp-ratio">压缩比 / Ratio</label>
+              <span id="val-comp-ratio" class="mono-val">3.0 : 1</span>
+            </div>
+            <input id="slider-comp-ratio" type="range" min="1.5" max="8" step="0.5" value="3" />
+          </div>
+
+          <div class="control-block">
+            <div class="slider-head">
+              <label for="slider-comp-makeup">补偿增益 / Makeup</label>
+              <span id="val-comp-makeup" class="mono-val">+4.0 dB</span>
+            </div>
+            <input id="slider-comp-makeup" type="range" min="0" max="12" step="0.5" value="4" />
+          </div>
+        </div>
+
+        <!-- Hysteresis Noise Gate -->
+        <div class="dsp-module">
+          <div class="module-head">
+            <div>
+              <h3>智能降噪门 / Noise Gate</h3>
+              <p class="module-desc">4 dB 迟滞防抽吸，静默段自动衰减机箱底噪</p>
+            </div>
+            <label class="toggle">
+              <input id="toggle-gate" type="checkbox" checked />
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+          <div class="control-block">
+            <div class="slider-head">
+              <label for="slider-gate-thresh">开门阈值 / Gate Threshold</label>
+              <span id="val-gate-thresh" class="mono-val">-52.0 dB</span>
+            </div>
+            <input id="slider-gate-thresh" type="range" min="-70" max="-24" step="1" value="-52" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Creative Guild · Project #87 QuadMic USB · MIT License (Copyright 2026 Creative Guild Contributors)</span>
+      <span>Hardware Contract: 36×100mm 4-Layer PCB · 5V SELV Only (No PD / No 48V Phantom)</span>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

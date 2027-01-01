@@ -1,0 +1,37 @@
+services:
+  halothermostat-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: halothermostat-web
+    restart: unless-stopped
+    ports:
+      - "${HALO_PORT:-8080}:8080"
+    environment:
+      - PORT=8080
+      - HOST=0.0.0.0
+      - DB_PATH=/data/halothermostat.sqlite
+      - MQTT_TOPIC_PREFIX=halothermostat/living_room
+    volumes:
+      - halothermostat_data:/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8080/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  # Optional local MQTT broker for ESP32-S3 + Home Assistant integration
+  # Start with: docker compose --profile mqtt up -d
+  mosquitto:
+    image: eclipse-mosquitto:2.0
+    container_name: halothermostat-mqtt
+    profiles: ["mqtt"]
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+    volumes:
+      - mosquitto_data:/mosquitto/data
+
+volumes:
+  halothermostat_data:
+  mosquitto_data:

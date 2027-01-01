@@ -1,0 +1,80 @@
+{
+  "mm": [
+    156.0,
+    58.0,
+    32.0
+  ],
+  "step_solids": 11,
+  "glb_nodes": 11,
+  "print_pack": {
+    "count": 11,
+    "bounds": [
+      [
+        48.0,
+        33.0,
+        0.0
+      ],
+      [
+        206.0,
+        221.4977,
+        23.6
+      ]
+    ],
+    "minimum_box_separation_mm": 7.4
+  },
+  "intersection_volume_mm3": {
+    "board": 0.0,
+    "OUT1_plug": 0.0,
+    "OUT1_body": 0.0,
+    "OUT2_plug": 0.0,
+    "OUT2_body": 0.0,
+    "OUT3_plug": 0.0,
+    "OUT3_body": 0.0,
+    "OUT4_plug": 0.0,
+    "OUT4_body": 0.0,
+    "DC_IN_plug": 0.0,
+    "DC_IN_body": 0.0,
+    "PD_IN_plug": 0.0,
+    "PD_IN_body": 0.0,
+    "OLED": 0.0,
+    "switch_1": 0.0,
+    "led_1_-1": 0.0,
+    "led_1_1": 0.0,
+    "key_1_pressed": 0.0,
+    "guide_1_pressed": 0.0,
+    "switch_2": 0.0,
+    "led_2_-1": 0.0,
+    "led_2_1": 0.0,
+    "key_2_pressed": 0.0,
+    "guide_2_pressed": 0.0,
+    "switch_3": 0.0,
+    "led_3_-1": 0.0,
+    "led_3_1": 0.0,
+    "key_3_pressed": 0.0,
+    "guide_3_pressed": 0.0,
+    "switch_4": 0.0,
+    "led_4_-1": 0.0,
+    "led_4_1": 0.0,
+    "key_4_pressed": 0.0,
+    "guide_4_pressed": 0.0,
+    "hang_sweep_-43.0": 0.0,
+    "hang_sweep_43.0": 0.0
+  },
+  "socket_pair_gap_mm": {
+    "OUT1__OUT2": 16.4,
+    "OUT1__OUT3": 43.4,
+    "OUT1__OUT4": 70.4,
+    "OUT1__DC_IN": 82.34106,
+    "OUT1__PD_IN": 87.39045,
+    "OUT2__OUT3": 16.4,
+    "OUT2__OUT4": 43.4,
+    "OUT2__DC_IN": 55.36109,
+    "OUT2__PD_IN": 61.31794,
+    "OUT3__OUT4": 16.4,
+    "OUT3__DC_IN": 28.3,
+    "OUT3__PD_IN": 35.15238,
+    "OUT4__DC_IN": 1.3,
+    "OUT4__PD_IN": 16.56774,
+    "DC_IN__PD_IN": 5.8
+  }
+}

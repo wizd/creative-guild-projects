@@ -1,0 +1,38 @@
+{
+  "project": "MemoFrame WiFi",
+  "slug": "wifi-touch-cloud-digital-photo-frame",
+  "category": "online-service",
+  "batch": 3,
+  "number": 92,
+  "phase": 1,
+  "revision": "1.0.0",
+  "license": "MIT",
+  "units": "mm",
+  "reference": {"origin": "centre of front face, landscape, viewed from screen", "x": "right", "y": "up", "d": "rearward from front face", "angles": "degrees CCW in front view", "blender": "metres, posed on desk", "print": "mm, bed oriented, see 3mf transforms"},
+  "enclosure": {
+    "outer_dimensions_mm": [198,132,22], "excludes": "removable stand and external cables", "outer_corner_radius": 7,
+    "01_Oak": {"size": [198,132,19.5],"depth_range": [0,19.5],"front_reveal": [170,102],"pocket": [177,109],"pocket_radius": 5,"seat_depth": 2.7,"heel_depth": 18.5},
+    "02_Passepartout": {"size": [176,108,2.3],"depth_range": [2.7,5],"clearance_per_side": 0.5,"two_bevels": [[164,96,161,93],[157.5,89.5,154,86]],"opening": [154,86],"opening_corner_radius": 1},
+    "03_Back": {"size": [194,128,2.5],"depth_range": [19.5,22],"rim_screws_xy": [[-92,-54],[-92,54],[92,-54],[92,54],[0,-60],[0,60]],"thread_forming_screw": "2.5 x 10 countersunk for plastic", "pilot_diameter": 2.04,"pilot_depth": 9,"through_diameter": 2.84,"countersink_diameter": 5.3,"countersink_included_deg": 90}
+  },
+  "display": {"type": "7 inch IPS capacitive touch", "diagonal_in": 7,"resolution_px": [1024,600],"visible_area_mm": [154,86],"centre_xy": [0,0],"module_reference_xyz": [165,100,5],"depth_range": [5.25,10.25],"perimeter_tape": 0.25,"assumptions": "Reference outline incl. glass. Confirm FPC exit, actual AA, corner mask, cable bends and any driver board before ordering. Not every 7 inch panel has this aperture."},
+  "mainboard": {
+    "exclusive_choice": true,"centre_xy": [-29,0],"mounted_from": "inside of rear lid, components toward display", "hole_diameter": 2.84,"countersink": [5.3,90],"insulating_spacer": 2,"board_back_d": 17.5,"board_thickness_reference": 1.2,"component_height_to_contact": 6.05,"component_height_target_max": 5.5,"total_board_plus_front_components_max": 6.7,"back_populated_max": 1.5,
+    "options": [
+      {"name": "Raspberry Pi Zero 2 W", "outline": [65,30],"pitch": [58,23],"holes_xy": [[-58,-11.5],[-58,11.5],[0,-11.5],[0,11.5]],"condition": "no tall header, low-profile flex interconnects"},
+      {"name": "ESP32-P4 carrier", "outline": [90,60],"pitch": [82,52],"holes_xy": [[-70,-26],[-70,26],[12,-26],[12,26]],"condition": "project-specific mounting pattern, not universal; include Wi-Fi companion if required"}
+    ]
+  },
+  "interfaces": {
+    "usb_c": {"quantity_installed": 1,"use": "one opening at a time, blank unused port", "bottom": {"centre_xd": [-54,14],"cut_y": [-66,-54.5],"width_height": [12,6],"corner_radius": 2.7,"note": "wall mounting or raised base; place socket at outer edge"}, "lower_rear": {"centre_xy": [-54,-48],"cut_d": [19.5,22],"width_height": [12,6],"corner_radius": 2.7,"note": "desk orientation; bond and strain-relieve inside"}},
+    "ambient_light_window": {"centre_xy": [77,50],"diameter": 4.8,"cut_d": [19.5,22],"orientation": "rear-facing"},
+    "convection": {"slot_width_length": [2.4,8.4],"end_radius": 1.2,"rows_y": [-37,37],"each_row_x": [-75,-70,-65,-60,-55,-50,-45,-40,-35,-30,-25,-20,-15,-10,10,15,20,25,30,35,40,45,50,55,60,65,70,75],"count": 56,"cut_d": [19.5,22]},
+    "wall_mount": {"entry_diameter": 8.5,"neck_width": 4.2,"screw_head_target": [6,6.5],"shank_max": 3.5,"landscape_entry_xy": [0,43],"landscape_seat_xy": [0,50.5],"portrait_entry_xy": [-78,0],"portrait_seat_xy": [-84.35,0],"remove_stand": true,"wall_spacer_target": 8,"note": "Remove rotor hardware or use short flush plugs. Choose wall-specific anchor and add anti-drop tether. Keep head sweep clear."}
+  },
+  "04_TwistStand": {
+    "type": "lift-off four-track bayonet, two opposing M3 stop studs plus M3 centre lock", "centre_xy": [33,0], "back_holes_xy": [[20,0],[33,0],[46,0]],"back_hole_diameter": 3.44,"disc_diameter": 54,"disc_depth_range": [22,26.5],"centre_bore": 3.6,"stud_circle_radius": 13,"entry_diameter": 7.3,"slot_width": 3.9,"stop_angles_deg": [0,90,180,270],"entry_offset_deg": 35,"locking_turn_deg": 35,"head_diameter": [5.5,6],"loose_gap_under_head": [4.7,4.9],"blade_width": 28,"max_d": 80,"tilt_from_vertical_deg": 13,"landscape_down_xy": [0,-1],"portrait_down_xy": [1,0],"portrait_body_turn_deg": -90,"pivot_height_in_plane_from_base": 66,"contact_datum_d": 18.5,"contact_plane": "y=-66+(d-18.5)*tan(13 deg) in landscape", "contact_span_desk_mm": 61.065,"switch": "support body, loosen three screws, rotate to entry, lift clear of heads, re-index 90 degrees, seat and retighten; do not force across blind ends"
+  },
+  "manufacturing": {"bed": [220,220],"separate_plates": 4,"scale_percent": 100,"nozzle": 0.4,"layer": 0.16,"walls_min_suggested": 4,"fit_trial": "calibrate holes and verify torque, stand retention and cable path on a sample before use"},
+  "electrical_boundary": {"input": "isolated SELV 5 V DC, current-limited, max 3 A total design budget", "mains_inside": false,"usb_pd_high_voltage": false,"powered_test": false},
+  "status": "mesh verified only; no physical prototype or certified load/thermal tests"
+}

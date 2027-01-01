@@ -1,0 +1,142 @@
+{
+  "contract_source": "MECHANICAL_INTERFACE.json",
+  "kicad_cli_available_in_sandbox": false,
+  "verification_engine": "halothermostat static Python ERC/DRC/Mechanical/Gerber validator",
+  "official_kicad_signoff_required": true,
+  "boards": [
+    {
+      "board": "halothermostat-front",
+      "layers": 4,
+      "diameter_mm": 72.0,
+      "component_count": 34,
+      "net_count": 31,
+      "erc_error_count": 0,
+      "erc_errors": [],
+      "drc_error_count": 0,
+      "drc_errors": [],
+      "mechanical_checks": [
+        {
+          "check": "dock_4pin_alignment_mm",
+          "expected": [
+            [
+              -3.81,
+              0
+            ],
+            [
+              -1.27,
+              0
+            ],
+            [
+              1.27,
+              0
+            ],
+            [
+              3.81,
+              0
+            ]
+          ],
+          "max_error_mm": 0.0,
+          "pass": true
+        },
+        {
+          "check": "front_pcb_diameter_mm",
+          "expected": 72,
+          "actual": 72.0,
+          "pass": true
+        },
+        {
+          "check": "vcnl4040_ir_window_alignment_mm",
+          "expected": [
+            0,
+            -32
+          ],
+          "actual": [
+            0.0,
+            -32.0
+          ],
+          "error_mm": 0.0,
+          "pass": true
+        }
+      ],
+      "status": "PASS",
+      "gerber_files": [
+        "halothermostat-front-Edge_Cuts.gm1",
+        "halothermostat-front-F_Cu.gtl",
+        "halothermostat-front-B_Cu.gbl",
+        "halothermostat-front-In1_Cu.g2",
+        "halothermostat-front-In2_Cu.g3",
+        "halothermostat-front-F_Mask.gts",
+        "halothermostat-front-F_SilkS.gto",
+        "halothermostat-front-B_Mask.gbs",
+        "halothermostat-front-B_SilkS.gbo",
+        "halothermostat-front-PTH.drl",
+        "halothermostat-front-gerbers.zip"
+      ],
+      "bom_file": "halothermostat-front-bom-jlcpcb.csv",
+      "cpl_file": "halothermostat-front-cpl-jlcpcb.csv"
+    },
+    {
+      "board": "halothermostat-backplate",
+      "layers": 2,
+      "diameter_mm": 70.0,
+      "component_count": 27,
+      "net_count": 29,
+      "erc_error_count": 0,
+      "erc_errors": [],
+      "drc_error_count": 0,
+      "drc_errors": [],
+      "mechanical_checks": [
+        {
+          "check": "dock_4pin_alignment_mm",
+          "expected": [
+            [
+              -3.81,
+              0
+            ],
+            [
+              -1.27,
+              0
+            ],
+            [
+              1.27,
+              0
+            ],
+            [
+              3.81,
+              0
+            ]
+          ],
+          "max_error_mm": 0.0,
+          "pass": true
+        },
+        {
+          "check": "hvac_terminal_fits_rear_opening_mm",
+          "opening_wh_mm": [
+            22,
+            12
+          ],
+          "terminal_wh_mm": [
+            21.0,
+            9.2
+          ],
+          "pass": true
+        }
+      ],
+      "status": "PASS",
+      "gerber_files": [
+        "halothermostat-backplate-Edge_Cuts.gm1",
+        "halothermostat-backplate-F_Cu.gtl",
+        "halothermostat-backplate-B_Cu.gbl",
+        "halothermostat-backplate-F_Mask.gts",
+        "halothermostat-backplate-F_SilkS.gto",
+        "halothermostat-backplate-B_Mask.gbs",
+        "halothermostat-backplate-B_SilkS.gbo",
+        "halothermostat-backplate-PTH.drl",
+        "halothermostat-backplate-gerbers.zip"
+      ],
+      "bom_file": "halothermostat-backplate-bom-jlcpcb.csv",
+      "cpl_file": "halothermostat-backplate-cpl-jlcpcb.csv"
+    }
+  ],
+  "overall_status": "PASS"
+}

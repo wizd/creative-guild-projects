@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "erc_errors": 0,
+  "drc_errors": 0,
+  "mfg_errors": 0,
+  "total_errors": 0,
+  "metrics": {
+    "pcb_diameter_mm": 62.0,
+    "npth_hole_count": 4,
+    "bottom_component_count": 0,
+    "component_count": 48,
+    "courtyard_overlaps": 0,
+    "usbc_center_x_mm": 0.0,
+    "usbc_mouth_y_mm": 31.0,
+    "jlcpcb_bom_lines": 36,
+    "jlcpcb_cpl_placements": 48
+  },
+  "errors": [],
+  "warnings": [
+    "kicad-cli is not installed in this microVM; re-run `kicad-cli sch erc` and `kicad-cli pcb drc` on a KiCad 8/9 workstation prior to PCB fabrication."
+  ],
+  "note": "Programmatic S-expression / mechanical / netlist / Gerber verification passed; official kicad-cli ERC/DRC remains a workstation step."
+}

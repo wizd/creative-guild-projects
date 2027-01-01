@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MemoFrame WiFi · 零订阅家庭相框控制台</title>
+  <link rel="stylesheet" href="/assets/admin.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-dot"></div>
+      <div>
+        <h1>MemoFrame WiFi</h1>
+        <p>零订阅自托管家庭相册 · MIT 开源软硬一体方案</p>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-btn primary" href="/kiosk" target="_blank" rel="noopener">打开全屏 Kiosk 相框</a>
+      <a class="nav-btn" href="/upload" target="_blank" rel="noopener">打开手机传图页</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <!-- Left Column: QR Code, Hardware Simulator & Settings -->
+    <aside class="sidebar">
+      <section class="panel qr-panel">
+        <div class="panel-head">
+          <h2>家人扫码免注册传图</h2>
+          <span class="tag">无需 App</span>
+        </div>
+        <div class="qr-wrap">
+          <img id="qrImg" class="qr-img" alt="手机扫码传图二维码" />
+        </div>
+        <p id="uploadUrlText" class="url-code">加载中...</p>
+        <div class="btn-row">
+          <button id="copyUrlBtn" class="btn" type="button">复制传图链接</button>
+          <a id="openUploadLink" class="btn accent" href="/upload" target="_blank" rel="noopener">直达传图页</a>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>硬件载板联动与仿真</h2>
+          <span id="hwStatusTag" class="tag ok">正常亮屏</span>
+        </div>
+        <label class="range-field">
+          <div class="range-label">
+            <span>BH1750 环境照度</span>
+            <strong id="luxValLabel">120 lx · PWM 85%</strong>
+          </div>
+          <input id="luxSlider" type="range" min="0" max="300" step="1" value="120" />
+        </label>
+        <div class="btn-row">
+          <button id="simDarkBtn" class="btn" type="button">模拟夜间关灯 (1 lx)</button>
+          <button id="simDayBtn" class="btn" type="button">模拟白天客厅 (160 lx)</button>
+        </div>
+        <div class="divider"></div>
+        <p class="small-label">顶部实体微动按键测试（GPIO17 / GPIO27）</p>
+        <div class="btn-row">
+          <button id="btnFavHw" class="btn heart" type="button">按 SW1 收藏回执 ♥</button>
+          <button id="btnNextHw" class="btn" type="button">按 SW2 下一张 →</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>播放与夜间息屏设置</h2>
+        </div>
+        <form id="settingsForm" class="settings-form">
+          <label>
+            <span>相框名称</span>
+            <input id="cfgFrameName" type="text" maxlength="40" />
+          </label>
+          <label>
+            <span>轮播间隔（秒）</span>
+            <input id="cfgInterval" type="number" min="3" max="300" />
+          </label>
+          <label>
+            <span>天气/位置叠层文字</span>
+            <input id="cfgWeather" type="text" maxlength="48" />
+          </label>
+          <div class="two-col">
+            <label>
+              <span>夜间息屏开始</span>
+              <input id="cfgNightStart" type="time" />
+            </label>
+            <label>
+              <span>早晨亮屏恢复</span>
+              <input id="cfgNightEnd" type="time" />
+            </label>
+          </div>
+          <label class="check-row">
+            <input id="cfgKenBurns" type="checkbox" />
+            <span>启用 Ken Burns 柔和推拉动画</span>
+          </label>
+          <label class="check-row">
+            <input id="cfgNightSleep" type="checkbox" />
+            <span>启用夜间定时息屏节能</span>
+          </label>
+          <label class="check-row">
+            <input id="cfgAutoBright" type="checkbox" />
+            <span>启用 BH1750 自动背光与关灯息屏</span>
+          </label>
+          <button class="btn accent full" type="submit">保存并同步到相框</button>
+          <p id="settingsStatus" class="inline-status"></p>
+        </form>
+      </section>
+    </aside>
+
+    <!-- Right Column: Gallery & Email Webhook Tester -->
+    <section class="content">
+      <div class="panel gallery-panel">
+        <div class="panel-head">
+          <div>
+            <h2>家庭相册管理 (<span id="photoCount">0</span>)</h2>
+            <p class="panel-sub">自动完成 EXIF 方向旋转、缩略图生成与实时 WebSocket 推送</p>
+          </div>
+          <div class="filter-tabs">
+            <button id="filterAll" class="tab active" type="button">全部照片</button>
+            <button id="filterFav" class="tab" type="button">♥ 仅看收藏</button>
+          </div>
+        </div>
+        <div id="galleryGrid" class="gallery-grid"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>模拟邮件附件入库 Webhook</h2>
+            <p class="panel-sub">POST <code>/api/webhooks/email</code> · 兼容自托管 SMTP2HTTP / Cloudflare Email Workers</p>
+          </div>
+        </div>
+        <form id="emailWebhookForm" class="email-form">
+          <div class="two-col">
+            <label>
+              <span>发件人邮箱</span>
+              <input id="emailFrom" type="text" value="爷爷 <grandpa@family.local>" required />
+            </label>
+            <label>
+              <span>邮件主题（自动转为相框留言）</span>
+              <input id="emailSubject" type="text" value="院子里的桂花开了，发一张给你们看！" required />
+            </label>
+          </div>
+          <label>
+            <span>选择照片附件</span>
+            <input id="emailFile" type="file" accept="image/*" required />
+          </label>
+          <div class="email-actions">
+            <button class="btn accent" type="submit">模拟发送邮件入库</button>
+            <span id="emailStatus" class="inline-status"></span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="/assets/admin.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+G04 HaloThermostat halothermostat-front Rev B (Soldermask,Bot)*
+%FSLAX46Y46*%
+%MOMM*%
+%TF.GenerationSoftware,CreativeGuild,HaloThermostatGen,1.0*%
+%TF.FileFunction,Soldermask,Bot*%
+%LPD*%
+%ADD10R,1.300000X0.900000*%
+%ADD11C,1.900000*%
+D11*
+X96190000Y100000000D03*
+D11*
+X98730000Y100000000D03*
+D11*
+X101270000Y100000000D03*
+D11*
+X103810000Y100000000D03*
+M02*

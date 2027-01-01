@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "error_count": 0,
+  "checks": [
+    {
+      "check": "kicad_sexpr_syntax",
+      "passed": true,
+      "detail": "Balanced S-expressions in .kicad_sch and .kicad_pcb"
+    },
+    {
+      "check": "board_outline_dimensions",
+      "passed": true,
+      "detail": "Measured 74.0 x 44.0 mm vs contract 74 x 44 mm"
+    },
+    {
+      "check": "mounting_holes_alignment",
+      "passed": true,
+      "detail": "Found [(-33.0, -18.0), (-33.0, 18.0), (33.0, -18.0), (33.0, 18.0)] vs contract [(-33, -18), (-33, 18), (33, -18), (33, 18)]"
+    },
+    {
+      "check": "component_bounds",
+      "passed": true,
+      "detail": "All 40 parts inside bounds"
+    },
+    {
+      "check": "mounting_hole_keepouts",
+      "passed": true,
+      "detail": "Zero \u00d88.0mm keepout violations"
+    },
+    {
+      "check": "harness_zone_clearance",
+      "passed": true,
+      "detail": "+X harness zone (X>29, Y\u2208[-15,15]) clean"
+    },
+    {
+      "check": "component_z_heights",
+      "passed": true,
+      "detail": "All heights compliant (top\u226410mm, win\u22648.6mm)"
+    },
+    {
+      "check": "courtyard_non_overlap",
+      "passed": true,
+      "detail": "Zero courtyard overlaps (\u22650.2mm spacing)"
+    },
+    {
+      "check": "port_interface_alignment",
+      "passed": true,
+      "detail": "USB-C=(-12.0,face -24.4), DC5521=(12.0,face -24.4), CH_A/B Y=(-8.0,8.0), Window X=(23.0,23.0)"
+    },
+    {
+      "check": "power_trace_ampacity",
+      "passed": true,
+      "detail": "All 5V power buses >=2.5mm, CH_A/B >=1.5mm"
+    },
+    {
+      "check": "netlist_routed_completeness",
+      "passed": true,
+      "detail": "All 33 nets routed"
+    },
+    {
+      "check": "schematic_pcb_sync",
+      "passed": true,
+      "detail": "All 40 BOM refs synced"
+    },
+    {
+      "check": "gerber_drill_pack",
+      "passed": true,
+      "detail": "All 10 Gerber/Drill files verified in ZIP"
+    },
+    {
+      "check": "jlcpcb_bom_cpl_consistency",
+      "passed": true,
+      "detail": "BOM refs=40, CPL refs=40, PCB BOM parts=40"
+    }
+  ],
+  "errors": [],
+  "note": "Static Python geometric/netlist/manufacturing validator (0 errors). Run 'make kicad-check' on a host with kicad-cli 8/9 for official KiCad ERC/DRC sign-off."
+}

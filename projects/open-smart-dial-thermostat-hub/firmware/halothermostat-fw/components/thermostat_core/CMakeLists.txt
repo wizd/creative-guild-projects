@@ -1,0 +1,10 @@
+idf_component_register(
+    SRCS
+        "src/hvac_controller.cpp"
+        "src/schedule_engine.cpp"
+        "src/sensor_fusion.cpp"
+        "src/rotary_input.cpp"
+        "src/dock_protocol.cpp"
+    INCLUDE_DIRS
+        "include"
+)

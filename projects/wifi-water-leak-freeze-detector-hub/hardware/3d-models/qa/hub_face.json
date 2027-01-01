@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "errors": 0,
+ "warnings": 1,
+ "parts": [
+  {
+   "name": "hub_face",
+   "size_mm": [
+    78.0,
+    86.0,
+    25.0
+   ],
+   "watertight": true,
+   "triangles": 36540,
+   "volume_cm3": 23.536,
+   "bodies": 1,
+   "fits_bed": true,
+   "wall_mm": {
+    "min": 1.4,
+    "p5": 1.4,
+    "median": 6.35,
+    "thin_share": 0.0
+   },
+   "overhang_mm2": 933.8,
+   "bed_contact_mm2": 4002.8,
+   "overhang_z_mm": [
+    0.0,
+    1.3
+   ],
+   "issues": [
+    {
+     "level": "warn",
+     "msg": "933.8 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+    }
+   ]
+  }
+ ],
+ "fit": []
+}

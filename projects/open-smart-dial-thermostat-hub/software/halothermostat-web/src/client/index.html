@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HaloThermostat · Open-Source Rotary Comfort &amp; Energy Hub</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell viz-root">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <span class="brand-ring"></span>
+          </div>
+          <div>
+            <h1 class="brand-title">HaloThermostat</h1>
+            <p class="brand-sub" data-i18n="subtitle">
+              开源旋钮圆形屏智能温控器 · 24VAC SELV 舒适度与节能调度中枢
+            </p>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <span class="safety-badge" id="safety-badge" title="24VAC Class-2 Low-Voltage Opto-Relay Backplate + 5V SELV Magnetic Dock">
+            <span class="dot-good"></span>
+            <span data-i18n="selvBadge">24VAC 光耦隔离 · 5V SELV 磁吸底座</span>
+          </span>
+          <button type="button" class="btn-ghost" id="btn-lang" aria-label="Toggle language">EN / 中文</button>
+          <button type="button" class="btn-ghost" id="btn-theme" aria-label="Toggle color theme">☀ Light</button>
+        </div>
+      </header>
+
+      <main class="dashboard-grid">
+        <!-- Left Hero: Skeuomorphic Rotary-Bezel Control Dial + 24VAC Relay Telemetry -->
+        <section class="card dial-card" aria-labelledby="dial-heading">
+          <div class="card-head">
+            <div>
+              <h2 id="dial-heading" data-i18n="dialTitle">旋钮远程控温表盘</h2>
+              <p class="card-hint" data-i18n="dialHint">拖动香槟外环 / 滚轮 / 按钮调温，实时同步 24VAC 光耦继电器</p>
+            </div>
+            <button type="button" class="btn-eco" id="btn-eco-toggle">
+              <span class="eco-dot"></span>
+              <span data-i18n="ecoAway">离家 Eco</span>
+            </button>
+          </div>
+
+          <div id="rotary-dial-mount" class="dial-stage"></div>
+
+          <div class="mode-bar" role="group" aria-label="HVAC Mode">
+            <button type="button" class="mode-btn" data-mode="off">OFF</button>
+            <button type="button" class="mode-btn" data-mode="heat">HEAT</button>
+            <button type="button" class="mode-btn" data-mode="cool">COOL</button>
+            <button type="button" class="mode-btn" data-mode="auto">AUTO</button>
+            <button type="button" class="mode-btn" data-mode="fan_only">FAN</button>
+          </div>
+
+          <div class="relay-panel">
+            <div class="relay-header">
+              <span class="section-label" data-i18n="relayTitle">24VAC 光耦继电器输出 &amp; 防短循环保护</span>
+              <span class="guard-pill" id="guard-pill">5m Comp Guard Ready</span>
+            </div>
+            <div class="relay-grid" id="relay-grid">
+              <div class="relay-chip" data-relay="w_heat">
+                <span class="relay-code">W</span>
+                <span class="relay-name" data-i18n="relayHeat">制热</span>
+              </div>
+              <div class="relay-chip" data-relay="y_cool">
+                <span class="relay-code">Y</span>
+                <span class="relay-name" data-i18n="relayCool">制冷压缩机</span>
+              </div>
+              <div class="relay-chip" data-relay="g_fan">
+                <span class="relay-code">G</span>
+                <span class="relay-name" data-i18n="relayFan">送风风机</span>
+              </div>
+              <div class="relay-chip" data-relay="ob_reversing">
+                <span class="relay-code">O/B</span>
+                <span class="relay-name" data-i18n="relayOb">四通换向</span>
+              </div>
+            </div>
+            <div class="sim-controls">
+              <button type="button" class="btn-secondary" id="btn-sim-step" data-i18n="simStep">
+                模拟运行 +15 分钟
+              </button>
+              <button type="button" class="btn-secondary" id="btn-short-cycle" data-i18n="simShortCycle">
+                触发 5 分钟防短循环保护演示
+              </button>
+              <button type="button" class="btn-secondary" id="btn-ir-wake" data-i18n="irWake">
+                红外接近唤醒测试
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right Hero: 24h Telemetry & Energy Analytics (Single-Axis Charts) -->
+        <section class="card analytics-card" aria-labelledby="analytics-heading">
+          <div class="card-head">
+            <div>
+              <h2 id="analytics-heading" data-i18n="analyticsTitle">24 小时温湿度与启停能耗分析</h2>
+              <p class="card-hint" data-i18n="analyticsHint">单坐标轴分面可视化（CVD 色盲友好校验），悬停查看逐小时详情</p>
+            </div>
+            <div class="segmented" role="group" aria-label="Chart or Table view">
+              <button type="button" class="seg-btn active" id="view-chart-btn" data-i18n="chartView">图表</button>
+              <button type="button" class="seg-btn" id="view-table-btn" data-i18n="tableView">数据表</button>
+            </div>
+          </div>
+
+          <div class="kpi-row" id="kpi-row"></div>
+          <div id="charts-mount" class="charts-stack"></div>
+          <div id="table-mount" class="table-wrap hidden"></div>
+        </section>
+
+        <!-- Bottom Left: 7-Day Visual Energy Schedule Editor -->
+        <section class="card schedule-card" aria-labelledby="schedule-heading">
+          <div class="card-head">
+            <div>
+              <h2 id="schedule-heading" data-i18n="scheduleTitle">7 天可视化温度节能日程</h2>
+              <p class="card-hint" data-i18n="scheduleHint">分时段设定采暖/制冷与 Eco 谷电区间，自动下发至固件与 SQLite 持久化</p>
+            </div>
+            <button type="button" class="btn-secondary" id="btn-copy-weekdays" data-i18n="copyWeekdays">
+              同步当前日至工作日
+            </button>
+          </div>
+          <div id="schedule-mount"></div>
+        </section>
+
+        <!-- Bottom Right: Multi-Room Satellite Probe Fusion Simulator -->
+        <section class="card fusion-card" aria-labelledby="fusion-heading">
+          <div class="card-head">
+            <div>
+              <h2 id="fusion-heading" data-i18n="fusionTitle">多房间副探头融合模拟</h2>
+              <p class="card-hint" data-i18n="fusionHint">支持 SHT41 本机自发热补偿、权重调节、有人 1.5× 加权与新增副探头</p>
+            </div>
+            <div class="fusion-summary-pill" id="fusion-summary-pill">Fused: 21.1 °C</div>
+          </div>
+          <div id="fusion-mount"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>HaloThermostat · Creative Guild #91 (<code>open-smart-dial-thermostat-hub</code>) · MIT License</span>
+        <span id="ha-topic-hint">HA MQTT Discovery: <code>homeassistant/climate/halothermostat_revb/config</code></span>
+      </footer>
+    </div>
+    <script type="module" src="/client/main.js"></script>
+  </body>
+</html>

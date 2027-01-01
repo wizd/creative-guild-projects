@@ -1,0 +1,9 @@
+idf_component_register(
+    SRCS
+        "src/pid_controller.cpp"
+        "src/s_curve_planner.cpp"
+        "src/gimbal_controller.cpp"
+        "src/protocol.cpp"
+    INCLUDE_DIRS
+        "include"
+)

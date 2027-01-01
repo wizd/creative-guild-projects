@@ -1,0 +1,43 @@
+{
+  "project": "BiasSync TV",
+  "slug": "ambient-rgbic-tv-monitor-backlight",
+  "category": "hybrid",
+  "batch": 3,
+  "project_number": 82,
+  "phase": 1,
+  "revision": "1.0.0",
+  "license": "MIT",
+  "units": "mm",
+  "coordinates": {"origin": "outside bottom face center of shell", "axes": {"X": "right", "Y": "up on TV back", "Z": "away from panel toward wall"}, "axis_order": "XYZ", "STEP": "assembly frame", "STL": "per-part bed frame", "GLB": "Y-up preview, (x,z,-y) in mm numeric coordinates", "angles": "degrees"},
+  "enclosure": {
+    "outer_size_mm": [84,54,24], "bounds_mm": [[-42,-27,0],[42,27,24]], "corner_radius_mm": 7,
+    "included": ["shell","cover","optic","lead_A","lead_B"], "excludes": ["dock","cables","fasteners","adhesive"],
+    "wall_mm": 2.4, "floor_mm": 5.8, "lid_skin_mm": 3, "seam_z_mm": 21,
+    "vents": {"count":9,"width_mm":2.3,"inclination_from_Y_deg":-22,"pitch_x_mm":4.45},
+    "mounted_with_dock_size_mm": [116,63,30.65], "mounted_bounds_mm": [[-58,-27,-6.65],[58,36,24]]
+  },
+  "pcb": {
+    "size_mm": [74,44], "thickness_mm": 1.6, "origin_xy_mm": [0,0], "bottom_z_mm":8.4,"top_z_mm":10,
+    "mounting_holes": {"count":4,"fastener":"M2.5 x 20, countersunk 90 deg, thread forming for plastic, length includes head", "pitch_mm":[66,36],"centers_xy_mm":[[-33,-18],[33,-18],[-33,18],[33,18]],"board_drill_mm":3,"non_plated":true,"boss_od_mm":7.4,"pilot_diameter_mm":2,"pilot_depth_mm":5.4,"lid_bore_mm":3,"countersink_major_mm":5.6,"keepout_diameter_mm":8},
+    "clearance_mm": {"underside":2.6,"above_top":11,"above_top_under_optic":9.4,"minimum_board_to_side_wall":0.6},
+    "recommended_component_max_height_mm": {"bottom":1.8,"top":10,"below_window":8.6},
+    "keepouts": ["Four mounting footprints on both faces", "+X harness access at y = +/-8, keep x > 29 free between y = -15 and +15 except terminations", "IR and ambient sensor face +Z. Keep optical path clear."],
+    "reference_only": ["reference/pcb_gauge.step","reference/pcb_outline.dxf"]
+  },
+  "ports": {
+    "strip_outputs": {"count":2,"connector":"JST-SM 3-pin locking pigtail", "face":"+X","lock_location":"external mating latch, H keys retain insulated tails only", "centers_xyz_mm":[[42,-8,13.1],[42,8,13.1]],"order":["A","B"],"wall_slot_width_height_mm":[10,9],"closed_wire_slot_width_height_mm":[7,2.2],"tested_tail_envelope_mm":[6.5,2],"key_side_clearance_mm":0.25,"key_top_clearance_mm":0.25,"signals":["+5V","DATA","GND"],"pin_order":"verify continuity on both harnesses before power, not standardized"},
+    "usb_c": {"function":"screen sync data","face":"-Y","center_xyz_mm":[-12,-27,11.8],"cutout_width_height_mm":[15,7.6],"corner_radius_mm":3,"plug_gauge_mm":[13,5.5],"receptacle_target_face_y_mm":-24.4,"vbus":"isolate from LED supply to prevent backfeed"},
+    "dc_in": {"face":"-Y","center_xyz_mm":[12,-27,14],"cutout_diameter_mm":10.6,"plug_gauge_diameter_mm":9.5,"receptacle_target_face_y_mm":-24.4,"assumed_connector":"5.5 x 2.1 center positive, rated >=5A, verify insertion reach", "voltage_V":5,"max_input_A":4,"max_power_W":20},
+    "ir_ambient_window": {"face":"+Z","center_xyz_mm":[23,0,24],"opening_width_length_mm":[7,19],"insert_width_length_mm":[6.5,18.5],"flange_width_length_mm":[10.2,22.2],"flange_z_mm":[19.4,21],"optical_path_mm":4.6,"requirement":"test transmittance at sensor wavelengths before integration"}
+  },
+  "dock": {
+    "part":"dock","quantity":1,"size_mm":[116,54,9.8],"plate_thickness_mm":6.4,"mount_options":["one unused horizontal VESA pair, M4 only","removable double-sided adhesive on flat rear lands"],
+    "vesa_pitch_options_mm":[75,100],"hole_centers_xy_mm":[[-50,0],[-37.5,0],[37.5,0],[50,0]],"through_diameter_mm":4.8,"counterbore_diameter_depth_mm":[9.8,3.4],"max_tested_head_diameter_height_mm":[9,3],"bearing_web_mm":3,"thread_depth":"per display manufacturer, bracket carries controller only",
+    "slide": {"profile":"twin blind dovetails", "axis":"Y", "insert_shell_toward":"-Y", "extraction_clearance_mm":45,"rail_center_x_mm":[-21,21],"rail_y_mm":[-17,17],"male_base_width_mm":6,"male_tip_width_mm":12.12,"male_height_mm":3.4,"female_depth_mm":3.4,"female_mouth_width_mm":7.25,"female_roof_width_mm":13.37,"female_y_mm":[-27,17.3],"gap_normal_to_plate_mm":0.25,"gap_horizontal_per_flank_mm":0.4,"gap_perpendicular_to_flank_mm":0.2973,"gap_at_stop_mm":0.3,"anti_lift":{"center_xy_mm":[0,30.75],"pilot_diameter_depth_mm":[2.4,4.8],"fastener":"M3 x 4 pan head for plastic, head OD 6, install after sliding, remove before lifting"}}
+  },
+  "corners": {"quantity":4,"part_pattern":"corner_1..4","type":"90 degree L optical guide and clip for separate solderless jumper", "angle_deg":90,"size_mm":[43,43,10.4],"inside_width_mm":16.8,"clear_height_mm":6.2,"hook_throat_mm":14.2,"hook_overhang_mm":1.3,"hook_length_mm":9,"floor_mm":2.2,"recommended_connector_body_width_height_length_mm":[16,6,18],"loading":"slide from free ends along each arm, turn using flexible three-wire link"},
+  "channels": {"quantity":8,"part_pattern":"rail_1..8","per_side":2,"size_mm":[60,14.0915,14.4915],"compatible_strip":["SK6812","WS2812B"],"strip_width_mm":12,"clear_width_mm":12.6,"side_gap_mm":0.3,"lip_normal_height_mm":2.5,"angle_deg":45,"light_normal_local_xyz":[0,0.70710678,0.70710678],"mount":"flat base to rear panel, low edge toward perimeter, adhesive-backed bare FPC in inclined channel, diffuse via wall"},
+  "desktop_bases": {"quantity":2,"part_pattern":"foot_1..2","optional":true,"size_mm":[58,47,26],"light_post":"two emitting faces, purchased separately","post_outer_width_depth_mm":[20,10],"post_corner_radius_mm":1,"socket_width_depth_mm":[20.6,10.6],"socket_insertion_mm":20,"socket_bottom_z_mm":6,"rear_cable_channel_width_mm":8,"rear_cable_bottom_z_mm":3.2,"side_fixing":{"axis":"+X","center_local_yz_mm":[0,16],"pilot_diameter_mm":2.4,"wall_mm":5.7,"thread":"tap M3, nylon tip, no piercing"}},
+  "printing": {"count":20,"bed_mm":[256,256,256],"nozzle_mm":0.4,"layer_mm":0.2,"structural_material":"PETG","window_material":"clear PETG or optical equivalent","coordinates":"part files oriented on bed with Z=0; independent objects in 3MF"},
+  "validation": {"stage":"digital prototype, no hardware tests", "files":["verification/cad_run.json","verification/gauges.json"],"gauges":36,"physical_fit_tested":false,"electrical_tested":false,"photometric_tested":false}
+}

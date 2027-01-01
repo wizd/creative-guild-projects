@@ -1,0 +1,35 @@
+{
+  "project": "NurseryGuard Local",
+  "slug": "local-privacy-baby-pet-monitor",
+  "category": "online-service",
+  "guild": {"batch": 3, "sample": 93, "phase": 1},
+  "revision": "1.0.0",
+  "license": "MIT",
+  "status": "mechanical bench prototype, CAD verified, not physically tested or certified",
+  "units": {"length": "mm", "angle": "degree", "wavelength": "nm"},
+  "frame": {"origin": "center of table contact", "right": "+X", "front": "-Y", "up": "+Z", "pose": "pan=tilt=0, open", "step": "Z up, assembly coordinates", "glb": "Y up, numeric mm, XYZ=(X,Z,-Y)", "stl": "print axes, individually centered on bed"},
+  "body": {"diameter_mm": 76, "height_mm": 104, "exact_neutral_bounds_mm": [[-38,-38,0],[38,38,104]], "includes_grip": true, "excludes": ["power plug", "clamp", "external tilt drive"], "head_radius_mm": 33, "cheek_plane_abs_x_mm": 30, "head_wall_mm": 2.4, "cup_wall_mm": 2.6},
+  "pan_tilt": {
+    "primary_mode": "manual with pin and sector hard stops",
+    "pan": {"axis": [0,0,1], "through_mm": [0,0,0], "range_deg": [-120,120], "positive": "camera turns toward +X", "pin_d_mm": 3.8, "track_radius_mm": 29, "track_width_mm": 4.6, "journal_od_mm": 16, "journal_bore_mm": 16.8, "cable_bore_mm": 10, "cap_top_z_mm": 29.6, "deck_z_mm": [30,34], "thrust_washer_mm": {"od": 42, "id": 18, "thickness": 0.4}, "collar_od_mm": 23, "collar_z_mm": [23.6,25.6]},
+    "tilt": {"axis_local": [1,0,0], "through_mm": [0,0,71], "range_deg": [-35,35], "positive": "down", "pin_d_mm": 2.9, "track_radius_mm": 8, "track_width_mm": 3.7, "cheek_clearance_per_side_mm": 0.45, "left_insert": "M3, OD 4.2 x 4.0, pilot 4.1 x 4.7", "left_fastener": "M3 x 8 low head, max OD 6.4, h 2.2", "right_journal_d_mm": 8, "right_bore_d_mm": 8.6, "right_key_mm": [5.8,5.8,4], "wire_slot_width_mm": 7, "slot_centerline_deg": [-29,29], "rounded_slot_ends_r_mm": 3.5},
+    "motor_option": {"status": "drive interfaces and neutral reference volumes only; motors, reaction mounts, power, end sensing and firmware require engineering", "pan": {"transmission": "friction roller on collar", "motor_axis_xy_mm": [-15.5,0], "motor_d_mm": 10, "body_z_mm": [13.5,22.5], "roller_d_mm": 8, "roller_z_mm": [23.5,25.7], "nominal_center_distance_mm": 15.5, "nominal_motor_deg_per_output_deg": 2.875}, "tilt": {"socket_face_center_mm": [37.4,0,71], "socket_hex_af_mm": 4.3, "socket_depth_mm": 3.3, "male_hex_af_mm": 4, "motor_body_d_mm": 10, "motor_body_x_mm": [38,53], "external": true, "moves_with_pan": true}},
+    "flex": "Route through journal, leave service loop in head, avoid hard stops. Validate bending and twist with actual wires. No continuous rotation."
+  },
+  "front": {
+    "camera": {"sensor_options": ["OV2640","OV5640"], "axis": [0,-1,0], "axis_xz_mm": [0,71], "face_y_mm": -26, "entry_d_mm": 15.8, "clear_throat_d_mm": 13.2, "carrier_bore_d_mm": 12.7, "barrel_reference_d_mm": 12, "barrel_front_y_mm": -22.4, "board_front_y_mm": -13.8, "board_reference_xzy_mm": [21,21,1.6], "screw_centers_xz_mm": [[-8,63],[8,63],[-8,79],[8,79]], "mount": "4 x M2 forming screws, 1.6 pilot x 5 deep, 2.2 board clearance", "note": "Reference carrier pattern, not a universal module footprint. Verify pupil, focus and FOV."},
+    "shutter": {"action": "single horizontal slide, left closed, right open when looking at camera", "travel_mm": 14.65, "blade_whd_mm": [15.4,20,1.5], "blade_center_closed_mm": [0,-23.57,69.25], "blade_center_open_mm": [14.65,-23.57,69.25], "knob_center_closed_xz_mm": [-3.05,61.05], "knob_center_open_xz_mm": [11.6,61.05], "clearance_each_mm": 0.22, "closed_nominal_side_overlap_mm": 1.1, "open_nominal_side_gap_mm": 0.35, "opaque_liner": "Fully bond <=0.05 mm insulated blackout foil to rear disk area, verify VIS and 940 nm opacity and off-axis leaks before relying on it.", "mutes_mic": false, "disconnects_power": false},
+    "ir": {"count": 4, "wavelength_nm": 940, "target": "low visible glow", "window_d_mm": 5.4, "centers_xz_mm": [[-11,54.4],[11,54.4],[-11,87.6],[11,87.6]], "package_reference_d_mm": 5, "status": "apertures only; measure ocular safety, visible emission and reflections"},
+    "mic": {"location": "head top", "hole_d_mm": 1.7, "centers_xy_mm": [[0,5],[3.1,5],[-3.1,5],[0,8.1],[0,1.9]]},
+    "night_light": {"style": "360 degree translucent warm-white diffuser", "od_mm": 76, "id_mm": 72.4, "z_mm": [22.5,26], "led_target_kelvin": 2700}
+  },
+  "base": {
+    "grip": {"material": "TPU or silicone", "od_mm": 68, "id_mm": 51, "z_mm": [0,1.6]},
+    "ballast": {"type": "bonded insulated steel annulus", "od_mm": 43, "id_mm": 20, "z_mm": [4.35,9.35], "nominal_mass_g": 44.7},
+    "mount": {"thread": "1/4-20 UNC", "type": "metal hex nut inserted from inside", "tpi": 20, "pitch_mm": 1.27, "center_xy_mm": [0,0], "clear_d_mm": 7.2, "hex_pocket_af_mm": 11.55, "pocket_z_mm": [4.3,10.1], "nut_reference_af_mm": 11.11, "nut_height_mm": 5.56, "stud_tip_target_z_mm": 9.5, "maximum_tip_z_mm": 10, "clamp": "external rated arm only; prototype is not approved for a crib"},
+    "pcb": {"shape": "round", "diameter_mm": 62, "thickness_mm": 1.6, "bottom_z_mm": 11.5, "top_z_mm": 13.1, "mount_count": 4, "fastener": "M2.5 x 6 thread forming for plastic", "post_od_mm": 7.2, "pilot_d_mm": 2, "pilot_depth_mm": 6.3, "clearance_hole_d_mm": 2.8, "pcd_mm": 53, "first_angle_from_x_deg": 45, "hole_centers_xy_mm": [[18.73833,18.73833],[-18.73833,18.73833],[-18.73833,-18.73833],[18.73833,-18.73833]], "component_keepout": "Keep underside bare over nut, weight and probe. Keep upper components below z=22 except reviewed drive and wire spaces."},
+    "usb_c": {"face": "+Y", "center_xz_mm": [0,15.15], "slot_wh_mm": [14,6.8], "corner_radius_mm": 2.6, "reference_plug_wh_mm": [11,5], "receptacle_mouth_y_mm": 31, "power": "5 V DC SELV only, protected and current-limited"},
+    "temperature_humidity": {"partition_mm": 1.6, "roof_z_mm": [9.1,10.6], "probe_reference_xyz_mm": [10,6,3.5], "probe_center_mm": [0,31,6.45], "wire_exit_wh_mm": [3.6,1.8], "vent_face": "+Y", "vent_d_mm": 2.5, "vent_centers_xz_mm": [[-4.2,7],[0,7],[4.2,7]], "isolation": "separate vented bay, seal lead exit; not hermetic"}
+  },
+  "verification": {"method": "STEP solids, mesh checks, discrete independent joint sweeps and nominal envelope comparisons", "report": "checks/verification.json", "parts": 14, "hardware_reference": "interface-fit.step", "physical_tests": false, "network_or_firmware_supplied": false}
+}

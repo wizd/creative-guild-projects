@@ -1,0 +1,14 @@
+G04 HaloThermostat halothermostat-front Rev B (Legend,Bot)*
+%FSLAX46Y46*%
+%MOMM*%
+%TF.GenerationSoftware,CreativeGuild,HaloThermostatGen,1.0*%
+%TF.FileFunction,Legend,Bot*%
+%LPD*%
+%ADD10C,0.150000*%
+D10*
+X94700000Y98500000D02*
+X105300000Y98500000D01*
+X105300000Y101500000D01*
+X94700000Y101500000D01*
+X94700000Y98500000D01*
+M02*

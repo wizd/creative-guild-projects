@@ -1,0 +1,17 @@
+{
+  "bytes": 3395148,
+  "materials": 18,
+  "meshes": 134,
+  "triangles": 127171,
+  "packed_images": 1,
+  "extensions": [
+    "KHR_materials_transmission",
+    "KHR_materials_emissive_strength",
+    "KHR_materials_specular"
+  ],
+  "print_shells_roundtrip_mm": [
+    74.0,
+    108.0,
+    20.0
+  ]
+}

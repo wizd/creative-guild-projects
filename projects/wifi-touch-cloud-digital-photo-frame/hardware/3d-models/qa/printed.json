@@ -1,0 +1,66 @@
+{
+  "01_Oak": {
+    "size_mm": [
+      198.0,
+      132.0,
+      19.5
+    ],
+    "vertices": 1291,
+    "triangles": 2586,
+    "volume_mm3": 133113.789,
+    "non_manifold_edges": 0,
+    "non_manifold_vertices": 0,
+    "degenerate": 0,
+    "self_intersecting_pairs": 0,
+    "stl_candidate_pairs": 33996,
+    "stl_3mf_match_float32": true
+  },
+  "02_Passepartout": {
+    "size_mm": [
+      176.0,
+      108.0,
+      2.3
+    ],
+    "vertices": 416,
+    "triangles": 832,
+    "volume_mm3": 10913.215,
+    "non_manifold_edges": 0,
+    "non_manifold_vertices": 0,
+    "degenerate": 0,
+    "self_intersecting_pairs": 0,
+    "stl_candidate_pairs": 10244,
+    "stl_3mf_match_float32": true
+  },
+  "03_Back": {
+    "size_mm": [
+      194.0,
+      128.0,
+      2.5
+    ],
+    "vertices": 5614,
+    "triangles": 11532,
+    "volume_mm3": 58250.926,
+    "non_manifold_edges": 0,
+    "non_manifold_vertices": 0,
+    "degenerate": 0,
+    "self_intersecting_pairs": 0,
+    "stl_candidate_pairs": 136793,
+    "stl_3mf_match_float32": true
+  },
+  "04_TwistStand": {
+    "size_mm": [
+      54.0,
+      83.0743,
+      58.0
+    ],
+    "vertices": 1362,
+    "triangles": 2740,
+    "volume_mm3": 24115.273,
+    "non_manifold_edges": 0,
+    "non_manifold_vertices": 0,
+    "degenerate": 0,
+    "self_intersecting_pairs": 0,
+    "stl_candidate_pairs": 25903,
+    "stl_3mf_match_float32": true
+  }
+}

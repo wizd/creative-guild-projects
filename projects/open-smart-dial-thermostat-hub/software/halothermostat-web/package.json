@@ -1,0 +1,22 @@
+{
+  "name": "halothermostat-web",
+  "version": "1.0.0",
+  "description": "HaloThermostat Self-Hosted Comfort & Energy Schedule Hub (Node 22 + TypeScript + SQLite)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build:server": "tsc -p tsconfig.server.json",
+    "build:client": "tsc -p tsconfig.client.json",
+    "build": "npm run build:server && npm run build:client && node scripts/copy-assets.mjs",
+    "start": "node dist/server/index.js",
+    "test:api": "node --test tests/api.test.mjs",
+    "test:e2e": "NODE_PATH=/opt/dev-tools/node_modules node tests/e2e.mjs",
+    "typecheck": "tsc -p tsconfig.server.json --noEmit && tsc -p tsconfig.client.json --noEmit"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

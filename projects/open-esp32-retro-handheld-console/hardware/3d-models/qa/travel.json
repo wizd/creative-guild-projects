@@ -1,0 +1,283 @@
+{
+  "scope": "printed parts only, discrete BVH surface overlap. No switches, flex, force or wear model.",
+  "key_press_mm": [
+    0.15,
+    0.3,
+    0.45
+  ],
+  "wheel_deg": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "dpad": "0.25 mm compliance translation with +1/-1 degree X or Y tilt",
+  "tests": [
+    {
+      "part": "04_DPad",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "04_DPad",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "04_DPad",
+      "pose": 2,
+      "collides": []
+    },
+    {
+      "part": "04_DPad",
+      "pose": 3,
+      "collides": []
+    },
+    {
+      "part": "05_A",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "05_A",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "05_A",
+      "pose": 2,
+      "collides": []
+    },
+    {
+      "part": "05_X",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "05_X",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "05_X",
+      "pose": 2,
+      "collides": []
+    },
+    {
+      "part": "05_Y",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "05_Y",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "05_Y",
+      "pose": 2,
+      "collides": []
+    },
+    {
+      "part": "05_B",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "05_B",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "05_B",
+      "pose": 2,
+      "collides": []
+    },
+    {
+      "part": "06_SELECT",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "06_SELECT",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "06_SELECT",
+      "pose": 2,
+      "collides": []
+    },
+    {
+      "part": "06_MENU",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "06_MENU",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "06_MENU",
+      "pose": 2,
+      "collides": []
+    },
+    {
+      "part": "06_START",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "06_START",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "06_START",
+      "pose": 2,
+      "collides": []
+    },
+    {
+      "part": "07_L1",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "07_L1",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "07_L1",
+      "pose": 2,
+      "collides": []
+    },
+    {
+      "part": "07_L2",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "07_L2",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "07_L2",
+      "pose": 2,
+      "collides": []
+    },
+    {
+      "part": "07_R2",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "07_R2",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "07_R2",
+      "pose": 2,
+      "collides": []
+    },
+    {
+      "part": "07_R1",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "07_R1",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "07_R1",
+      "pose": 2,
+      "collides": []
+    },
+    {
+      "part": "08_Volume",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "08_Volume",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "08_Volume",
+      "pose": 2,
+      "collides": []
+    },
+    {
+      "part": "08_Volume",
+      "pose": 3,
+      "collides": []
+    },
+    {
+      "part": "08_Volume",
+      "pose": 4,
+      "collides": []
+    },
+    {
+      "part": "08_Volume",
+      "pose": 5,
+      "collides": []
+    },
+    {
+      "part": "08_Volume",
+      "pose": 6,
+      "collides": []
+    },
+    {
+      "part": "08_Volume",
+      "pose": 7,
+      "collides": []
+    },
+    {
+      "part": "08_Volume",
+      "pose": 8,
+      "collides": []
+    },
+    {
+      "part": "08_Volume",
+      "pose": 9,
+      "collides": []
+    },
+    {
+      "part": "09_Power",
+      "pose": 0,
+      "collides": []
+    },
+    {
+      "part": "09_Power",
+      "pose": 1,
+      "collides": []
+    },
+    {
+      "part": "09_Power",
+      "pose": 2,
+      "collides": []
+    }
+  ],
+  "rays_ztop19": [
+    28.999998092651367,
+    29.0,
+    21.999998092651367,
+    21.999998092651367
+  ],
+  "window_wh_mm": [
+    57.99999809265137,
+    43.999996185302734
+  ]
+}

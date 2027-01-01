@@ -1,0 +1,67 @@
+{
+  "01_plinth": {
+    "volume_stl_mm3": 17229.3143,
+    "volume_step_mm3": 17234.0018,
+    "difference_pct": 0.0272
+  },
+  "02_balance": {
+    "volume_stl_mm3": 6401.5262,
+    "volume_step_mm3": 6401.1433,
+    "difference_pct": 0.00598
+  },
+  "03_stator": {
+    "volume_stl_mm3": 38208.2178,
+    "volume_step_mm3": 38217.26,
+    "difference_pct": 0.02366
+  },
+  "04_yoke": {
+    "volume_stl_mm3": 25558.9537,
+    "volume_step_mm3": 25565.7966,
+    "difference_pct": 0.02677
+  },
+  "05_blackout": {
+    "volume_stl_mm3": 1230.994,
+    "volume_step_mm3": 1231.5043,
+    "difference_pct": 0.04144
+  },
+  "06_cradle": {
+    "volume_stl_mm3": 7535.5767,
+    "volume_step_mm3": 7536.0653,
+    "difference_pct": 0.00648
+  },
+  "07_capsule": {
+    "volume_stl_mm3": 9354.3756,
+    "volume_step_mm3": 9356.2762,
+    "difference_pct": 0.02031
+  },
+  "08_hatch": {
+    "volume_stl_mm3": 2569.9382,
+    "volume_step_mm3": 2570.0848,
+    "difference_pct": 0.0057
+  },
+  "09_hood": {
+    "volume_stl_mm3": 525.7612,
+    "volume_step_mm3": 525.981,
+    "difference_pct": 0.0418
+  },
+  "10_copper": {
+    "volume_stl_mm3": 331.6125,
+    "volume_step_mm3": 331.7517,
+    "difference_pct": 0.04195
+  },
+  "11_iris": {
+    "volume_stl_mm3": 260.7945,
+    "volume_step_mm3": 260.9042,
+    "difference_pct": 0.04205
+  },
+  "12_strap_clip": {
+    "volume_stl_mm3": 3653.4816,
+    "volume_step_mm3": 3653.4424,
+    "difference_pct": 0.00107
+  },
+  "13_motor_cap": {
+    "volume_stl_mm3": 1638.4009,
+    "volume_step_mm3": 1639.1207,
+    "difference_pct": 0.04392
+  }
+}

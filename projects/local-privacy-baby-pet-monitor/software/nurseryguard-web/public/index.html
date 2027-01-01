@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NurseryGuard Local — Zero-Cloud LAN Baby &amp; Pet Monitor</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Navigation Bar -->
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+            <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="2"/>
+            <circle cx="14" cy="13" r="5" stroke="currentColor" stroke-width="2"/>
+            <rect x="8" y="20" width="12" height="2.4" rx="1.2" fill="var(--series-2)"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">NurseryGuard Local</h1>
+          <p class="brand-sub">Zero-Cloud LAN Baby &amp; Pet Monitor · ESP32-S3 + SHT40 + INMP441</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <span class="privacy-pill" id="lan-badge" title="100% LAN only, zero outbound cloud traffic">
+          <span class="dot-good" aria-hidden="true"></span>
+          <span>100% LAN · 0 Cloud</span>
+        </span>
+        <span class="mode-pill" id="mode-badge">Demo Simulator</span>
+        <button type="button" class="btn-ghost" id="btn-pin-modal" aria-label="Configure LAN PIN lock">
+          <span id="pin-status-label">PIN Off</span>
+        </button>
+        <button type="button" class="btn-ghost" id="btn-theme-toggle" aria-label="Toggle dark and light theme">
+          <span id="theme-label">Light Mode</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Active Alert Banner (hidden when normal) -->
+    <section class="alert-banner hidden" id="alert-banner" role="alert" aria-live="assertive">
+      <div class="alert-banner-left">
+        <span class="alert-icon" id="alert-banner-icon" aria-hidden="true">!</span>
+        <div>
+          <strong id="alert-banner-title">Alert Active</strong>
+          <p id="alert-banner-detail"></p>
+        </div>
+      </div>
+      <button type="button" class="btn-secondary" id="btn-clear-alert">Reset / Acknowledge</button>
+    </section>
+
+    <!-- Top KPI Stat Tiles (Proportional Figures, Icon+Label Status) -->
+    <section class="kpi-grid" aria-label="Live nursery metrics">
+      <article class="kpi-card">
+        <div class="kpi-head">
+          <span class="kpi-label">Room Temperature</span>
+          <span class="status-chip" id="kpi-temp-status">
+            <span class="status-dot"></span><span>Optimal</span>
+          </span>
+        </div>
+        <div class="kpi-value"><span id="kpi-temp-val">22.4</span><span class="kpi-unit">°C</span></div>
+        <div class="kpi-foot">SHT40 isolated bay · Target 18–26 °C</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-head">
+          <span class="kpi-label">Relative Humidity</span>
+          <span class="status-chip" id="kpi-rh-status">
+            <span class="status-dot"></span><span>Balanced</span>
+          </span>
+        </div>
+        <div class="kpi-value"><span id="kpi-rh-val">49.0</span><span class="kpi-unit">%RH</span></div>
+        <div class="kpi-foot">Vented rear bay · Target 35–65%</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-head">
+          <span class="kpi-label">Acoustic Monitor</span>
+          <span class="status-chip" id="kpi-audio-status">
+            <span class="status-dot"></span><span>Quiet</span>
+          </span>
+        </div>
+        <div class="kpi-value"><span id="kpi-noise-val">-54.0</span><span class="kpi-unit">dBFS</span></div>
+        <div class="kpi-foot">INMP441 16 kHz Goertzel 4-band DSP</div>
+      </article>
+
+      <article class="kpi-card">
+        <div class="kpi-head">
+          <span class="kpi-label">Physical Privacy Shutter</span>
+          <span class="status-chip" id="kpi-shutter-status">
+            <span class="status-dot"></span><span>Open</span>
+          </span>
+        </div>
+        <div class="kpi-value kpi-value-text" id="kpi-shutter-val">Streaming</div>
+        <div class="kpi-foot" id="kpi-shutter-foot">940 nm IR Auto · Mic independent</div>
+      </article>
+    </section>
+
+    <!-- Main Adaptive Two-Column Dashboard -->
+    <main class="main-grid">
+      <!-- Left Column: Live MJPEG Stream + Synchronized Climate Charts -->
+      <div class="col-primary">
+        <section class="panel" aria-label="Live nursery video stream">
+          <div class="panel-header">
+            <div>
+              <h2>Live LAN Video Feed</h2>
+              <p class="panel-sub">Real local MJPEG stream (<code>/api/stream.mjpeg</code>) · Zero external servers</p>
+            </div>
+            <div class="stream-badges">
+              <span class="badge-chip" id="badge-ir">940 nm IR: Active</span>
+              <span class="badge-chip" id="badge-clock">--:--:--</span>
+            </div>
+          </div>
+
+          <div class="video-stage" id="video-stage">
+            <img
+              id="live-stream"
+              src="/api/stream.mjpeg"
+              alt="Live simulated local LAN nursery crib and pet camera feed"
+              width="640"
+              height="360"
+            >
+            <div class="video-hud-top">
+              <span class="hud-live" id="hud-stream-state">LIVE · LAN</span>
+              <span class="hud-meta" id="hud-lux">4.2 lux</span>
+            </div>
+            <div class="video-shutter-overlay hidden" id="video-shutter-overlay">
+              <div class="shutter-pill">PHYSICAL SHUTTER CLOSED · VIDEO BLANKED &amp; IR OFF</div>
+              <p>Microphone &amp; climate monitoring remain active independently per Phase 1 hardware spec.</p>
+            </div>
+          </div>
+
+          <!-- 4-Band Edge Acoustic Energy Meter -->
+          <div class="dsp-meter" aria-label="On-device 4-band audio energy analysis">
+            <div class="dsp-meter-head">
+              <span>Edge Goertzel Acoustic Bands</span>
+              <span class="dsp-note">White-noise rejection active</span>
+            </div>
+            <div class="dsp-bars">
+              <div class="dsp-bar-row">
+                <span class="dsp-label">80–250 Hz Ambient</span>
+                <div class="dsp-track"><div class="dsp-fill band-low" id="bar-low" style="width:14%"></div></div>
+                <span class="dsp-pct" id="pct-low">14%</span>
+              </div>
+              <div class="dsp-bar-row">
+                <span class="dsp-label">300–900 Hz Cry Fund.</span>
+                <div class="dsp-track"><div class="dsp-fill band-cry" id="bar-cry-fund" style="width:8%"></div></div>
+                <span class="dsp-pct" id="pct-cry-fund">8%</span>
+              </div>
+              <div class="dsp-bar-row">
+                <span class="dsp-label">900–2500 Hz Harmonics</span>
+                <div class="dsp-track"><div class="dsp-fill band-harm" id="bar-cry-harm" style="width:6%"></div></div>
+                <span class="dsp-pct" id="pct-cry-harm">6%</span>
+              </div>
+              <div class="dsp-bar-row">
+                <span class="dsp-label">Bark Transient Crest</span>
+                <div class="dsp-track"><div class="dsp-fill band-bark" id="bar-bark" style="width:11%"></div></div>
+                <span class="dsp-pct" id="pct-bark">11%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Demo Simulation Controls -->
+          <div class="demo-bar" aria-label="Built-in demonstration triggers">
+            <span class="demo-label">Demo Simulator:</span>
+            <button type="button" class="btn-demo btn-demo-cry" id="btn-sim-cry">Simulate Baby Cry</button>
+            <button type="button" class="btn-demo btn-demo-bark" id="btn-sim-bark">Simulate Pet Bark</button>
+            <button type="button" class="btn-demo" id="btn-sim-warm">Simulate Warm Room</button>
+            <button type="button" class="btn-ghost" id="btn-sim-reset">Reset Normal</button>
+          </div>
+        </section>
+
+        <!-- Synchronized Single-Axis Small-Multiple Climate Charts (dataviz compliant) -->
+        <section class="panel" aria-label="Room temperature and humidity history">
+          <div class="panel-header chart-header">
+            <div>
+              <h2>Nursery Climate History</h2>
+              <p class="panel-sub">Synchronized single-axis charts (SHT40 vented bay)</p>
+            </div>
+            <div class="filter-row" role="toolbar" aria-label="Chart time range and view controls">
+              <div class="segmented" id="range-group" role="group" aria-label="Time range">
+                <button type="button" class="seg-btn" data-range="1h">1h</button>
+                <button type="button" class="seg-btn active" data-range="6h">6h</button>
+                <button type="button" class="seg-btn" data-range="24h">24h</button>
+              </div>
+              <div class="segmented" id="view-group" role="group" aria-label="Chart or table view">
+                <button type="button" class="seg-btn active" data-view="chart">Charts</button>
+                <button type="button" class="seg-btn" data-view="table">Table</button>
+              </div>
+              <button type="button" class="btn-ghost btn-sm" id="btn-texture-toggle" aria-pressed="false">
+                Pattern Off
+              </button>
+            </div>
+          </div>
+
+          <div id="charts-container" class="charts-stack">
+            <div class="chart-box">
+              <div class="chart-title-row">
+                <span class="chart-title">
+                  <span class="series-swatch swatch-temp" aria-hidden="true"></span>
+                  Room Temperature (°C)
+                </span>
+                <span class="chart-meta">Comfort band 18–26 °C</span>
+              </div>
+              <div class="svg-wrap" id="chart-temp-wrap"></div>
+            </div>
+
+            <div class="chart-box">
+              <div class="chart-title-row">
+                <span class="chart-title">
+                  <span class="series-swatch swatch-rh" aria-hidden="true"></span>
+                  Relative Humidity (%RH)
+                </span>
+                <span class="chart-meta">Comfort band 35–65 %RH</span>
+              </div>
+              <div class="svg-wrap" id="chart-rh-wrap"></div>
+            </div>
+            <div class="chart-tooltip hidden" id="chart-tooltip" role="status"></div>
+          </div>
+
+          <div id="table-container" class="table-wrap hidden">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Time</th>
+                  <th>Temp (°C)</th>
+                  <th>Humidity (%RH)</th>
+                  <th>Noise (dBFS)</th>
+                  <th>Comfort</th>
+                </tr>
+              </thead>
+              <tbody id="telemetry-table-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Column: One-Click Controls + Sound Event Timeline -->
+      <div class="col-secondary">
+        <section class="panel" aria-label="Nursery hardware controls">
+          <div class="panel-header">
+            <div>
+              <h2>Nursery Controls</h2>
+              <p class="panel-sub">Instant LAN commands · Persisted to local SQLite</p>
+            </div>
+          </div>
+
+          <!-- Warm Night Light Control -->
+          <div class="control-block">
+            <div class="control-row">
+              <div>
+                <strong>2700K Warm Night-Light</strong>
+                <p class="control-hint">360° base halo diffuser ring (5 kHz PWM)</p>
+              </div>
+              <button type="button" class="toggle-btn active" id="btn-nightlight-toggle" aria-pressed="true">
+                On · 42%
+              </button>
+            </div>
+            <label class="slider-row" for="slider-nightlight">
+              <span>Brightness</span>
+              <input type="range" id="slider-nightlight" min="0" max="100" value="42">
+              <span class="slider-val" id="val-nightlight">42%</span>
+            </label>
+          </div>
+
+          <!-- Soothing Lullaby & White Noise -->
+          <div class="control-block">
+            <div class="control-row">
+              <div>
+                <strong>Soothing Audio / Lullaby</strong>
+                <p class="control-hint">MAX98357A onboard speaker (nursery SPL-capped)</p>
+              </div>
+              <button type="button" class="btn-ghost btn-sm" id="btn-audio-preview" aria-pressed="false">
+                Local Preview Off
+              </button>
+            </div>
+            <div class="track-grid" id="track-buttons" role="group" aria-label="Lullaby tracks">
+              <button type="button" class="track-btn active" data-track="off">Off</button>
+              <button type="button" class="track-btn" data-track="pink_noise">Pink Noise</button>
+              <button type="button" class="track-btn" data-track="gentle_rain">Gentle Rain</button>
+              <button type="button" class="track-btn" data-track="lullaby_twinkle">Twinkle Lullaby</button>
+              <button type="button" class="track-btn" data-track="heartbeat">Heartbeat</button>
+            </div>
+            <label class="slider-row" for="slider-volume">
+              <span>Volume</span>
+              <input type="range" id="slider-volume" min="0" max="100" value="35">
+              <span class="slider-val" id="val-volume">35%</span>
+            </label>
+          </div>
+
+          <!-- 940 nm Night Vision & Physical Privacy Shutter -->
+          <div class="control-block">
+            <div class="control-row">
+              <div>
+                <strong>940 nm Night Vision</strong>
+                <p class="control-hint">No-red-glow IR LEDs · Auto switches at &lt;8 lux</p>
+              </div>
+              <div class="segmented" id="ir-mode-group" role="group" aria-label="Infrared mode">
+                <button type="button" class="seg-btn active" data-ir="auto">Auto</button>
+                <button type="button" class="seg-btn" data-ir="on">On</button>
+                <button type="button" class="seg-btn" data-ir="off">Off</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-row">
+              <div>
+                <strong>Physical Privacy Shutter</strong>
+                <p class="control-hint">GPIO45 microswitch · Blanks video &amp; disables IR</p>
+              </div>
+              <button type="button" class="toggle-btn" id="btn-shutter-toggle" aria-pressed="false">
+                Shutter Open
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sound & Alert Timeline (SQLite persisted) -->
+        <section class="panel" aria-label="Sound and event timeline">
+          <div class="panel-header">
+            <div>
+              <h2>Sound &amp; Event Timeline</h2>
+              <p class="panel-sub">Stored locally in SQLite · Zero cloud uploads</p>
+            </div>
+            <span class="badge-chip" id="unacked-badge">0 unread</span>
+          </div>
+
+          <div class="filter-chips" id="event-filter-group" role="group" aria-label="Filter timeline events">
+            <button type="button" class="chip active" data-kind="all">All</button>
+            <button type="button" class="chip" data-kind="cry">Cry</button>
+            <button type="button" class="chip" data-kind="bark">Bark</button>
+            <button type="button" class="chip" data-kind="environment">Climate</button>
+            <button type="button" class="chip" data-kind="privacy">Privacy</button>
+          </div>
+
+          <ul class="timeline-list" id="timeline-list"></ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <span>NurseryGuard Local v2.0 · MIT Open Source · Creative Guild #93</span>
+      <span>Safety note: Not a medical device. Keep unit &amp; USB-C cord ≥1 m from crib.</span>
+    </footer>
+  </div>
+
+  <!-- Optional LAN PIN Auth / Settings Modal -->
+  <div class="modal-backdrop hidden" id="pin-modal" role="dialog" aria-modal="true" aria-labelledby="pin-modal-title">
+    <div class="modal-card">
+      <h3 id="pin-modal-title">LAN Access PIN Security</h3>
+      <p class="panel-sub" id="pin-modal-desc">
+        Set an optional 4–8 digit local PIN to protect video &amp; controls on your home Wi-Fi (HMAC-SHA256 HttpOnly cookie, 5-attempt lockout). Leave blank to disable.
+      </p>
+      <form id="pin-form" class="pin-form">
+        <label for="pin-input">LAN PIN (4–8 digits)</label>
+        <input type="password" id="pin-input" inputmode="numeric" pattern="[0-9]{0,8}" maxlength="8" autocomplete="off" placeholder="e.g. 4829">
+        <p class="form-error hidden" id="pin-error"></p>
+        <div class="modal-actions">
+          <button type="button" class="btn-ghost" id="btn-pin-cancel">Cancel</button>
+          <button type="submit" class="btn-primary" id="btn-pin-submit">Save PIN</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

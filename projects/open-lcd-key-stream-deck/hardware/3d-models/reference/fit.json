@@ -1,0 +1,312 @@
+{
+  "ok": true,
+  "size_mm": [
+    132.0,
+    92.0,
+    48.0
+  ],
+  "windows_x_s_w_h": [
+    [
+      -25.0,
+      14.4,
+      22.0,
+      22.0
+    ],
+    [
+      -25.0,
+      39.2,
+      22.0,
+      22.0
+    ],
+    [
+      0.0,
+      14.4,
+      22.0,
+      22.0
+    ],
+    [
+      0.0,
+      39.2,
+      22.0,
+      22.0
+    ],
+    [
+      25.0,
+      14.4,
+      22.0,
+      22.0
+    ],
+    [
+      25.0,
+      39.2,
+      22.0,
+      22.0
+    ]
+  ],
+  "checks": {
+    "pcb/hood": {
+      "gap_mm": 0.6,
+      "overlap_mm3": 0.0
+    },
+    "pcb/tray": {
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    "pcb/lens_5": {
+      "gap_mm": 6.18281,
+      "overlap_mm3": 0.0
+    },
+    "pcb/bezel": {
+      "gap_mm": 6.97005,
+      "overlap_mm3": 0.0
+    },
+    "weight/hood": {
+      "gap_mm": 9.0679,
+      "overlap_mm3": 0.0
+    },
+    "weight/tray": {
+      "gap_mm": 0.15,
+      "overlap_mm3": 0.0
+    },
+    "weight/lens_5": {
+      "gap_mm": 10.05076,
+      "overlap_mm3": 0.0
+    },
+    "weight/bezel": {
+      "gap_mm": 11.91,
+      "overlap_mm3": 0.0
+    },
+    "usb/hood": {
+      "gap_mm": 1.7,
+      "overlap_mm3": 0.0
+    },
+    "usb/tray": {
+      "gap_mm": 3.4,
+      "overlap_mm3": 0.0
+    },
+    "usb/lens_5": {
+      "gap_mm": 44.05445,
+      "overlap_mm3": 0.0
+    },
+    "usb/bezel": {
+      "gap_mm": 41.26924,
+      "overlap_mm3": 0.0
+    },
+    "plug/hood": {
+      "gap_mm": 0.41509,
+      "overlap_mm3": 0.0
+    },
+    "plug/tray": {
+      "gap_mm": 2.4,
+      "overlap_mm3": 0.0
+    },
+    "plug/lens_5": {
+      "gap_mm": 50.35203,
+      "overlap_mm3": 0.0
+    },
+    "plug/bezel": {
+      "gap_mm": 44.82881,
+      "overlap_mm3": 0.0
+    },
+    "ips/hood": {
+      "gap_mm": 0.25,
+      "overlap_mm3": 0.0
+    },
+    "ips/tray": {
+      "gap_mm": 3.97697,
+      "overlap_mm3": 0.0
+    },
+    "ips/lens_5": {
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    },
+    "ips/bezel": {
+      "gap_mm": 2.88,
+      "overlap_mm3": 0.0
+    },
+    "six/hood": {
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    },
+    "six/tray": {
+      "gap_mm": 6.29101,
+      "overlap_mm3": 0.0
+    },
+    "six/lens_5": {
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    },
+    "six/bezel": {
+      "gap_mm": 2.88,
+      "overlap_mm3": 0.0
+    },
+    "pcb/weight": {
+      "gap_mm": 2.35,
+      "overlap_mm3": 0.0
+    },
+    "pcb/usb": {
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    "pcb/plug": {
+      "gap_mm": 0.8,
+      "overlap_mm3": 0.0
+    },
+    "pcb/ips": {
+      "gap_mm": 0.57697,
+      "overlap_mm3": 0.0
+    },
+    "pcb/six": {
+      "gap_mm": 2.89101,
+      "overlap_mm3": 0.0
+    },
+    "weight/usb": {
+      "gap_mm": 17.17098,
+      "overlap_mm3": 0.0
+    },
+    "weight/plug": {
+      "gap_mm": 23.93622,
+      "overlap_mm3": 0.0
+    },
+    "weight/ips": {
+      "gap_mm": 5.5679,
+      "overlap_mm3": 0.0
+    },
+    "weight/six": {
+      "gap_mm": 6.51604,
+      "overlap_mm3": 0.0
+    },
+    "usb/plug": {
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    "usb/ips": {
+      "gap_mm": 35.00903,
+      "overlap_mm3": 0.0
+    },
+    "usb/six": {
+      "gap_mm": 35.00903,
+      "overlap_mm3": 0.0
+    },
+    "plug/ips": {
+      "gap_mm": 38.7425,
+      "overlap_mm3": 0.0
+    },
+    "plug/six": {
+      "gap_mm": 38.77772,
+      "overlap_mm3": 0.0
+    },
+    "head0/hood": {
+      "gap_mm": 1.54658,
+      "overlap_mm3": 0.0
+    },
+    "head1/hood": {
+      "gap_mm": 3.2,
+      "overlap_mm3": 0.0
+    },
+    "head2/hood": {
+      "gap_mm": 1.54658,
+      "overlap_mm3": 0.0
+    },
+    "head3/hood": {
+      "gap_mm": 3.2,
+      "overlap_mm3": 0.0
+    },
+    "socket_vertical_sweep/hood": {
+      "gap_mm": 0.8,
+      "overlap_mm3": 0.0
+    },
+    "pcb_vertical_sweep/hood": {
+      "gap_mm": 0.6,
+      "overlap_mm3": 0.0
+    },
+    "ips-5/hood": {
+      "gap_mm": 4.13022,
+      "overlap_mm3": 0.0
+    },
+    "ips-2/hood": {
+      "gap_mm": 1.28235,
+      "overlap_mm3": 0.0
+    },
+    "ips-1/hood": {
+      "gap_mm": 0.45572,
+      "overlap_mm3": 0.0
+    },
+    "ips-0.5/hood": {
+      "gap_mm": 0.4,
+      "overlap_mm3": 0.0
+    },
+    "ips-0.25/hood": {
+      "gap_mm": 0.4,
+      "overlap_mm3": 0.0
+    },
+    "ips-0.1/hood": {
+      "gap_mm": 0.3266,
+      "overlap_mm3": 0.0
+    },
+    "six-5/hood": {
+      "gap_mm": 4.13022,
+      "overlap_mm3": 0.0
+    },
+    "six-2/hood": {
+      "gap_mm": 1.83209,
+      "overlap_mm3": 0.0
+    },
+    "six-1/hood": {
+      "gap_mm": 1.06604,
+      "overlap_mm3": 0.0
+    },
+    "six-0.5/hood": {
+      "gap_mm": 0.68302,
+      "overlap_mm3": 0.0
+    },
+    "six-0.25/hood": {
+      "gap_mm": 0.49151,
+      "overlap_mm3": 0.0
+    },
+    "six-0.1/hood": {
+      "gap_mm": 0.3766,
+      "overlap_mm3": 0.0
+    },
+    "ips/lens_1": {
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    },
+    "ips/lens_2": {
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    },
+    "ips/lens_3": {
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    },
+    "ips/lens_4": {
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    },
+    "ips/lens_6": {
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    },
+    "six/lens_1": {
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    },
+    "six/lens_2": {
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    },
+    "six/lens_3": {
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    },
+    "six/lens_4": {
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    },
+    "six/lens_6": {
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    }
+  }
+}

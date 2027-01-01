@@ -1,0 +1,21 @@
+{
+  "name": "dockpower-dashboard",
+  "version": "1.0.0",
+  "description": "DockPower 140 self-hosted desktop 4-port USB-C PD charging telemetry & battery protection platform",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/src/server.js",
+    "test": "node --test dist/tests/api.test.js",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

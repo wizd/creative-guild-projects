@@ -1,0 +1,85 @@
+{
+  "project": "RoastProbe BLE: Wireless Dual-Probe Smart Meat & BBQ Thermometer Hub",
+  "verification_engine": "static_programmatic_python_verifier_v1",
+  "kicad_cli_executed": false,
+  "kicad_cli_note": "kicad-cli is not installed in the opus-dev sandbox; run `kicad-cli sch erc` and `kicad-cli pcb drc` locally on KiCad 8/9 before fab ordering.",
+  "summary": {
+    "passed": true,
+    "error_count": 0,
+    "warning_count": 0
+  },
+  "checks": {
+    "board_outline": {
+      "actual_mm": [
+        103.4,
+        51.4
+      ],
+      "expected_mm": [
+        103.4,
+        51.4
+      ],
+      "cavity_mm": [
+        104,
+        52
+      ],
+      "per_side_clearance_mm": [
+        0.3,
+        0.3
+      ],
+      "pass": true
+    },
+    "mounting_holes": {
+      "count": 4,
+      "hole_mm": 2.9,
+      "keepout_mm": 8.0,
+      "errors": [],
+      "pass": true
+    },
+    "mechanical_alignment": {
+      "errors": [],
+      "pass": true
+    },
+    "underside_keepout": {
+      "zone_uv": [
+        -17.2,
+        5.55,
+        17.2,
+        19.67
+      ],
+      "errors": [],
+      "pass": true
+    },
+    "oled_height_clearance": {
+      "module_envelope_uv": [
+        -48.0,
+        -15.0,
+        8.0,
+        15.0
+      ],
+      "errors": [],
+      "pass": true
+    },
+    "static_drc": {
+      "component_count": 62,
+      "segment_count": 79,
+      "min_track_width_mm": 0.25,
+      "errors": [],
+      "pass": true
+    },
+    "static_erc": {
+      "unique_nets": 46,
+      "bom_line_items": 44,
+      "cpl_populated_parts": 49,
+      "errors": [],
+      "pass": true
+    },
+    "gerber_and_drill": {
+      "gerber_files": 7,
+      "drill_present": true,
+      "errors": [],
+      "pass": true
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

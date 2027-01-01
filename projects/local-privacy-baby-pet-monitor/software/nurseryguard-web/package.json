@@ -1,0 +1,20 @@
+{
+  "name": "nurseryguard-web",
+  "version": "2.0.0",
+  "description": "Self-hosted 100% LAN zero-cloud parent monitoring console for NurseryGuard Local",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node dist/server.js",
+    "test": "node --test tests/api.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "errors": 0,
+ "warnings": 0,
+ "parts": [
+  {
+   "name": "puck_base",
+   "size_mm": [
+    68.0,
+    67.98,
+    16.55
+   ],
+   "watertight": true,
+   "triangles": 7102,
+   "volume_cm3": 17.966,
+   "bodies": 1,
+   "fits_bed": true,
+   "wall_mm": {
+    "min": 1.24,
+    "p5": 1.95,
+    "median": 11.24,
+    "thin_share": 0.0
+   },
+   "overhang_mm2": 0.0,
+   "bed_contact_mm2": 3299.9,
+   "issues": []
+  }
+ ],
+ "fit": []
+}

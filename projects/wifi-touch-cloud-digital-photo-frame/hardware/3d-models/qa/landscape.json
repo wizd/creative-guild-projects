@@ -1,0 +1,709 @@
+{
+  "ok": true,
+  "pass": true,
+  "errors": [],
+  "warnings": [
+    "hidden back-to-back faces: 01_Oak<->03_Back (1159 pairs) - delete to save tris",
+    "hidden back-to-back faces: 03_Back<->04_TwistStand (995 pairs) - delete to save tris",
+    "hidden back-to-back faces: 01_Oak<->02_Passepartout (240 pairs) - delete to save tris",
+    "hidden back-to-back faces: 03_Back<->Photodiode \u2022 window (159 pairs) - delete to save tris",
+    "hidden back-to-back faces: 04_TwistStand<->Stop \u2022 M3.001 (107 pairs) - delete to save tris",
+    "hidden back-to-back faces: 04_TwistStand<->Stop \u2022 M3 (63 pairs) - delete to save tris",
+    "hidden back-to-back faces: 04_TwistStand<->Stop \u2022 M3.002 (60 pairs) - delete to save tris",
+    "hidden back-to-back faces: 02_Passepartout<->Perimeter tape (45 pairs) - delete to save tris",
+    "hidden back-to-back faces: 02_Passepartout<->Perimeter tape.001 (45 pairs) - delete to save tris",
+    "hidden back-to-back faces: 03_Back<->Power \u2022 socket body (33 pairs) - delete to save tris",
+    "hidden back-to-back faces: 01_Oak<->Flush \u2022 M2.006 (16 pairs) - delete to save tris",
+    "hidden back-to-back faces: 01_Oak<->Flush \u2022 M2.003 (15 pairs) - delete to save tris",
+    "hidden back-to-back faces: 01_Oak<->Flush \u2022 M2.002 (14 pairs) - delete to save tris",
+    "hidden back-to-back faces: 01_Oak<->Flush \u2022 M2.5 (14 pairs) - delete to save tris",
+    "hidden back-to-back faces: 01_Oak<->Flush \u2022 M2.001 (14 pairs) - delete to save tris",
+    "hidden back-to-back faces: 01_Oak<->Flush \u2022 M2.004 (14 pairs) - delete to save tris",
+    "hidden back-to-back faces: 02_Passepartout<->Side tape (10 pairs) - delete to save tris",
+    "hidden back-to-back faces: 02_Passepartout<->Side tape.001 (10 pairs) - delete to save tris",
+    "hidden back-to-back faces: Power \u2022 recess<->Power \u2022 tongue (4 pairs) - delete to save tris",
+    "hidden back-to-back faces: Display  \u2022  7 IPS<->Perimeter tape (2 pairs) - delete to save tris"
+  ],
+  "ground_z": 0.0,
+  "zfighting": [],
+  "floating": [],
+  "back_to_back": [
+    {
+      "where": "01_Oak<->03_Back",
+      "tri_pairs": 1159
+    },
+    {
+      "where": "03_Back<->04_TwistStand",
+      "tri_pairs": 995
+    },
+    {
+      "where": "01_Oak<->02_Passepartout",
+      "tri_pairs": 240
+    },
+    {
+      "where": "03_Back<->Photodiode \u2022 window",
+      "tri_pairs": 159
+    },
+    {
+      "where": "04_TwistStand<->Stop \u2022 M3.001",
+      "tri_pairs": 107
+    },
+    {
+      "where": "04_TwistStand<->Stop \u2022 M3",
+      "tri_pairs": 63
+    },
+    {
+      "where": "04_TwistStand<->Stop \u2022 M3.002",
+      "tri_pairs": 60
+    },
+    {
+      "where": "02_Passepartout<->Perimeter tape",
+      "tri_pairs": 45
+    },
+    {
+      "where": "02_Passepartout<->Perimeter tape.001",
+      "tri_pairs": 45
+    },
+    {
+      "where": "03_Back<->Power \u2022 socket body",
+      "tri_pairs": 33
+    },
+    {
+      "where": "01_Oak<->Flush \u2022 M2.006",
+      "tri_pairs": 16
+    },
+    {
+      "where": "01_Oak<->Flush \u2022 M2.003",
+      "tri_pairs": 15
+    },
+    {
+      "where": "01_Oak<->Flush \u2022 M2.002",
+      "tri_pairs": 14
+    },
+    {
+      "where": "01_Oak<->Flush \u2022 M2.5",
+      "tri_pairs": 14
+    },
+    {
+      "where": "01_Oak<->Flush \u2022 M2.001",
+      "tri_pairs": 14
+    },
+    {
+      "where": "01_Oak<->Flush \u2022 M2.004",
+      "tri_pairs": 14
+    },
+    {
+      "where": "02_Passepartout<->Side tape",
+      "tri_pairs": 10
+    },
+    {
+      "where": "02_Passepartout<->Side tape.001",
+      "tri_pairs": 10
+    },
+    {
+      "where": "Power \u2022 recess<->Power \u2022 tongue",
+      "tri_pairs": 4
+    },
+    {
+      "where": "Display  \u2022  7 IPS<->Perimeter tape",
+      "tri_pairs": 2
+    }
+  ],
+  "enclosed": [],
+  "objects": {
+    "01_Oak": {
+      "verts": 1291,
+      "faces": 2586,
+      "tris": 2586,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "02_Passepartout": {
+      "verts": 416,
+      "faces": 832,
+      "tris": 832,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 4
+    },
+    "03_Back": {
+      "verts": 5614,
+      "faces": 11532,
+      "tris": 11532,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1
+    },
+    "04_TwistStand": {
+      "verts": 1362,
+      "faces": 2740,
+      "tris": 2740,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1
+    },
+    "Display  \u2022  7 IPS": {
+      "verts": 8,
+      "faces": 6,
+      "tris": 12,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Perimeter tape": {
+      "verts": 8,
+      "faces": 6,
+      "tris": 12,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1
+    },
+    "Perimeter tape.001": {
+      "verts": 8,
+      "faces": 6,
+      "tris": 12,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1
+    },
+    "Side tape": {
+      "verts": 8,
+      "faces": 6,
+      "tris": 12,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1
+    },
+    "Side tape.001": {
+      "verts": 8,
+      "faces": 6,
+      "tris": 12,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1
+    },
+    "Flush \u2022 M2.5": {
+      "verts": 72,
+      "faces": 62,
+      "tris": 140,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Flush \u2022 M2.001": {
+      "verts": 72,
+      "faces": 62,
+      "tris": 140,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Flush \u2022 M2.002": {
+      "verts": 72,
+      "faces": 62,
+      "tris": 140,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Flush \u2022 M2.003": {
+      "verts": 72,
+      "faces": 62,
+      "tris": 140,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Flush \u2022 M2.004": {
+      "verts": 72,
+      "faces": 62,
+      "tris": 140,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Flush \u2022 M2.006": {
+      "verts": 72,
+      "faces": 62,
+      "tris": 140,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Flush \u2022 M2.007": {
+      "verts": 72,
+      "faces": 62,
+      "tris": 140,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Flush \u2022 M2.008": {
+      "verts": 72,
+      "faces": 62,
+      "tris": 140,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Flush \u2022 M2.009": {
+      "verts": 72,
+      "faces": 62,
+      "tris": 140,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Flush \u2022 M2.010": {
+      "verts": 72,
+      "faces": 62,
+      "tris": 140,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Stop \u2022 M3": {
+      "verts": 168,
+      "faces": 146,
+      "tris": 332,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Stop \u2022 M3.001": {
+      "verts": 168,
+      "faces": 146,
+      "tris": 332,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Stop \u2022 M3.002": {
+      "verts": 168,
+      "faces": 146,
+      "tris": 332,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 2
+    },
+    "Photodiode \u2022 window": {
+      "verts": 200,
+      "faces": 162,
+      "tris": 396,
+      "ngons": 2,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1
+    },
+    "Power \u2022 socket body": {
+      "verts": 8,
+      "faces": 6,
+      "tris": 12,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1
+    },
+    "Power \u2022 steel lip": {
+      "verts": 8,
+      "faces": 6,
+      "tris": 12,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1
+    },
+    "Power \u2022 recess": {
+      "verts": 8,
+      "faces": 6,
+      "tris": 12,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1
+    },
+    "Power \u2022 tongue": {
+      "verts": 8,
+      "faces": 6,
+      "tris": 12,
+      "ngons": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "wire_edges": 0,
+      "loose_verts": 0,
+      "degenerate_faces": 0,
+      "zero_length_edges": 0,
+      "inconsistent_normals_edges": 0,
+      "duplicate_verts": 0,
+      "islands": 1,
+      "inside_out_islands": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "materials": 1
+    }
+  }
+}

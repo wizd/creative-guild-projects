@@ -1,0 +1,71 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {
+        "board_outline_line_width": 0.1,
+        "copper_line_width": 0.2,
+        "silk_line_width": 0.12
+      },
+      "rules": {
+        "min_clearance": 0.15,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_silk_clearance": 0.1,
+        "min_track_width": 0.15,
+        "min_via_annular_width": 0.125,
+        "min_via_diameter": 0.45
+      }
+    }
+  },
+  "meta": {
+    "filename": "smartplug_meter.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.2,
+        "via_diameter": 0.5,
+        "via_drill": 0.3
+      },
+      {
+        "name": "POWER_24V",
+        "clearance": 0.3,
+        "track_width": 2.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      },
+      {
+        "name": "POWER_CH",
+        "clearance": 0.25,
+        "track_width": 1.5,
+        "via_diameter": 0.7,
+        "via_drill": 0.35
+      },
+      {
+        "name": "I2C",
+        "clearance": 0.2,
+        "track_width": 0.2,
+        "via_diameter": 0.5,
+        "via_drill": 0.3
+      }
+    ],
+    "netclass_assignments": {
+      "VBUS_MAIN": "POWER_24V",
+      "VIN_DC_RAW": "POWER_24V",
+      "VIN_DC_FUSED": "POWER_24V",
+      "VIN_PD_RAW": "POWER_24V",
+      "VIN_PD_FUSED": "POWER_24V",
+      "SH_IN_P": "POWER_24V",
+      "VOUT1": "POWER_CH",
+      "VOUT2": "POWER_CH",
+      "VOUT3": "POWER_CH",
+      "VOUT4": "POWER_CH",
+      "I2C_SDA": "I2C",
+      "I2C_SCL": "I2C"
+    }
+  }
+}

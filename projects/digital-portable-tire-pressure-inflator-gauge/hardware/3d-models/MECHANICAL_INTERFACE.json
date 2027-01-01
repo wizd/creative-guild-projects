@@ -1,0 +1,403 @@
+{
+  "schema_version": "1.0",
+  "project": "AirGauge Tire",
+  "guild_batch": 3,
+  "project_number": 88,
+  "slug": "digital-portable-tire-pressure-inflator-gauge",
+  "category": "hybrid",
+  "phase": 1,
+  "license": "MIT",
+  "units": "mm",
+  "coordinate_system": {
+    "origin": "centre of rear outer plane",
+    "u": "right",
+    "v": "toward top port",
+    "d": "toward keys",
+    "cad_XYZ": "(u,-d,v)",
+    "glb_XYZ_numeric_mm": "(u,v,d)",
+    "stl": "individually rotated onto print bed, independent origins"
+  },
+  "body": {
+    "size_mm": [
+      136.0,
+      78.0,
+      46.0
+    ],
+    "order": [
+      "height",
+      "width",
+      "depth"
+    ],
+    "height_mm": 136.0,
+    "width_mm": 78.0,
+    "depth_mm": 46.0,
+    "includes": "18 shell parts including TPU guards, ribs, bezel and keeper",
+    "excludes": "hose, metal fitting and removable hardware",
+    "wall": 2.4,
+    "cover_skin": 2.2,
+    "corner_R": 11.0,
+    "side_grips": {
+      "material": "TPU",
+      "ribs_each": 12,
+      "pitch": 7.4,
+      "rib_height": 0.95,
+      "adhesive": 0.15,
+      "guards": 4
+    }
+  },
+  "joint": {
+    "split_d": 27.8,
+    "fasteners": "4 x ST3 x 30 low pan head for plastic, rear entry",
+    "centers_uv": [
+      [
+        -27.0,
+        -58.0
+      ],
+      [
+        -27.0,
+        58.0
+      ],
+      [
+        27.0,
+        -58.0
+      ],
+      [
+        27.0,
+        58.0
+      ]
+    ],
+    "through_dia": 3.5,
+    "head_counterbore_dia_depth": [
+      6.6,
+      2.7
+    ],
+    "pilot_dia_depth": [
+      2.4,
+      7.6
+    ],
+    "boss_OD": 9.0,
+    "nominal_engagement": 4.9
+  },
+  "upper_chamber": {
+    "divider_size_uvd": [
+      67.6,
+      130.0,
+      2.0
+    ],
+    "divider_d": [
+      25.8,
+      27.8
+    ],
+    "cable_slot_uv": [
+      13.0,
+      49.0
+    ],
+    "cable_slot_size": [
+      12.0,
+      6.0
+    ],
+    "pcb": {
+      "size_mm": [
+        78.0,
+        52.0
+      ],
+      "order": [
+        "long_v",
+        "short_u"
+      ],
+      "size_uvd": [
+        52.0,
+        78.0,
+        1.6
+      ],
+      "center_uv": [
+        0,
+        -10.0
+      ],
+      "d_range": [
+        30.2,
+        31.8
+      ],
+      "mount_count": 4,
+      "fastener": "M2.5 x 5 plastic thread-forming",
+      "centers_uv": [
+        [
+          -22.0,
+          -45.0
+        ],
+        [
+          -22.0,
+          25.0
+        ],
+        [
+          22.0,
+          -45.0
+        ],
+        [
+          22.0,
+          25.0
+        ]
+      ],
+      "centers_pcb_xy_lower_left": [
+        [
+          4.0,
+          4.0
+        ],
+        [
+          4.0,
+          74.0
+        ],
+        [
+          48.0,
+          4.0
+        ],
+        [
+          48.0,
+          74.0
+        ]
+      ],
+      "pattern_uv": [
+        44.0,
+        70.0
+      ],
+      "NPTH_dia": 2.9,
+      "boss_height": 2.4,
+      "boss_OD": 7.0,
+      "through_pilot_dia": 2.0,
+      "max_head_dia_height": [
+        4.4,
+        1.55
+      ],
+      "file": "pcb_layout.dxf"
+    }
+  },
+  "lower_chamber": {
+    "d_range": [
+      2.4,
+      25.8
+    ],
+    "battery": {
+      "type": "3S1P 18650 flat, 11.1 V nominal, 12.6 V maximum",
+      "size_uvd": [
+        66.8,
+        58.0,
+        20.0
+      ],
+      "min_uvd": [
+        -33.4,
+        -45.0,
+        3.5
+      ],
+      "max_uvd": [
+        33.4,
+        13.0,
+        23.5
+      ],
+      "clearance_to_tray_and_divider": [
+        0.8,
+        2.3
+      ]
+    },
+    "pump": {
+      "type": "12 V micro compressor, maximum assumed package",
+      "size_uvd": [
+        60.0,
+        22.0,
+        22.0
+      ],
+      "min_uvd": [
+        -30.0,
+        18.0,
+        3.1
+      ],
+      "max_uvd": [
+        30.0,
+        40.0,
+        25.1
+      ],
+      "clearance_to_tray_and_divider": [
+        0.7,
+        0.7
+      ]
+    },
+    "fence_v": [
+      -47.0,
+      15.4
+    ],
+    "fence_thickness": 1.8,
+    "fence_top_d": 16.0
+  },
+  "display": {
+    "diagonal_in": 1.54,
+    "active_square_side_nominal": 27.65919,
+    "tilt_deg": 12.0,
+    "normal": "toward front and -v",
+    "plane_center_uvd": [
+      0,
+      22.0,
+      41.43003
+    ],
+    "aperture_in_tilt_plane": [
+      32.6,
+      34.6
+    ],
+    "opening_R": 1.1,
+    "lens_size": [
+      37.0,
+      38.5,
+      1.5
+    ],
+    "lens_R": 3.8,
+    "recess_depth": 1.65,
+    "glass_to_LCD_bond": 0.2,
+    "bare_LCD_max_in_tilt_plane": [
+      31.4,
+      33.4,
+      2.2
+    ],
+    "LCD_to_bezel_min": 0.3929
+  },
+  "keypad": {
+    "count": 4,
+    "buttons": [
+      {
+        "part": "minus",
+        "role": "decrease",
+        "center_uv": [
+          -14.3,
+          -11.6
+        ],
+        "pcb_xy_lower_left": [
+          11.7,
+          37.4
+        ]
+      },
+      {
+        "part": "plus",
+        "role": "increase",
+        "center_uv": [
+          14.3,
+          -11.6
+        ],
+        "pcb_xy_lower_left": [
+          40.3,
+          37.4
+        ]
+      },
+      {
+        "part": "mode",
+        "role": "unit_mode",
+        "center_uv": [
+          -14.3,
+          -32.2
+        ],
+        "pcb_xy_lower_left": [
+          11.7,
+          16.8
+        ]
+      },
+      {
+        "part": "power",
+        "role": "start_stop",
+        "center_uv": [
+          14.3,
+          -32.2
+        ],
+        "pcb_xy_lower_left": [
+          40.3,
+          16.8
+        ]
+      }
+    ],
+    "cap_size_uv": [
+      23.8,
+      16.8
+    ],
+    "corner_R": 6.0,
+    "running_clearance_per_side": 0.3,
+    "lip_each": 1.3,
+    "retainer_thickness": 1.4,
+    "rest_back_d": 34.3,
+    "rest_top_d": 40.6,
+    "verified_travel": 0.5,
+    "nominal_switch_stack_above_PCB": 2.5
+  },
+  "top_port": {
+    "center_uvd": [
+      -13.0,
+      68.0,
+      14.0
+    ],
+    "axis": "+v",
+    "clearance_dia": 10.6,
+    "pad_OD": 20.0,
+    "panel_thickness": 4.4,
+    "inner_nut_max_dia_length": [
+      18,
+      5
+    ],
+    "through_part": "M10x1 metal bulkhead shank with locknut",
+    "external_option": "rated M10x1 to 1/8-27 NPT metal adapter outside housing, verify genders and seal",
+    "printed_threads": false,
+    "pressure_boundary": false
+  },
+  "hose_keeper": {
+    "center_uvd": [
+      0,
+      54.5,
+      40.0
+    ],
+    "groove_axis": "u",
+    "snap_direction": "-d",
+    "hose_OD": 8,
+    "channel_dia": 8.4,
+    "mouth": 6.8,
+    "length": 37.0,
+    "purpose": "retains one section of the coiled hose"
+  },
+  "led": {
+    "center_uvd": [
+      12.0,
+      68.0,
+      14.0
+    ],
+    "lens": [
+      21.0,
+      9.0,
+      1.8
+    ],
+    "lens_R": 3.6,
+    "clear_opening": [
+      17.4,
+      5.4
+    ],
+    "module_keepout_uvd": [
+      18,
+      5,
+      8
+    ]
+  },
+  "vents": {
+    "bottom_center_uvd": [
+      0,
+      -68.0,
+      14.0
+    ],
+    "rear_center_uvd": [
+      0,
+      29.0,
+      0
+    ],
+    "slots_per_bank": 9,
+    "slot_size": [
+      3.2,
+      15.0
+    ],
+    "R": 1.5,
+    "pitch": 5.6,
+    "geometric_open_area_each_bank_mm2": 414.61725
+  },
+  "general_recess_clearance_each": 0.25,
+  "verification": "checks/fit.json",
+  "scope": "CAD geometry and nominal packaging only. No prototype, pressure, ingress, drop, thermal, electrical or firmware qualification."
+}

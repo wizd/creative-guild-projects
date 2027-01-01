@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "error_count": 0,
+  "errors": [],
+  "verification_scope": "Deterministic static S-expression, MECHANICAL_INTERFACE.json alignment, courtyard DRC, RS-274X/Excellon syntax, and JLCPCB BOM/CPL cross-check. Native kicad-cli ERC/DRC not installed in sandbox and must be executed locally before production fab.",
+  "sexpr": [
+    "dockpower140_main.kicad_sch: balanced S-expression (72171 bytes)",
+    "dockpower140_main.kicad_pcb: balanced S-expression (59878 bytes)",
+    "dockpower140_io.kicad_sch: balanced S-expression (25341 bytes)",
+    "dockpower140_io.kicad_pcb: balanced S-expression (19563 bytes)"
+  ],
+  "main_board": {
+    "outline_mm": [
+      110.0,
+      68.0
+    ],
+    "components": 47,
+    "mounting_holes_verified": 4,
+    "courtyard_overlaps": 0,
+    "out_of_bounds": 0
+  },
+  "io_board": {
+    "outline_mm": [
+      33.6,
+      31.6
+    ],
+    "components": 17,
+    "mounting_holes_verified": 2,
+    "courtyard_overlaps": 0,
+    "out_of_bounds": 0
+  },
+  "gerbers_main": {
+    "expected_files": 11,
+    "verified_files": 11
+  },
+  "gerbers_io": {
+    "expected_files": 9,
+    "verified_files": 9
+  },
+  "jlc_main": {
+    "bom_designators": 43,
+    "cpl_designators": 43
+  },
+  "jlc_io": {
+    "bom_designators": 15,
+    "cpl_designators": 15
+  }
+}

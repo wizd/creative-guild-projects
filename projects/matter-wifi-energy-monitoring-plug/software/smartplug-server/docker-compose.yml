@@ -1,0 +1,35 @@
+services:
+  smartplug-server:
+    build: .
+    container_name: smartplug-meter-server
+    restart: unless-stopped
+    ports:
+      - "3089:3089"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=3089
+      - SMARTPLUG_DB_PATH=/data/smartplug.db
+    volumes:
+      - smartplug_data:/data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3089/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  # Optional local MQTT broker for connecting real ESP32-C3 hardware + Home Assistant
+  # Start with: docker compose --profile mqtt up -d
+  mosquitto:
+    image: eclipse-mosquitto:2.0.20
+    profiles: ["mqtt"]
+    container_name: smartplug-mosquitto
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - mosquitto_data:/mosquitto/data
+
+volumes:
+  smartplug_data:
+  mosquitto_data:

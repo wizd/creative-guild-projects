@@ -1,0 +1,11 @@
+{
+  "sample_rate_hz": 48000,
+  "bit_depth": 24,
+  "hpf_80hz_response_db": {"20Hz": -24.08, "40Hz": -12.27, "80Hz": -3.02, "250Hz": -0.05, "1000Hz": -0.00, "10000Hz": -0.00},
+  "compressor_overload_test": {"input_dbfs": 12.0, "output_peak_dbfs": -1.00, "gain_reduction_db": 26.23, "clipped_samples": 0},
+  "clickless_mute_test": {"ramp_ms": 15.0, "max_sample_step": 0.09137, "muted_floor": 0.0000000},
+  "cardioid_rear_rejection_db": 13.96,
+  "verified_wav": {"file": "quadmic_dsp_verified_48k24b.wav", "frames": 192000, "peak_dbfs": -1.00, "clipped_samples": 0},
+  "tests_run": 18,
+  "tests_failed": 0
+}

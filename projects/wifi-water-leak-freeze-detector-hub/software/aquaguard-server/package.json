@@ -1,0 +1,23 @@
+{
+  "name": "aquaguard-server",
+  "version": "1.0.0",
+  "description": "AquaGuard Hub Self-Hosted Wi-Fi Water Leak & Pipe Freeze Detector Server (MIT)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/copy-assets.mjs",
+    "start": "node dist/main.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test:unit": "node --test dist-tests/tests/unit.test.js",
+    "test:integration": "node --test dist-tests/tests/integration.test.js",
+    "test": "pnpm run build && tsc -p tsconfig.test.json && node --test dist-tests/tests/unit.test.js dist-tests/tests/integration.test.js",
+    "verify": "pnpm run typecheck && pnpm run test"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "project": "StreamKey LCD",
+  "slug": "open-lcd-key-stream-deck",
+  "category": "hybrid",
+  "batch": 3,
+  "sample": 81,
+  "phase": 1,
+  "revision": "1.0",
+  "units": "mm",
+  "angle_units": "deg",
+  "license": "MIT",
+  "coordinate_system": {
+    "origin": "desk at footprint center",
+    "X": "right",
+    "Y": "rear",
+    "Z": "up",
+    "STEP": "world",
+    "STL": "print position",
+    "GLB": "metres, (X,Z,-Y) / 1000"
+  },
+  "overall_mm": [
+    132.0,
+    92.0,
+    48.0
+  ],
+  "measured_step_mm": [
+    132.0,
+    92.0,
+    48.0
+  ],
+  "includes": [
+    "feet",
+    "lens caps",
+    "removable weighted tray"
+  ],
+  "excludes": [
+    "attached cable"
+  ],
+  "tilt_deg": 40.0,
+  "panel": {
+    "axis": "rotate about +X from horizontal",
+    "slope_length": 53.6,
+    "origin": [
+      0,
+      -26.0,
+      13.546584
+    ],
+    "s_unit": [
+      0,
+      0.766044443118978,
+      0.6427876096865393
+    ],
+    "n_unit": [
+      0,
+      -0.6427876096865393,
+      0.766044443118978
+    ],
+    "formula": "P = origin + (x,0,0) + s*s_unit + n*n_unit",
+    "bezel_whtr": [
+      94.0,
+      49.6,
+      1.4,
+      5.0
+    ],
+    "adhesive": 0.18,
+    "hood_wall": 2.4,
+    "rows": 2,
+    "columns": 3,
+    "order": "left to right, upper row first",
+    "window_mm": [
+      22.0,
+      22.0
+    ],
+    "window_r": 3.5,
+    "pitch_xs": [
+      25.0,
+      24.8
+    ],
+    "hood_relief_wh": [
+      22.5,
+      22.5
+    ],
+    "lens_whtr": [
+      21.5,
+      21.5,
+      4.949999999999999,
+      3.25
+    ],
+    "lens_n_range": [
+      -2.4,
+      2.55
+    ],
+    "lens_clearance_per_side": 0.25,
+    "lens_material": [
+      "clear PMMA",
+      "transparent silicone"
+    ],
+    "mode": "fixed capacitive overlay, no plunger travel",
+    "keys": [
+      {
+        "id": 1,
+        "center_xs": [
+          -25.0,
+          39.2
+        ],
+        "hood_surface_xyz": [
+          -25.0,
+          4.028942,
+          38.743858
+        ],
+        "window_outer_xyz": [
+          -25.0,
+          3.013338,
+          39.954209
+        ],
+        "display_xyz": [
+          -25.0,
+          5.764469,
+          36.675538
+        ]
+      },
+      {
+        "id": 2,
+        "center_xs": [
+          0.0,
+          39.2
+        ],
+        "hood_surface_xyz": [
+          0.0,
+          4.028942,
+          38.743858
+        ],
+        "window_outer_xyz": [
+          0.0,
+          3.013338,
+          39.954209
+        ],
+        "display_xyz": [
+          0.0,
+          5.764469,
+          36.675538
+        ]
+      },
+      {
+        "id": 3,
+        "center_xs": [
+          25.0,
+          39.2
+        ],
+        "hood_surface_xyz": [
+          25.0,
+          4.028942,
+          38.743858
+        ],
+        "window_outer_xyz": [
+          25.0,
+          3.013338,
+          39.954209
+        ],
+        "display_xyz": [
+          25.0,
+          5.764469,
+          36.675538
+        ]
+      },
+      {
+        "id": 4,
+        "center_xs": [
+          -25.0,
+          14.4
+        ],
+        "hood_surface_xyz": [
+          -25.0,
+          -14.96896,
+          22.802726
+        ],
+        "window_outer_xyz": [
+          -25.0,
+          -15.984564,
+          24.013076
+        ],
+        "display_xyz": [
+          -25.0,
+          -13.233433,
+          20.734406
+        ]
+      },
+      {
+        "id": 5,
+        "center_xs": [
+          0.0,
+          14.4
+        ],
+        "hood_surface_xyz": [
+          0.0,
+          -14.96896,
+          22.802726
+        ],
+        "window_outer_xyz": [
+          0.0,
+          -15.984564,
+          24.013076
+        ],
+        "display_xyz": [
+          0.0,
+          -13.233433,
+          20.734406
+        ]
+      },
+      {
+        "id": 6,
+        "center_xs": [
+          25.0,
+          14.4
+        ],
+        "hood_surface_xyz": [
+          25.0,
+          -14.96896,
+          22.802726
+        ],
+        "window_outer_xyz": [
+          25.0,
+          -15.984564,
+          24.013076
+        ],
+        "display_xyz": [
+          25.0,
+          -13.233433,
+          20.734406
+        ]
+      }
+    ]
+  },
+  "display": {
+    "mount_center_xyz": [
+      0,
+      -3.734482,
+      28.704972
+    ],
+    "front_n": -2.6999999999999997,
+    "optical_stack_gap": 0.3,
+    "exclusive_options": [
+      {
+        "count": 1,
+        "type": "IPS",
+        "diagonal_in": 3.5,
+        "resolution_px": [
+          480,
+          320
+        ],
+        "max_body_wst": [
+          86.0,
+          55.0,
+          3.2
+        ],
+        "active_min_for_full_windows": [
+          72.0,
+          46.8
+        ],
+        "alignment": "active and body centered at x=0, s=run/2",
+        "reference": "reference/ips.step"
+      },
+      {
+        "count": 6,
+        "type": "GC9107",
+        "diagonal_in": 0.85,
+        "max_per_module_wst": [
+          22.0,
+          23.0,
+          3.2
+        ],
+        "alignment": "one per key, use black perimeter mask for smaller active area",
+        "reference": "reference/six.step"
+      }
+    ],
+    "note": "Bare-module volume only, no headers. Verify flex routing, electrode stack, inactive margins and optics on selected sample."
+  },
+  "page_controls": {
+    "count": 2,
+    "type": "capacitive pad under cover",
+    "center_at_seat_xyz": [
+      [
+        -24.0,
+        -36.0,
+        12.646584
+      ],
+      [
+        24.0,
+        -36.0,
+        12.646584
+      ]
+    ],
+    "key_whtr": [
+      24.0,
+      9.0,
+      1.8,
+      4.4
+    ],
+    "pocket_whd": [
+      24.5,
+      9.5,
+      0.9
+    ],
+    "wall_below_pad": 1.5,
+    "decorative_dimples_only": 3
+  },
+  "pcb": {
+    "cavity_mm": [
+      114.0,
+      74.0
+    ],
+    "orientation": "horizontal",
+    "center_xy": [
+      0,
+      5.0
+    ],
+    "bottom_z": 6.8,
+    "top_z": 8.0,
+    "thickness": 1.2,
+    "mount_hole_pitch_mm": [
+      106.0,
+      66.0
+    ],
+    "count": 4,
+    "centers_xy": [
+      [
+        -53.0,
+        -28.0
+      ],
+      [
+        -53.0,
+        38.0
+      ],
+      [
+        53.0,
+        -28.0
+      ],
+      [
+        53.0,
+        38.0
+      ]
+    ],
+    "board_hole_d": 2.9,
+    "boss_d": 8.0,
+    "insert": "M2.5 brass OD3.6 L3",
+    "insert_pilot_d": 3.5,
+    "pilot_depth": 4.1,
+    "screw": "M2.5x4",
+    "keepout": "Leave front strip -32 <= Y <= -18 free of top components except mounting heads. No bottom components over weight. Check reference/ips.step before routing.",
+    "recommended_top_z_in_rear_zone": {
+      "xmin": -50,
+      "xmax": 50,
+      "ymin": 0,
+      "ymax": 32,
+      "zmax": 22
+    }
+  },
+  "usb_c": {
+    "exit": "+Y",
+    "opening_center_xyz": [
+      0,
+      46.0,
+      10.0
+    ],
+    "opening_whr": [
+      16.4,
+      7.0,
+      1.65
+    ],
+    "recess_whr_depth": [
+      17.7,
+      8.3,
+      2.3,
+      1.1
+    ],
+    "receptacle_front_xyz": [
+      0,
+      42.8,
+      10.0
+    ],
+    "socket_gauge_whd": [
+      10,
+      4,
+      7
+    ],
+    "plug_gauge_wh": [
+      14,
+      6
+    ],
+    "setback": 3.2
+  },
+  "base": {
+    "removable": true,
+    "seam_z": 4.6,
+    "lid_holes_xy": [
+      [
+        -61.65,
+        -30.0
+      ],
+      [
+        -61.65,
+        30.0
+      ],
+      [
+        61.65,
+        -30.0
+      ],
+      [
+        61.65,
+        30.0
+      ]
+    ],
+    "lid_boss_d": 8.1,
+    "lid_hole_d": 2.9,
+    "head_counterbore_d_depth": [
+      5.8,
+      1.8
+    ],
+    "insert": "4 x M2.5 brass OD3.6 L3, same pilot as PCB",
+    "screw": "M2.5x6",
+    "weight_whtr": [
+      80.0,
+      38.0,
+      2.0,
+      1.0
+    ],
+    "weight_center_xy": [
+      0,
+      0
+    ],
+    "weight_slot_whd": [
+      80.8,
+      38.8,
+      2.3
+    ],
+    "feet_xy": [
+      [
+        -44.0,
+        -35.0
+      ],
+      [
+        -44.0,
+        35.0
+      ],
+      [
+        44.0,
+        -35.0
+      ],
+      [
+        44.0,
+        35.0
+      ]
+    ],
+    "silicone_foot_dt": [
+      12.0,
+      1.6
+    ],
+    "foot_slot_d_depth": [
+      12.6,
+      1.0
+    ],
+    "projection": 0.6
+  },
+  "verification": {
+    "method": "CAD only, STEP re-import and solid distances",
+    "physical_test": false,
+    "results": "reference/fit.json",
+    "mesh_results": "reference/cad_run.json"
+  }
+}

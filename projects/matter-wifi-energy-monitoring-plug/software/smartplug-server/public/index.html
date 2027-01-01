@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartPlug Meter · 04 — Self-Hosted Energy Monitor</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-palette="#2a78d6,#eb6834,#1baf7a,#eda100">
+  <div class="viz-root app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div>
+          <h1 class="brand-title">SmartPlug Meter <span class="muted">· 04</span></h1>
+          <p class="brand-sub" data-i18n="subtitle">自托管 4 路 DC / USB-PD 电量计量与规则引擎 · SELV 5–24V</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="live-pill" class="status-pill status-good">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="live-pill-text" data-i18n="demoLive">实时模拟运行中</span>
+        </span>
+        <button id="btn-lang" class="btn btn-ghost" type="button" aria-label="Switch language">EN</button>
+        <button id="btn-theme" class="btn btn-ghost" type="button" aria-label="Toggle color theme">Dark</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Hero KPI Strip -->
+      <section class="kpi-grid" aria-label="Overview metrics">
+        <article class="card kpi-card">
+          <div class="kpi-label" data-i18n="kpiTotalPower">当前总功率</div>
+          <div class="kpi-value" id="kpi-total-power">-- W</div>
+          <div class="kpi-meta" id="kpi-power-meta">--</div>
+        </article>
+        <article class="card kpi-card">
+          <div class="kpi-label" data-i18n="kpiTodayEnergy">今日用电与分时电费</div>
+          <div class="kpi-value" id="kpi-today-energy">-- kWh</div>
+          <div class="kpi-meta" id="kpi-today-cost">--</div>
+        </article>
+        <article class="card kpi-card">
+          <div class="kpi-label" data-i18n="kpiMonthEnergy">近 30 天累计估算</div>
+          <div class="kpi-value" id="kpi-month-energy">-- kWh</div>
+          <div class="kpi-meta" id="kpi-month-cost">--</div>
+        </article>
+        <article class="card kpi-card">
+          <div class="kpi-label" data-i18n="kpiSafety">保护与告警状态</div>
+          <div class="kpi-value" id="kpi-alerts-count">0</div>
+          <div class="kpi-meta" id="kpi-safety-meta">--</div>
+        </article>
+      </section>
+
+      <!-- 4-Channel Real-Time Cards -->
+      <section class="section">
+        <div class="section-head">
+          <h2 data-i18n="channelsTitle">4 通道实时开关与电量监测</h2>
+          <div class="section-note" data-i18n="channelsNote">支持软启动、过流瞬断与 &lt;0.5W 持续 10 分钟待机自动断电</div>
+        </div>
+        <div id="channels-grid" class="channels-grid"></div>
+      </section>
+
+      <!-- Charts Row -->
+      <section class="charts-grid">
+        <!-- Bar Chart: Day / Week / Month Energy Report -->
+        <article class="card chart-card">
+          <div class="chart-head">
+            <div>
+              <h2 id="report-title" data-i18n="reportTitle">能耗报表与分时电费统计</h2>
+              <p class="chart-sub" id="report-summary">--</p>
+            </div>
+            <div class="chart-controls">
+              <div class="seg-group" role="tablist" aria-label="Report range">
+                <button class="seg-btn active" data-range="day" type="button" data-i18n="rangeDay">日 (24h)</button>
+                <button class="seg-btn" data-range="week" type="button" data-i18n="rangeWeek">周 (7d)</button>
+                <button class="seg-btn" data-range="month" type="button" data-i18n="rangeMonth">月 (30d)</button>
+              </div>
+              <div class="seg-group" role="tablist" aria-label="View mode">
+                <button class="seg-btn active" data-view="chart" type="button" data-i18n="viewChart">图表</button>
+                <button class="seg-btn" data-view="table" type="button" data-i18n="viewTable">数据表</button>
+              </div>
+            </div>
+          </div>
+          <div id="report-legend" class="legend-row" role="list"></div>
+          <div id="report-chart-wrap" class="svg-wrap">
+            <svg id="report-svg" class="chart-svg" viewBox="0 0 760 280" role="img" aria-label="Energy consumption stacked bar chart"></svg>
+            <div id="report-tooltip" class="tooltip hidden" role="status"></div>
+          </div>
+          <div id="report-table-wrap" class="table-wrap hidden">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th data-i18n="colBucket">时段</th>
+                  <th>PD 01 (kWh)</th>
+                  <th>PD 02 (kWh)</th>
+                  <th>DC 03 (kWh)</th>
+                  <th>DC 04 (kWh)</th>
+                  <th data-i18n="colTotal">合计 (kWh)</th>
+                  <th data-i18n="colCost">电费</th>
+                </tr>
+              </thead>
+              <tbody id="report-table-body"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <!-- Live 60s Power Telemetry Line Chart -->
+        <article class="card chart-card">
+          <div class="chart-head">
+            <div>
+              <h2 data-i18n="liveChartTitle">60 秒实时功率曲线</h2>
+              <p class="chart-sub" data-i18n="liveChartSub">4 通道独立功率 (W) · 1 Hz SSE 推送</p>
+            </div>
+          </div>
+          <div id="live-legend" class="legend-row" role="list"></div>
+          <div id="live-chart-wrap" class="svg-wrap">
+            <svg id="live-svg" class="chart-svg" viewBox="0 0 520 280" role="img" aria-label="Live 60 second channel power line chart"></svg>
+            <div id="live-tooltip" class="tooltip hidden" role="status"></div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Automation, Tariff & Integrations Tabs -->
+      <section class="card ops-card">
+        <div class="tabs-bar" role="tablist">
+          <button class="tab-btn active" data-tab="schedules" type="button" data-i18n="tabSchedules">Cron 定时计划</button>
+          <button class="tab-btn" data-tab="alerts" type="button" data-i18n="tabAlerts">功率告警与日志</button>
+          <button class="tab-btn" data-tab="tariff" type="button" data-i18n="tabTariff">分时电价设置</button>
+          <button class="tab-btn" data-tab="ha" type="button" data-i18n="tabHa">MQTT / Home Assistant</button>
+        </div>
+
+        <!-- Tab 1: Cron Schedules -->
+        <div id="panel-schedules" class="tab-panel active">
+          <form id="form-schedule" class="inline-form">
+            <input type="text" id="sched-name" required placeholder="规则名称 / Rule Name" />
+            <select id="sched-channel" aria-label="Channel">
+              <option value="1">PD 01</option>
+              <option value="2">PD 02</option>
+              <option value="3">DC 03</option>
+              <option value="4">DC 04</option>
+            </select>
+            <input type="text" id="sched-cron" required value="0 22 * * *" placeholder="Cron (e.g. 0 22 * * *)" />
+            <select id="sched-action" aria-label="Action">
+              <option value="OFF">OFF</option>
+              <option value="ON">ON</option>
+              <option value="TOGGLE">TOGGLE</option>
+            </select>
+            <button type="submit" class="btn btn-primary" data-i18n="addSchedule">添加定时规则</button>
+          </form>
+          <div id="sched-error" class="form-error hidden"></div>
+          <div id="schedules-list" class="item-list"></div>
+        </div>
+
+        <!-- Tab 2: Power Alert Rules & Events -->
+        <div id="panel-alerts" class="tab-panel">
+          <form id="form-alert-rule" class="inline-form">
+            <input type="text" id="rule-name" required placeholder="告警名称 / Alert Name" />
+            <select id="rule-channel" aria-label="Channel">
+              <option value="0">Total Strip</option>
+              <option value="1">PD 01</option>
+              <option value="2">PD 02</option>
+              <option value="3">DC 03</option>
+              <option value="4">DC 04</option>
+            </select>
+            <select id="rule-metric" aria-label="Metric">
+              <option value="power_w">Power (W)</option>
+              <option value="current_a">Current (A)</option>
+              <option value="voltage_v">Voltage (V)</option>
+            </select>
+            <select id="rule-op" aria-label="Operator">
+              <option value="gt">&gt;</option>
+              <option value="lt">&lt;</option>
+            </select>
+            <input type="number" step="0.1" id="rule-threshold" required value="45" placeholder="阈值" />
+            <label class="checkbox-inline">
+              <input type="checkbox" id="rule-cutoff" />
+              <span data-i18n="autoCutoff">自动断电</span>
+            </label>
+            <button type="submit" class="btn btn-primary" data-i18n="addRule">添加告警规则</button>
+          </form>
+          <div class="alerts-split">
+            <div>
+              <h3 class="subhead" data-i18n="rulesHeading">已配置告警规则</h3>
+              <div id="alert-rules-list" class="item-list"></div>
+            </div>
+            <div>
+              <h3 class="subhead" data-i18n="eventsHeading">实时告警事件日志</h3>
+              <div id="alert-events-list" class="item-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: TOU Tariff Config -->
+        <div id="panel-tariff" class="tab-panel">
+          <form id="form-tariff" class="tariff-form">
+            <label>
+              <span data-i18n="tariffMode">计费模式</span>
+              <select id="tariff-mode">
+                <option value="tou">TOU 分时电价</option>
+                <option value="flat">Flat 单一电价</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="tariffCurrency">币种</span>
+              <select id="tariff-currency">
+                <option value="CNY">CNY (¥)</option>
+                <option value="USD">USD ($)</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="tariffPeak">峰时电价 (09-12, 18-22)</span>
+              <input type="number" step="0.01" id="tariff-peak" />
+            </label>
+            <label>
+              <span data-i18n="tariffShoulder">平时电价</span>
+              <input type="number" step="0.01" id="tariff-shoulder" />
+            </label>
+            <label>
+              <span data-i18n="tariffValley">谷时电价 (23-07)</span>
+              <input type="number" step="0.01" id="tariff-valley" />
+            </label>
+            <label>
+              <span data-i18n="tariffFlat">单一电价</span>
+              <input type="number" step="0.01" id="tariff-flat" />
+            </label>
+            <div class="tariff-actions">
+              <button type="submit" class="btn btn-primary" data-i18n="saveTariff">保存电价配置</button>
+              <span id="tariff-saved" class="saved-hint hidden" data-i18n="savedOk">已保存并重算报表</span>
+            </div>
+          </form>
+        </div>
+
+        <!-- Tab 4: MQTT / Home Assistant Auto-Discovery -->
+        <div id="panel-ha" class="tab-panel">
+          <div class="ha-meta" id="ha-meta"></div>
+          <pre id="ha-json" class="code-box"></pre>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>SmartPlug Meter · Creative Guild Batch 3 #89 · MIT Open Source</span>
+      <span data-i18n="safetyFooter">安全边界：仅限 SELV 5–24V DC / 合规 USB-PD 供电，严禁接入市电</span>
+    </footer>
+  </div>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

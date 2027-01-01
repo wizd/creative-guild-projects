@@ -1,0 +1,266 @@
+[
+  {
+    "ok": true,
+    "overlap": 0.124,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "x",
+    "a": "B01 Isolation pad",
+    "b": "B02 Ballast"
+  },
+  {
+    "ok": true,
+    "overlap": 0.135,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "x",
+    "a": "B02 Ballast",
+    "b": "B03 Saucer"
+  },
+  {
+    "ok": true,
+    "overlap": 0.032,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "x",
+    "a": "B03 Saucer",
+    "b": "B06 Plinth"
+  },
+  {
+    "ok": true,
+    "overlap": 0.032,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "x",
+    "a": "B06 Plinth",
+    "b": "Y01 Arc fork"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0116,
+    "min_overlap": 0.00799,
+    "axis": "z",
+    "a": "Y01 Arc fork",
+    "b": "B09 5_8 socket"
+  },
+  {
+    "ok": true,
+    "overlap": 0.03334,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 1a",
+    "b": "S01 Orbit"
+  },
+  {
+    "ok": true,
+    "overlap": 0.04444,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 1a",
+    "b": "S02 Cradle"
+  },
+  {
+    "ok": true,
+    "overlap": 0.03334,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 1b",
+    "b": "S01 Orbit"
+  },
+  {
+    "ok": true,
+    "overlap": 0.04264,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 1b",
+    "b": "S02 Cradle"
+  },
+  {
+    "ok": true,
+    "overlap": 0.03334,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 2a",
+    "b": "S01 Orbit"
+  },
+  {
+    "ok": true,
+    "overlap": 0.04264,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 2a",
+    "b": "S02 Cradle"
+  },
+  {
+    "ok": true,
+    "overlap": 0.03334,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 2b",
+    "b": "S01 Orbit"
+  },
+  {
+    "ok": true,
+    "overlap": 0.04444,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 2b",
+    "b": "S02 Cradle"
+  },
+  {
+    "ok": true,
+    "overlap": 0.03334,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 3a",
+    "b": "S01 Orbit"
+  },
+  {
+    "ok": true,
+    "overlap": 0.04444,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 3a",
+    "b": "S02 Cradle"
+  },
+  {
+    "ok": true,
+    "overlap": 0.03334,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 3b",
+    "b": "S01 Orbit"
+  },
+  {
+    "ok": true,
+    "overlap": 0.04264,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 3b",
+    "b": "S02 Cradle"
+  },
+  {
+    "ok": true,
+    "overlap": 0.03334,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 4a",
+    "b": "S01 Orbit"
+  },
+  {
+    "ok": true,
+    "overlap": 0.04264,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 4a",
+    "b": "S02 Cradle"
+  },
+  {
+    "ok": true,
+    "overlap": 0.03334,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 4b",
+    "b": "S01 Orbit"
+  },
+  {
+    "ok": true,
+    "overlap": 0.04444,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S05 Cord 4b",
+    "b": "S02 Cradle"
+  },
+  {
+    "ok": true,
+    "overlap": 0.04502,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "S02 Cradle",
+    "b": "S04 Grip liner"
+  },
+  {
+    "ok": true,
+    "overlap": 0.04502,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "M01 Barrel",
+    "b": "S04 Grip liner"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0042,
+    "min_overlap": 0.00299,
+    "axis": "x",
+    "a": "I08 M2 spacer -15 26",
+    "b": "I06 Main PCB 36x100"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0042,
+    "min_overlap": 0.00299,
+    "axis": "x",
+    "a": "I08 M2 spacer -15 118",
+    "b": "I06 Main PCB 36x100"
+  },
+  {
+    "ok": true,
+    "overlap": 0.08152,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "M01 Barrel",
+    "b": "I07 Spine -15"
+  },
+  {
+    "ok": true,
+    "overlap": 0.03056,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "I07 Spine -15",
+    "b": "I17 Rail foot -15"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0042,
+    "min_overlap": 0.00299,
+    "axis": "x",
+    "a": "I08 M2 spacer 15 26",
+    "b": "I06 Main PCB 36x100"
+  },
+  {
+    "ok": true,
+    "overlap": 0.0042,
+    "min_overlap": 0.00299,
+    "axis": "x",
+    "a": "I08 M2 spacer 15 118",
+    "b": "I06 Main PCB 36x100"
+  },
+  {
+    "ok": true,
+    "overlap": 0.08152,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "M01 Barrel",
+    "b": "I07 Spine 15"
+  },
+  {
+    "ok": true,
+    "overlap": 0.03056,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "z",
+    "a": "I07 Spine 15",
+    "b": "I17 Rail foot 15"
+  },
+  {
+    "ok": true,
+    "overlap": 0.05168,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "x",
+    "a": "M12 Perforated lattice",
+    "b": "M01 Barrel"
+  },
+  {
+    "ok": true,
+    "overlap": 0.05168,
+    "min_overlap": 0.0049900000000000005,
+    "axis": "x",
+    "a": "M12 Perforated lattice",
+    "b": "M14 Crown"
+  }
+]

@@ -1,0 +1,29 @@
+services:
+  nurseryguard-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: nurseryguard-local-console
+    restart: unless-stopped
+    ports:
+      # Bind only to your home LAN interface or localhost; never expose to public WAN
+      - "${LAN_BIND_IP:-127.0.0.1}:8093:8093"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8093
+      - NG_DB_PATH=/app/data/nurseryguard.db
+      - NG_ALLOW_LAN_ONLY=1
+      # Optional 4-8 digit LAN access PIN (leave blank for immediate LAN demo)
+      - NURSERYGUARD_PIN=${NURSERYGUARD_PIN:-}
+    volumes:
+      - nurseryguard_data:/app/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+volumes:
+  nurseryguard_data:

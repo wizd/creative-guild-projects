@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>MemoFrame WiFi · Kiosk 相框</title>
+  <link rel="stylesheet" href="/assets/kiosk.css" />
+</head>
+<body>
+  <main id="kioskRoot" class="kiosk-root" aria-label="MemoFrame WiFi 相框播放画面">
+    <!-- Ambient blurred backdrop for mismatched aspect ratios -->
+    <div id="backdropLayer" class="backdrop-layer"></div>
+
+    <!-- Main gallery photo with Ken Burns motion -->
+    <figure id="stage" class="stage">
+      <img id="photoImg" class="photo-img" alt="家庭相册照片" />
+    </figure>
+
+    <!-- Warm gallery vignette -->
+    <div class="vignette"></div>
+
+    <!-- Top-right glass clock, weather & BH1750 auto-dim indicator -->
+    <header id="hudTop" class="hud-top">
+      <div class="clock-block">
+        <div id="clockTime" class="clock-time">--:--</div>
+        <div id="clockDate" class="clock-date">加载中...</div>
+      </div>
+      <div class="meta-pills">
+        <span id="weatherBadge" class="pill">晴 22°C · 客厅</span>
+        <span id="luxBadge" class="pill pill-lux" title="BH1750 环境光自动调光">☀ 120 lx · PWM 85%</span>
+        <span id="wsBadge" class="pill pill-ws">● 实时连接</span>
+      </div>
+    </header>
+
+    <!-- Bottom caption bar & direct touch actions -->
+    <footer class="hud-bottom">
+      <div class="caption-card">
+        <div class="caption-meta">
+          <span id="senderName" class="sender-chip">家人</span>
+          <span id="sourceTag" class="source-tag">手机扫码</span>
+          <span id="photoTime" class="photo-time"></span>
+        </div>
+        <p id="captionText" class="caption-text">等待家人的第一张照片...</p>
+      </div>
+
+      <div class="touch-controls">
+        <button id="heartBtn" class="action-btn heart-btn" type="button" title="发送爱心回执给传图家人 (快捷键 F)">
+          <span class="btn-icon">♥</span>
+          <span class="btn-label">已收到回执</span>
+          <span id="heartCount" class="heart-count">0</span>
+        </button>
+        <button id="nextBtn" class="action-btn next-btn" type="button" title="下一张 (快捷键 →)">
+          <span class="btn-icon">→</span>
+          <span class="btn-label">下一张</span>
+        </button>
+      </div>
+    </footer>
+
+    <!-- Floating heart receipt feedback toast -->
+    <div id="heartBurst" class="heart-burst" aria-live="polite"></div>
+    <div id="toastBanner" class="toast-banner" role="status" aria-live="polite"></div>
+
+    <!-- Night schedule / BH1750 dark-room auto-sleep overlay -->
+    <section id="sleepOverlay" class="sleep-overlay" aria-hidden="true">
+      <div class="sleep-content">
+        <div id="sleepClock" class="sleep-clock">22:30</div>
+        <div id="sleepReasonText" class="sleep-reason">夜间自动息屏节能中 · 轻触屏幕临时唤醒</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/assets/kiosk.js" type="module"></script>
+</body>
+</html>

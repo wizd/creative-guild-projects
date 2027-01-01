@@ -1,0 +1,992 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-c557cde9/work/build",
+ "params": {
+  "width": 84.0,
+  "depth": 54.0,
+  "height": 24.0,
+  "radius": 7.0,
+  "wall": 2.4,
+  "lid": 3.0,
+  "dock_w": 116.0,
+  "dock_d": 36.0,
+  "dock_t": 6.4,
+  "slide_gap": 0.25,
+  "ear_w": 17.0,
+  "ear_y": 36.0,
+  "blind_web": 1.6,
+  "pcb_w": 74.0,
+  "pcb_d": 44.0,
+  "pitch_x": 66.0,
+  "pitch_y": 36.0,
+  "rail_length": 60.0,
+  "angle": 45.0,
+  "strip_width": 12.0,
+  "edge_gap": 0.3,
+  "rail_edge": 2.0,
+  "rail_floor": 2.4,
+  "elbow_leg": 43.0,
+  "clamp_w": 16.8,
+  "elbow_h": 10.4,
+  "jaw": 2.2,
+  "foot_w": 58.0,
+  "foot_d": 47.0,
+  "foot_t": 8.0,
+  "collar_w": 32.0,
+  "collar_d": 22.0,
+  "foot_h": 26.0,
+  "frame_x": 134.0,
+  "frame_y": 111.0,
+  "rail_spacing": 34.0,
+  "foot_x": 34.0,
+  "foot_y": -57.0,
+  "floor": 5.8,
+  "pcb_z": 8.4,
+  "pcb_t": 1.6,
+  "post_d": 7.4,
+  "pilot": 2.0,
+  "pilot_z": 3.0,
+  "clear_d": 3.0,
+  "sink": 5.6,
+  "usb_x": -12.0,
+  "usb_z": 11.8,
+  "usb_w": 15.0,
+  "usb_h": 7.6,
+  "usb_r": 3.0,
+  "dc_x": 12.0,
+  "dc_z": 14.0,
+  "dc_d": 10.6,
+  "lead_offset": 8.0,
+  "mouth": 10.0,
+  "flare": 3.6,
+  "cheek": 1.6,
+  "local_wall": 4.4,
+  "seat_floor": 12.0,
+  "wire_w": 7.0,
+  "wire_h": 2.2,
+  "fit": 0.25,
+  "optic_x": 23.0,
+  "optic_y": 0.0,
+  "optic_w": 7.0,
+  "optic_l": 19.0,
+  "flange": 1.6,
+  "vent_x": -8.0,
+  "vent_n": 9,
+  "vent_step": 4.45,
+  "vent_w": 2.3,
+  "vent_long": 27.0,
+  "vent_drop": 3.7,
+  "tilt": -22.0,
+  "vesa_min": 75.0,
+  "vesa_max": 100.0,
+  "slot": 4.8,
+  "head_d": 9.8,
+  "head_depth": 3.4,
+  "guide_x": 21.0,
+  "guide_slope": 0.9,
+  "guide_h": 3.4,
+  "guide_w": 6.0,
+  "guide_len": 34.0,
+  "side_play": 0.4,
+  "travel_play": 0.3,
+  "stop_y": 30.75,
+  "stop_pilot": 2.4,
+  "lip": 2.5,
+  "clamp_h": 6.2,
+  "hook": 1.3,
+  "corner_floor": 2.2,
+  "tooth_offset": 3.0,
+  "tooth_len": 9.0,
+  "tube_r": 1.0,
+  "tube_w": 20.0,
+  "tube_d": 10.0,
+  "tube_gap": 0.3,
+  "socket_floor": 6.0,
+  "wire_exit": 8.0,
+  "exit_z": 3.2,
+  "exit_h": 7.0,
+  "grub_z": 16.0,
+  "foot_round": 3.0,
+  "rim": 10.0,
+  "seam": 0.5,
+  "edge_round": 1.2,
+  "bevel": 0.65,
+  "heel": 1.6,
+  "ring_depth": 0.65,
+  "ring_w": 1.8
+ },
+ "parts": {
+  "shell": {
+   "stl": "parts/shell.stl",
+   "step": "parts/shell.step",
+   "color": "#31435D"
+  },
+  "cover": {
+   "stl": "parts/cover.stl",
+   "step": "parts/cover.step",
+   "color": "#A4B8CF"
+  },
+  "dock": {
+   "stl": "parts/dock.stl",
+   "step": "parts/dock.step",
+   "color": "#55708B"
+  },
+  "corner_1": {
+   "stl": "parts/corner_1.stl",
+   "step": "parts/corner_1.step",
+   "color": "#50D6CE"
+  },
+  "corner_2": {
+   "stl": "parts/corner_2.stl",
+   "step": "parts/corner_2.step",
+   "color": "#50D6CE"
+  },
+  "corner_3": {
+   "stl": "parts/corner_3.stl",
+   "step": "parts/corner_3.step",
+   "color": "#50D6CE"
+  },
+  "corner_4": {
+   "stl": "parts/corner_4.stl",
+   "step": "parts/corner_4.step",
+   "color": "#50D6CE"
+  },
+  "rail_1": {
+   "stl": "parts/rail_1.stl",
+   "step": "parts/rail_1.step",
+   "color": "#CBD7E5"
+  },
+  "rail_2": {
+   "stl": "parts/rail_2.stl",
+   "step": "parts/rail_2.step",
+   "color": "#CBD7E5"
+  },
+  "rail_3": {
+   "stl": "parts/rail_3.stl",
+   "step": "parts/rail_3.step",
+   "color": "#CBD7E5"
+  },
+  "rail_4": {
+   "stl": "parts/rail_4.stl",
+   "step": "parts/rail_4.step",
+   "color": "#CBD7E5"
+  },
+  "rail_5": {
+   "stl": "parts/rail_5.stl",
+   "step": "parts/rail_5.step",
+   "color": "#CBD7E5"
+  },
+  "rail_6": {
+   "stl": "parts/rail_6.stl",
+   "step": "parts/rail_6.step",
+   "color": "#CBD7E5"
+  },
+  "rail_7": {
+   "stl": "parts/rail_7.stl",
+   "step": "parts/rail_7.step",
+   "color": "#CBD7E5"
+  },
+  "rail_8": {
+   "stl": "parts/rail_8.stl",
+   "step": "parts/rail_8.step",
+   "color": "#CBD7E5"
+  },
+  "foot_1": {
+   "stl": "parts/foot_1.stl",
+   "step": "parts/foot_1.step",
+   "color": "#566E89"
+  },
+  "foot_2": {
+   "stl": "parts/foot_2.stl",
+   "step": "parts/foot_2.step",
+   "color": "#566E89"
+  },
+  "optic": {
+   "stl": "parts/optic.stl",
+   "step": "parts/optic.step",
+   "color": "#25E1CB"
+  },
+  "lead_A": {
+   "stl": "parts/lead_A.stl",
+   "step": "parts/lead_A.step",
+   "color": "#1B243A"
+  },
+  "lead_B": {
+   "stl": "parts/lead_B.stl",
+   "step": "parts/lead_B.step",
+   "color": "#1B243A"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 5,
+  "parts": [
+   {
+    "name": "shell",
+    "size_mm": [
+     84.0,
+     54.0,
+     21.0
+    ],
+    "watertight": true,
+    "triangles": 7568,
+    "volume_cm3": 32.232,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.9,
+     "p5": 2.4,
+     "median": 5.8,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 1245.7,
+    "bed_contact_mm2": 3698.3,
+    "overhang_z_mm": [
+     0.4,
+     19.3
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "1245.7 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "cover",
+    "size_mm": [
+     84.0,
+     54.0,
+     14.0
+    ],
+    "watertight": true,
+    "triangles": 14236,
+    "volume_cm3": 13.244,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 1.82,
+     "median": 13.33,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 125.7,
+    "bed_contact_mm2": 3593.2,
+    "issues": []
+   },
+   {
+    "name": "dock",
+    "size_mm": [
+     116.0,
+     54.0,
+     9.8
+    ],
+    "watertight": true,
+    "triangles": 7172,
+    "volume_cm3": 29.022,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.03,
+     "p5": 5.79,
+     "median": 6.4,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 29.3,
+    "bed_contact_mm2": 4219.2,
+    "issues": []
+   },
+   {
+    "name": "corner_1",
+    "size_mm": [
+     43.0,
+     43.0,
+     10.4
+    ],
+    "watertight": true,
+    "triangles": 4394,
+    "volume_cm3": 5.404,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.75,
+     "p5": 2.2,
+     "median": 10.4,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 76.5,
+    "bed_contact_mm2": 1314.1,
+    "issues": []
+   },
+   {
+    "name": "corner_2",
+    "size_mm": [
+     43.0,
+     43.0,
+     10.4
+    ],
+    "watertight": true,
+    "triangles": 4394,
+    "volume_cm3": 5.404,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.75,
+     "p5": 2.2,
+     "median": 10.4,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 86.8,
+    "bed_contact_mm2": 1314.1,
+    "issues": []
+   },
+   {
+    "name": "corner_3",
+    "size_mm": [
+     43.0,
+     43.0,
+     10.4
+    ],
+    "watertight": true,
+    "triangles": 4394,
+    "volume_cm3": 5.404,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.75,
+     "p5": 2.2,
+     "median": 10.4,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 86.8,
+    "bed_contact_mm2": 1314.1,
+    "issues": []
+   },
+   {
+    "name": "corner_4",
+    "size_mm": [
+     43.0,
+     43.0,
+     10.4
+    ],
+    "watertight": true,
+    "triangles": 4394,
+    "volume_cm3": 5.404,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.75,
+     "p5": 2.2,
+     "median": 10.4,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 97.0,
+    "bed_contact_mm2": 1314.1,
+    "issues": []
+   },
+   {
+    "name": "rail_1",
+    "size_mm": [
+     60.0,
+     14.09,
+     14.49
+    ],
+    "watertight": true,
+    "triangles": 1044,
+    "volume_cm3": 6.891,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.01,
+     "p5": 2.27,
+     "median": 6.8,
+     "thin_share": 0.002
+    },
+    "overhang_mm2": 17.7,
+    "bed_contact_mm2": 793.5,
+    "issues": []
+   },
+   {
+    "name": "rail_2",
+    "size_mm": [
+     60.0,
+     14.09,
+     14.49
+    ],
+    "watertight": true,
+    "triangles": 1044,
+    "volume_cm3": 6.891,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.01,
+     "p5": 2.27,
+     "median": 6.93,
+     "thin_share": 0.002
+    },
+    "overhang_mm2": 17.7,
+    "bed_contact_mm2": 793.5,
+    "issues": []
+   },
+   {
+    "name": "rail_3",
+    "size_mm": [
+     60.0,
+     14.09,
+     14.49
+    ],
+    "watertight": true,
+    "triangles": 1044,
+    "volume_cm3": 6.891,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.01,
+     "p5": 2.27,
+     "median": 6.8,
+     "thin_share": 0.002
+    },
+    "overhang_mm2": 95.6,
+    "bed_contact_mm2": 793.5,
+    "overhang_z_mm": [
+     0.2,
+     13.9
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "95.6 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "rail_4",
+    "size_mm": [
+     60.0,
+     14.09,
+     14.49
+    ],
+    "watertight": true,
+    "triangles": 1044,
+    "volume_cm3": 6.891,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.01,
+     "p5": 2.27,
+     "median": 6.93,
+     "thin_share": 0.002
+    },
+    "overhang_mm2": 187.7,
+    "bed_contact_mm2": 793.5,
+    "overhang_z_mm": [
+     0.1,
+     13.9
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "187.7 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "rail_5",
+    "size_mm": [
+     60.0,
+     14.09,
+     14.49
+    ],
+    "watertight": true,
+    "triangles": 1044,
+    "volume_cm3": 6.891,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.01,
+     "p5": 2.25,
+     "median": 6.77,
+     "thin_share": 0.002
+    },
+    "overhang_mm2": 17.7,
+    "bed_contact_mm2": 793.5,
+    "issues": []
+   },
+   {
+    "name": "rail_6",
+    "size_mm": [
+     60.0,
+     14.09,
+     14.49
+    ],
+    "watertight": true,
+    "triangles": 1044,
+    "volume_cm3": 6.891,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.01,
+     "p5": 2.27,
+     "median": 6.94,
+     "thin_share": 0.002
+    },
+    "overhang_mm2": 31.9,
+    "bed_contact_mm2": 793.5,
+    "issues": []
+   },
+   {
+    "name": "rail_7",
+    "size_mm": [
+     60.0,
+     14.09,
+     14.49
+    ],
+    "watertight": true,
+    "triangles": 1044,
+    "volume_cm3": 6.891,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.01,
+     "p5": 2.27,
+     "median": 6.8,
+     "thin_share": 0.002
+    },
+    "overhang_mm2": 170.6,
+    "bed_contact_mm2": 793.5,
+    "overhang_z_mm": [
+     0.1,
+     13.9
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "170.6 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "rail_8",
+    "size_mm": [
+     60.0,
+     14.09,
+     14.49
+    ],
+    "watertight": true,
+    "triangles": 1044,
+    "volume_cm3": 6.891,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.01,
+     "p5": 2.27,
+     "median": 6.97,
+     "thin_share": 0.002
+    },
+    "overhang_mm2": 92.7,
+    "bed_contact_mm2": 793.5,
+    "overhang_z_mm": [
+     0.1,
+     13.3
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "92.7 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "foot_1",
+    "size_mm": [
+     58.0,
+     47.0,
+     26.0
+    ],
+    "watertight": true,
+    "triangles": 20484,
+    "volume_cm3": 24.272,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.45,
+     "p5": 5.61,
+     "median": 8.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 61.7,
+    "bed_contact_mm2": 2161.8,
+    "issues": []
+   },
+   {
+    "name": "foot_2",
+    "size_mm": [
+     58.0,
+     47.0,
+     26.0
+    ],
+    "watertight": true,
+    "triangles": 20484,
+    "volume_cm3": 24.272,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.45,
+     "p5": 5.61,
+     "median": 8.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 61.7,
+    "bed_contact_mm2": 2161.8,
+    "issues": []
+   },
+   {
+    "name": "optic",
+    "size_mm": [
+     10.2,
+     22.2,
+     4.6
+    ],
+    "watertight": true,
+    "triangles": 1052,
+    "volume_cm3": 0.663,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 4.6,
+     "median": 6.5,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 204.9,
+    "issues": []
+   },
+   {
+    "name": "lead_A",
+    "size_mm": [
+     6.25,
+     13.6,
+     8.75
+    ],
+    "watertight": true,
+    "triangles": 1596,
+    "volume_cm3": 0.537,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.25,
+     "p5": 1.6,
+     "median": 6.25,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 72.4,
+    "issues": []
+   },
+   {
+    "name": "lead_B",
+    "size_mm": [
+     6.25,
+     13.6,
+     8.75
+    ],
+    "watertight": true,
+    "triangles": 1596,
+    "volume_cm3": 0.537,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.25,
+     "p5": 1.6,
+     "median": 6.25,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 72.4,
+    "issues": []
+   }
+  ],
+  "fit": [
+   {
+    "a": "shell",
+    "b": "cover",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -36.2,
+     25.6,
+     21.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "shell",
+    "b": "dock",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     7.6,
+     19.8,
+     0.0
+    ]
+   },
+   {
+    "a": "shell",
+    "b": "foot_1",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.5,
+    "closest_at": [
+     -31.9,
+     -27.0,
+     2.6
+    ]
+   },
+   {
+    "a": "shell",
+    "b": "foot_2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.5,
+    "closest_at": [
+     31.4,
+     -27.0,
+     2.4
+    ]
+   },
+   {
+    "a": "shell",
+    "b": "optic",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 9.5,
+    "closest_at": [
+     37.6,
+     -0.0,
+     19.5
+    ]
+   },
+   {
+    "a": "shell",
+    "b": "lead_A",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     38.2,
+     -3.7,
+     12.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "shell",
+    "b": "lead_B",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     41.0,
+     3.0,
+     12.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "cover",
+    "b": "dock",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.261,
+    "closest_at": [
+     -29.5,
+     -16.9,
+     10.0
+    ]
+   },
+   {
+    "a": "cover",
+    "b": "foot_1",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 13.136,
+    "closest_at": [
+     -31.6,
+     -21.4,
+     10.5
+    ]
+   },
+   {
+    "a": "cover",
+    "b": "foot_2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 13.005,
+    "closest_at": [
+     31.7,
+     -21.5,
+     10.2
+    ]
+   },
+   {
+    "a": "cover",
+    "b": "optic",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     28.1,
+     -1.6,
+     21.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "cover",
+    "b": "lead_A",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     41.4,
+     -13.1,
+     21.0
+    ]
+   },
+   {
+    "a": "cover",
+    "b": "lead_B",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     40.0,
+     10.1,
+     21.0
+    ]
+   },
+   {
+    "a": "dock",
+    "b": "lead_A",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 12.25,
+    "closest_at": [
+     35.9,
+     -14.0,
+     -0.2
+    ]
+   },
+   {
+    "a": "dock",
+    "b": "lead_B",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 12.25,
+    "closest_at": [
+     37.1,
+     13.4,
+     -0.2
+    ]
+   },
+   {
+    "a": "rail_1",
+    "b": "rail_2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.0,
+    "closest_at": [
+     -4.0,
+     111.9,
+     6.6
+    ]
+   },
+   {
+    "a": "rail_3",
+    "b": "rail_4",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.0,
+    "closest_at": [
+     134.9,
+     4.0,
+     6.6
+    ]
+   },
+   {
+    "a": "rail_5",
+    "b": "rail_6",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.0,
+    "closest_at": [
+     4.0,
+     -111.9,
+     6.6
+    ]
+   },
+   {
+    "a": "rail_7",
+    "b": "rail_8",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.0,
+    "closest_at": [
+     -134.9,
+     -4.0,
+     6.6
+    ]
+   },
+   {
+    "a": "foot_1",
+    "b": "foot_2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.0,
+    "closest_at": [
+     -5.0,
+     -57.3,
+     2.1
+    ]
+   },
+   {
+    "a": "optic",
+    "b": "lead_A",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.65,
+    "closest_at": [
+     28.1,
+     -5.4,
+     20.5
+    ]
+   },
+   {
+    "a": "optic",
+    "b": "lead_B",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.65,
+    "closest_at": [
+     28.1,
+     1.6,
+     20.1
+    ]
+   },
+   {
+    "a": "lead_A",
+    "b": "lead_B",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.4,
+    "closest_at": [
+     36.9,
+     -1.2,
+     18.3
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

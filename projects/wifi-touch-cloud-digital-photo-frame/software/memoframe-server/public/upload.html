@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>给家里发照片 · MemoFrame WiFi</title>
+  <link rel="stylesheet" href="/assets/upload.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div class="brand-row">
+        <span class="badge">免注册 · 零订阅</span>
+        <span id="wsStatus" class="ws-pill">● 相框在线</span>
+      </div>
+      <h1 id="frameTitle">给客厅相框发照片</h1>
+      <p class="subtitle">选一张照片、写一句叮嘱，客厅的电子相框会在 1 秒内亮起展示。</p>
+    </header>
+
+    <!-- Real-time heart receipt notification banner from Living Room Kiosk -->
+    <section id="heartNotice" class="heart-notice hidden" role="status" aria-live="polite"></section>
+
+    <form id="uploadForm" class="card">
+      <label class="field">
+        <span class="label">你的称呼</span>
+        <input
+          id="senderInput"
+          name="senderName"
+          type="text"
+          maxlength="32"
+          placeholder="例如：女儿小暖、爸爸、孙子乐乐"
+          required
+        />
+      </label>
+
+      <label class="field">
+        <span class="label">选择照片（支持手机竖拍自动 EXIF 摆正）</span>
+        <div id="dropzone" class="dropzone">
+          <input id="photoInput" name="photo" type="file" accept="image/*" required />
+          <div id="dropPrompt" class="drop-prompt">
+            <div class="drop-icon">📷</div>
+            <div class="drop-main">点击选取或拍摄照片</div>
+            <div class="drop-sub">支持 JPG / PNG / WebP · 自动旋转与隐私去定位</div>
+          </div>
+          <img id="previewImg" class="preview-img hidden" alt="待发送照片预览" />
+        </div>
+      </label>
+
+      <label class="field">
+        <div class="label-row">
+          <span class="label">写一句留言（可选）</span>
+          <span id="charCount" class="char-count">0 / 120</span>
+        </div>
+        <textarea
+          id="captionInput"
+          name="caption"
+          rows="2"
+          maxlength="120"
+          placeholder="周末带小宝去公园看樱花了，记得按时吃饭呀！"
+        ></textarea>
+      </label>
+
+      <button id="submitBtn" class="submit-btn" type="submit">发送到客厅相框</button>
+      <p id="formFeedback" class="feedback" role="status" aria-live="polite"></p>
+    </form>
+
+    <section class="recent-section">
+      <div class="section-head">
+        <h2>最近发到客厅的照片</h2>
+        <span class="hint">客厅点按屏幕即可回传爱心 ♥</span>
+      </div>
+      <div id="recentList" class="recent-list"></div>
+    </section>
+  </div>
+
+  <script src="/assets/upload.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+services:
+  aquaguard-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aquaguard-hub
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8080}:8080"
+    environment:
+      PORT: "8080"
+      HOST: "0.0.0.0"
+      AQUAGUARD_DB_PATH: "/data/aquaguard.sqlite"
+      AQUAGUARD_ADMIN_TOKEN: "${AQUAGUARD_ADMIN_TOKEN:-}"
+      AQUAGUARD_ALLOW_PRIVATE_WEBHOOKS: "${AQUAGUARD_ALLOW_PRIVATE_WEBHOOKS:-false}"
+      AQUAGUARD_SEED_DEMO: "${AQUAGUARD_SEED_DEMO:-true}"
+      AQUAGUARD_OFFLINE_CHECK_MS: "${AQUAGUARD_OFFLINE_CHECK_MS:-60000}"
+    volumes:
+      - aquaguard_data:/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  aquaguard_data:

@@ -1,0 +1,107 @@
+plate,id,part,single_stl,x_mm,y_mm,triangles
+A_base_1,1,B03 Saucer,B03_Saucer.stl,8,8,3456
+A_base_1,2,B06 Plinth,B06_Plinth.stl,149.0,8,2592
+B_fork_1,1,Y01 Arc fork,Y01_Arc_fork.stl,8,8,8022
+C_suspension_1,1,S01 Orbit,S01_Orbit.stl,8,8,4628
+C_suspension_1,2,S02 Cradle,S02_Cradle.stl,117.8,8,3840
+D_elastomer_1,1,B01 Isolation pad,B01_Isolation_pad.stl,8,8,1728
+D_elastomer_1,2,S04 Grip liner,S04_Grip_liner.stl,137.0,8,1728
+D_elastomer_1,3,M13 Pop filter,M13_Pop_filter.stl,8,137.0,1152
+D_elastomer_1,4,M03 Drag gasket,M03_Drag_gasket.stl,62.04,137.0,1728
+D_elastomer_1,5,B11 Dust seal,B11_Dust_seal.stl,114.64,137.0,960
+D_elastomer_1,6,Y02 L Friction,Y02_L_Friction.stl,140.44,137.0,960
+D_elastomer_1,7,Y02 R Friction,Y02_R_Friction.stl,162.04,137.0,960
+E_metal_1,1,B02 Ballast,B02_Ballast.stl,8,8,2688
+F_trim_1,1,B04 Copper seam,B04_Copper_seam.stl,8,8,2304
+F_trim_2,1,S07 Cuff 40.4,S07_Cuff_40.4.stl,8,8,2592
+F_trim_2,2,S07 Cuff 70.4,S07_Cuff_70.4.stl,80.3,8,2592
+F_trim_2,3,M07 Neck trim,M07_Neck_trim.stl,152.6,8,1728
+F_trim_2,4,M04 Gain edge,M04_Gain_edge.stl,8,80.3,1728
+F_trim_2,5,B05 Recess bezel,B05_Recess_bezel.stl,61.2,80.3,1536
+F_trim_2,6,B07 Plinth band,B07_Plinth_band.stl,107.2,80.3,1728
+F_trim_2,7,Y03 L Seat,Y03_L_Seat.stl,141.8,80.3,1152
+F_trim_2,8,Y03 R Seat,Y03_R_Seat.stl,170.2,80.3,1152
+F_trim_2,9,Y05 L Button,Y05_L_Button.stl,8,133.5,768
+F_trim_2,10,Y05 R Button,Y05_R_Button.stl,30.6,133.5,768
+F_trim_2,11,S06 Guide 1a0,S06_Guide_1a0.stl,53.2,133.5,480
+F_trim_2,12,S06 Guide 1a1,S06_Guide_1a1.stl,63.88,133.5,480
+F_trim_2,13,S06 Guide 1b0,S06_Guide_1b0.stl,74.56,133.5,480
+F_trim_2,14,S06 Guide 1b1,S06_Guide_1b1.stl,85.24,133.5,480
+F_trim_2,15,S06 Guide 2a0,S06_Guide_2a0.stl,95.92,133.5,480
+F_trim_2,16,S06 Guide 2a1,S06_Guide_2a1.stl,106.6,133.5,480
+F_trim_2,17,S06 Guide 2b0,S06_Guide_2b0.stl,117.28,133.5,480
+F_trim_2,18,S06 Guide 2b1,S06_Guide_2b1.stl,127.96,133.5,480
+F_trim_2,19,S06 Guide 3a0,S06_Guide_3a0.stl,138.64,133.5,480
+F_trim_2,20,S06 Guide 3a1,S06_Guide_3a1.stl,149.32,133.5,480
+F_trim_2,21,S06 Guide 3b0,S06_Guide_3b0.stl,160.0,133.5,480
+F_trim_2,22,S06 Guide 3b1,S06_Guide_3b1.stl,170.68,133.5,480
+F_trim_2,23,S06 Guide 4a0,S06_Guide_4a0.stl,181.36,133.5,480
+F_trim_2,24,S06 Guide 4a1,S06_Guide_4a1.stl,192.04,133.5,480
+F_trim_2,25,S06 Guide 4b0,S06_Guide_4b0.stl,202.72,133.5,480
+F_trim_2,26,S06 Guide 4b1,S06_Guide_4b1.stl,8,156.1,480
+G_housing_1,1,M01 Barrel,M01_Barrel.stl,8,8,6240
+G_housing_1,2,M14 Crown,M14_Crown.stl,65.0,8,4224
+G_housing_1,3,M02 Gain drum,M02_Gain_drum.stl,122.0,8,6480
+G_housing_1,4,M16 Touch dish,M16_Touch_dish.stl,8,65.0,2688
+H_carrier_1,1,I07 Spine -15,I07_Spine_-15.stl,8,8,340
+H_carrier_1,2,I07 Spine 15,I07_Spine_15.stl,17.4,8,340
+H_carrier_1,3,I17 Rail foot -15,I17_Rail_foot_-15.stl,26.8,8,48
+H_carrier_1,4,I17 Rail foot 15,I17_Rail_foot_15.stl,36.2,8,48
+H_carrier_1,5,I13 Capsule saddle,I13_Capsule_saddle.stl,45.6,8,2224
+H_carrier_1,6,I12 Transducer shelf,I12_Transducer_shelf.stl,81.6,8,300
+J_grille_1,1,M12 Perforated lattice,M12_Perforated_lattice.stl,8,8,59760
+K_optics_1,1,M15 Light pipe,M15_Light_pipe.stl,8,8,2688
+L_options_1,1,V01 16mm sleeve,V01_16mm_sleeve.stl,8,8,1152
+L_options_1,2,V02 MEMS adapter,V02_MEMS_adapter.stl,38.1,8,1184
+R_envelopes_1,1,I06 Main PCB 36x100,I06_Main_PCB_36x100.stl,8,8,668
+R_envelopes_1,2,M17 Capacitive electrode,M17_Capacitive_electrode.stl,49.0,8,384
+R_envelopes_1,3,S05 Cord 1b,S05_Cord_1b.stl,89.0,8,2756
+R_envelopes_1,4,S05 Cord 2a,S05_Cord_2a.stl,104.7121,8,2756
+R_envelopes_1,5,S05 Cord 3b,S05_Cord_3b.stl,120.4243,8,2756
+R_envelopes_1,6,S05 Cord 4a,S05_Cord_4a.stl,136.1364,8,2756
+R_envelopes_1,7,B09 5_8 socket,B09_5_8_socket.stl,151.8486,8,1344
+R_envelopes_1,8,Y04 L Pivot screw,Y04_L_Pivot_screw.stl,180.2486,8,2304
+R_envelopes_1,9,Y04 R Pivot screw,Y04_R_Pivot_screw.stl,8,113.0,2304
+R_envelopes_1,10,B08 3_8 stud,B08_3_8_stud.stl,40.7,113.0,768
+R_envelopes_1,11,B10 3_8 reducer,B10_3_8_reducer.stl,63.7,113.0,768
+R_envelopes_1,12,I14 Capsule 25,I14_Capsule_25.stl,84.56,113.0,768
+R_envelopes_1,13,M08 Gain divisions,M08_Gain_divisions.stl,114.56,113.0,300
+R_envelopes_1,14,M18 Mute glyph,M18_Mute_glyph.stl,165.107,113.0,536
+R_envelopes_1,15,I03 USB module,I03_USB_module.stl,180.767,113.0,300
+R_envelopes_1,16,S05 Cord 1a,S05_Cord_1a.stl,8,139.7883,2756
+R_envelopes_1,17,S05 Cord 2b,S05_Cord_2b.stl,39.1694,139.7883,2756
+R_envelopes_1,18,S05 Cord 3a,S05_Cord_3a.stl,70.3388,139.7883,2756
+R_envelopes_1,19,S05 Cord 4b,S05_Cord_4b.stl,101.5082,139.7883,2756
+R_envelopes_1,20,Y06 L Index,Y06_L_Index.stl,132.6775,139.7883,640
+R_envelopes_1,21,Y06 R Index,Y06_R_Index.stl,137.7775,139.7883,640
+R_envelopes_1,22,I05 Monitor module,I05_Monitor_module.stl,142.8775,139.7883,300
+R_envelopes_1,23,I09 M2 screw -15 26,I09_M2_screw_-15_26.stl,156.3775,139.7883,400
+R_envelopes_1,24,I09 M2 screw -15 118,I09_M2_screw_-15_118.stl,165.1375,139.7883,400
+R_envelopes_1,25,I09 M2 screw 15 26,I09_M2_screw_15_26.stl,173.8975,139.7883,400
+R_envelopes_1,26,I09 M2 screw 15 118,I09_M2_screw_15_118.stl,182.6575,139.7883,400
+R_envelopes_1,27,M06 Encoder,M06_Encoder.stl,191.4175,139.7883,300
+R_envelopes_1,28,I16 Capsule sleeve,I16_Capsule_sleeve.stl,8,155.5005,768
+R_envelopes_1,29,I04 TRS bushing,I04_TRS_bushing.stl,38.4,155.5005,864
+R_envelopes_1,30,I01 USB C bezel,I01_USB_C_bezel.stl,50.2,155.5005,304
+R_envelopes_1,31,S03 Thread seat -1,S03_Thread_seat_-1.stl,66.0,155.5005,384
+R_envelopes_1,32,S03 Thread seat 1,S03_Thread_seat_1.stl,79.7,155.5005,384
+R_envelopes_1,33,I02 USB C tongue,I02_USB_C_tongue.stl,93.4,155.5005,148
+R_envelopes_1,34,Y07 L Drive,Y07_L_Drive.stl,105.2,155.5005,48
+R_envelopes_1,35,Y07 R Drive,Y07_R_Drive.stl,110.43,155.5005,48
+R_envelopes_1,36,M05 Shaft,M05_Shaft.stl,115.66,155.5005,256
+R_envelopes_1,37,I08 M2 spacer -15 26,I08_M2_spacer_-15_26.stl,126.66,155.5005,384
+R_envelopes_1,38,I08 M2 spacer -15 118,I08_M2_spacer_-15_118.stl,135.86,155.5005,384
+R_envelopes_1,39,I08 M2 spacer 15 26,I08_M2_spacer_15_26.stl,145.06,155.5005,384
+R_envelopes_1,40,I08 M2 spacer 15 118,I08_M2_spacer_15_118.stl,154.26,155.5005,384
+R_envelopes_1,41,Y08 L Hex,Y08_L_Hex.stl,163.46,155.5005,24
+R_envelopes_1,42,Y08 R Hex,Y08_R_Hex.stl,168.52,155.5005,24
+R_envelopes_1,43,I11 Header 0,I11_Header_0.stl,173.58,155.5005,300
+R_envelopes_1,44,I11 Header 1,I11_Header_1.stl,181.58,155.5005,300
+R_envelopes_1,45,I11 Header 2,I11_Header_2.stl,189.58,155.5005,300
+R_envelopes_1,46,I11 Header 3,I11_Header_3.stl,197.58,155.5005,300
+R_envelopes_1,47,I11 Header 4,I11_Header_4.stl,205.58,155.5005,300
+R_envelopes_1,48,M10 Quadmic logotype,M10_Quadmic_logotype.stl,8,169.3005,264
+R_envelopes_1,49,I10 Codec,I10_Codec.stl,36.3162,169.3005,300
+R_envelopes_1,50,M11 Level mark,M11_Level_mark.stl,51.3162,169.3005,48
+R_envelopes_1,51,I15 Diaphragm,I15_Diaphragm.stl,62.0843,169.3005,384
+R_envelopes_1,52,M09 Pointer,M09_Pointer.stl,89.0843,169.3005,12

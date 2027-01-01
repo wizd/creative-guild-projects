@@ -1,0 +1,1004 @@
+{
+  "component_count": 52,
+  "net_count": 63,
+  "track_segments": 84,
+  "vias": 32,
+  "mounting_holes": [
+    {
+      "ref": "H1",
+      "x_mech": -42.0,
+      "y_mech": -30.0,
+      "drill": 2.9
+    },
+    {
+      "ref": "H2",
+      "x_mech": 42.0,
+      "y_mech": -30.0,
+      "drill": 2.9
+    },
+    {
+      "ref": "H3",
+      "x_mech": -42.0,
+      "y_mech": 30.0,
+      "drill": 2.9
+    },
+    {
+      "ref": "H4",
+      "x_mech": 42.0,
+      "y_mech": 30.0,
+      "drill": 2.9
+    }
+  ],
+  "components": [
+    {
+      "ref": "U1",
+      "value": "ESP32-S3-MINI-1-N8",
+      "footprint": "RF_Module:ESP32-S3-MINI-1",
+      "lcsc": "C2913206",
+      "layer": "B.Cu",
+      "x_mech": -34.5,
+      "y_mech": -11.5,
+      "rot": 0.0,
+      "body_w": 20.5,
+      "body_h": 15.4,
+      "height_mm": 2.4,
+      "nets": [
+        "3V3",
+        "BTN_FEED_PWR",
+        "ESP_EN",
+        "GND",
+        "LED_RING_PWM",
+        "LID_SW",
+        "M_AIN1",
+        "M_AIN2",
+        "M_BIN1",
+        "M_BIN2",
+        "M_NSLEEP",
+        "PAPER_OUT",
+        "TPH_CLK",
+        "TPH_DI",
+        "TPH_LAT",
+        "TPH_NTC_ADC",
+        "TPH_STB1",
+        "TPH_STB2",
+        "TPH_STB3",
+        "TPH_STB4",
+        "TPH_STB5",
+        "TPH_STB6",
+        "USB_DN",
+        "USB_DP",
+        "VBAT_ADC",
+        "VH_ADC",
+        "VH_EN_MCU"
+      ]
+    },
+    {
+      "ref": "J_TPH",
+      "value": "FPC-24P-1.0mm (FTP-628/PT48D)",
+      "footprint": "Connector_FFC-FPC:Hirose_FH12-24S-1SH",
+      "lcsc": "C2856800",
+      "layer": "F.Cu",
+      "x_mech": 0.0,
+      "y_mech": -7.5,
+      "rot": 0.0,
+      "body_w": 26.2,
+      "body_h": 4.6,
+      "height_mm": 2.5,
+      "nets": [
+        "3V3",
+        "GND",
+        "PAPER_OUT",
+        "PHE_LED_A",
+        "TPH_CLK",
+        "TPH_DI",
+        "TPH_LAT",
+        "TPH_NTC_ADC",
+        "TPH_STB1",
+        "TPH_STB2",
+        "TPH_STB3",
+        "TPH_STB4",
+        "TPH_STB5",
+        "TPH_STB6",
+        "VH"
+      ]
+    },
+    {
+      "ref": "J_MOTOR",
+      "value": "JST-GH-4P-1.25mm",
+      "footprint": "Connector_JST:JST_GH_SM04B-GHS-TB_1x04_P1.25mm",
+      "lcsc": "C160404",
+      "layer": "F.Cu",
+      "x_mech": 21.5,
+      "y_mech": -7.5,
+      "rot": 0.0,
+      "body_w": 6.95,
+      "body_h": 4.6,
+      "height_mm": 4.2,
+      "nets": [
+        "MOT_A1",
+        "MOT_A2",
+        "MOT_B1",
+        "MOT_B2"
+      ]
+    },
+    {
+      "ref": "J_UI",
+      "value": "FPC-6P-1.0mm (C05 Switch/LED/Lid)",
+      "footprint": "Connector_FFC-FPC:Molex_52207-0685_1x06_P1.0mm",
+      "lcsc": "C2856789",
+      "layer": "F.Cu",
+      "x_mech": 33.5,
+      "y_mech": -7.5,
+      "rot": 0.0,
+      "body_w": 8.2,
+      "body_h": 4.6,
+      "height_mm": 2.2,
+      "nets": [
+        "3V3",
+        "BTN_FEED_PWR",
+        "GND",
+        "LED_RING_PWM",
+        "LID_SW"
+      ]
+    },
+    {
+      "ref": "J_BAT",
+      "value": "JST-PH-2P-2.0mm",
+      "footprint": "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02_P2.00mm",
+      "lcsc": "C295747",
+      "layer": "F.Cu",
+      "x_mech": -22.0,
+      "y_mech": -7.5,
+      "rot": 0.0,
+      "body_w": 5.2,
+      "body_h": 4.6,
+      "height_mm": 6.0,
+      "nets": [
+        "GND",
+        "VBAT_RAW"
+      ]
+    },
+    {
+      "ref": "J_BAT_NTC",
+      "value": "JST-GH-2P-1.25mm (10k NTC)",
+      "footprint": "Connector_JST:JST_GH_SM02B-GHS-TB_1x02_P1.25mm",
+      "lcsc": "C160402",
+      "layer": "F.Cu",
+      "x_mech": -31.0,
+      "y_mech": -7.5,
+      "rot": 0.0,
+      "body_w": 4.45,
+      "body_h": 4.6,
+      "height_mm": 4.2,
+      "nets": [
+        "BAT_NTC",
+        "GND"
+      ]
+    },
+    {
+      "ref": "J_USBC",
+      "value": "USB-C Riser 6P-1.0mm",
+      "footprint": "Connector_PinHeader_1.00mm:PinHeader_1x06_P1.00mm_SMD",
+      "lcsc": "C2856789",
+      "layer": "F.Cu",
+      "x_mech": 42.5,
+      "y_mech": -0.65,
+      "rot": 90.0,
+      "body_w": 8.2,
+      "body_h": 4.6,
+      "height_mm": 2.2,
+      "nets": [
+        "GND",
+        "USB_CC1",
+        "USB_CC2",
+        "USB_DN",
+        "USB_DP",
+        "VBUS_5V"
+      ]
+    },
+    {
+      "ref": "D1",
+      "value": "USBLC6-2SC6",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "lcsc": "C7519",
+      "layer": "F.Cu",
+      "x_mech": 37.0,
+      "y_mech": 2.5,
+      "rot": 0.0,
+      "body_w": 3.4,
+      "body_h": 3.2,
+      "height_mm": 1.1,
+      "nets": [
+        "GND",
+        "USB_DN",
+        "USB_DP",
+        "VBUS_5V"
+      ]
+    },
+    {
+      "ref": "F1",
+      "value": "PTC-2A-1206",
+      "footprint": "Fuse:Fuse_1206_3216Metric",
+      "lcsc": "C369159",
+      "layer": "F.Cu",
+      "x_mech": 36.8,
+      "y_mech": -1.2,
+      "rot": 0.0,
+      "body_w": 4.2,
+      "body_h": 2.0,
+      "height_mm": 1.0,
+      "nets": [
+        "VBUS_5V",
+        "VBUS_PROT"
+      ]
+    },
+    {
+      "ref": "R1",
+      "value": "5.1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C23186",
+      "layer": "F.Cu",
+      "x_mech": 37.0,
+      "y_mech": 5.2,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "GND",
+        "USB_CC1"
+      ]
+    },
+    {
+      "ref": "R2",
+      "value": "5.1k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C23186",
+      "layer": "F.Cu",
+      "x_mech": 37.0,
+      "y_mech": -3.5,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "GND",
+        "USB_CC2"
+      ]
+    },
+    {
+      "ref": "U2",
+      "value": "TP4056",
+      "footprint": "Package_SO:SOP-8_3.9x4.9mm_P1.27mm",
+      "lcsc": "C16581",
+      "layer": "B.Cu",
+      "x_mech": 34.0,
+      "y_mech": -15.5,
+      "rot": 0.0,
+      "body_w": 6.8,
+      "body_h": 5.2,
+      "height_mm": 1.75,
+      "nets": [
+        "BAT_NTC",
+        "CHG_STAT",
+        "CHG_STDBY",
+        "GND",
+        "TP_PROG",
+        "VBAT_PROT",
+        "VBUS_PROT"
+      ]
+    },
+    {
+      "ref": "R3",
+      "value": "1.2k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C22765",
+      "layer": "B.Cu",
+      "x_mech": 34.0,
+      "y_mech": -21.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "GND",
+        "TP_PROG"
+      ]
+    },
+    {
+      "ref": "U3",
+      "value": "DW01A",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "lcsc": "C351410",
+      "layer": "B.Cu",
+      "x_mech": -18.5,
+      "y_mech": -27.5,
+      "rot": 0.0,
+      "body_w": 3.4,
+      "body_h": 3.2,
+      "height_mm": 1.1,
+      "nets": [
+        "GND",
+        "PCM_CS",
+        "PCM_OC",
+        "PCM_OD",
+        "PCM_VDD",
+        "VBAT_RAW"
+      ]
+    },
+    {
+      "ref": "Q1",
+      "value": "FS8205A",
+      "footprint": "Package_SO:TSSOP-8_4.4x3mm_P0.65mm",
+      "lcsc": "C16052",
+      "layer": "B.Cu",
+      "x_mech": -11.5,
+      "y_mech": -28.0,
+      "rot": 0.0,
+      "body_w": 6.8,
+      "body_h": 5.2,
+      "height_mm": 1.1,
+      "nets": [
+        "GND",
+        "PCM_OC",
+        "PCM_OD",
+        "PCM_S1"
+      ]
+    },
+    {
+      "ref": "F2",
+      "value": "FUSE-5A-1206",
+      "footprint": "Fuse:Fuse_1206_3216Metric",
+      "lcsc": "C182450",
+      "layer": "B.Cu",
+      "x_mech": -25.5,
+      "y_mech": -27.5,
+      "rot": 0.0,
+      "body_w": 4.2,
+      "body_h": 2.0,
+      "height_mm": 1.0,
+      "nets": [
+        "VBAT_PROT",
+        "VBAT_RAW"
+      ]
+    },
+    {
+      "ref": "C1",
+      "value": "10uF/10V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "lcsc": "C15850",
+      "layer": "B.Cu",
+      "x_mech": 34.0,
+      "y_mech": -10.0,
+      "rot": 0.0,
+      "body_w": 3.0,
+      "body_h": 1.6,
+      "height_mm": 1.25,
+      "nets": [
+        "GND",
+        "VBUS_PROT"
+      ]
+    },
+    {
+      "ref": "C2",
+      "value": "10uF/10V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "lcsc": "C15850",
+      "layer": "B.Cu",
+      "x_mech": 28.0,
+      "y_mech": -12.0,
+      "rot": 0.0,
+      "body_w": 3.0,
+      "body_h": 1.6,
+      "height_mm": 1.25,
+      "nets": [
+        "GND",
+        "VBAT_PROT"
+      ]
+    },
+    {
+      "ref": "U4",
+      "value": "TPS61088RHLR",
+      "footprint": "Package_DFN_QFN:VQFN-20-1EP_3.5x4.5mm_P0.5mm",
+      "lcsc": "C87358",
+      "layer": "B.Cu",
+      "x_mech": 3.5,
+      "y_mech": -22.5,
+      "rot": 0.0,
+      "body_w": 5.6,
+      "body_h": 4.6,
+      "height_mm": 0.9,
+      "nets": [
+        "BST_COMP",
+        "BST_FB",
+        "BST_ILIM",
+        "BST_SS",
+        "BST_SW",
+        "BST_VCC",
+        "GND",
+        "VBAT_PROT",
+        "VH_RAW"
+      ]
+    },
+    {
+      "ref": "L1",
+      "value": "2.2uH/6.5A",
+      "footprint": "Inductor_SMD:L_TDK_SPM5020",
+      "lcsc": "C206122",
+      "layer": "B.Cu",
+      "x_mech": -4.0,
+      "y_mech": -22.5,
+      "rot": 0.0,
+      "body_w": 5.6,
+      "body_h": 5.2,
+      "height_mm": 2.0,
+      "nets": [
+        "BST_SW",
+        "VBAT_PROT"
+      ]
+    },
+    {
+      "ref": "C3",
+      "value": "220uF/16V",
+      "footprint": "Capacitor_Tantalum_SMD:CP_EIA-7343-20_Kemet-V",
+      "lcsc": "C134799",
+      "layer": "B.Cu",
+      "x_mech": 13.0,
+      "y_mech": -28.0,
+      "rot": 0.0,
+      "body_w": 8.0,
+      "body_h": 4.6,
+      "height_mm": 2.0,
+      "nets": [
+        "GND",
+        "VH_RAW"
+      ]
+    },
+    {
+      "ref": "C4",
+      "value": "220uF/16V",
+      "footprint": "Capacitor_Tantalum_SMD:CP_EIA-7343-20_Kemet-V",
+      "lcsc": "C134799",
+      "layer": "B.Cu",
+      "x_mech": 2.0,
+      "y_mech": -29.5,
+      "rot": 0.0,
+      "body_w": 8.0,
+      "body_h": 4.6,
+      "height_mm": 2.0,
+      "nets": [
+        "GND",
+        "VH"
+      ]
+    },
+    {
+      "ref": "C5",
+      "value": "22uF/16V",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "lcsc": "C12891",
+      "layer": "B.Cu",
+      "x_mech": 12.0,
+      "y_mech": -21.5,
+      "rot": 0.0,
+      "body_w": 4.2,
+      "body_h": 2.0,
+      "height_mm": 1.6,
+      "nets": [
+        "GND",
+        "VH_RAW"
+      ]
+    },
+    {
+      "ref": "C6",
+      "value": "22uF/16V",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "lcsc": "C12891",
+      "layer": "B.Cu",
+      "x_mech": 12.0,
+      "y_mech": -17.5,
+      "rot": 0.0,
+      "body_w": 4.2,
+      "body_h": 2.0,
+      "height_mm": 1.6,
+      "nets": [
+        "GND",
+        "VH"
+      ]
+    },
+    {
+      "ref": "R4",
+      "value": "510k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C23193",
+      "layer": "B.Cu",
+      "x_mech": 9.0,
+      "y_mech": -14.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "BST_FB",
+        "VH_RAW"
+      ]
+    },
+    {
+      "ref": "R5",
+      "value": "100k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25803",
+      "layer": "B.Cu",
+      "x_mech": 9.0,
+      "y_mech": -11.5,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "BST_FB",
+        "GND"
+      ]
+    },
+    {
+      "ref": "R6",
+      "value": "110k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25804",
+      "layer": "B.Cu",
+      "x_mech": 4.5,
+      "y_mech": -14.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "BST_ILIM",
+        "GND"
+      ]
+    },
+    {
+      "ref": "Q2",
+      "value": "AO4407A",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "lcsc": "C13004",
+      "layer": "B.Cu",
+      "x_mech": -5.0,
+      "y_mech": -13.5,
+      "rot": 0.0,
+      "body_w": 6.8,
+      "body_h": 5.2,
+      "height_mm": 1.75,
+      "nets": [
+        "VH",
+        "VH_GATE",
+        "VH_RAW"
+      ]
+    },
+    {
+      "ref": "Q3",
+      "value": "2N7002",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "lcsc": "C8545",
+      "layer": "B.Cu",
+      "x_mech": -11.5,
+      "y_mech": -16.5,
+      "rot": 0.0,
+      "body_w": 3.4,
+      "body_h": 3.0,
+      "height_mm": 1.1,
+      "nets": [
+        "VH_AND_MID",
+        "VH_EN_MCU",
+        "VH_GATE"
+      ]
+    },
+    {
+      "ref": "Q4",
+      "value": "2N7002",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "lcsc": "C8545",
+      "layer": "B.Cu",
+      "x_mech": -11.5,
+      "y_mech": -21.0,
+      "rot": 0.0,
+      "body_w": 3.4,
+      "body_h": 3.0,
+      "height_mm": 1.1,
+      "nets": [
+        "GND",
+        "LID_SW",
+        "VH_AND_MID"
+      ]
+    },
+    {
+      "ref": "R7",
+      "value": "100k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25803",
+      "layer": "B.Cu",
+      "x_mech": -11.5,
+      "y_mech": -12.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "VH_GATE",
+        "VH_RAW"
+      ]
+    },
+    {
+      "ref": "U5",
+      "value": "ME6211C33M5G",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+      "lcsc": "C82942",
+      "layer": "B.Cu",
+      "x_mech": -18.5,
+      "y_mech": -14.0,
+      "rot": 0.0,
+      "body_w": 3.4,
+      "body_h": 3.2,
+      "height_mm": 1.2,
+      "nets": [
+        "3V3",
+        "GND",
+        "NC_LDO",
+        "VBAT_PROT"
+      ]
+    },
+    {
+      "ref": "C7",
+      "value": "10uF/10V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "lcsc": "C15850",
+      "layer": "B.Cu",
+      "x_mech": -18.5,
+      "y_mech": -18.5,
+      "rot": 0.0,
+      "body_w": 3.0,
+      "body_h": 1.6,
+      "height_mm": 1.25,
+      "nets": [
+        "3V3",
+        "GND"
+      ]
+    },
+    {
+      "ref": "C8",
+      "value": "100nF/16V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "layer": "B.Cu",
+      "x_mech": -18.5,
+      "y_mech": -10.5,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "3V3",
+        "GND"
+      ]
+    },
+    {
+      "ref": "R8",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25804",
+      "layer": "B.Cu",
+      "x_mech": -23.0,
+      "y_mech": -22.5,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "3V3",
+        "ESP_EN"
+      ]
+    },
+    {
+      "ref": "C9",
+      "value": "1uF/16V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C15849",
+      "layer": "B.Cu",
+      "x_mech": -26.5,
+      "y_mech": -22.5,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "ESP_EN",
+        "GND"
+      ]
+    },
+    {
+      "ref": "U6",
+      "value": "DRV8833PWP",
+      "footprint": "Package_SO:HTSSOP-16-1EP_4.4x5mm_P0.65mm",
+      "lcsc": "C50506",
+      "layer": "B.Cu",
+      "x_mech": 22.5,
+      "y_mech": -18.5,
+      "rot": 0.0,
+      "body_w": 7.4,
+      "body_h": 5.4,
+      "height_mm": 1.2,
+      "nets": [
+        "DRV_AISEN",
+        "DRV_BISEN",
+        "DRV_VCP",
+        "DRV_VINT",
+        "GND",
+        "MOT_A1",
+        "MOT_A2",
+        "MOT_B1",
+        "MOT_B2",
+        "M_AIN1",
+        "M_AIN2",
+        "M_BIN1",
+        "M_BIN2",
+        "M_NFAULT",
+        "M_NSLEEP",
+        "VBAT_PROT"
+      ]
+    },
+    {
+      "ref": "R9",
+      "value": "0.22R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric",
+      "lcsc": "C25277",
+      "layer": "B.Cu",
+      "x_mech": 22.5,
+      "y_mech": -24.5,
+      "rot": 0.0,
+      "body_w": 4.2,
+      "body_h": 2.0,
+      "height_mm": 0.6,
+      "nets": [
+        "DRV_AISEN",
+        "GND"
+      ]
+    },
+    {
+      "ref": "R10",
+      "value": "0.22R",
+      "footprint": "Resistor_SMD:R_1206_3216Metric",
+      "lcsc": "C25277",
+      "layer": "B.Cu",
+      "x_mech": 22.5,
+      "y_mech": -28.0,
+      "rot": 0.0,
+      "body_w": 4.2,
+      "body_h": 2.0,
+      "height_mm": 0.6,
+      "nets": [
+        "DRV_BISEN",
+        "GND"
+      ]
+    },
+    {
+      "ref": "C10",
+      "value": "10nF/16V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C57112",
+      "layer": "B.Cu",
+      "x_mech": 29.0,
+      "y_mech": -22.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "DRV_VCP",
+        "VBAT_PROT"
+      ]
+    },
+    {
+      "ref": "C11",
+      "value": "2.2uF/10V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C23630",
+      "layer": "B.Cu",
+      "x_mech": 29.0,
+      "y_mech": -25.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "DRV_VINT",
+        "GND"
+      ]
+    },
+    {
+      "ref": "R11",
+      "value": "30k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C23007",
+      "layer": "F.Cu",
+      "x_mech": -28.0,
+      "y_mech": 30.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "3V3",
+        "TPH_NTC_ADC"
+      ]
+    },
+    {
+      "ref": "C12",
+      "value": "100nF/16V",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "lcsc": "C14663",
+      "layer": "F.Cu",
+      "x_mech": -23.0,
+      "y_mech": 30.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "GND",
+        "TPH_NTC_ADC"
+      ]
+    },
+    {
+      "ref": "R12",
+      "value": "220R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C22962",
+      "layer": "F.Cu",
+      "x_mech": -17.0,
+      "y_mech": 30.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "3V3",
+        "PHE_LED_A"
+      ]
+    },
+    {
+      "ref": "R13",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25804",
+      "layer": "F.Cu",
+      "x_mech": -12.0,
+      "y_mech": 30.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "3V3",
+        "PAPER_OUT"
+      ]
+    },
+    {
+      "ref": "R14",
+      "value": "100k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25803",
+      "layer": "F.Cu",
+      "x_mech": -6.0,
+      "y_mech": 30.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "VBAT_ADC",
+        "VBAT_PROT"
+      ]
+    },
+    {
+      "ref": "R15",
+      "value": "100k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25803",
+      "layer": "F.Cu",
+      "x_mech": -1.0,
+      "y_mech": 30.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "GND",
+        "VBAT_ADC"
+      ]
+    },
+    {
+      "ref": "R16",
+      "value": "100k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25803",
+      "layer": "F.Cu",
+      "x_mech": 5.0,
+      "y_mech": 30.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "VH",
+        "VH_ADC"
+      ]
+    },
+    {
+      "ref": "R17",
+      "value": "33k 1%",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C23140",
+      "layer": "F.Cu",
+      "x_mech": 10.0,
+      "y_mech": 30.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "GND",
+        "VH_ADC"
+      ]
+    },
+    {
+      "ref": "R18",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25804",
+      "layer": "F.Cu",
+      "x_mech": 16.0,
+      "y_mech": 30.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "3V3",
+        "LID_SW"
+      ]
+    },
+    {
+      "ref": "R19",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25804",
+      "layer": "F.Cu",
+      "x_mech": 21.0,
+      "y_mech": 30.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "3V3",
+        "M_NFAULT"
+      ]
+    },
+    {
+      "ref": "R20",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "lcsc": "C25804",
+      "layer": "F.Cu",
+      "x_mech": 26.0,
+      "y_mech": 30.0,
+      "rot": 0.0,
+      "body_w": 2.4,
+      "body_h": 1.3,
+      "height_mm": 0.5,
+      "nets": [
+        "3V3",
+        "BTN_FEED_PWR"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+ "ok": true,
+ "errors": 0,
+ "warnings": 1,
+ "parts": [
+  {
+   "name": "puck_lid",
+   "size_mm": [
+    68.0,
+    67.98,
+    7.6
+   ],
+   "watertight": true,
+   "triangles": 19886,
+   "volume_cm3": 10.768,
+   "bodies": 1,
+   "fits_bed": true,
+   "wall_mm": {
+    "min": 1.35,
+    "p5": 2.45,
+    "median": 7.6,
+    "thin_share": 0.0
+   },
+   "overhang_mm2": 1139.3,
+   "bed_contact_mm2": 2189.0,
+   "overhang_z_mm": [
+    0.1,
+    1.2
+   ],
+   "issues": [
+    {
+     "level": "warn",
+     "msg": "1139.3 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+    }
+   ]
+  }
+ ],
+ "fit": []
+}

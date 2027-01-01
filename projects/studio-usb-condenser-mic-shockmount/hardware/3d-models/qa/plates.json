@@ -1,0 +1,93 @@
+{
+  "A_base_1": {
+    "objects": 2,
+    "triangles": 6048,
+    "max_xyz_delta_mm": 7.633828118969177e-06,
+    "bad_edges": 0,
+    "nonadjacent_triangle_hits": 0
+  },
+  "B_fork_1": {
+    "objects": 1,
+    "triangles": 8022,
+    "max_xyz_delta_mm": 7.633749987689953e-06,
+    "bad_edges": 0,
+    "nonadjacent_triangle_hits": 0
+  },
+  "C_suspension_1": {
+    "objects": 2,
+    "triangles": 8468,
+    "max_xyz_delta_mm": 7.685625007525232e-06,
+    "bad_edges": 0,
+    "nonadjacent_triangle_hits": 0
+  },
+  "D_elastomer_1": {
+    "objects": 7,
+    "triangles": 9216,
+    "max_xyz_delta_mm": 1.117851562071337e-05,
+    "bad_edges": 0,
+    "nonadjacent_triangle_hits": 0
+  },
+  "E_metal_1": {
+    "objects": 1,
+    "triangles": 2688,
+    "max_xyz_delta_mm": 7.63351562227399e-06,
+    "bad_edges": 0,
+    "nonadjacent_triangle_hits": 0
+  },
+  "F_trim_1": {
+    "objects": 1,
+    "triangles": 2304,
+    "max_xyz_delta_mm": 7.633671884832438e-06,
+    "bad_edges": 0,
+    "nonadjacent_triangle_hits": 0
+  },
+  "F_trim_2": {
+    "objects": 26,
+    "triangles": 23424,
+    "max_xyz_delta_mm": 1.5628359392394486e-05,
+    "bad_edges": 0,
+    "nonadjacent_triangle_hits": 0
+  },
+  "G_housing_1": {
+    "objects": 4,
+    "triangles": 19632,
+    "max_xyz_delta_mm": 7.634375009502037e-06,
+    "bad_edges": 0,
+    "nonadjacent_triangle_hits": 0
+  },
+  "H_carrier_1": {
+    "objects": 6,
+    "triangles": 3300,
+    "max_xyz_delta_mm": 7.920937491689983e-06,
+    "bad_edges": 0,
+    "nonadjacent_triangle_hits": 0
+  },
+  "J_grille_1": {
+    "objects": 1,
+    "triangles": 59760,
+    "max_xyz_delta_mm": 1.911718754854519e-06,
+    "bad_edges": 0,
+    "nonadjacent_triangle_hits": 0
+  },
+  "K_optics_1": {
+    "objects": 1,
+    "triangles": 2688,
+    "max_xyz_delta_mm": 1.9116406235752947e-06,
+    "bad_edges": 0,
+    "nonadjacent_triangle_hits": 0
+  },
+  "L_options_1": {
+    "objects": 2,
+    "triangles": 2336,
+    "max_xyz_delta_mm": 2.385976564767134e-06,
+    "bad_edges": 0,
+    "nonadjacent_triangle_hits": 0
+  },
+  "R_envelopes_1": {
+    "objects": 52,
+    "triangles": 43268,
+    "max_xyz_delta_mm": 1.4033046880967959e-05,
+    "bad_edges": 0,
+    "nonadjacent_triangle_hits": 0
+  }
+}

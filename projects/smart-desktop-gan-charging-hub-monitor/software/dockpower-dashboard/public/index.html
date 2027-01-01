@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DockPower 140 — 智能桌面 USB-C 功率分配与监控平台</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"><span></span><span></span></div>
+        <div>
+          <h1>DockPower 140</h1>
+          <p class="subtitle">4-Port USB-C PD 3.0 / PPS 功率分配与电池保护监控台</p>
+        </div>
+      </div>
+      <div class="topbar-meta">
+        <span class="pill" id="sourcePill" data-testid="source-pill">模拟演示 · 4 设备快充</span>
+        <span class="pill pill-mono" id="busPill" data-testid="bus-pill">SELV 26.0V</span>
+        <span class="pill" id="thermalStagePill" data-testid="thermal-stage-pill">热态 NORMAL</span>
+        <a class="btn btn-ghost" href="/api/export/csv" download="dockpower140-telemetry.csv">导出 CSV</a>
+      </div>
+    </header>
+
+    <section class="hero-grid">
+      <article class="card gauge-card">
+        <div class="card-head">
+          <span class="eyebrow">TOTAL OUTPUT POWER</span>
+          <span class="mono muted" id="budgetLabel" data-testid="budget-label">有效预算 140.0 W</span>
+        </div>
+        <div class="gauge-main">
+          <div class="gauge-value-wrap">
+            <span class="gauge-value" id="totalPowerVal" data-testid="total-power">0.0</span>
+            <span class="gauge-unit">W</span>
+          </div>
+          <div class="gauge-bar-track">
+            <div class="gauge-bar-fill" id="totalPowerBar"></div>
+            <div class="gauge-budget-marker" id="budgetMarker"></div>
+          </div>
+          <div class="gauge-substats">
+            <div><span class="label">NTC AB / CD</span><strong class="mono" id="tempReadout" data-testid="temp-readout">-- / -- °C</strong></div>
+            <div><span class="label">4010 静音风扇</span><strong class="mono" id="fanReadout" data-testid="fan-readout">-- % · -- RPM</strong></div>
+            <div><span class="label">母线输入</span><strong class="mono" id="vinReadout">-- V</strong></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card control-card">
+        <div class="card-head">
+          <span class="eyebrow">POWER ALLOCATION MODE</span>
+          <span class="muted">同步下发至 SW3518S / 拨轮模式</span>
+        </div>
+        <div class="mode-grid" id="modeButtons" role="group" aria-label="功率分配模式">
+          <button type="button" class="mode-btn" data-mode="ai_dynamic" data-testid="mode-ai_dynamic">
+            <strong>AI 动态平衡</strong>
+            <span>按实时负载借调余量 · 最高 140W</span>
+          </button>
+          <button type="button" class="mode-btn" data-mode="single_100w" data-testid="mode-single_100w">
+            <strong>单口优先 100W</strong>
+            <span>优先保障笔记本 20V/5A · 余量共享</span>
+          </button>
+          <button type="button" class="mode-btn" data-mode="night_quiet" data-testid="mode-night_quiet">
+            <strong>夜间静音限温</strong>
+            <span>总功 ≤65W · 风扇 ≤35% 低噪护电池</span>
+          </button>
+        </div>
+
+        <div class="sim-bar">
+          <span class="label">4 设备快充模拟演示</span>
+          <div class="sim-controls">
+            <button type="button" class="chip" data-preset="office_4dev" data-testid="preset-office_4dev">标准办公 108W</button>
+            <button type="button" class="chip" data-preset="peak_140w" data-testid="preset-peak_140w">满载 140W</button>
+            <button type="button" class="chip" data-preset="almost_full" data-testid="preset-almost_full">充满涓流演示</button>
+            <button type="button" class="chip" data-preset="thermal_stress" data-testid="preset-thermal_stress">高温降额压测</button>
+            <button type="button" class="chip chip-accent" id="speedToggleBtn" data-testid="speed-toggle">1× 速度</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section aria-label="4 口独立功率监控与限额控制">
+      <div class="section-head">
+        <h2>4 路独立 USB-C PD 端口监控与电池保护</h2>
+        <span class="muted">独立 SW3518S 同步降压 + 双 INA3221 10mΩ 实时采流</span>
+      </div>
+      <div class="ports-grid" id="portsGrid" data-testid="ports-grid"></div>
+    </section>
+
+    <section class="charts-grid">
+      <article class="card chart-card">
+        <div class="card-head">
+          <div>
+            <h3>实时 4 口功率曲线</h3>
+            <p class="muted">总输出与 C1–C4 分口瓦数 (W)，虚线为当前有效功率预算上限</p>
+          </div>
+          <div class="legend" id="powerLegend">
+            <span><i style="background:#38bdf8"></i>C1</span>
+            <span><i style="background:#f97316"></i>C2</span>
+            <span><i style="background:#10b981"></i>C3</span>
+            <span><i style="background:#a855f7"></i>C4</span>
+            <span><i style="background:#f8fafc"></i>总功率</span>
+          </div>
+        </div>
+        <div class="chart-wrap" id="powerChartWrap" data-testid="power-chart"></div>
+      </article>
+
+      <article class="card chart-card">
+        <div class="card-head">
+          <div>
+            <h3>热管理与 4010 风扇曲线</h3>
+            <p class="muted">双 NTC 温度 (°C) · 阶梯降额线 (65 / 75 / 85°C) · 风扇 PWM (%)</p>
+          </div>
+          <div class="legend">
+            <span><i style="background:#f97316"></i>NTC AB</span>
+            <span><i style="background:#fbbf24"></i>NTC CD</span>
+            <span><i style="background:#38bdf8"></i>风扇 PWM%</span>
+          </div>
+        </div>
+        <div class="chart-wrap" id="thermalChartWrap" data-testid="thermal-chart"></div>
+      </article>
+    </section>
+
+    <section class="bottom-grid">
+      <article class="card webhook-card">
+        <div class="card-head">
+          <h3>充满提醒与 Webhook 通知配置</h3>
+          <button type="button" class="btn btn-ghost" id="browserNotifyBtn">浏览器通知：开启</button>
+        </div>
+        <form id="webhookForm" class="webhook-form">
+          <label class="field">
+            <span>Webhook 接收地址 (HTTP / HTTPS JSON POST)</span>
+            <input type="url" id="webhookUrlInput" data-testid="webhook-url" placeholder="https://hooks.example.com/dockpower" />
+          </label>
+          <div class="form-row">
+            <label class="switch-row">
+              <input type="checkbox" id="webhookEnableInput" data-testid="webhook-enable" />
+              <span>启用 Webhook 推送（充满涓流 / 电池保护断电 / 过温降额）</span>
+            </label>
+            <div class="btn-group">
+              <button type="submit" class="btn btn-primary" data-testid="webhook-save">保存配置</button>
+              <button type="button" class="btn btn-outline" id="testWebhookBtn" data-testid="webhook-test">发送测试通知</button>
+            </div>
+          </div>
+          <p class="form-feedback" id="webhookFeedback" data-testid="webhook-feedback"></p>
+        </form>
+      </article>
+
+      <article class="card events-card">
+        <div class="card-head">
+          <h3>实时充电与保护事件流</h3>
+          <button type="button" class="btn btn-ghost" id="ackBtn" data-testid="ack-btn">全部已读</button>
+        </div>
+        <ul class="events-list" id="eventsList" data-testid="events-list">
+          <li class="event-empty">暂无告警事件，系统运行正常。</li>
+        </ul>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <span>DockPower 140 · Creative Guild Batch 3 #94 · MIT Open-Source Hardware &amp; Software</span>
+      <span>SELV 24–28V DC 隔离输入 · 单口最高 100W PD 3.0/PPS · 4 口合计 140W 动态分配</span>
+    </footer>
+  </div>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "project": "TrackCam AI", "project_number": 83, "batch": 3, "phase": 1, "revision": "1.0.0",
+  "slug": "pan-tilt-ai-tracking-webcam-gimbal", "category": "hybrid", "license": "MIT",
+  "units": {"length":"mm", "angle":"deg", "mass":"g", "glb":"m, Y up"},
+  "datum": {"origin":"pan axis on desktop", "x":"right", "y":"rear", "z":"up", "forward":[0,-1,0], "transform":"Rz(pan) after Rx(-tilt) about [0,0,78]"},
+  "envelope": {"base_diameter_mm":64, "total_height_mm":98, "configuration":"internal module, folded foot", "home_bounds_mm":[[-32,-32,0],[43.5,32,98]], "home_width_mm":75.5, "tilt_motor_end_x_mm":43.5, "recommended_clear_radius_without_cables_mm":46, "moving_max_height_mm":98, "foot_z_min_at_90deg_mm":-22.5, "fold_sweep_z_min_mm":-22.795},
+  "pan": {
+    "axis":[0,0,1], "point":[0,0,0], "limits_deg":[-140,140], "recommended_soft_limits_deg":[-138,138],
+    "drive":"20 mm square short stepper, NEMA 8 size class, bonded cage, current limited microstep driver", "motor_body_mm":[20,20,20], "motor_face_z":39, "motor_cavity_xy":[20.5,20.5], "pilot_max_d_h":[15,1.6], "output_d_l":[4,14],
+    "bearing":{"type":"608", "id_od_height":[8,22,7], "pocket_d":22.2,"z":[41.5,48.5]},
+    "sleeve_id_od_length":[4,8,11.5], "sleeve_z":[41.5,53], "hub_bore_d":8.15,
+    "stop":{"pin_d_l":[4,6],"pin_home_center_xy":[0,-26],"pin_z":[46,52],"groove_r":[23.55,28.45],"groove_floor_z":45.5,"zero_direction":"-Y"}, "deck_z":[49,54], "gap":0.5
+  },
+  "tilt": {
+    "axis":[-1,0,0], "point":[0,0,78], "tracking_limits_deg":[-30,60], "hard_limits_deg":[-90,60], "recommended_tracking_deg":[-30,58], "fork_inner_width":45, "cradle_width":44, "side_clearance":0.5,
+    "drive":"coaxial geared bipolar micro stepper, shaft to -X", "motor_body_d_l":[12,16], "motor_x":[24.7,40.7], "recess_d_depth":[12.5,5.8], "shaft_d_l":[3,6], "left_pivot_d_l":[3,12], "stop_pin_d_l":[2,12], "stop_home_yz":[8,78], "stop_track_r":8, "stop_track_width":2.8,
+    "privacy":{"angle_deg":-90, "action":"look down at rotating opaque pad, isolate tilt drive before inserting lock", "lock_pin_d_l":[2,12],"lock_hole_d":2.4,"lock_entry_xyz":[-30.5,-6,78],"axis":[1,0,0],"pad_d":28,"pad_top_z":55.1,"barrel_tip_gap":3.9,"validated_for":"nominal internal lens geometry only, optical blackout requires physical test"}
+  },
+  "quick_release": {
+    "joint_z":62.8, "magnets_per_face":2, "magnet_d_t":[6,2], "magnet_pocket_d_depth":[6.35,2.15], "magnet_xy":[[-9,0],[9,0]], "key_xy":[[-9,-6.2],[9,6.2]], "key_d_h":[3.1,1.6], "socket_d_depth":[3.6,1.85],
+    "module":{"family":["OV2640","OV5640"], "board_example_wh_t":[24,20,1.6], "board_front_y":-9.5,"board_center_xz":[0,78], "lens_bore_d":14.5,"barrel_d":13.8,"tip_y":-19,"cavity_inner_width":30.8,"cavity_y":[-9.5,9.6],"cavity_floor_z":67.2,"crown_inner_r":17.4,"rear_flex_slot_wh":[11,5],"rear_flex_slot_center_xz":[0,78],"trim_mass_block_xyz":[22,3,6],"trim_mass_center":[0,8.1,86]},
+    "usb":{"plate_xyz":[32,21,6.5],"seat_z":69.3,"strap_passage_yz":[10.8,1.5],"strap_path":"X", "validated_body_xyz":[30,20,24],"center_xyz":[0,0,81.3],"trial_mass_limit_g":25,"mass_limit_tested":false,"include_lens_in_body":true}
+  },
+  "base_pcb": {
+    "diameter_mm":54,"thickness_mm":1.6,"board_bottom_z":14,"board_top_z":15.6,"cavity_d":56.8,"motor_bottom_z":19,"under_motor_max_component_height_recommended":2.4,
+    "standoffs":{"count":3,"fastener":"M2.5 x 4 thread forming","PCD":45,"xy":[[0,-22.5],[19.4855716,11.25],[-19.4855716,11.25]],"od":6.5,"pilot_d":2,"pilot_depth":3.65,"board_hole_d":2.8,"top_z":14},
+    "usb_c":{"side":"rear +Y","opening_width_height":[13,6],"opening_xz_center":[0,17.5],"receptacle_example_xyz":[9.2,9,3.4],"receptacle_center_xyz":[0,26.5,17.3],"face_y":31,"protrusion_past_board":4},
+    "rear_wire_port":{"width_height":[9,5],"center_xz":[0,31.5],"path":"external service loop"}, "power_target":"5 V SELV with negotiated or advertised current limit, input protection and regulated motor phase currents"
+  },
+  "mount": {
+    "hinge":{"point":[0,14,4.5],"axis":[1,0,0],"range_deg":[0,90],"bore_d":3.45,"fastener":"M3 x 50, two 0.5 friction shims and low locknut"},"front_lip_back_y":-16,"monitor_seat_z":9,"trial_screen_thickness_mm":[10,24],"max_bare_jaw_mm":26,"rod_d_l_qty":[4,20,2],
+    "tripod":{"thread":"1/4\"-20 UNC", "pitch_mm":1.27,"axis":[0,0,1],"xy":[0,0],"flanged_insert_od_flange_d_h_l":[9.5,14,1.5,8],"bore_d":9.75,"counterbore_d_depth":[14.25,1.6],"max_stud_projection_mm":6,"fold_lock_xy":[[-8,-9],[8,-9]],"fold_lock_fastener":"2 x M2 x 10, remove before folding out"}
+  },
+  "verification":{"file":"checks/motion.json","type":"nominal rigid CAD envelopes, 1 degree separable sweep and geometric bounds", "physical_prototype":false,"unsupported":["cable motion","thermal and electrical performance","holding force","manufacturing tolerances","optical leak test","tracking software"]}
+}

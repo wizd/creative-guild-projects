@@ -1,0 +1,1791 @@
+{
+ "STL/A01_Dock": {
+  "size_mm": [
+   77.2,
+   77.2,
+   4.4
+  ],
+  "tris": 6192,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 18523.19185
+ },
+ "STL/A02_Terminal": {
+  "size_mm": [
+   21.6,
+   11.6,
+   4.08
+  ],
+  "tris": 1344,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 959.43121
+ },
+ "STL/A03_Header": {
+  "size_mm": [
+   25.4,
+   15.4,
+   3.4
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 1324.47337
+ },
+ "STL/A10_N52": {
+  "size_mm": [
+   8.0,
+   8.0,
+   2.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 100.2447
+ },
+ "STL/A11_N52": {
+  "size_mm": [
+   8.0,
+   8.0,
+   2.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 100.2447
+ },
+ "STL/A12_N52": {
+  "size_mm": [
+   8.0,
+   8.0,
+   2.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 100.2447
+ },
+ "STL/A13_N52": {
+  "size_mm": [
+   8.0,
+   8.0,
+   2.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 100.2447
+ },
+ "STL/A20_Index": {
+  "size_mm": [
+   3.0,
+   3.0,
+   5.0
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 35.05985
+ },
+ "STL/A21_Index": {
+  "size_mm": [
+   3.0,
+   3.0,
+   5.0
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 35.05985
+ },
+ "STL/A30_Clamp": {
+  "size_mm": [
+   3.26,
+   3.26,
+   1.2
+  ],
+  "tris": 768,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9.04612
+ },
+ "STL/A31_Clamp": {
+  "size_mm": [
+   3.26,
+   3.26,
+   1.2
+  ],
+  "tris": 768,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9.04612
+ },
+ "STL/A32_Clamp": {
+  "size_mm": [
+   3.26,
+   3.26,
+   1.2
+  ],
+  "tris": 768,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9.04612
+ },
+ "STL/A33_Clamp": {
+  "size_mm": [
+   3.26,
+   3.26,
+   1.2
+  ],
+  "tris": 768,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9.04612
+ },
+ "STL/A40_Pin": {
+  "size_mm": [
+   1.0,
+   1.0,
+   3.8
+  ],
+  "tris": 508,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2.95188
+ },
+ "STL/A41_Pin": {
+  "size_mm": [
+   1.0,
+   1.0,
+   3.8
+  ],
+  "tris": 508,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2.95188
+ },
+ "STL/A42_Pin": {
+  "size_mm": [
+   1.0,
+   1.0,
+   3.8
+  ],
+  "tris": 508,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2.95188
+ },
+ "STL/A43_Pin": {
+  "size_mm": [
+   1.0,
+   1.0,
+   3.8
+  ],
+  "tris": 508,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2.95188
+ },
+ "STL/B01_Tray": {
+  "size_mm": [
+   79.2,
+   79.2,
+   3.2
+  ],
+  "tris": 5404,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 14125.57588
+ },
+ "STL/B02_Breathing_collar": {
+  "size_mm": [
+   83.9,
+   83.9,
+   5.0
+  ],
+  "tris": 11596,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2843.49359
+ },
+ "STL/B03_Hall_pair": {
+  "size_mm": [
+   5.4,
+   1.93999,
+   0.65
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 6.74698
+ },
+ "STL/B04_Journal": {
+  "size_mm": [
+   76.50001,
+   76.50001,
+   12.2
+  ],
+  "tris": 2304,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 5013.30852
+ },
+ "STL/B05_Thrust_rear": {
+  "size_mm": [
+   83.7,
+   83.7,
+   0.5
+  ],
+  "tris": 2304,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 91.25598
+ },
+ "STL/B06_Thermal_fence": {
+  "size_mm": [
+   18.0,
+   11.1,
+   6.6
+  ],
+  "tris": 420,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 347.27282
+ },
+ "STL/B07_Sensor_island": {
+  "size_mm": [
+   12.0,
+   7.6,
+   1.0
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 90.70745
+ },
+ "STL/B08_RH": {
+  "size_mm": [
+   2.5,
+   2.5,
+   1.1
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 6.82618
+ },
+ "STL/B09_Insulator": {
+  "size_mm": [
+   17.0,
+   10.5,
+   0.3
+  ],
+  "tris": 140,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 53.51793
+ },
+ "STL/B10_Keeper": {
+  "size_mm": [
+   8.0,
+   8.0,
+   1.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 50.05993
+ },
+ "STL/B11_Keeper": {
+  "size_mm": [
+   8.0,
+   8.0,
+   1.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 50.05993
+ },
+ "STL/B12_Keeper": {
+  "size_mm": [
+   8.0,
+   8.0,
+   1.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 50.05993
+ },
+ "STL/B13_Keeper": {
+  "size_mm": [
+   8.0,
+   8.0,
+   1.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 50.05993
+ },
+ "STL/B20_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59625
+ },
+ "STL/B21_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59625
+ },
+ "STL/B22_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59623
+ },
+ "STL/B23_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59624
+ },
+ "STL/C01_PCB_72": {
+  "size_mm": [
+   72.00001,
+   72.00001,
+   1.6
+  ],
+  "tris": 4092,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 6511.84046
+ },
+ "STL/C02_Receptacle": {
+  "size_mm": [
+   13.0,
+   5.0,
+   6.35
+  ],
+  "tris": 1088,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 390.78434
+ },
+ "STL/C03_Panel_cradle": {
+  "size_mm": [
+   57.0,
+   55.8508,
+   6.8
+  ],
+  "tris": 1412,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 3612.76514
+ },
+ "STL/C04_Controller": {
+  "size_mm": [
+   18.0,
+   24.0,
+   3.2
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 1375.40188
+ },
+ "STL/C05_Optical_baffle": {
+  "size_mm": [
+   11.4,
+   4.6,
+   8.7
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 448.28978
+ },
+ "STL/C06_IPS": {
+  "size_mm": [
+   57.6,
+   57.6,
+   3.6
+  ],
+  "tris": 4092,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9376.88464
+ },
+ "STL/C10_IC": {
+  "size_mm": [
+   6.8,
+   9.0,
+   1.7
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 103.66478
+ },
+ "STL/C11_IC": {
+  "size_mm": [
+   6.8,
+   9.0,
+   1.7
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 103.66478
+ },
+ "STL/D01_Fluted_bezel": {
+  "size_mm": [
+   86.0,
+   86.0,
+   14.9
+  ],
+  "tris": 59904,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 13828.48823
+ },
+ "STL/D02_Encoder_96P": {
+  "size_mm": [
+   81.8,
+   81.8,
+   1.2
+  ],
+  "tris": 3072,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 542.84292
+ },
+ "STL/D03_Thrust_front": {
+  "size_mm": [
+   79.34,
+   79.34,
+   0.25
+  ],
+  "tris": 2304,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 52.39486
+ },
+ "STL/E01_Fascia": {
+  "size_mm": [
+   79.50001,
+   79.50001,
+   2.99
+  ],
+  "tris": 8764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 7226.2059
+ },
+ "STL/E02_IR_pass": {
+  "size_mm": [
+   10.34,
+   3.02,
+   2.95
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 86.13591
+ },
+ "STL/E03_Cover_glass": {
+  "size_mm": [
+   53.8,
+   53.8,
+   1.16
+  ],
+  "tris": 6140,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2634.99838
+ },
+ "STL/T01_86_trim": {
+  "size_mm": [
+   90.00001,
+   90.00001,
+   4.0
+  ],
+  "tris": 1112,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 30737.32546
+ },
+ "STL/T02_US_trim": {
+  "size_mm": [
+   78.0,
+   120.00001,
+   4.0
+  ],
+  "tris": 1896,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 35457.89729
+ },
+ "model.3mf/A01_Dock": {
+  "size_mm": [
+   77.2,
+   77.2,
+   4.4
+  ],
+  "tris": 6192,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 18523.19185
+ },
+ "model.3mf/A02_Terminal": {
+  "size_mm": [
+   21.6,
+   11.6,
+   4.08
+  ],
+  "tris": 1344,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 959.43121
+ },
+ "model.3mf/A03_Header": {
+  "size_mm": [
+   25.4,
+   15.4,
+   3.4
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 1324.47337
+ },
+ "model.3mf/A10_N52": {
+  "size_mm": [
+   8.0,
+   8.0,
+   2.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 100.2447
+ },
+ "model.3mf/A11_N52": {
+  "size_mm": [
+   8.0,
+   8.0,
+   2.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 100.2447
+ },
+ "model.3mf/A12_N52": {
+  "size_mm": [
+   8.0,
+   8.0,
+   2.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 100.2447
+ },
+ "model.3mf/A13_N52": {
+  "size_mm": [
+   8.0,
+   8.0,
+   2.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 100.2447
+ },
+ "model.3mf/A20_Index": {
+  "size_mm": [
+   3.0,
+   3.0,
+   5.0
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 35.05985
+ },
+ "model.3mf/A21_Index": {
+  "size_mm": [
+   3.0,
+   3.0,
+   5.0
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 35.05985
+ },
+ "model.3mf/A30_Clamp": {
+  "size_mm": [
+   3.26,
+   3.26,
+   1.2
+  ],
+  "tris": 768,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9.04612
+ },
+ "model.3mf/A31_Clamp": {
+  "size_mm": [
+   3.26,
+   3.26,
+   1.2
+  ],
+  "tris": 768,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9.04612
+ },
+ "model.3mf/A32_Clamp": {
+  "size_mm": [
+   3.26,
+   3.26,
+   1.2
+  ],
+  "tris": 768,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9.04612
+ },
+ "model.3mf/A33_Clamp": {
+  "size_mm": [
+   3.26,
+   3.26,
+   1.2
+  ],
+  "tris": 768,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9.04612
+ },
+ "model.3mf/A40_Pin": {
+  "size_mm": [
+   1.0,
+   1.0,
+   3.8
+  ],
+  "tris": 508,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2.95188
+ },
+ "model.3mf/A41_Pin": {
+  "size_mm": [
+   1.0,
+   1.0,
+   3.8
+  ],
+  "tris": 508,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2.95188
+ },
+ "model.3mf/A42_Pin": {
+  "size_mm": [
+   1.0,
+   1.0,
+   3.8
+  ],
+  "tris": 508,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2.95188
+ },
+ "model.3mf/A43_Pin": {
+  "size_mm": [
+   1.0,
+   1.0,
+   3.8
+  ],
+  "tris": 508,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2.95188
+ },
+ "model.3mf/B01_Tray": {
+  "size_mm": [
+   79.2,
+   79.2,
+   3.2
+  ],
+  "tris": 5404,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 14125.57588
+ },
+ "model.3mf/B02_Breathing_collar": {
+  "size_mm": [
+   83.9,
+   83.9,
+   5.0
+  ],
+  "tris": 11596,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2843.49359
+ },
+ "model.3mf/B03_Hall_pair": {
+  "size_mm": [
+   5.4,
+   1.94,
+   0.65
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 6.74698
+ },
+ "model.3mf/B04_Journal": {
+  "size_mm": [
+   76.50001,
+   76.50001,
+   12.2
+  ],
+  "tris": 2304,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 5013.30852
+ },
+ "model.3mf/B05_Thrust_rear": {
+  "size_mm": [
+   83.7,
+   83.7,
+   0.5
+  ],
+  "tris": 2304,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 91.25598
+ },
+ "model.3mf/B06_Thermal_fence": {
+  "size_mm": [
+   18.0,
+   11.1,
+   6.6
+  ],
+  "tris": 420,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 347.27282
+ },
+ "model.3mf/B07_Sensor_island": {
+  "size_mm": [
+   12.0,
+   7.6,
+   1.0
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 90.70745
+ },
+ "model.3mf/B08_RH": {
+  "size_mm": [
+   2.5,
+   2.5,
+   1.1
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 6.82618
+ },
+ "model.3mf/B09_Insulator": {
+  "size_mm": [
+   17.0,
+   10.5,
+   0.3
+  ],
+  "tris": 140,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 53.51793
+ },
+ "model.3mf/B10_Keeper": {
+  "size_mm": [
+   8.0,
+   8.0,
+   1.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 50.05993
+ },
+ "model.3mf/B11_Keeper": {
+  "size_mm": [
+   8.0,
+   8.0,
+   1.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 50.05993
+ },
+ "model.3mf/B12_Keeper": {
+  "size_mm": [
+   8.0,
+   8.0,
+   1.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 50.05993
+ },
+ "model.3mf/B13_Keeper": {
+  "size_mm": [
+   8.0,
+   8.0,
+   1.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 50.05993
+ },
+ "model.3mf/B20_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59625
+ },
+ "model.3mf/B21_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59625
+ },
+ "model.3mf/B22_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59623
+ },
+ "model.3mf/B23_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59624
+ },
+ "model.3mf/C01_PCB_72": {
+  "size_mm": [
+   72.0,
+   72.0,
+   1.6
+  ],
+  "tris": 4092,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 6511.84046
+ },
+ "model.3mf/C02_Receptacle": {
+  "size_mm": [
+   13.0,
+   5.0,
+   6.35
+  ],
+  "tris": 1088,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 390.78434
+ },
+ "model.3mf/C03_Panel_cradle": {
+  "size_mm": [
+   57.0,
+   55.85079,
+   6.8
+  ],
+  "tris": 1412,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 3612.76514
+ },
+ "model.3mf/C04_Controller": {
+  "size_mm": [
+   18.0,
+   24.0,
+   3.2
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 1375.40188
+ },
+ "model.3mf/C05_Optical_baffle": {
+  "size_mm": [
+   11.4,
+   4.6,
+   8.7
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 448.28978
+ },
+ "model.3mf/C06_IPS": {
+  "size_mm": [
+   57.6,
+   57.6,
+   3.6
+  ],
+  "tris": 4092,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9376.88464
+ },
+ "model.3mf/C10_IC": {
+  "size_mm": [
+   6.8,
+   9.0,
+   1.7
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 103.66478
+ },
+ "model.3mf/C11_IC": {
+  "size_mm": [
+   6.8,
+   9.0,
+   1.7
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 103.66478
+ },
+ "model.3mf/D01_Fluted_bezel": {
+  "size_mm": [
+   86.0,
+   86.0,
+   14.9
+  ],
+  "tris": 59904,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 13828.48823
+ },
+ "model.3mf/D02_Encoder_96P": {
+  "size_mm": [
+   81.80001,
+   81.80001,
+   1.2
+  ],
+  "tris": 3072,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 542.84292
+ },
+ "model.3mf/D03_Thrust_front": {
+  "size_mm": [
+   79.34,
+   79.34,
+   0.25
+  ],
+  "tris": 2304,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 52.39486
+ },
+ "model.3mf/E01_Fascia": {
+  "size_mm": [
+   79.5,
+   79.5,
+   2.99
+  ],
+  "tris": 8764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 7226.2059
+ },
+ "model.3mf/E02_IR_pass": {
+  "size_mm": [
+   10.34,
+   3.02,
+   2.95
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 86.13591
+ },
+ "model.3mf/E03_Cover_glass": {
+  "size_mm": [
+   53.8,
+   53.8,
+   1.16
+  ],
+  "tris": 6140,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2634.99838
+ },
+ "model.3mf": {
+  "count": 48,
+  "tris": 143568,
+  "size_mm": [
+   86.0,
+   86.0,
+   28.0
+  ]
+ },
+ "prototype.3mf/A01_Dock": {
+  "size_mm": [
+   77.2,
+   77.2,
+   4.4
+  ],
+  "tris": 6192,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 18523.19197
+ },
+ "prototype.3mf/B01_Tray": {
+  "size_mm": [
+   79.2,
+   79.2,
+   3.2
+  ],
+  "tris": 5404,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 14125.57696
+ },
+ "prototype.3mf/B02_Breathing_collar": {
+  "size_mm": [
+   83.9,
+   83.9,
+   5.0
+  ],
+  "tris": 11596,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2843.4933
+ },
+ "prototype.3mf/B04_Journal": {
+  "size_mm": [
+   76.50001,
+   76.50001,
+   12.2
+  ],
+  "tris": 2304,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 5013.30861
+ },
+ "prototype.3mf/D01_Fluted_bezel": {
+  "size_mm": [
+   86.0,
+   86.0,
+   14.9
+  ],
+  "tris": 59904,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 13828.48836
+ },
+ "prototype.3mf/E01_Fascia": {
+  "size_mm": [
+   79.5,
+   79.5,
+   2.99
+  ],
+  "tris": 8764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 7226.20563
+ },
+ "prototype.3mf/C03_Panel_cradle": {
+  "size_mm": [
+   57.0,
+   55.8508,
+   6.8
+  ],
+  "tris": 1412,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 3612.76295
+ },
+ "prototype.3mf/B06_Thermal_fence": {
+  "size_mm": [
+   18.0,
+   11.1,
+   6.6
+  ],
+  "tris": 420,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 347.27159
+ },
+ "prototype.3mf/C05_Optical_baffle": {
+  "size_mm": [
+   11.4,
+   4.6,
+   8.7
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 448.29
+ },
+ "prototype.3mf/B20_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59655
+ },
+ "prototype.3mf/B21_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59647
+ },
+ "prototype.3mf/B22_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59651
+ },
+ "prototype.3mf/B23_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59654
+ },
+ "prototype.3mf": {
+  "count": 13,
+  "tris": 99624,
+  "size_mm": [
+   268.55,
+   258.4,
+   14.9
+  ]
+ },
+ "model.stl": {
+  "size_mm": [
+   268.55001,
+   258.40001,
+   14.9
+  ],
+  "tris": 99624,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 66486.97527
+ },
+ "GLB/A01_Dock": {
+  "size_mm": [
+   77.2,
+   77.2,
+   4.4
+  ],
+  "tris": 6192,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 18523.19356
+ },
+ "GLB/A02_Terminal": {
+  "size_mm": [
+   21.6,
+   11.6,
+   4.08
+  ],
+  "tris": 1344,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 959.43134
+ },
+ "GLB/A03_Header": {
+  "size_mm": [
+   25.4,
+   15.4,
+   3.4
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 1324.47296
+ },
+ "GLB/A10_N52": {
+  "size_mm": [
+   8.0,
+   8.0,
+   2.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 100.24473
+ },
+ "GLB/A11_N52": {
+  "size_mm": [
+   8.0,
+   8.0,
+   2.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 100.24473
+ },
+ "GLB/A12_N52": {
+  "size_mm": [
+   8.0,
+   8.0,
+   2.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 100.24473
+ },
+ "GLB/A13_N52": {
+  "size_mm": [
+   8.0,
+   8.0,
+   2.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 100.24473
+ },
+ "GLB/A20_Index": {
+  "size_mm": [
+   3.0,
+   3.0,
+   5.0
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 35.05985
+ },
+ "GLB/A21_Index": {
+  "size_mm": [
+   3.0,
+   3.0,
+   5.0
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 35.05984
+ },
+ "GLB/A30_Clamp": {
+  "size_mm": [
+   3.26,
+   3.26,
+   1.2
+  ],
+  "tris": 768,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9.04612
+ },
+ "GLB/A31_Clamp": {
+  "size_mm": [
+   3.26,
+   3.26,
+   1.2
+  ],
+  "tris": 768,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9.04612
+ },
+ "GLB/A32_Clamp": {
+  "size_mm": [
+   3.26,
+   3.26,
+   1.2
+  ],
+  "tris": 768,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9.04612
+ },
+ "GLB/A33_Clamp": {
+  "size_mm": [
+   3.26,
+   3.26,
+   1.2
+  ],
+  "tris": 768,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9.04612
+ },
+ "GLB/A40_Pin": {
+  "size_mm": [
+   1.0,
+   1.0,
+   3.8
+  ],
+  "tris": 508,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2.95188
+ },
+ "GLB/A41_Pin": {
+  "size_mm": [
+   1.0,
+   1.0,
+   3.8
+  ],
+  "tris": 508,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2.95188
+ },
+ "GLB/A42_Pin": {
+  "size_mm": [
+   1.0,
+   1.0,
+   3.8
+  ],
+  "tris": 508,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2.95188
+ },
+ "GLB/A43_Pin": {
+  "size_mm": [
+   1.0,
+   1.0,
+   3.8
+  ],
+  "tris": 508,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2.95188
+ },
+ "GLB/B01_Tray": {
+  "size_mm": [
+   79.2,
+   79.2,
+   3.2
+  ],
+  "tris": 5404,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 14125.57378
+ },
+ "GLB/B02_Breathing_collar": {
+  "size_mm": [
+   83.9,
+   83.9,
+   5.0
+  ],
+  "tris": 11596,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2843.49338
+ },
+ "GLB/B03_Hall_pair": {
+  "size_mm": [
+   5.4,
+   1.94,
+   0.65
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 6.74698
+ },
+ "GLB/B04_Journal": {
+  "size_mm": [
+   76.50001,
+   76.50001,
+   12.2
+  ],
+  "tris": 2304,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 5013.30844
+ },
+ "GLB/B05_Thrust_rear": {
+  "size_mm": [
+   83.7,
+   83.7,
+   0.5
+  ],
+  "tris": 2304,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 91.25601
+ },
+ "GLB/B06_Thermal_fence": {
+  "size_mm": [
+   18.0,
+   11.1,
+   6.6
+  ],
+  "tris": 420,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 347.27286
+ },
+ "GLB/B07_Sensor_island": {
+  "size_mm": [
+   12.0,
+   7.6,
+   1.0
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 90.70745
+ },
+ "GLB/B08_RH": {
+  "size_mm": [
+   2.5,
+   2.5,
+   1.1
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 6.82618
+ },
+ "GLB/B09_Insulator": {
+  "size_mm": [
+   17.0,
+   10.5,
+   0.3
+  ],
+  "tris": 140,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 53.51793
+ },
+ "GLB/B10_Keeper": {
+  "size_mm": [
+   8.0,
+   8.0,
+   1.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 50.05991
+ },
+ "GLB/B11_Keeper": {
+  "size_mm": [
+   8.0,
+   8.0,
+   1.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 50.05991
+ },
+ "GLB/B12_Keeper": {
+  "size_mm": [
+   8.0,
+   8.0,
+   1.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 50.05991
+ },
+ "GLB/B13_Keeper": {
+  "size_mm": [
+   8.0,
+   8.0,
+   1.0
+  ],
+  "tris": 1020,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 50.05991
+ },
+ "GLB/B20_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59625
+ },
+ "GLB/B21_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59625
+ },
+ "GLB/B22_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59624
+ },
+ "GLB/B23_Spacer": {
+  "size_mm": [
+   4.9,
+   4.9,
+   6.9
+  ],
+  "tris": 764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 129.59623
+ },
+ "GLB/C01_PCB_72": {
+  "size_mm": [
+   72.0,
+   72.0,
+   1.6
+  ],
+  "tris": 4092,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 6511.84119
+ },
+ "GLB/C02_Receptacle": {
+  "size_mm": [
+   13.0,
+   5.0,
+   6.35
+  ],
+  "tris": 1088,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 390.7843
+ },
+ "GLB/C03_Panel_cradle": {
+  "size_mm": [
+   57.0,
+   55.85079,
+   6.8
+  ],
+  "tris": 1412,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 3612.76518
+ },
+ "GLB/C04_Controller": {
+  "size_mm": [
+   18.0,
+   24.0,
+   3.2
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 1375.40191
+ },
+ "GLB/C05_Optical_baffle": {
+  "size_mm": [
+   11.4,
+   4.6,
+   8.7
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 448.28992
+ },
+ "GLB/C06_IPS": {
+  "size_mm": [
+   57.6,
+   57.6,
+   3.6
+  ],
+  "tris": 4092,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 9376.88462
+ },
+ "GLB/C10_IC": {
+  "size_mm": [
+   6.8,
+   9.0,
+   1.7
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 103.66478
+ },
+ "GLB/C11_IC": {
+  "size_mm": [
+   6.8,
+   9.0,
+   1.7
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 103.66478
+ },
+ "GLB/D01_Fluted_bezel": {
+  "size_mm": [
+   86.0,
+   86.0,
+   14.9
+  ],
+  "tris": 59904,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 13828.48746
+ },
+ "GLB/D02_Encoder_96P": {
+  "size_mm": [
+   81.80001,
+   81.80001,
+   1.2
+  ],
+  "tris": 3072,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 542.84286
+ },
+ "GLB/D03_Thrust_front": {
+  "size_mm": [
+   79.34,
+   79.34,
+   0.25
+  ],
+  "tris": 2304,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 52.39484
+ },
+ "GLB/E01_Fascia": {
+  "size_mm": [
+   79.5,
+   79.5,
+   2.99
+  ],
+  "tris": 8764,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 7226.20561
+ },
+ "GLB/E02_IR_pass": {
+  "size_mm": [
+   10.34,
+   3.02,
+   2.95
+  ],
+  "tris": 572,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 86.13594
+ },
+ "GLB/E03_Cover_glass": {
+  "size_mm": [
+   53.8,
+   53.8,
+   1.16
+  ],
+  "tris": 6140,
+  "nonmanifold": 0,
+  "self_intersections": 0,
+  "signed_volume_mm3": 2634.99833
+ },
+ "model.glb": {
+  "count": 48,
+  "materials": 11,
+  "images": 1,
+  "size_mm": [
+   86.0,
+   86.0,
+   28.0
+  ],
+  "tris": 143568
+ }
+}

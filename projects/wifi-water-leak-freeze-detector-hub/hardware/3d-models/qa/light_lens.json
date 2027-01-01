@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "errors": 0,
+ "warnings": 0,
+ "parts": [
+  {
+   "name": "light_lens",
+   "size_mm": [
+    39.0,
+    38.99,
+    4.05
+   ],
+   "watertight": true,
+   "triangles": 9572,
+   "volume_cm3": 3.199,
+   "bodies": 1,
+   "fits_bed": true,
+   "wall_mm": {
+    "min": 1.8,
+    "p5": 3.06,
+    "median": 22.63,
+    "thin_share": 0.0
+   },
+   "overhang_mm2": 0.0,
+   "bed_contact_mm2": 1194.1,
+   "issues": []
+  }
+ ],
+ "fit": []
+}

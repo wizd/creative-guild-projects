@@ -1,0 +1,475 @@
+import type { DeckPage, KeyConfig, PresetActionItem, StreamKeyProfile } from '../types';
+
+export const BUILTIN_ICONS: Array<{ id: string; label: string; svgPath: string }> = [
+  {
+    id: 'record',
+    label: 'REC',
+    svgPath: 'M36 16a20 20 0 1 0 0 40 20 20 0 0 0 0-40Zm0 10a10 10 0 1 1 0 20 10 10 0 0 1 0-20Z',
+  },
+  {
+    id: 'mic',
+    label: 'MIC',
+    svgPath: 'M36 14a8 8 0 0 0-8 8v14a8 8 0 1 0 16 0V22a8 8 0 0 0-8-8Zm-14 20a14 14 0 0 0 28 0h-4a10 10 0 0 1-20 0h-4Zm12 16v8h4v-8h-4Z',
+  },
+  {
+    id: 'camera',
+    label: 'CAM',
+    svgPath: 'M14 24a4 4 0 0 1 4-4h24a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4V24Zm34 6 12-7v26l-12-7V30Z',
+  },
+  {
+    id: 'layers',
+    label: 'SCENE',
+    svgPath: 'M36 14 12 26l24 12 24-12-24-12Zm-18 20-6 3 24 12 24-12-6-3-18 9-18-9Zm0 10-6 3 24 12 24-12-6-3-18 9-18-9Z',
+  },
+  {
+    id: 'music',
+    label: 'BGM',
+    svgPath: 'M28 46a7 7 0 1 1-4-6.3V20l26-6v25a7 7 0 1 1-4-6.3V20.5l-18 4.2V46Z',
+  },
+  {
+    id: 'next',
+    label: 'NEXT',
+    svgPath: 'M18 18v36l24-18-24-18Zm28 0h6v36h-6V18Z',
+  },
+  {
+    id: 'folder',
+    label: 'FOLDER',
+    svgPath: 'M14 20a4 4 0 0 1 4-4h12l5 6h19a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4V20Z',
+  },
+  {
+    id: 'back',
+    label: 'BACK',
+    svgPath: 'M32 18 14 36l18 18 4-4-11-11h33v-6H25l11-11-4-4Z',
+  },
+  {
+    id: 'webhook',
+    label: 'HOOK',
+    svgPath: 'M36 14a9 9 0 0 1 6 15.7l-3-3a5 5 0 1 0-6 0l-9 15.6a9 9 0 1 1-4-2l10-17.2A9 9 0 0 1 36 14Zm15 24a9 9 0 1 1-8.5 12H28v-4h14.5a9 9 0 0 1 8.5-8Z',
+  },
+  {
+    id: 'bolt',
+    label: 'MACRO',
+    svgPath: 'M40 12 18 39h15l-3 21 24-28H39l1-20Z',
+  },
+];
+
+export const EMOJI_SWATCHES = ['🔴', '🎙️', '📹', '🎬', '🎵', '⏭️', '📁', '⚡', '🔊', '🔇', '💡', '🚀', '💬', '🖥️', '🎮', '☕'];
+
+export function createKey(partial: Partial<KeyConfig> & { id: string }): KeyConfig {
+  return {
+    title: 'New Key',
+    visual: {
+      iconType: 'svg',
+      iconValue: 'bolt',
+      label: 'KEY',
+      bgStart: '#181e2c',
+      bgEnd: '#0f131d',
+      accentColor: '#38bdf8',
+      showLabel: true,
+    },
+    actionType: 'hotkey',
+    hotkey: { ctrl: true, shift: false, alt: false, meta: false, key: 'F13' },
+    mediaCommand: 'play_pause',
+    obs: { command: 'SetCurrentProgramScene', target: 'Main Camera' },
+    webhook: { method: 'POST', url: 'https://example.invalid/webhook/stream-event', body: '{"event":"live"}' },
+    targetFolderId: 'obs-scenes',
+    macroSteps: [
+      { hotkey: 'Ctrl+Shift+S', delayMs: 40 },
+      { hotkey: 'Enter', delayMs: 20 },
+    ],
+    ...partial,
+  };
+}
+
+export function createDefaultProfile(): StreamKeyProfile {
+  const homePage1: DeckPage = {
+    id: 'home-p1',
+    name: 'Live Main',
+    keys: [
+      createKey({
+        id: 'k-rec',
+        title: 'OBS Record',
+        visual: {
+          iconType: 'svg',
+          iconValue: 'record',
+          label: 'REC',
+          bgStart: '#2a1219',
+          bgEnd: '#140b10',
+          accentColor: '#fb4d5e',
+          showLabel: true,
+        },
+        actionType: 'obs',
+        obs: { command: 'ToggleRecord', target: 'OBS Recording' },
+      }),
+      createKey({
+        id: 'k-mic',
+        title: 'Mic Mute',
+        visual: {
+          iconType: 'svg',
+          iconValue: 'mic',
+          label: 'MIC',
+          bgStart: '#0d262b',
+          bgEnd: '#091519',
+          accentColor: '#2dd4bf',
+          showLabel: true,
+        },
+        actionType: 'hotkey',
+        hotkey: { ctrl: true, shift: true, alt: false, meta: false, key: 'M' },
+      }),
+      createKey({
+        id: 'k-cam',
+        title: 'Main Cam',
+        visual: {
+          iconType: 'svg',
+          iconValue: 'camera',
+          label: 'CAM',
+          bgStart: '#102138',
+          bgEnd: '#0a1220',
+          accentColor: '#60a5fa',
+          showLabel: true,
+        },
+        actionType: 'obs',
+        obs: { command: 'SetCurrentProgramScene', target: 'Main Camera' },
+      }),
+      createKey({
+        id: 'k-scenes',
+        title: 'OBS Folder',
+        visual: {
+          iconType: 'svg',
+          iconValue: 'layers',
+          label: 'SCENES',
+          bgStart: '#211536',
+          bgEnd: '#110c1e',
+          accentColor: '#c084fc',
+          showLabel: true,
+        },
+        actionType: 'folder',
+        targetFolderId: 'obs-scenes',
+      }),
+      createKey({
+        id: 'k-bgm',
+        title: 'BGM Play',
+        visual: {
+          iconType: 'svg',
+          iconValue: 'music',
+          label: 'BGM',
+          bgStart: '#2e210e',
+          bgEnd: '#171109',
+          accentColor: '#fbbf24',
+          showLabel: true,
+        },
+        actionType: 'media',
+        mediaCommand: 'play_pause',
+      }),
+      createKey({
+        id: 'k-next',
+        title: 'Next Track',
+        visual: {
+          iconType: 'svg',
+          iconValue: 'next',
+          label: 'NEXT',
+          bgStart: '#0e2b1d',
+          bgEnd: '#091711',
+          accentColor: '#4ade80',
+          showLabel: true,
+        },
+        actionType: 'media',
+        mediaCommand: 'next_track',
+      }),
+    ],
+  };
+
+  const homePage2: DeckPage = {
+    id: 'home-p2',
+    name: 'Creator Macros',
+    keys: [
+      createKey({
+        id: 'k-hook',
+        title: 'Desk Light',
+        visual: {
+          iconType: 'svg',
+          iconValue: 'webhook',
+          label: 'LIGHT',
+          bgStart: '#2b1b0e',
+          bgEnd: '#150f0a',
+          accentColor: '#fb923c',
+          showLabel: true,
+        },
+        actionType: 'webhook',
+        webhook: {
+          method: 'POST',
+          url: 'http://127.0.0.1:8123/api/webhook/studio_keylight',
+          body: '{"scene":"on_air","brightness":85}',
+        },
+      }),
+      createKey({
+        id: 'k-clip',
+        title: 'Save Clip',
+        visual: {
+          iconType: 'svg',
+          iconValue: 'bolt',
+          label: 'CLIP',
+          bgStart: '#112536',
+          bgEnd: '#0b141e',
+          accentColor: '#38bdf8',
+          showLabel: true,
+        },
+        actionType: 'hotkey',
+        hotkey: { ctrl: false, shift: false, alt: true, meta: false, key: 'F10' },
+      }),
+      createKey({
+        id: 'k-vol-up',
+        title: 'Volume +',
+        visual: {
+          iconType: 'emoji',
+          iconValue: '🔊',
+          label: 'VOL +',
+          bgStart: '#14262b',
+          bgEnd: '#0b1518',
+          accentColor: '#22d3ee',
+          showLabel: true,
+        },
+        actionType: 'media',
+        mediaCommand: 'vol_up',
+      }),
+      createKey({
+        id: 'k-vol-dn',
+        title: 'Volume -',
+        visual: {
+          iconType: 'emoji',
+          iconValue: '🔇',
+          label: 'MUTE',
+          bgStart: '#2a151c',
+          bgEnd: '#140c10',
+          accentColor: '#f43f5e',
+          showLabel: true,
+        },
+        actionType: 'media',
+        mediaCommand: 'mute',
+      }),
+      createKey({
+        id: 'k-macro',
+        title: 'BRB Macro',
+        visual: {
+          iconType: 'emoji',
+          iconValue: '☕',
+          label: 'BRB',
+          bgStart: '#241b32',
+          bgEnd: '#120e1b',
+          accentColor: '#a78bfa',
+          showLabel: true,
+        },
+        actionType: 'macro',
+        macroSteps: [
+          { hotkey: 'Ctrl+Shift+M', delayMs: 30 },
+          { hotkey: 'Ctrl+Alt+B', delayMs: 50 },
+        ],
+      }),
+      createKey({
+        id: 'k-go-obs',
+        title: 'OBS Subdeck',
+        visual: {
+          iconType: 'svg',
+          iconValue: 'folder',
+          label: 'OBS DIR',
+          bgStart: '#16253a',
+          bgEnd: '#0c1320',
+          accentColor: '#818cf8',
+          showLabel: true,
+        },
+        actionType: 'folder',
+        targetFolderId: 'obs-scenes',
+      }),
+    ],
+  };
+
+  const obsFolderPage: DeckPage = {
+    id: 'obs-p1',
+    name: 'OBS Scenes',
+    keys: [
+      createKey({
+        id: 'k-back',
+        title: 'Back Home',
+        visual: {
+          iconType: 'svg',
+          iconValue: 'back',
+          label: 'BACK',
+          bgStart: '#2c1912',
+          bgEnd: '#170f0c',
+          accentColor: '#ff7849',
+          showLabel: true,
+        },
+        actionType: 'back',
+      }),
+      createKey({
+        id: 'k-obs-intro',
+        title: 'Starting Soon',
+        visual: {
+          iconType: 'emoji',
+          iconValue: '🚀',
+          label: 'INTRO',
+          bgStart: '#1b1736',
+          bgEnd: '#0f0d1f',
+          accentColor: '#a855f7',
+          showLabel: true,
+        },
+        actionType: 'obs',
+        obs: { command: 'SetCurrentProgramScene', target: 'Starting Soon' },
+      }),
+      createKey({
+        id: 'k-obs-screen',
+        title: 'Code & Screen',
+        visual: {
+          iconType: 'emoji',
+          iconValue: '🖥️',
+          label: 'SCREEN',
+          bgStart: '#0e2436',
+          bgEnd: '#091420',
+          accentColor: '#38bdf8',
+          showLabel: true,
+        },
+        actionType: 'obs',
+        obs: { command: 'SetCurrentProgramScene', target: 'Desktop Share' },
+      }),
+      createKey({
+        id: 'k-obs-stream',
+        title: 'Go Live',
+        visual: {
+          iconType: 'svg',
+          iconValue: 'record',
+          label: 'LIVE',
+          bgStart: '#2e1018',
+          bgEnd: '#16090e',
+          accentColor: '#ef4444',
+          showLabel: true,
+        },
+        actionType: 'obs',
+        obs: { command: 'ToggleStream', target: 'RTMP Stream' },
+      }),
+      createKey({
+        id: 'k-obs-studio',
+        title: 'Studio Mode',
+        visual: {
+          iconType: 'svg',
+          iconValue: 'layers',
+          label: 'STUDIO',
+          bgStart: '#0e2926',
+          bgEnd: '#091615',
+          accentColor: '#14b8a6',
+          showLabel: true,
+        },
+        actionType: 'obs',
+        obs: { command: 'SetStudioModeEnabled', target: 'Studio Preview' },
+      }),
+      createKey({
+        id: 'k-obs-chat',
+        title: 'Chat Overlay',
+        visual: {
+          iconType: 'emoji',
+          iconValue: '💬',
+          label: 'CHAT',
+          bgStart: '#26200f',
+          bgEnd: '#151209',
+          accentColor: '#f59e0b',
+          showLabel: true,
+        },
+        actionType: 'obs',
+        obs: { command: 'SetCurrentProgramScene', target: 'Just Chatting' },
+      }),
+    ],
+  };
+
+  return {
+    schemaVersion: 2,
+    project: 'open-lcd-key-stream-deck',
+    name: 'StreamKey Creator Default',
+    brightness: 85,
+    displayOption: 'ips_3_5',
+    obsWsUrl: 'ws://127.0.0.1:4455',
+    folders: [
+      { id: 'home', name: 'Home', pages: [homePage1, homePage2] },
+      { id: 'obs-scenes', name: 'OBS Scenes', pages: [obsFolderPage] },
+    ],
+  };
+}
+
+export const PRESET_ACTIONS: PresetActionItem[] = [
+  {
+    id: 'preset-obs-rec',
+    category: 'stream',
+    nameZh: 'OBS 录制开关',
+    nameEn: 'OBS Toggle Record',
+    config: createKey({
+      id: 'tmp',
+      title: 'OBS Record',
+      visual: { iconType: 'svg', iconValue: 'record', label: 'REC', bgStart: '#2a1219', bgEnd: '#140b10', accentColor: '#fb4d5e', showLabel: true },
+      actionType: 'obs',
+      obs: { command: 'ToggleRecord', target: 'OBS Recording' },
+    }),
+  },
+  {
+    id: 'preset-obs-scene',
+    category: 'stream',
+    nameZh: 'OBS 切主镜头',
+    nameEn: 'OBS Main Camera',
+    config: createKey({
+      id: 'tmp',
+      title: 'Main Cam',
+      visual: { iconType: 'svg', iconValue: 'camera', label: 'CAM', bgStart: '#102138', bgEnd: '#0a1220', accentColor: '#60a5fa', showLabel: true },
+      actionType: 'obs',
+      obs: { command: 'SetCurrentProgramScene', target: 'Main Camera' },
+    }),
+  },
+  {
+    id: 'preset-mic-mute',
+    category: 'audio',
+    nameZh: '一键闭麦 (Ctrl+Shift+M)',
+    nameEn: 'Mic Mute Hotkey',
+    config: createKey({
+      id: 'tmp',
+      title: 'Mic Mute',
+      visual: { iconType: 'svg', iconValue: 'mic', label: 'MIC', bgStart: '#0d262b', bgEnd: '#091519', accentColor: '#2dd4bf', showLabel: true },
+      actionType: 'hotkey',
+      hotkey: { ctrl: true, shift: true, alt: false, meta: false, key: 'M' },
+    }),
+  },
+  {
+    id: 'preset-media-play',
+    category: 'audio',
+    nameZh: '媒体播放/暂停',
+    nameEn: 'Media Play/Pause',
+    config: createKey({
+      id: 'tmp',
+      title: 'Play / Pause',
+      visual: { iconType: 'svg', iconValue: 'music', label: 'BGM', bgStart: '#2e210e', bgEnd: '#171109', accentColor: '#fbbf24', showLabel: true },
+      actionType: 'media',
+      mediaCommand: 'play_pause',
+    }),
+  },
+  {
+    id: 'preset-webhook',
+    category: 'system',
+    nameZh: 'Webhook 灯光联动',
+    nameEn: 'Webhook Trigger',
+    config: createKey({
+      id: 'tmp',
+      title: 'Webhook',
+      visual: { iconType: 'svg', iconValue: 'webhook', label: 'HOOK', bgStart: '#2b1b0e', bgEnd: '#150f0a', accentColor: '#fb923c', showLabel: true },
+      actionType: 'webhook',
+      webhook: { method: 'POST', url: 'http://127.0.0.1:8123/api/webhook/on_air', body: '{"on":true}' },
+    }),
+  },
+  {
+    id: 'preset-folder',
+    category: 'folder',
+    nameZh: '子文件夹入口',
+    nameEn: 'Nested Folder',
+    config: createKey({
+      id: 'tmp',
+      title: 'OBS Folder',
+      visual: { iconType: 'svg', iconValue: 'folder', label: 'FOLDER', bgStart: '#211536', bgEnd: '#110c1e', accentColor: '#c084fc', showLabel: true },
+      actionType: 'folder',
+      targetFolderId: 'obs-scenes',
+    }),
+  },
+];

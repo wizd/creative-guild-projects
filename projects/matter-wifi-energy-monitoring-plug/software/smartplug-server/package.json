@@ -1,0 +1,19 @@
+{
+  "name": "smartplug-meter-server",
+  "version": "2.0.0",
+  "description": "Self-hosted 4-channel DC/USB-PD energy monitoring dashboard, TOU tariff estimator, Cron scheduler & rule engine (SmartPlug Meter #89)",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node --no-warnings=ExperimentalWarning dist/server.js",
+    "test:unit": "node --no-warnings=ExperimentalWarning --test tests/unit.test.mjs",
+    "test:api": "node --no-warnings=ExperimentalWarning --test tests/api.test.mjs",
+    "test": "node --no-warnings=ExperimentalWarning --test tests/unit.test.mjs tests/api.test.mjs",
+    "test:e2e": "node tests/e2e/dashboard.spec.mjs"
+  }
+}

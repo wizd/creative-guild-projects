@@ -1,0 +1,13 @@
+G04 SmartPlug Meter v2.0 - Bottom Silkscreen*
+%TF.FileFunction,Legend,Bot*%
+%FSLAX46Y46*%
+%MOMM*%
+%LPD*%
+%ADD10C,0.250000*%
+%ADD11C,1.500000*%
+%ADD12C,2.500000*%
+%ADD13R,1.200000X1.200000*%
+%ADD14C,1.800000*%
+%ADD15C,0.150000*%
+D15*
+M02*

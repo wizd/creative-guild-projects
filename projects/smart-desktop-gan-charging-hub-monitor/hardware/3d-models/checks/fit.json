@@ -1,0 +1,372 @@
+{
+  "solid_count": 29,
+  "all_pairs": 406,
+  "extent_mm": [
+    124.0,
+    82.0,
+    44.0
+  ],
+  "overlaps": 0,
+  "pairs_within_1mm": [
+    {
+      "pair": [
+        "hood",
+        "tray"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "hood",
+        "fascia"
+      ],
+      "gap_mm": 0.2,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "hood",
+        "dial"
+      ],
+      "gap_mm": 0.55,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "hood",
+        "M3_head_1"
+      ],
+      "gap_mm": 0.15,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "hood",
+        "M3_head_3"
+      ],
+      "gap_mm": 0.15,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "hood",
+        "Main_PCB"
+      ],
+      "gap_mm": 0.22474,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "hood",
+        "IPS"
+      ],
+      "gap_mm": 0.4,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "hood",
+        "IO_PCB"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "hood",
+        "USB_1"
+      ],
+      "gap_mm": 0.925,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "hood",
+        "Lightpipe_1"
+      ],
+      "gap_mm": 1.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "hood",
+        "USB_4"
+      ],
+      "gap_mm": 0.925,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "hood",
+        "Lightpipe_4"
+      ],
+      "gap_mm": 1.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "hood",
+        "Fan_4010"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "hood",
+        "XT60_inboard"
+      ],
+      "gap_mm": 0.3,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "hood",
+        "DC_blank"
+      ],
+      "gap_mm": 0.25,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "hood",
+        "Encoder"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "tray",
+        "Main_PCB"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "tray",
+        "Al_spreader"
+      ],
+      "gap_mm": 0.15,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "tray",
+        "Fan_4010"
+      ],
+      "gap_mm": 0.4,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "fascia",
+        "IPS"
+      ],
+      "gap_mm": 0.18,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "fascia",
+        "Lens"
+      ],
+      "gap_mm": 0.25,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "fascia",
+        "USB_1"
+      ],
+      "gap_mm": 0.325,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "fascia",
+        "Lightpipe_1"
+      ],
+      "gap_mm": 0.2,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "fascia",
+        "USB_2"
+      ],
+      "gap_mm": 0.325,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "fascia",
+        "Lightpipe_2"
+      ],
+      "gap_mm": 0.2,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "fascia",
+        "USB_3"
+      ],
+      "gap_mm": 0.325,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "fascia",
+        "Lightpipe_3"
+      ],
+      "gap_mm": 0.2,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "fascia",
+        "USB_4"
+      ],
+      "gap_mm": 0.325,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "fascia",
+        "Lightpipe_4"
+      ],
+      "gap_mm": 0.2,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "dial",
+        "Encoder"
+      ],
+      "gap_mm": 0.125,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "M3_head_1",
+        "Main_PCB"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "M3_head_2",
+        "Main_PCB"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "M3_head_3",
+        "Main_PCB"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "M3_head_4",
+        "Main_PCB"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "Main_PCB",
+        "Al_spreader"
+      ],
+      "gap_mm": 0.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "Main_PCB",
+        "Fan_4010"
+      ],
+      "gap_mm": 0.4,
+      "overlap_mm3": 0.0
+    },
+    {
+      "pair": [
+        "IPS",
+        "Lens"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "IO_PCB",
+        "USB_1"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "IO_PCB",
+        "USB_2"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "IO_PCB",
+        "USB_3"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "IO_PCB",
+        "USB_4"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "USB_1",
+        "Tongue_1"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "USB_2",
+        "Tongue_2"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "USB_3",
+        "Tongue_3"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    },
+    {
+      "pair": [
+        "USB_4",
+        "Tongue_4"
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 0
+    }
+  ]
+}

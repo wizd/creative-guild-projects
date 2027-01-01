@@ -1,0 +1,1088 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-71890117/work/build",
+ "params": {
+  "width": 132.0,
+  "depth": 92.0,
+  "height": 48.0,
+  "tilt": 40.0,
+  "run": 53.6,
+  "toe": -26.0,
+  "corner": 8.0,
+  "wall": 2.4,
+  "sole": 0.6,
+  "seam": 4.6,
+  "foot_x": 44.0,
+  "foot_y": 35.0,
+  "foot_d": 12.0,
+  "foot_t": 1.6,
+  "foot_play": 0.3,
+  "mask_w": 94.0,
+  "mask_h": 49.6,
+  "mask_r": 5.0,
+  "mask_t": 1.4,
+  "tape": 0.18,
+  "key": 22.0,
+  "key_r": 3.5,
+  "pitch_x": 25.0,
+  "pitch_s": 24.8,
+  "cap_gap": 0.25,
+  "rise": 2.55,
+  "relief": 0.25,
+  "page_x": 24.0,
+  "page_y": -36.0,
+  "page_w": 24.0,
+  "page_h": 9.0,
+  "page_r": 4.4,
+  "page_gap": 0.25,
+  "page_t": 1.8,
+  "page_sink": 0.9,
+  "pcb_w": 114.0,
+  "pcb_h": 74.0,
+  "pcb_t": 1.2,
+  "pcb_y": 5.0,
+  "mount_dx": 106.0,
+  "mount_dy": 66.0,
+  "seat": 6.8,
+  "pcb_hole": 2.9,
+  "boss_d": 8.0,
+  "melt": 3.5,
+  "melt_depth": 4.1,
+  "rail_x": 61.65,
+  "rail_y": 30.0,
+  "rail_d": 8.1,
+  "lid_hole": 2.9,
+  "head": 5.8,
+  "counter": 1.8,
+  "ballast_w": 80.0,
+  "ballast_h": 38.0,
+  "ballast_t": 2.0,
+  "ballast_gap": 0.4,
+  "pocket": 2.3,
+  "usb_z": 10.0,
+  "port_w": 16.4,
+  "port_h": 7.0,
+  "port_r": 1.65,
+  "recess": 1.1,
+  "flare": 0.65,
+  "vent_count": 15,
+  "vent_pitch": 5.5,
+  "vent_width": 2.6,
+  "vent_y": 30.0,
+  "vent_max": 16.0,
+  "vent_min": 9.0,
+  "vent_r": 1.25,
+  "screen_w": 86.0,
+  "screen_h": 55.0,
+  "screen_t": 3.2,
+  "bond": 0.3,
+  "service": 0.4,
+  "module_w": 22.0,
+  "module_h": 23.0,
+  "module_t": 3.2,
+  "edge": 0.8,
+  "soft": 1.5,
+  "fold": 3.0,
+  "arrow_stroke": 1.3,
+  "arrow_depth": 0.45,
+  "arrow_span": 2.3,
+  "status_d": 2.3,
+  "status_depth": 0.55,
+  "status_pitch": 5.0,
+  "rim": 0.35
+ },
+ "parts": {
+  "hood": {
+   "stl": "parts/hood.stl",
+   "step": "parts/hood.step",
+   "color": "#DFDDD2"
+  },
+  "tray": {
+   "stl": "parts/tray.stl",
+   "step": "parts/tray.step",
+   "color": "#202937"
+  },
+  "bezel": {
+   "stl": "parts/bezel.stl",
+   "step": "parts/bezel.step",
+   "color": "#202937"
+  },
+  "lens_1": {
+   "stl": "parts/lens_1.stl",
+   "step": "parts/lens_1.step",
+   "color": "#44798C"
+  },
+  "lens_2": {
+   "stl": "parts/lens_2.stl",
+   "step": "parts/lens_2.step",
+   "color": "#44798C"
+  },
+  "lens_3": {
+   "stl": "parts/lens_3.stl",
+   "step": "parts/lens_3.step",
+   "color": "#44798C"
+  },
+  "lens_4": {
+   "stl": "parts/lens_4.stl",
+   "step": "parts/lens_4.step",
+   "color": "#44798C"
+  },
+  "lens_5": {
+   "stl": "parts/lens_5.stl",
+   "step": "parts/lens_5.step",
+   "color": "#44798C"
+  },
+  "lens_6": {
+   "stl": "parts/lens_6.stl",
+   "step": "parts/lens_6.step",
+   "color": "#44798C"
+  },
+  "page_L": {
+   "stl": "parts/page_L.stl",
+   "step": "parts/page_L.step",
+   "color": "#E7683D"
+  },
+  "foot_1": {
+   "stl": "parts/foot_1.stl",
+   "step": "parts/foot_1.step",
+   "color": "#202937"
+  },
+  "foot_2": {
+   "stl": "parts/foot_2.stl",
+   "step": "parts/foot_2.step",
+   "color": "#202937"
+  },
+  "page_R": {
+   "stl": "parts/page_R.stl",
+   "step": "parts/page_R.step",
+   "color": "#E7683D"
+  },
+  "foot_3": {
+   "stl": "parts/foot_3.stl",
+   "step": "parts/foot_3.step",
+   "color": "#202937"
+  },
+  "foot_4": {
+   "stl": "parts/foot_4.stl",
+   "step": "parts/foot_4.step",
+   "color": "#202937"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 2,
+  "parts": [
+   {
+    "name": "hood",
+    "size_mm": [
+     132.0,
+     43.4,
+     92.0
+    ],
+    "watertight": true,
+    "triangles": 32324,
+    "volume_cm3": 52.447,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.06,
+     "p5": 2.38,
+     "median": 2.4,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 2329.7,
+    "bed_contact_mm2": 4768.6,
+    "overhang_z_mm": [
+     0.0,
+     89.6
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "2329.7 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "tray",
+    "size_mm": [
+     132.0,
+     92.0,
+     6.2
+    ],
+    "watertight": true,
+    "triangles": 11796,
+    "volume_cm3": 40.52,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.16,
+     "p5": 5.35,
+     "median": 28.47,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 590.6,
+    "bed_contact_mm2": 11139.4,
+    "overhang_z_mm": [
+     0.5,
+     1.8
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "590.6 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "bezel",
+    "size_mm": [
+     94.0,
+     49.6,
+     1.4
+    ],
+    "watertight": true,
+    "triangles": 12164,
+    "volume_cm3": 2.482,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.87,
+     "p5": 1.4,
+     "median": 6.21,
+     "thin_share": 0.005
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 1800.1,
+    "issues": []
+   },
+   {
+    "name": "lens_1",
+    "size_mm": [
+     21.5,
+     21.5,
+     4.95
+    ],
+    "watertight": true,
+    "triangles": 9236,
+    "volume_cm3": 2.231,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 4.71,
+     "p5": 4.95,
+     "median": 4.95,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 8.5,
+    "bed_contact_mm2": 437.2,
+    "issues": []
+   },
+   {
+    "name": "lens_2",
+    "size_mm": [
+     21.5,
+     21.5,
+     4.95
+    ],
+    "watertight": true,
+    "triangles": 9236,
+    "volume_cm3": 2.231,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 4.69,
+     "p5": 4.95,
+     "median": 4.95,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 6.4,
+    "bed_contact_mm2": 437.2,
+    "issues": []
+   },
+   {
+    "name": "lens_3",
+    "size_mm": [
+     21.5,
+     21.5,
+     4.95
+    ],
+    "watertight": true,
+    "triangles": 9236,
+    "volume_cm3": 2.231,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 4.69,
+     "p5": 4.95,
+     "median": 4.95,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 8.5,
+    "bed_contact_mm2": 437.2,
+    "issues": []
+   },
+   {
+    "name": "lens_4",
+    "size_mm": [
+     21.5,
+     21.5,
+     4.95
+    ],
+    "watertight": true,
+    "triangles": 9236,
+    "volume_cm3": 2.231,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 4.68,
+     "p5": 4.95,
+     "median": 4.95,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 4.2,
+    "bed_contact_mm2": 437.2,
+    "issues": []
+   },
+   {
+    "name": "lens_5",
+    "size_mm": [
+     21.5,
+     21.5,
+     4.95
+    ],
+    "watertight": true,
+    "triangles": 9236,
+    "volume_cm3": 2.231,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 4.68,
+     "p5": 4.95,
+     "median": 4.95,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 437.2,
+    "issues": []
+   },
+   {
+    "name": "lens_6",
+    "size_mm": [
+     21.5,
+     21.5,
+     4.95
+    ],
+    "watertight": true,
+    "triangles": 9236,
+    "volume_cm3": 2.231,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 4.68,
+     "p5": 4.95,
+     "median": 4.95,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 6.4,
+    "bed_contact_mm2": 437.2,
+    "issues": []
+   },
+   {
+    "name": "page_L",
+    "size_mm": [
+     24.0,
+     9.0,
+     1.8
+    ],
+    "watertight": true,
+    "triangles": 8996,
+    "volume_cm3": 0.348,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.08,
+     "p5": 2.26,
+     "median": 7.96,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 199.4,
+    "issues": []
+   },
+   {
+    "name": "foot_1",
+    "size_mm": [
+     12.0,
+     12.0,
+     1.6
+    ],
+    "watertight": true,
+    "triangles": 500,
+    "volume_cm3": 0.181,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 3.03,
+     "median": 9.64,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 113.1,
+    "issues": []
+   },
+   {
+    "name": "foot_2",
+    "size_mm": [
+     12.0,
+     12.0,
+     1.6
+    ],
+    "watertight": true,
+    "triangles": 500,
+    "volume_cm3": 0.181,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 3.1,
+     "median": 9.45,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 113.1,
+    "issues": []
+   },
+   {
+    "name": "page_R",
+    "size_mm": [
+     24.0,
+     9.0,
+     1.8
+    ],
+    "watertight": true,
+    "triangles": 8996,
+    "volume_cm3": 0.348,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.08,
+     "p5": 2.23,
+     "median": 7.96,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 199.4,
+    "issues": []
+   },
+   {
+    "name": "foot_3",
+    "size_mm": [
+     12.0,
+     12.0,
+     1.6
+    ],
+    "watertight": true,
+    "triangles": 500,
+    "volume_cm3": 0.181,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 3.03,
+     "median": 9.64,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 113.1,
+    "issues": []
+   },
+   {
+    "name": "foot_4",
+    "size_mm": [
+     12.0,
+     12.0,
+     1.6
+    ],
+    "watertight": true,
+    "triangles": 500,
+    "volume_cm3": 0.181,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.6,
+     "p5": 3.1,
+     "median": 9.45,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 113.1,
+    "issues": []
+   }
+  ],
+  "fit": [
+   {
+    "a": "hood",
+    "b": "tray",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     60.4,
+     28.7,
+     4.6
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "hood",
+    "b": "bezel",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.18,
+    "closest_at": [
+     11.4,
+     -1.3,
+     34.3
+    ]
+   },
+   {
+    "a": "hood",
+    "b": "lens_1",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.5,
+    "closest_at": [
+     -16.6,
+     -4.1,
+     31.0
+    ]
+   },
+   {
+    "a": "hood",
+    "b": "lens_2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.5,
+    "closest_at": [
+     -11.2,
+     -2.2,
+     33.5
+    ]
+   },
+   {
+    "a": "hood",
+    "b": "lens_3",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.5,
+    "closest_at": [
+     13.8,
+     -1.4,
+     33.0
+    ]
+   },
+   {
+    "a": "hood",
+    "b": "lens_4",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.5,
+    "closest_at": [
+     -13.9,
+     -21.4,
+     17.2
+    ]
+   },
+   {
+    "a": "hood",
+    "b": "lens_5",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.5,
+    "closest_at": [
+     11.1,
+     -7.7,
+     27.4
+    ]
+   },
+   {
+    "a": "hood",
+    "b": "lens_6",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.5,
+    "closest_at": [
+     35.3,
+     -22.6,
+     16.4
+    ]
+   },
+   {
+    "a": "hood",
+    "b": "page_L",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -15.0,
+     -36.0,
+     12.6
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "hood",
+    "b": "foot_1",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.315,
+    "closest_at": [
+     -46.2,
+     -43.8,
+     4.6
+    ]
+   },
+   {
+    "a": "hood",
+    "b": "foot_2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.266,
+    "closest_at": [
+     -45.4,
+     43.9,
+     4.6
+    ]
+   },
+   {
+    "a": "hood",
+    "b": "page_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     18.4,
+     -36.5,
+     12.6
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "hood",
+    "b": "foot_3",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.103,
+    "closest_at": [
+     43.4,
+     -43.6,
+     4.8
+    ]
+   },
+   {
+    "a": "hood",
+    "b": "foot_4",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.533,
+    "closest_at": [
+     40.3,
+     43.6,
+     4.6
+    ]
+   },
+   {
+    "a": "tray",
+    "b": "bezel",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.354,
+    "closest_at": [
+     -49.5,
+     -27.0,
+     6.8
+    ]
+   },
+   {
+    "a": "tray",
+    "b": "lens_4",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 9.583,
+    "closest_at": [
+     -24.4,
+     -21.6,
+     4.6
+    ]
+   },
+   {
+    "a": "tray",
+    "b": "lens_5",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 9.584,
+    "closest_at": [
+     -3.8,
+     -21.7,
+     4.6
+    ]
+   },
+   {
+    "a": "tray",
+    "b": "lens_6",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 9.583,
+    "closest_at": [
+     21.5,
+     -21.5,
+     4.6
+    ]
+   },
+   {
+    "a": "tray",
+    "b": "page_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.047,
+    "closest_at": [
+     -23.0,
+     -39.0,
+     4.6
+    ]
+   },
+   {
+    "a": "tray",
+    "b": "foot_1",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -41.9,
+     -31.2,
+     1.6
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "tray",
+    "b": "foot_2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -41.5,
+     39.2,
+     1.6
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "tray",
+    "b": "page_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.047,
+    "closest_at": [
+     13.9,
+     -37.4,
+     4.6
+    ]
+   },
+   {
+    "a": "tray",
+    "b": "foot_3",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     43.3,
+     -40.4,
+     1.6
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "tray",
+    "b": "foot_4",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     47.3,
+     30.9,
+     1.6
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "bezel",
+    "b": "lens_1",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     -35.9,
+     9.8,
+     44.9
+    ]
+   },
+   {
+    "a": "bezel",
+    "b": "lens_2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     -8.7,
+     -4.5,
+     32.1
+    ]
+   },
+   {
+    "a": "bezel",
+    "b": "lens_3",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     34.1,
+     11.8,
+     46.0
+    ]
+   },
+   {
+    "a": "bezel",
+    "b": "lens_4",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     -35.5,
+     -8.2,
+     29.2
+    ]
+   },
+   {
+    "a": "bezel",
+    "b": "lens_5",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     -11.0,
+     -9.4,
+     28.3
+    ]
+   },
+   {
+    "a": "bezel",
+    "b": "lens_6",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     35.9,
+     -21.6,
+     17.8
+    ]
+   },
+   {
+    "a": "bezel",
+    "b": "page_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.677,
+    "closest_at": [
+     -30.9,
+     -25.1,
+     15.8
+    ]
+   },
+   {
+    "a": "bezel",
+    "b": "page_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.669,
+    "closest_at": [
+     19.9,
+     -25.1,
+     15.7
+    ]
+   },
+   {
+    "a": "lens_1",
+    "b": "lens_2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.5,
+    "closest_at": [
+     -14.2,
+     4.0,
+     39.4
+    ]
+   },
+   {
+    "a": "lens_1",
+    "b": "lens_4",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.3,
+    "closest_at": [
+     -30.8,
+     -4.8,
+     32.6
+    ]
+   },
+   {
+    "a": "lens_1",
+    "b": "lens_5",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.502,
+    "closest_at": [
+     -15.2,
+     -2.9,
+     31.8
+    ]
+   },
+   {
+    "a": "lens_2",
+    "b": "lens_3",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.5,
+    "closest_at": [
+     10.8,
+     4.0,
+     39.4
+    ]
+   },
+   {
+    "a": "lens_2",
+    "b": "lens_4",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.502,
+    "closest_at": [
+     -9.8,
+     -4.4,
+     33.6
+    ]
+   },
+   {
+    "a": "lens_2",
+    "b": "lens_5",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.3,
+    "closest_at": [
+     -5.8,
+     -4.8,
+     32.6
+    ]
+   },
+   {
+    "a": "lens_2",
+    "b": "lens_6",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.502,
+    "closest_at": [
+     9.8,
+     -2.9,
+     31.8
+    ]
+   },
+   {
+    "a": "lens_3",
+    "b": "lens_5",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.502,
+    "closest_at": [
+     15.2,
+     -4.4,
+     33.6
+    ]
+   },
+   {
+    "a": "lens_3",
+    "b": "lens_6",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.3,
+    "closest_at": [
+     19.2,
+     -4.8,
+     32.6
+    ]
+   },
+   {
+    "a": "lens_4",
+    "b": "lens_5",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.5,
+    "closest_at": [
+     -14.2,
+     -15.0,
+     23.4
+    ]
+   },
+   {
+    "a": "lens_4",
+    "b": "page_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.913,
+    "closest_at": [
+     -17.7,
+     -24.4,
+     17.4
+    ]
+   },
+   {
+    "a": "lens_5",
+    "b": "lens_6",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.5,
+    "closest_at": [
+     10.8,
+     -15.0,
+     23.4
+    ]
+   },
+   {
+    "a": "lens_5",
+    "b": "page_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.249,
+    "closest_at": [
+     -9.3,
+     -24.1,
+     17.9
+    ]
+   },
+   {
+    "a": "lens_5",
+    "b": "page_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.237,
+    "closest_at": [
+     9.0,
+     -24.1,
+     17.6
+    ]
+   },
+   {
+    "a": "lens_6",
+    "b": "page_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.913,
+    "closest_at": [
+     30.3,
+     -24.4,
+     17.4
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

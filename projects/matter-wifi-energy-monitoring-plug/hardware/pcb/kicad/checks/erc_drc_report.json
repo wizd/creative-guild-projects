@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "verifier": "python-structural-erc-drc-mech-v2 (kicad-cli not installed in sandbox)",
+  "board_size_mm": [
+    144.0,
+    46.0
+  ],
+  "layers": 4,
+  "summary": {
+    "erc_errors": 0,
+    "drc_errors": 0,
+    "mechanical_alignment_errors": 0,
+    "fab_package_errors": 0,
+    "total_components": 67,
+    "total_nets": 67,
+    "total_routed_segments": 211,
+    "jlcpcb_bom_refs": 63,
+    "jlcpcb_cpl_smd_refs": 46
+  },
+  "errors": {
+    "erc": [],
+    "drc": [],
+    "mechanical": [],
+    "fab": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "erc_errors": 0,
+  "drc_errors": 0,
+  "cam_errors": 0,
+  "erc_stats": {
+    "unique_nets": 74,
+    "total_pin_connections": 273
+  },
+  "drc_stats": {
+    "total_footprints": 78,
+    "populated_smd": 72,
+    "mounting_holes": 6,
+    "max_switch_alignment_err_mm": 1e-05,
+    "trace_segments": 39,
+    "min_trace_width_mm": 0.2,
+    "vias": 24
+  },
+  "cam_stats": {
+    "gerber_files": 11,
+    "drill_files": 2,
+    "bom_designators": 72,
+    "cpl_designators": 72
+  },
+  "errors": []
+}

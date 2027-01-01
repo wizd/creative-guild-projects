@@ -1,0 +1,14 @@
+G04 HaloThermostat halothermostat-backplate Rev B (Legend,Bot)*
+%FSLAX46Y46*%
+%MOMM*%
+%TF.GenerationSoftware,CreativeGuild,HaloThermostatGen,1.0*%
+%TF.FileFunction,Legend,Bot*%
+%LPD*%
+%ADD10C,0.150000*%
+D10*
+X89500000Y71400000D02*
+X110500000Y71400000D01*
+X110500000Y80600000D01*
+X89500000Y80600000D01*
+X89500000Y71400000D01*
+M02*

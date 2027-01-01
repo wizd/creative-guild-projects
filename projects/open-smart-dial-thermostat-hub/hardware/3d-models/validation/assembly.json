@@ -1,0 +1,1172 @@
+{
+ "ok": true,
+ "pass": true,
+ "errors": [],
+ "warnings": [
+  "hidden back-to-back faces: D01_Fluted_bezel<->D02_Encoder_96P (4608 pairs) - delete to save tris",
+  "hidden back-to-back faces: B05_Thrust_rear<->D01_Fluted_bezel (4032 pairs) - delete to save tris",
+  "hidden back-to-back faces: D03_Thrust_front<->D01_Fluted_bezel (3744 pairs) - delete to save tris",
+  "hidden back-to-back faces: C06_IPS<->E01_Fascia (2323 pairs) - delete to save tris",
+  "hidden back-to-back faces: A01_Dock<->B01_Tray (2292 pairs) - delete to save tris",
+  "hidden back-to-back faces: B04_Journal<->E01_Fascia (1552 pairs) - delete to save tris",
+  "hidden back-to-back faces: B01_Tray<->B02_Breathing_collar (1014 pairs) - delete to save tris",
+  "hidden back-to-back faces: C03_Panel_cradle<->C06_IPS (767 pairs) - delete to save tris",
+  "hidden back-to-back faces: B02_Breathing_collar<->B05_Thrust_rear (608 pairs) - delete to save tris",
+  "hidden back-to-back faces: B02_Breathing_collar<->B04_Journal (607 pairs) - delete to save tris",
+  "hidden back-to-back faces: C06_IPS<->E03_Cover_glass (455 pairs) - delete to save tris",
+  "hidden back-to-back faces: C01_PCB_72<->C03_Panel_cradle (435 pairs) - delete to save tris",
+  "hidden back-to-back faces: A12_N52<->B12_Keeper (221 pairs) - delete to save tris",
+  "hidden back-to-back faces: A11_N52<->B11_Keeper (221 pairs) - delete to save tris",
+  "hidden back-to-back faces: A13_N52<->B13_Keeper (218 pairs) - delete to save tris",
+  "hidden back-to-back faces: A10_N52<->B10_Keeper (218 pairs) - delete to save tris",
+  "hidden back-to-back faces: C05_Optical_baffle<->E01_Fascia (163 pairs) - delete to save tris",
+  "hidden back-to-back faces: A01_Dock<->A03_Header (98 pairs) - delete to save tris",
+  "hidden back-to-back faces: B01_Tray<->B20_Spacer (82 pairs) - delete to save tris",
+  "hidden back-to-back faces: B01_Tray<->B22_Spacer (76 pairs) - delete to save tris",
+  "asset lowest point z=-43.0 (not resting on ground plane z=0)"
+ ],
+ "ground_z": -43.0,
+ "zfighting": [],
+ "floating": [],
+ "back_to_back": [
+  {
+   "where": "D01_Fluted_bezel<->D02_Encoder_96P",
+   "tri_pairs": 4608
+  },
+  {
+   "where": "B05_Thrust_rear<->D01_Fluted_bezel",
+   "tri_pairs": 4032
+  },
+  {
+   "where": "D03_Thrust_front<->D01_Fluted_bezel",
+   "tri_pairs": 3744
+  },
+  {
+   "where": "C06_IPS<->E01_Fascia",
+   "tri_pairs": 2323
+  },
+  {
+   "where": "A01_Dock<->B01_Tray",
+   "tri_pairs": 2292
+  },
+  {
+   "where": "B04_Journal<->E01_Fascia",
+   "tri_pairs": 1552
+  },
+  {
+   "where": "B01_Tray<->B02_Breathing_collar",
+   "tri_pairs": 1014
+  },
+  {
+   "where": "C03_Panel_cradle<->C06_IPS",
+   "tri_pairs": 767
+  },
+  {
+   "where": "B02_Breathing_collar<->B05_Thrust_rear",
+   "tri_pairs": 608
+  },
+  {
+   "where": "B02_Breathing_collar<->B04_Journal",
+   "tri_pairs": 607
+  },
+  {
+   "where": "C06_IPS<->E03_Cover_glass",
+   "tri_pairs": 455
+  },
+  {
+   "where": "C01_PCB_72<->C03_Panel_cradle",
+   "tri_pairs": 435
+  },
+  {
+   "where": "A12_N52<->B12_Keeper",
+   "tri_pairs": 221
+  },
+  {
+   "where": "A11_N52<->B11_Keeper",
+   "tri_pairs": 221
+  },
+  {
+   "where": "A13_N52<->B13_Keeper",
+   "tri_pairs": 218
+  },
+  {
+   "where": "A10_N52<->B10_Keeper",
+   "tri_pairs": 218
+  },
+  {
+   "where": "C05_Optical_baffle<->E01_Fascia",
+   "tri_pairs": 163
+  },
+  {
+   "where": "A01_Dock<->A03_Header",
+   "tri_pairs": 98
+  },
+  {
+   "where": "B01_Tray<->B20_Spacer",
+   "tri_pairs": 82
+  },
+  {
+   "where": "B01_Tray<->B22_Spacer",
+   "tri_pairs": 76
+  }
+ ],
+ "enclosed": [],
+ "objects": {
+  "A01_Dock": {
+   "verts": 3092,
+   "faces": 6192,
+   "tris": 6192,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A10_N52": {
+   "verts": 512,
+   "faces": 1020,
+   "tris": 1020,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A11_N52": {
+   "verts": 512,
+   "faces": 1020,
+   "tris": 1020,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A12_N52": {
+   "verts": 512,
+   "faces": 1020,
+   "tris": 1020,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A13_N52": {
+   "verts": 512,
+   "faces": 1020,
+   "tris": 1020,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A20_Index": {
+   "verts": 384,
+   "faces": 764,
+   "tris": 764,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A21_Index": {
+   "verts": 384,
+   "faces": 764,
+   "tris": 764,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A02_Terminal": {
+   "verts": 674,
+   "faces": 1344,
+   "tris": 1344,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A03_Header": {
+   "verts": 288,
+   "faces": 572,
+   "tris": 572,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A30_Clamp": {
+   "verts": 386,
+   "faces": 768,
+   "tris": 768,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A31_Clamp": {
+   "verts": 386,
+   "faces": 768,
+   "tris": 768,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A32_Clamp": {
+   "verts": 386,
+   "faces": 768,
+   "tris": 768,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A33_Clamp": {
+   "verts": 386,
+   "faces": 768,
+   "tris": 768,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A40_Pin": {
+   "verts": 256,
+   "faces": 508,
+   "tris": 508,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A41_Pin": {
+   "verts": 256,
+   "faces": 508,
+   "tris": 508,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A42_Pin": {
+   "verts": 256,
+   "faces": 508,
+   "tris": 508,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "A43_Pin": {
+   "verts": 256,
+   "faces": 508,
+   "tris": 508,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B01_Tray": {
+   "verts": 2698,
+   "faces": 5404,
+   "tris": 5404,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B10_Keeper": {
+   "verts": 512,
+   "faces": 1020,
+   "tris": 1020,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B11_Keeper": {
+   "verts": 512,
+   "faces": 1020,
+   "tris": 1020,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B12_Keeper": {
+   "verts": 512,
+   "faces": 1020,
+   "tris": 1020,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B13_Keeper": {
+   "verts": 512,
+   "faces": 1020,
+   "tris": 1020,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B02_Breathing_collar": {
+   "verts": 5724,
+   "faces": 11596,
+   "tris": 11596,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B03_Hall_pair": {
+   "verts": 288,
+   "faces": 572,
+   "tris": 572,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B04_Journal": {
+   "verts": 1152,
+   "faces": 2304,
+   "tris": 2304,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B05_Thrust_rear": {
+   "verts": 1152,
+   "faces": 2304,
+   "tris": 2304,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B06_Thermal_fence": {
+   "verts": 212,
+   "faces": 420,
+   "tris": 420,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B07_Sensor_island": {
+   "verts": 288,
+   "faces": 572,
+   "tris": 572,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B08_RH": {
+   "verts": 288,
+   "faces": 572,
+   "tris": 572,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B09_Insulator": {
+   "verts": 72,
+   "faces": 140,
+   "tris": 140,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B20_Spacer": {
+   "verts": 384,
+   "faces": 764,
+   "tris": 764,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B21_Spacer": {
+   "verts": 384,
+   "faces": 764,
+   "tris": 764,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B22_Spacer": {
+   "verts": 384,
+   "faces": 764,
+   "tris": 764,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "B23_Spacer": {
+   "verts": 384,
+   "faces": 764,
+   "tris": 764,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "C02_Receptacle": {
+   "verts": 546,
+   "faces": 1088,
+   "tris": 1088,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "C01_PCB_72": {
+   "verts": 2048,
+   "faces": 4092,
+   "tris": 4092,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "C03_Panel_cradle": {
+   "verts": 708,
+   "faces": 1412,
+   "tris": 1412,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "C04_Controller": {
+   "verts": 288,
+   "faces": 572,
+   "tris": 572,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "C10_IC": {
+   "verts": 288,
+   "faces": 572,
+   "tris": 572,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "C11_IC": {
+   "verts": 288,
+   "faces": 572,
+   "tris": 572,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "C05_Optical_baffle": {
+   "verts": 288,
+   "faces": 572,
+   "tris": 572,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "C06_IPS": {
+   "verts": 2048,
+   "faces": 4092,
+   "tris": 4092,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "D03_Thrust_front": {
+   "verts": 1152,
+   "faces": 2304,
+   "tris": 2304,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "D01_Fluted_bezel": {
+   "verts": 29952,
+   "faces": 59904,
+   "tris": 59904,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 2
+  },
+  "D02_Encoder_96P": {
+   "verts": 1536,
+   "faces": 3072,
+   "tris": 3072,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "E01_Fascia": {
+   "verts": 4380,
+   "faces": 8764,
+   "tris": 8764,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 2
+  },
+  "E02_IR_pass": {
+   "verts": 288,
+   "faces": 572,
+   "tris": 572,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 1
+  },
+  "E03_Cover_glass": {
+   "verts": 3072,
+   "faces": 6140,
+   "tris": 6140,
+   "ngons": 0,
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "wire_edges": 0,
+   "loose_verts": 0,
+   "degenerate_faces": 0,
+   "zero_length_edges": 0,
+   "inconsistent_normals_edges": 0,
+   "duplicate_verts": 0,
+   "islands": 1,
+   "inside_out_islands": 0,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "materials": 2
+  }
+ }
+}

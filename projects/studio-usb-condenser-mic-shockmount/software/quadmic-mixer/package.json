@@ -1,0 +1,21 @@
+{
+  "name": "quadmic-mixer",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "QuadMic USB Studio Vocal DSP Mixer, Real-Time Broadcast VU Monitor & 12-LED RGB Ring Controller",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test:unit": "vitest run",
+    "test:e2e": "node tests/e2e.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11",
+    "vitest": "^3.0.4"
+  }
+}

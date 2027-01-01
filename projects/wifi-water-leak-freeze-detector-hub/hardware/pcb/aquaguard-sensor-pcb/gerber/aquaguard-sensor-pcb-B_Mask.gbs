@@ -1,0 +1,12 @@
+G04 AquaGuard Hub Sensor Node Rev B — Soldermask,Bot*
+%FSLAX46Y46*%
+%MOMM*%
+%TF.GenerationSoftware,CreativeGuild,AquaGuardGen,2.0*%
+%TF.FileFunction,Soldermask,Bot*%
+%LPD*%
+%ADD10C,0.150000*%
+%ADD11C,0.800000*%
+D11*
+X105200000Y118700000D03*
+X94800000Y118700000D03*
+M02*

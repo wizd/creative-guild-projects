@@ -1,0 +1,1860 @@
+{
+  "parts": {
+    "A01_Dock": {
+      "tris": 6192,
+      "vertices": 3092,
+      "bounds_mm": [
+        [
+          -38.60000228881836,
+          38.60000228881836
+        ],
+        [
+          -4.40000057220459,
+          0.0
+        ],
+        [
+          -38.60000228881836,
+          38.60000228881836
+        ]
+      ],
+      "volume_mm3": 18523.1933932811,
+      "smallest_area_mm2": 0.0028581619262695312,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Graphite | PC"
+      ]
+    },
+    "A02_Terminal": {
+      "tris": 1344,
+      "vertices": 674,
+      "bounds_mm": [
+        [
+          -10.800000190734863,
+          10.800000190734863
+        ],
+        [
+          -4.40000057220459,
+          -0.320000022649765
+        ],
+        [
+          -5.800000190734863,
+          5.800000190734863
+        ]
+      ],
+      "volume_mm3": 959.4313396631773,
+      "smallest_area_mm2": 0.002703428268432617,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Solder mask | juniper"
+      ]
+    },
+    "A03_Header": {
+      "tris": 572,
+      "vertices": 288,
+      "bounds_mm": [
+        [
+          -12.700000762939453,
+          12.700000762939453
+        ],
+        [
+          -7.8000006675720215,
+          -4.40000057220459
+        ],
+        [
+          -7.699999809265137,
+          7.699999809265137
+        ]
+      ],
+      "volume_mm3": 1324.472994664983,
+      "smallest_area_mm2": 0.002101898193359375,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Graphite | PC"
+      ]
+    },
+    "A10_N52": {
+      "tris": 1020,
+      "vertices": 512,
+      "bounds_mm": [
+        [
+          -23.000001907348633,
+          -15.000000953674316
+        ],
+        [
+          -4.40000057220459,
+          -2.4000000953674316
+        ],
+        [
+          -21.000001907348633,
+          -13.0
+        ]
+      ],
+      "volume_mm3": 100.24472999742815,
+      "smallest_area_mm2": 0.007176399230957031,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Nickel"
+      ]
+    },
+    "A11_N52": {
+      "tris": 1020,
+      "vertices": 512,
+      "bounds_mm": [
+        [
+          -23.000001907348633,
+          -15.000000953674316
+        ],
+        [
+          -4.40000057220459,
+          -2.4000000953674316
+        ],
+        [
+          13.0,
+          21.000001907348633
+        ]
+      ],
+      "volume_mm3": 100.24472999742808,
+      "smallest_area_mm2": 0.007176399230957031,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Nickel"
+      ]
+    },
+    "A12_N52": {
+      "tris": 1020,
+      "vertices": 512,
+      "bounds_mm": [
+        [
+          15.000000953674316,
+          23.000001907348633
+        ],
+        [
+          -4.40000057220459,
+          -2.4000000953674316
+        ],
+        [
+          -21.000001907348633,
+          -13.0
+        ]
+      ],
+      "volume_mm3": 100.2447299974281,
+      "smallest_area_mm2": 0.007176399230957031,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Nickel"
+      ]
+    },
+    "A13_N52": {
+      "tris": 1020,
+      "vertices": 512,
+      "bounds_mm": [
+        [
+          15.000000953674316,
+          23.000001907348633
+        ],
+        [
+          -4.40000057220459,
+          -2.4000000953674316
+        ],
+        [
+          13.0,
+          21.000001907348633
+        ]
+      ],
+      "volume_mm3": 100.24472999742814,
+      "smallest_area_mm2": 0.007176399230957031,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Nickel"
+      ]
+    },
+    "A20_Index": {
+      "tris": 764,
+      "vertices": 384,
+      "bounds_mm": [
+        [
+          -27.500001907348633,
+          -24.500001907348633
+        ],
+        [
+          -7.200000286102295,
+          -2.200000286102295
+        ],
+        [
+          6.5,
+          9.500000953674316
+        ]
+      ],
+      "volume_mm3": 35.059847490272496,
+      "smallest_area_mm2": 0.0018854141235351562,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Nickel"
+      ]
+    },
+    "A21_Index": {
+      "tris": 764,
+      "vertices": 384,
+      "bounds_mm": [
+        [
+          21.5,
+          24.500001907348633
+        ],
+        [
+          -7.200000286102295,
+          -2.200000286102295
+        ],
+        [
+          -11.500000953674316,
+          -8.5
+        ]
+      ],
+      "volume_mm3": 35.05984191868784,
+      "smallest_area_mm2": 0.00188446044921875,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Nickel"
+      ]
+    },
+    "A30_Clamp": {
+      "tris": 768,
+      "vertices": 386,
+      "bounds_mm": [
+        [
+          -9.130000114440918,
+          -5.869999885559082
+        ],
+        [
+          -1.7000001668930054,
+          -0.5
+        ],
+        [
+          -1.630000114440918,
+          1.630000114440918
+        ]
+      ],
+      "volume_mm3": 9.046119087837985,
+      "smallest_area_mm2": 0.0008828639984130859,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Gold | contact"
+      ]
+    },
+    "A31_Clamp": {
+      "tris": 768,
+      "vertices": 386,
+      "bounds_mm": [
+        [
+          -4.130000114440918,
+          -0.8700000643730164
+        ],
+        [
+          -1.7000001668930054,
+          -0.5
+        ],
+        [
+          -1.630000114440918,
+          1.630000114440918
+        ]
+      ],
+      "volume_mm3": 9.0461179296552,
+      "smallest_area_mm2": 0.0008829832077026367,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Gold | contact"
+      ]
+    },
+    "A32_Clamp": {
+      "tris": 768,
+      "vertices": 386,
+      "bounds_mm": [
+        [
+          0.8700000643730164,
+          4.130000114440918
+        ],
+        [
+          -1.7000001668930054,
+          -0.5
+        ],
+        [
+          -1.630000114440918,
+          1.630000114440918
+        ]
+      ],
+      "volume_mm3": 9.046117929655194,
+      "smallest_area_mm2": 0.0008829832077026367,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Gold | contact"
+      ]
+    },
+    "A33_Clamp": {
+      "tris": 768,
+      "vertices": 386,
+      "bounds_mm": [
+        [
+          5.869999885559082,
+          9.130000114440918
+        ],
+        [
+          -1.7000001668930054,
+          -0.5
+        ],
+        [
+          -1.630000114440918,
+          1.630000114440918
+        ]
+      ],
+      "volume_mm3": 9.046119084349602,
+      "smallest_area_mm2": 0.0008828639984130859,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Gold | contact"
+      ]
+    },
+    "A40_Pin": {
+      "tris": 508,
+      "vertices": 256,
+      "bounds_mm": [
+        [
+          -4.310000419616699,
+          -3.309999942779541
+        ],
+        [
+          -11.600000381469727,
+          -7.8000006675720215
+        ],
+        [
+          -0.5,
+          0.5
+        ]
+      ],
+      "volume_mm3": 2.95187883337262,
+      "smallest_area_mm2": 0.0006134510040283203,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Gold | contact"
+      ]
+    },
+    "A41_Pin": {
+      "tris": 508,
+      "vertices": 256,
+      "bounds_mm": [
+        [
+          -1.7700001001358032,
+          -0.7700000405311584
+        ],
+        [
+          -11.600000381469727,
+          -7.8000006675720215
+        ],
+        [
+          -0.5,
+          0.5
+        ]
+      ],
+      "volume_mm3": 2.9518787598937433,
+      "smallest_area_mm2": 0.0006134510040283203,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Gold | contact"
+      ]
+    },
+    "A42_Pin": {
+      "tris": 508,
+      "vertices": 256,
+      "bounds_mm": [
+        [
+          0.7700000405311584,
+          1.7700001001358032
+        ],
+        [
+          -11.600000381469727,
+          -7.8000006675720215
+        ],
+        [
+          -0.5,
+          0.5
+        ]
+      ],
+      "volume_mm3": 2.9518787598937433,
+      "smallest_area_mm2": 0.0006134510040283203,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Gold | contact"
+      ]
+    },
+    "A43_Pin": {
+      "tris": 508,
+      "vertices": 256,
+      "bounds_mm": [
+        [
+          3.309999942779541,
+          4.310000419616699
+        ],
+        [
+          -11.600000381469727,
+          -7.8000006675720215
+        ],
+        [
+          -0.5,
+          0.5
+        ]
+      ],
+      "volume_mm3": 2.9518788333726205,
+      "smallest_area_mm2": 0.0006134510040283203,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Gold | contact"
+      ]
+    },
+    "B01_Tray": {
+      "tris": 5404,
+      "vertices": 2698,
+      "bounds_mm": [
+        [
+          -39.599998474121094,
+          39.599998474121094
+        ],
+        [
+          -7.599999904632568,
+          -4.40000057220459
+        ],
+        [
+          -39.599998474121094,
+          39.599998474121094
+        ]
+      ],
+      "volume_mm3": 14125.573742058767,
+      "smallest_area_mm2": 0.0050048828125,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Graphite | PC"
+      ]
+    },
+    "B02_Breathing_collar": {
+      "tris": 11596,
+      "vertices": 5724,
+      "bounds_mm": [
+        [
+          -41.95000076293945,
+          41.95000076293945
+        ],
+        [
+          -12.600001335144043,
+          -7.599999904632568
+        ],
+        [
+          -41.95000076293945,
+          41.95000076293945
+        ]
+      ],
+      "volume_mm3": 2843.493347899903,
+      "smallest_area_mm2": 0.00038379430770874023,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Graphite | PC"
+      ]
+    },
+    "B03_Hall_pair": {
+      "tris": 572,
+      "vertices": 288,
+      "bounds_mm": [
+        [
+          -2.700000047683716,
+          2.700000047683716
+        ],
+        [
+          -12.600001335144043,
+          -11.949999809265137
+        ],
+        [
+          38.81000518798828,
+          40.75
+        ]
+      ],
+      "volume_mm3": 6.74698006049036,
+      "smallest_area_mm2": 0.0001976490020751953,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Solder mask | juniper"
+      ]
+    },
+    "B04_Journal": {
+      "tris": 2304,
+      "vertices": 1152,
+      "bounds_mm": [
+        [
+          -38.250003814697266,
+          38.250003814697266
+        ],
+        [
+          -24.80000114440918,
+          -12.600001335144043
+        ],
+        [
+          -38.250003814697266,
+          38.250003814697266
+        ]
+      ],
+      "volume_mm3": 5013.308902385758,
+      "smallest_area_mm2": 0.6967048645019531,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Graphite | PC"
+      ]
+    },
+    "B05_Thrust_rear": {
+      "tris": 2304,
+      "vertices": 1152,
+      "bounds_mm": [
+        [
+          -41.85000228881836,
+          41.85000228881836
+        ],
+        [
+          -13.100001335144043,
+          -12.600001335144043
+        ],
+        [
+          -41.85000228881836,
+          41.85000228881836
+        ]
+      ],
+      "volume_mm3": 91.25599731703545,
+      "smallest_area_mm2": 0.22443264722824097,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Soot | sliding stock"
+      ]
+    },
+    "B06_Thermal_fence": {
+      "tris": 420,
+      "vertices": 212,
+      "bounds_mm": [
+        [
+          -9.000000953674316,
+          9.000000953674316
+        ],
+        [
+          -14.199999809265137,
+          -7.599999904632568
+        ],
+        [
+          -35.10000228881836,
+          -24.0
+        ]
+      ],
+      "volume_mm3": 347.272856358488,
+      "smallest_area_mm2": 0.0013419060269370675,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Porcelain"
+      ]
+    },
+    "B07_Sensor_island": {
+      "tris": 572,
+      "vertices": 288,
+      "bounds_mm": [
+        [
+          -6.0,
+          6.0
+        ],
+        [
+          -8.600001335144043,
+          -7.599999904632568
+        ],
+        [
+          -34.79999923706055,
+          -27.200002670288086
+        ]
+      ],
+      "volume_mm3": 90.70744982159034,
+      "smallest_area_mm2": 0.001215815544128418,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Solder mask | juniper"
+      ]
+    },
+    "B08_RH": {
+      "tris": 572,
+      "vertices": 288,
+      "bounds_mm": [
+        [
+          -1.2500001192092896,
+          1.2500001192092896
+        ],
+        [
+          -9.700000762939453,
+          -8.600001335144043
+        ],
+        [
+          -34.05000305175781,
+          -31.55000114440918
+        ]
+      ],
+      "volume_mm3": 6.826184428411628,
+      "smallest_area_mm2": 2.080574631690979e-05,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Nickel"
+      ]
+    },
+    "B09_Insulator": {
+      "tris": 140,
+      "vertices": 72,
+      "bounds_mm": [
+        [
+          -8.5,
+          8.5
+        ],
+        [
+          -14.500000953674316,
+          -14.199999809265137
+        ],
+        [
+          -35.150001525878906,
+          -24.649999618530273
+        ]
+      ],
+      "volume_mm3": 53.51792723181469,
+      "smallest_area_mm2": 0.0004590749740600586,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Porcelain"
+      ]
+    },
+    "B10_Keeper": {
+      "tris": 1020,
+      "vertices": 512,
+      "bounds_mm": [
+        [
+          -23.000001907348633,
+          -15.000000953674316
+        ],
+        [
+          -5.400000095367432,
+          -4.40000057220459
+        ],
+        [
+          -21.000001907348633,
+          -13.0
+        ]
+      ],
+      "volume_mm3": 50.05990959590872,
+      "smallest_area_mm2": 0.007176399230957031,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Nickel"
+      ]
+    },
+    "B11_Keeper": {
+      "tris": 1020,
+      "vertices": 512,
+      "bounds_mm": [
+        [
+          -23.000001907348633,
+          -15.000000953674316
+        ],
+        [
+          -5.400000095367432,
+          -4.40000057220459
+        ],
+        [
+          13.0,
+          21.000001907348633
+        ]
+      ],
+      "volume_mm3": 50.05990959590878,
+      "smallest_area_mm2": 0.007176399230957031,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Nickel"
+      ]
+    },
+    "B12_Keeper": {
+      "tris": 1020,
+      "vertices": 512,
+      "bounds_mm": [
+        [
+          15.000000953674316,
+          23.000001907348633
+        ],
+        [
+          -5.400000095367432,
+          -4.40000057220459
+        ],
+        [
+          -21.000001907348633,
+          -13.0
+        ]
+      ],
+      "volume_mm3": 50.05990959590875,
+      "smallest_area_mm2": 0.007176399230957031,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Nickel"
+      ]
+    },
+    "B13_Keeper": {
+      "tris": 1020,
+      "vertices": 512,
+      "bounds_mm": [
+        [
+          15.000000953674316,
+          23.000001907348633
+        ],
+        [
+          -5.400000095367432,
+          -4.40000057220459
+        ],
+        [
+          13.0,
+          21.000001907348633
+        ]
+      ],
+      "volume_mm3": 50.05990959590878,
+      "smallest_area_mm2": 0.007176399230957031,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Nickel"
+      ]
+    },
+    "B20_Spacer": {
+      "tris": 764,
+      "vertices": 384,
+      "bounds_mm": [
+        [
+          -31.450002670288086,
+          -26.55000114440918
+        ],
+        [
+          -14.500000953674316,
+          -7.599999904632568
+        ],
+        [
+          -14.450000762939453,
+          -9.550000190734863
+        ]
+      ],
+      "volume_mm3": 129.59625248169567,
+      "smallest_area_mm2": 0.0059566497802734375,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Porcelain"
+      ]
+    },
+    "B21_Spacer": {
+      "tris": 764,
+      "vertices": 384,
+      "bounds_mm": [
+        [
+          26.55000114440918,
+          31.450002670288086
+        ],
+        [
+          -14.500000953674316,
+          -7.599999904632568
+        ],
+        [
+          9.550000190734863,
+          14.450000762939453
+        ]
+      ],
+      "volume_mm3": 129.59625248169567,
+      "smallest_area_mm2": 0.0059566497802734375,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Porcelain"
+      ]
+    },
+    "B22_Spacer": {
+      "tris": 764,
+      "vertices": 384,
+      "bounds_mm": [
+        [
+          -20.450000762939453,
+          -15.550000190734863
+        ],
+        [
+          -14.500000953674316,
+          -7.599999904632568
+        ],
+        [
+          23.549999237060547,
+          28.450002670288086
+        ]
+      ],
+      "volume_mm3": 129.59623611385086,
+      "smallest_area_mm2": 0.005955696105957031,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Porcelain"
+      ]
+    },
+    "B23_Spacer": {
+      "tris": 764,
+      "vertices": 384,
+      "bounds_mm": [
+        [
+          15.550000190734863,
+          20.450000762939453
+        ],
+        [
+          -14.500000953674316,
+          -7.599999904632568
+        ],
+        [
+          -28.450002670288086,
+          -23.549999237060547
+        ]
+      ],
+      "volume_mm3": 129.5962361138509,
+      "smallest_area_mm2": 0.005955696105957031,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Porcelain"
+      ]
+    },
+    "C01_PCB_72": {
+      "tris": 4092,
+      "vertices": 2048,
+      "bounds_mm": [
+        [
+          -36.000003814697266,
+          36.000003814697266
+        ],
+        [
+          -16.100000381469727,
+          -14.500000953674316
+        ],
+        [
+          -36.000003814697266,
+          36.000003814697266
+        ]
+      ],
+      "volume_mm3": 6511.841021497387,
+      "smallest_area_mm2": 0.0095062255859375,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Solder mask | juniper"
+      ]
+    },
+    "C02_Receptacle": {
+      "tris": 1088,
+      "vertices": 546,
+      "bounds_mm": [
+        [
+          -6.5,
+          6.5
+        ],
+        [
+          -14.500000953674316,
+          -8.15000057220459
+        ],
+        [
+          -2.500000238418579,
+          2.500000238418579
+        ]
+      ],
+      "volume_mm3": 390.7843163069129,
+      "smallest_area_mm2": 0.0004055500030517578,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Soot | sliding stock"
+      ]
+    },
+    "C03_Panel_cradle": {
+      "tris": 1412,
+      "vertices": 708,
+      "bounds_mm": [
+        [
+          -28.500001907348633,
+          28.500001907348633
+        ],
+        [
+          -22.899999618530273,
+          -16.100000381469727
+        ],
+        [
+          -28.500001907348633,
+          27.350791931152344
+        ]
+      ],
+      "volume_mm3": 3612.7651401938615,
+      "smallest_area_mm2": 0.04836082458496094,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Soot | sliding stock"
+      ]
+    },
+    "C04_Controller": {
+      "tris": 572,
+      "vertices": 288,
+      "bounds_mm": [
+        [
+          -9.000000953674316,
+          9.000000953674316
+        ],
+        [
+          -19.30000114440918,
+          -16.100000381469727
+        ],
+        [
+          -9.000000953674316,
+          15.000000953674316
+        ]
+      ],
+      "volume_mm3": 1375.4019318964213,
+      "smallest_area_mm2": 0.001725316047668457,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Nickel"
+      ]
+    },
+    "C05_Optical_baffle": {
+      "tris": 572,
+      "vertices": 288,
+      "bounds_mm": [
+        [
+          -5.700000286102295,
+          5.700000286102295
+        ],
+        [
+          -24.80000114440918,
+          -16.100000381469727
+        ],
+        [
+          -34.29999923706055,
+          -29.700000762939453
+        ]
+      ],
+      "volume_mm3": 448.28992856802296,
+      "smallest_area_mm2": 0.002767622470855713,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Soot | sliding stock"
+      ]
+    },
+    "C06_IPS": {
+      "tris": 4092,
+      "vertices": 2048,
+      "bounds_mm": [
+        [
+          -28.80000114440918,
+          28.80000114440918
+        ],
+        [
+          -26.500001907348633,
+          -22.899999618530273
+        ],
+        [
+          -28.80000114440918,
+          28.80000114440918
+        ]
+      ],
+      "volume_mm3": 9376.883144314314,
+      "smallest_area_mm2": 0.00605010986328125,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Soot | sliding stock"
+      ]
+    },
+    "C10_IC": {
+      "tris": 572,
+      "vertices": 288,
+      "bounds_mm": [
+        [
+          -19.400001525878906,
+          -12.600001335144043
+        ],
+        [
+          -17.799999237060547,
+          -16.100000381469727
+        ],
+        [
+          -8.5,
+          0.5
+        ]
+      ],
+      "volume_mm3": 103.6647797742125,
+      "smallest_area_mm2": 0.00014901161193847656,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Soot | sliding stock"
+      ]
+    },
+    "C11_IC": {
+      "tris": 572,
+      "vertices": 288,
+      "bounds_mm": [
+        [
+          12.600001335144043,
+          19.400001525878906
+        ],
+        [
+          -17.799999237060547,
+          -16.100000381469727
+        ],
+        [
+          -8.5,
+          0.5
+        ]
+      ],
+      "volume_mm3": 103.66477979250705,
+      "smallest_area_mm2": 0.00014901161193847656,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Soot | sliding stock"
+      ]
+    },
+    "D01_Fluted_bezel": {
+      "tris": 59904,
+      "vertices": 29952,
+      "bounds_mm": [
+        [
+          -43.0,
+          43.0
+        ],
+        [
+          -28.0,
+          -13.100001335144043
+        ],
+        [
+          -43.0,
+          43.0
+        ]
+      ],
+      "volume_mm3": 13828.487550968981,
+      "smallest_area_mm2": 0.026970062404870987,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Champagne | satin",
+        "Diamond cut | highlight"
+      ]
+    },
+    "D02_Encoder_96P": {
+      "tris": 3072,
+      "vertices": 1536,
+      "bounds_mm": [
+        [
+          -40.900001525878906,
+          40.900001525878906
+        ],
+        [
+          -14.30000114440918,
+          -13.100001335144043
+        ],
+        [
+          -40.900001525878906,
+          40.900001525878906
+        ]
+      ],
+      "volume_mm3": 542.8428671998913,
+      "smallest_area_mm2": 0.3838542699813843,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Soot | sliding stock"
+      ]
+    },
+    "D03_Thrust_front": {
+      "tris": 2304,
+      "vertices": 1152,
+      "bounds_mm": [
+        [
+          -39.67000198364258,
+          39.67000198364258
+        ],
+        [
+          -24.700002670288086,
+          -24.450002670288086
+        ],
+        [
+          -39.67000198364258,
+          39.67000198364258
+        ]
+      ],
+      "volume_mm3": 52.39483834444729,
+      "smallest_area_mm2": 0.1058613583445549,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Soot | sliding stock"
+      ]
+    },
+    "E01_Fascia": {
+      "tris": 8764,
+      "vertices": 4380,
+      "bounds_mm": [
+        [
+          -39.750003814697266,
+          39.750003814697266
+        ],
+        [
+          -27.790002822875977,
+          -24.80000114440918
+        ],
+        [
+          -39.750003814697266,
+          39.750003814697266
+        ]
+      ],
+      "volume_mm3": 7226.205403747373,
+      "smallest_area_mm2": 0.00040912628173828125,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Obsidian | lacquer",
+        "Champagne | satin"
+      ]
+    },
+    "E02_IR_pass": {
+      "tris": 572,
+      "vertices": 288,
+      "bounds_mm": [
+        [
+          -5.170000076293945,
+          5.170000076293945
+        ],
+        [
+          -27.750001907348633,
+          -24.80000114440918
+        ],
+        [
+          -33.5099983215332,
+          -30.490001678466797
+        ]
+      ],
+      "volume_mm3": 86.1359293234267,
+      "smallest_area_mm2": 0.0018336144275963306,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Near IR | wine smoke"
+      ]
+    },
+    "E03_Cover_glass": {
+      "tris": 6140,
+      "vertices": 3072,
+      "bounds_mm": [
+        [
+          -26.900001525878906,
+          26.900001525878906
+        ],
+        [
+          -27.660001754760742,
+          -26.500001907348633
+        ],
+        [
+          -26.900001525878906,
+          26.900001525878906
+        ]
+      ],
+      "volume_mm3": 2634.997220347878,
+      "smallest_area_mm2": 0.0015659332275390625,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Obsidian | lacquer",
+        "IPS | optical bond"
+      ]
+    },
+    "T01_86_trim": {
+      "tris": 1112,
+      "vertices": 552,
+      "bounds_mm": [
+        [
+          -45.0,
+          45.0
+        ],
+        [
+          0.0,
+          4.0
+        ],
+        [
+          -45.0,
+          45.0
+        ]
+      ],
+      "volume_mm3": 30737.32281959782,
+      "smallest_area_mm2": 0.10716629028320312,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Porcelain"
+      ]
+    },
+    "T02_US_trim": {
+      "tris": 1896,
+      "vertices": 940,
+      "bounds_mm": [
+        [
+          -39.0,
+          39.0
+        ],
+        [
+          0.0,
+          4.0
+        ],
+        [
+          -60.000003814697266,
+          60.000003814697266
+        ]
+      ],
+      "volume_mm3": 35457.89776268756,
+      "smallest_area_mm2": 0.07897588610649109,
+      "nonmanifold_edges": 0,
+      "winding_errors": 0,
+      "nonmanifold_vertices": 0,
+      "self_intersections": 0,
+      "materials": [
+        "Porcelain"
+      ]
+    }
+  },
+  "intersections_mm3": [
+    [
+      "A01_Dock",
+      "A02_Terminal",
+      0.0
+    ],
+    [
+      "A01_Dock",
+      "A10_N52",
+      0.0
+    ],
+    [
+      "A01_Dock",
+      "A11_N52",
+      0.0
+    ],
+    [
+      "A01_Dock",
+      "A12_N52",
+      0.0
+    ],
+    [
+      "A01_Dock",
+      "A13_N52",
+      0.0
+    ],
+    [
+      "A01_Dock",
+      "A20_Index",
+      0.0
+    ],
+    [
+      "A01_Dock",
+      "A21_Index",
+      0.0
+    ],
+    [
+      "A01_Dock",
+      "A30_Clamp",
+      0.0
+    ],
+    [
+      "A01_Dock",
+      "A31_Clamp",
+      0.0
+    ],
+    [
+      "A01_Dock",
+      "A32_Clamp",
+      0.0
+    ],
+    [
+      "A01_Dock",
+      "A33_Clamp",
+      0.0
+    ],
+    [
+      "A02_Terminal",
+      "A30_Clamp",
+      0.0
+    ],
+    [
+      "A02_Terminal",
+      "A31_Clamp",
+      0.0
+    ],
+    [
+      "A02_Terminal",
+      "A32_Clamp",
+      0.0
+    ],
+    [
+      "A02_Terminal",
+      "A33_Clamp",
+      0.0
+    ],
+    [
+      "A03_Header",
+      "B01_Tray",
+      0.0
+    ],
+    [
+      "A03_Header",
+      "B02_Breathing_collar",
+      0.0
+    ],
+    [
+      "A20_Index",
+      "B01_Tray",
+      0.0
+    ],
+    [
+      "A21_Index",
+      "B01_Tray",
+      0.0
+    ],
+    [
+      "A40_Pin",
+      "B02_Breathing_collar",
+      0.0
+    ],
+    [
+      "A40_Pin",
+      "C02_Receptacle",
+      0.0
+    ],
+    [
+      "A41_Pin",
+      "B02_Breathing_collar",
+      0.0
+    ],
+    [
+      "A41_Pin",
+      "C02_Receptacle",
+      0.0
+    ],
+    [
+      "A42_Pin",
+      "B02_Breathing_collar",
+      0.0
+    ],
+    [
+      "A42_Pin",
+      "C02_Receptacle",
+      0.0
+    ],
+    [
+      "A43_Pin",
+      "B02_Breathing_collar",
+      0.0
+    ],
+    [
+      "A43_Pin",
+      "C02_Receptacle",
+      0.0
+    ],
+    [
+      "B01_Tray",
+      "B10_Keeper",
+      0.0
+    ],
+    [
+      "B01_Tray",
+      "B11_Keeper",
+      0.0
+    ],
+    [
+      "B01_Tray",
+      "B12_Keeper",
+      0.0
+    ],
+    [
+      "B01_Tray",
+      "B13_Keeper",
+      0.0
+    ],
+    [
+      "B02_Breathing_collar",
+      "B03_Hall_pair",
+      0.0
+    ],
+    [
+      "B02_Breathing_collar",
+      "B06_Thermal_fence",
+      0.0
+    ],
+    [
+      "B02_Breathing_collar",
+      "B07_Sensor_island",
+      0.0
+    ],
+    [
+      "B02_Breathing_collar",
+      "B08_RH",
+      0.0
+    ],
+    [
+      "B02_Breathing_collar",
+      "B20_Spacer",
+      0.0
+    ],
+    [
+      "B02_Breathing_collar",
+      "B21_Spacer",
+      0.0
+    ],
+    [
+      "B02_Breathing_collar",
+      "B22_Spacer",
+      0.0
+    ],
+    [
+      "B02_Breathing_collar",
+      "B23_Spacer",
+      0.0
+    ],
+    [
+      "B02_Breathing_collar",
+      "C02_Receptacle",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "B05_Thrust_rear",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "B06_Thermal_fence",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "B09_Insulator",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "B20_Spacer",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "B21_Spacer",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "B22_Spacer",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "B23_Spacer",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "C01_PCB_72",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "C02_Receptacle",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "C03_Panel_cradle",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "C04_Controller",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "C05_Optical_baffle",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "C06_IPS",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "C10_IC",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "C11_IC",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "D02_Encoder_96P",
+      0.0
+    ],
+    [
+      "B04_Journal",
+      "D03_Thrust_front",
+      0.0
+    ],
+    [
+      "B05_Thrust_rear",
+      "B06_Thermal_fence",
+      0.0
+    ],
+    [
+      "B05_Thrust_rear",
+      "B20_Spacer",
+      0.0
+    ],
+    [
+      "B05_Thrust_rear",
+      "B21_Spacer",
+      0.0
+    ],
+    [
+      "B05_Thrust_rear",
+      "B22_Spacer",
+      0.0
+    ],
+    [
+      "B05_Thrust_rear",
+      "B23_Spacer",
+      0.0
+    ],
+    [
+      "B05_Thrust_rear",
+      "C02_Receptacle",
+      0.0
+    ],
+    [
+      "B06_Thermal_fence",
+      "B07_Sensor_island",
+      0.0
+    ],
+    [
+      "B06_Thermal_fence",
+      "B08_RH",
+      0.0
+    ],
+    [
+      "B06_Thermal_fence",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "B06_Thermal_fence",
+      "D02_Encoder_96P",
+      0.0
+    ],
+    [
+      "B09_Insulator",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "B09_Insulator",
+      "D02_Encoder_96P",
+      0.0
+    ],
+    [
+      "B20_Spacer",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "B20_Spacer",
+      "D02_Encoder_96P",
+      0.0
+    ],
+    [
+      "B21_Spacer",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "B21_Spacer",
+      "D02_Encoder_96P",
+      0.0
+    ],
+    [
+      "B22_Spacer",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "B22_Spacer",
+      "D02_Encoder_96P",
+      0.0
+    ],
+    [
+      "B23_Spacer",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "B23_Spacer",
+      "D02_Encoder_96P",
+      0.0
+    ],
+    [
+      "C01_PCB_72",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "C02_Receptacle",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "C02_Receptacle",
+      "D02_Encoder_96P",
+      0.0
+    ],
+    [
+      "C03_Panel_cradle",
+      "C04_Controller",
+      0.0
+    ],
+    [
+      "C03_Panel_cradle",
+      "C10_IC",
+      0.0
+    ],
+    [
+      "C03_Panel_cradle",
+      "C11_IC",
+      0.0
+    ],
+    [
+      "C03_Panel_cradle",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "C04_Controller",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "C05_Optical_baffle",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "C05_Optical_baffle",
+      "D03_Thrust_front",
+      0.0
+    ],
+    [
+      "C06_IPS",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "C06_IPS",
+      "D03_Thrust_front",
+      0.0
+    ],
+    [
+      "C06_IPS",
+      "E01_Fascia",
+      0.0
+    ],
+    [
+      "C10_IC",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "C11_IC",
+      "D01_Fluted_bezel",
+      0.0
+    ],
+    [
+      "D01_Fluted_bezel",
+      "D02_Encoder_96P",
+      0.0
+    ],
+    [
+      "D01_Fluted_bezel",
+      "D03_Thrust_front",
+      0.0
+    ],
+    [
+      "D01_Fluted_bezel",
+      "E01_Fascia",
+      0.0
+    ],
+    [
+      "D01_Fluted_bezel",
+      "E02_IR_pass",
+      0.0
+    ],
+    [
+      "D01_Fluted_bezel",
+      "E03_Cover_glass",
+      0.0
+    ],
+    [
+      "E01_Fascia",
+      "E02_IR_pass",
+      0.0
+    ],
+    [
+      "E01_Fascia",
+      "E03_Cover_glass",
+      0.0
+    ]
+  ],
+  "failures": []
+}

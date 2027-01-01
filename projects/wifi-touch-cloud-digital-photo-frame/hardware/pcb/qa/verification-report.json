@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "verifier": "memoframe-static-hardware-verifier (non-kicad-cli; sandbox lacks kicad-cli)",
+  "board": {
+    "outline_mm": [
+      90.0,
+      60.0
+    ],
+    "thickness_mm": 1.2,
+    "max_top_component_height_mm": 4.3,
+    "top_height_limit_mm": 5.5,
+    "max_back_component_height_mm": 0.0,
+    "back_height_limit_mm": 1.5,
+    "mounting_holes_verified": 8,
+    "max_mounting_hole_delta_mm": 0.0,
+    "usb_c_x_delta_mm": 0.0,
+    "min_track_width_mm": 0.25,
+    "trace_segment_count": 134,
+    "bom_component_count": 38,
+    "kicad_pro_rules_present": true
+  },
+  "erc": {
+    "errors": [],
+    "error_count": 0,
+    "nets_checked": 22
+  },
+  "drc": {
+    "errors": [],
+    "error_count": 0
+  },
+  "mechanical_alignment": {
+    "errors": [],
+    "error_count": 0
+  },
+  "manufacturing": {
+    "errors": [],
+    "error_count": 0,
+    "gerber_files": 9
+  }
+}

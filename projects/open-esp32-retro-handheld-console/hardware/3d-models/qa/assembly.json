@@ -1,0 +1,473 @@
+[
+  {
+    "ok": true,
+    "checked": 104,
+    "issues": []
+  },
+  [
+    {
+      "ok": true,
+      "overlap": 3.03,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "02_Back",
+      "b": "bridge"
+    },
+    {
+      "ok": true,
+      "overlap": 6.45,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "02_Back",
+      "b": "cradle"
+    },
+    {
+      "ok": true,
+      "overlap": 6.0,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "socket"
+    },
+    {
+      "ok": true,
+      "overlap": 8.3,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "02_Back",
+      "b": "standoff"
+    },
+    {
+      "ok": true,
+      "overlap": 0.22,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "M2.0",
+      "b": "stem"
+    },
+    {
+      "ok": true,
+      "overlap": 6.0,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "socket"
+    },
+    {
+      "ok": true,
+      "overlap": 8.3,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "02_Back",
+      "b": "standoff"
+    },
+    {
+      "ok": true,
+      "overlap": 0.22,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "M2.1",
+      "b": "stem"
+    },
+    {
+      "ok": true,
+      "overlap": 6.0,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "socket"
+    },
+    {
+      "ok": true,
+      "overlap": 8.3,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "02_Back",
+      "b": "standoff"
+    },
+    {
+      "ok": true,
+      "overlap": 0.22,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "M2.2",
+      "b": "stem"
+    },
+    {
+      "ok": true,
+      "overlap": 6.0,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "socket"
+    },
+    {
+      "ok": true,
+      "overlap": 8.3,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "02_Back",
+      "b": "standoff"
+    },
+    {
+      "ok": true,
+      "overlap": 0.22,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "M2.3",
+      "b": "stem"
+    },
+    {
+      "ok": true,
+      "overlap": 6.0,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "socket"
+    },
+    {
+      "ok": true,
+      "overlap": 8.3,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "02_Back",
+      "b": "standoff"
+    },
+    {
+      "ok": true,
+      "overlap": 0.22,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "M2.4",
+      "b": "stem"
+    },
+    {
+      "ok": true,
+      "overlap": 6.0,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "socket"
+    },
+    {
+      "ok": true,
+      "overlap": 8.3,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "02_Back",
+      "b": "standoff"
+    },
+    {
+      "ok": true,
+      "overlap": 0.22,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "M2.5",
+      "b": "stem"
+    },
+    {
+      "ok": true,
+      "overlap": 1.2,
+      "min_overlap": 1.1999,
+      "axis": "z",
+      "a": "PCB_66x98",
+      "b": "01_Front"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -0.0001,
+      "axis": "z",
+      "a": "02_Back",
+      "b": "PCB_66x98"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -0.0001,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "02_Back"
+    },
+    {
+      "ok": true,
+      "overlap": 0.4,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "04_DPad",
+      "b": "heel"
+    },
+    {
+      "ok": true,
+      "overlap": 4.3,
+      "min_overlap": 1.9999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "04_DPad"
+    },
+    {
+      "ok": true,
+      "overlap": 2.8,
+      "min_overlap": 1.9999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "05_A"
+    },
+    {
+      "ok": true,
+      "overlap": 2.8,
+      "min_overlap": 1.9999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "05_X"
+    },
+    {
+      "ok": true,
+      "overlap": 2.8,
+      "min_overlap": 1.9999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "05_Y"
+    },
+    {
+      "ok": true,
+      "overlap": 2.8,
+      "min_overlap": 1.9999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "05_B"
+    },
+    {
+      "ok": true,
+      "overlap": 2.8,
+      "min_overlap": 1.9999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "06_SELECT"
+    },
+    {
+      "ok": true,
+      "overlap": 2.8,
+      "min_overlap": 1.9999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "06_MENU"
+    },
+    {
+      "ok": true,
+      "overlap": 2.8,
+      "min_overlap": 1.9999,
+      "axis": "z",
+      "a": "01_Front",
+      "b": "06_START"
+    },
+    {
+      "ok": true,
+      "overlap": 0.62987,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_L1",
+      "b": "ribs"
+    },
+    {
+      "ok": true,
+      "overlap": 0.79,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_L1",
+      "b": "ribs"
+    },
+    {
+      "ok": true,
+      "overlap": 0.91,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_L1",
+      "b": "ribs"
+    },
+    {
+      "ok": true,
+      "overlap": 0.35,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_L1",
+      "b": "post"
+    },
+    {
+      "ok": true,
+      "overlap": 5.91,
+      "min_overlap": 2.9999,
+      "axis": "z",
+      "a": "02_Back",
+      "b": "07_L1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.62987,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_L2",
+      "b": "ribs"
+    },
+    {
+      "ok": true,
+      "overlap": 0.79,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_L2",
+      "b": "ribs"
+    },
+    {
+      "ok": true,
+      "overlap": 0.91,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_L2",
+      "b": "ribs"
+    },
+    {
+      "ok": true,
+      "overlap": 0.35,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_L2",
+      "b": "post"
+    },
+    {
+      "ok": true,
+      "overlap": 5.91,
+      "min_overlap": 2.9999,
+      "axis": "z",
+      "a": "02_Back",
+      "b": "07_L2"
+    },
+    {
+      "ok": true,
+      "overlap": 0.62987,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_R2",
+      "b": "ribs"
+    },
+    {
+      "ok": true,
+      "overlap": 0.79,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_R2",
+      "b": "ribs"
+    },
+    {
+      "ok": true,
+      "overlap": 0.91,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_R2",
+      "b": "ribs"
+    },
+    {
+      "ok": true,
+      "overlap": 0.35,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_R2",
+      "b": "post"
+    },
+    {
+      "ok": true,
+      "overlap": 5.91,
+      "min_overlap": 2.9999,
+      "axis": "z",
+      "a": "02_Back",
+      "b": "07_R2"
+    },
+    {
+      "ok": true,
+      "overlap": 0.62987,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_R1",
+      "b": "ribs"
+    },
+    {
+      "ok": true,
+      "overlap": 0.79,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_R1",
+      "b": "ribs"
+    },
+    {
+      "ok": true,
+      "overlap": 0.91,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_R1",
+      "b": "ribs"
+    },
+    {
+      "ok": true,
+      "overlap": 0.35,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "07_R1",
+      "b": "post"
+    },
+    {
+      "ok": true,
+      "overlap": 5.91,
+      "min_overlap": 2.9999,
+      "axis": "z",
+      "a": "02_Back",
+      "b": "07_R1"
+    },
+    {
+      "ok": true,
+      "overlap": 13.98667,
+      "min_overlap": 4.9999,
+      "axis": "y",
+      "a": "08_Volume",
+      "b": "02_Back"
+    },
+    {
+      "ok": true,
+      "overlap": 0.3,
+      "min_overlap": 0.0999,
+      "axis": "z",
+      "a": "Encoder hub",
+      "b": "Encoder spindle"
+    },
+    {
+      "ok": true,
+      "overlap": 3.06,
+      "min_overlap": 2.9999,
+      "axis": "z",
+      "a": "08_Volume",
+      "b": "Encoder hub"
+    },
+    {
+      "ok": true,
+      "overlap": 3.05,
+      "min_overlap": 2.9499,
+      "axis": "y",
+      "a": "02_Back",
+      "b": "09_Power"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -0.0001,
+      "axis": "z",
+      "a": "Adhesive ring",
+      "b": "01_Front"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0,
+      "min_overlap": -0.0001,
+      "axis": "z",
+      "a": "Adhesive ring",
+      "b": "03_Bezel"
+    }
+  ]
+]

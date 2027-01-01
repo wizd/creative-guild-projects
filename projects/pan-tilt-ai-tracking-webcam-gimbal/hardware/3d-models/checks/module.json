@@ -1,0 +1,709 @@
+{
+  "ok": true,
+  "errors": 0,
+  "warnings": 7,
+  "parts": [
+    {
+      "name": "01_plinth",
+      "size_mm": [
+        64.0,
+        63.99,
+        23.1
+      ],
+      "watertight": true,
+      "triangles": 9134,
+      "volume_cm3": 17.229,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.25,
+        "p5": 1.8,
+        "median": 7.68,
+        "thin_share": 0.001
+      },
+      "overhang_mm2": 2934.0,
+      "bed_contact_mm2": 307.6,
+      "overhang_z_mm": [
+        2.6,
+        20.3
+      ],
+      "issues": [
+        {
+          "level": "warn",
+          "msg": "2934.0 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+        }
+      ]
+    },
+    {
+      "name": "02_balance",
+      "size_mm": [
+        34.0,
+        31.0,
+        8.0
+      ],
+      "watertight": true,
+      "triangles": 5068,
+      "volume_cm3": 6.402,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.6,
+        "p5": 1.99,
+        "median": 8.0,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 342.7,
+      "bed_contact_mm2": 830.0,
+      "overhang_z_mm": [
+        0.1,
+        6.2
+      ],
+      "issues": [
+        {
+          "level": "warn",
+          "msg": "342.7 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+        }
+      ]
+    },
+    {
+      "name": "03_stator",
+      "size_mm": [
+        64.0,
+        64.0,
+        28.0
+      ],
+      "watertight": true,
+      "triangles": 78008,
+      "volume_cm3": 38.208,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.41,
+        "p5": 1.55,
+        "median": 3.61,
+        "thin_share": 0.002
+      },
+      "overhang_mm2": 993.7,
+      "bed_contact_mm2": 2001.0,
+      "overhang_z_mm": [
+        0.1,
+        21.5
+      ],
+      "issues": [
+        {
+          "level": "warn",
+          "msg": "993.7 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+        }
+      ]
+    },
+    {
+      "name": "04_yoke",
+      "size_mm": [
+        62.0,
+        61.98,
+        41.0
+      ],
+      "watertight": true,
+      "triangles": 40908,
+      "volume_cm3": 25.559,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 2.16,
+        "p5": 3.45,
+        "median": 5.0,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 278.2,
+      "bed_contact_mm2": 2837.1,
+      "overhang_z_mm": [
+        0.0,
+        38.4
+      ],
+      "issues": [
+        {
+          "level": "warn",
+          "msg": "278.2 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+        }
+      ]
+    },
+    {
+      "name": "05_blackout",
+      "size_mm": [
+        28.0,
+        27.99,
+        2.0
+      ],
+      "watertight": true,
+      "triangles": 500,
+      "volume_cm3": 1.231,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 2.0,
+        "p5": 7.19,
+        "median": 20.85,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 615.5,
+      "issues": []
+    },
+    {
+      "name": "06_cradle",
+      "size_mm": [
+        44.0,
+        21.0,
+        30.5
+      ],
+      "watertight": true,
+      "triangles": 4828,
+      "volume_cm3": 7.536,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.45,
+        "p5": 3.4,
+        "median": 4.8,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 116.6,
+      "bed_contact_mm2": 796.4,
+      "overhang_z_mm": [
+        0.0,
+        27.2
+      ],
+      "issues": [
+        {
+          "level": "warn",
+          "msg": "116.6 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+        }
+      ]
+    },
+    {
+      "name": "13_motor_cap",
+      "size_mm": [
+        17.19,
+        17.2,
+        13.0
+      ],
+      "watertight": true,
+      "triangles": 9576,
+      "volume_cm3": 1.638,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 2.35,
+        "p5": 2.35,
+        "median": 2.35,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 42.2,
+      "bed_contact_mm2": 151.8,
+      "overhang_z_mm": [
+        0.1,
+        0.5
+      ],
+      "issues": [
+        {
+          "level": "warn",
+          "msg": "42.2 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+        }
+      ]
+    },
+    {
+      "name": "07_capsule",
+      "size_mm": [
+        36.0,
+        35.2,
+        21.6
+      ],
+      "watertight": true,
+      "triangles": 9562,
+      "volume_cm3": 9.354,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.37,
+        "p5": 2.54,
+        "median": 2.97,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 148.6,
+      "bed_contact_mm2": 772.4,
+      "overhang_z_mm": [
+        0.0,
+        20.0
+      ],
+      "issues": [
+        {
+          "level": "warn",
+          "msg": "148.6 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+        }
+      ]
+    },
+    {
+      "name": "08_hatch",
+      "size_mm": [
+        36.0,
+        32.75,
+        2.4
+      ],
+      "watertight": true,
+      "triangles": 6642,
+      "volume_cm3": 2.57,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 0.02,
+        "p5": 5.96,
+        "median": 13.27,
+        "thin_share": 0.001
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 1107.9,
+      "issues": []
+    },
+    {
+      "name": "09_hood",
+      "size_mm": [
+        24.6,
+        24.59,
+        1.7
+      ],
+      "watertight": true,
+      "triangles": 9072,
+      "volume_cm3": 0.526,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 2.04,
+        "p5": 4.93,
+        "median": 5.05,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 310.0,
+      "issues": []
+    },
+    {
+      "name": "10_copper",
+      "size_mm": [
+        22.2,
+        22.19,
+        1.5
+      ],
+      "watertight": true,
+      "triangles": 9072,
+      "volume_cm3": 0.332,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.98,
+        "p5": 3.73,
+        "median": 3.85,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 221.9,
+      "issues": []
+    },
+    {
+      "name": "11_iris",
+      "size_mm": [
+        20.8,
+        20.79,
+        1.5
+      ],
+      "watertight": true,
+      "triangles": 9072,
+      "volume_cm3": 0.261,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.27,
+        "p5": 3.03,
+        "median": 3.15,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 174.6,
+      "issues": []
+    }
+  ],
+  "fit": [
+    {
+      "a": "01_plinth",
+      "b": "02_balance",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.5,
+      "closest_at": [
+        -6.4,
+        -12.4,
+        9.0
+      ]
+    },
+    {
+      "a": "01_plinth",
+      "b": "03_stator",
+      "interference_mm3": -0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -16.5,
+        26.7,
+        20.5
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "03_stator",
+      "b": "04_yoke",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.5,
+      "closest_at": [
+        20.2,
+        -1.6,
+        48.5
+      ]
+    },
+    {
+      "a": "03_stator",
+      "b": "05_blackout",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 4.6,
+      "closest_at": [
+        11.6,
+        0.3,
+        48.5
+      ]
+    },
+    {
+      "a": "03_stator",
+      "b": "06_cradle",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 9.5,
+      "closest_at": [
+        -10.6,
+        -8.0,
+        48.5
+      ]
+    },
+    {
+      "a": "04_yoke",
+      "b": "05_blackout",
+      "interference_mm3": -0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        7.3,
+        8.9,
+        53.1
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "04_yoke",
+      "b": "06_cradle",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.5,
+      "closest_at": [
+        22.5,
+        -8.3,
+        81.3
+      ]
+    },
+    {
+      "a": "04_yoke",
+      "b": "13_motor_cap",
+      "interference_mm3": -0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        30.5,
+        5.6,
+        84.1
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "04_yoke",
+      "b": "07_capsule",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 4.5,
+      "closest_at": [
+        -22.5,
+        -6.0,
+        84.1
+      ]
+    },
+    {
+      "a": "04_yoke",
+      "b": "08_hatch",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 4.5,
+      "closest_at": [
+        22.5,
+        10.4,
+        70.9
+      ]
+    },
+    {
+      "a": "04_yoke",
+      "b": "09_hood",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 10.316,
+      "closest_at": [
+        22.6,
+        -10.9,
+        78.0
+      ]
+    },
+    {
+      "a": "04_yoke",
+      "b": "10_copper",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 11.793,
+      "closest_at": [
+        22.6,
+        -10.9,
+        78.0
+      ]
+    },
+    {
+      "a": "04_yoke",
+      "b": "11_iris",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 12.893,
+      "closest_at": [
+        22.6,
+        -10.9,
+        78.0
+      ]
+    },
+    {
+      "a": "05_blackout",
+      "b": "06_cradle",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 2.9,
+      "closest_at": [
+        12.4,
+        -3.6,
+        55.1
+      ]
+    },
+    {
+      "a": "05_blackout",
+      "b": "07_capsule",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 7.7,
+      "closest_at": [
+        2.3,
+        -8.7,
+        55.1
+      ]
+    },
+    {
+      "a": "05_blackout",
+      "b": "08_hatch",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 7.7,
+      "closest_at": [
+        -2.8,
+        9.9,
+        55.1
+      ]
+    },
+    {
+      "a": "06_cradle",
+      "b": "13_motor_cap",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 8.5,
+      "closest_at": [
+        22.0,
+        4.6,
+        71.8
+      ]
+    },
+    {
+      "a": "06_cradle",
+      "b": "07_capsule",
+      "interference_mm3": -0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -10.3,
+        8.1,
+        62.8
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "06_cradle",
+      "b": "08_hatch",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        10.0,
+        10.2,
+        62.8
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "06_cradle",
+      "b": "09_hood",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 3.272,
+      "closest_at": [
+        -0.2,
+        -10.5,
+        62.8
+      ]
+    },
+    {
+      "a": "06_cradle",
+      "b": "10_copper",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 5.208,
+      "closest_at": [
+        -0.2,
+        -10.5,
+        62.8
+      ]
+    },
+    {
+      "a": "06_cradle",
+      "b": "11_iris",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 6.725,
+      "closest_at": [
+        -0.2,
+        -10.5,
+        62.8
+      ]
+    },
+    {
+      "a": "07_capsule",
+      "b": "08_hatch",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        15.7,
+        9.6,
+        76.9
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "07_capsule",
+      "b": "09_hood",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        5.3,
+        -12.0,
+        85.7
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "07_capsule",
+      "b": "10_copper",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 1.7,
+      "closest_at": [
+        7.1,
+        -12.0,
+        81.8
+      ]
+    },
+    {
+      "a": "07_capsule",
+      "b": "11_iris",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 3.2,
+      "closest_at": [
+        -5.4,
+        -12.0,
+        70.5
+      ]
+    },
+    {
+      "a": "09_hood",
+      "b": "10_copper",
+      "interference_mm3": -0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -5.5,
+        -13.7,
+        86.6
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "09_hood",
+      "b": "11_iris",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 1.5,
+      "closest_at": [
+        -7.1,
+        -13.7,
+        84.1
+      ]
+    },
+    {
+      "a": "10_copper",
+      "b": "11_iris",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        1.9,
+        -15.2,
+        85.5
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    }
+  ]
+}

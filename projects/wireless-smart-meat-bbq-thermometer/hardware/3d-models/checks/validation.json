@@ -1,0 +1,123 @@
+{
+  "plate": {
+    "bounds": [
+      [
+        5.0,
+        52.0,
+        -0.0
+      ],
+      [
+        251.0,
+        190.2,
+        16.1
+      ]
+    ],
+    "min_box_separation_mm": 10.0,
+    "objects": 10
+  },
+  "closed_uvw": [
+    118.0,
+    64.0,
+    26.0
+  ],
+  "gauges": {
+    "names": [
+      "board",
+      "display",
+      "axle",
+      "usb",
+      "socket_0",
+      "socket_1",
+      "switch_minus",
+      "switch_plus",
+      "switch_preset",
+      "magnet_0",
+      "magnet_1",
+      "magnet_2",
+      "magnet_3",
+      "probe_0",
+      "probe_1"
+    ],
+    "positive_intersections_mm3": {}
+  },
+  "closed_pair_overlap_mm3": {
+    "tray / fascia": 0.0,
+    "tray / glass": 0.0,
+    "tray / keymat": 0.0,
+    "tray / rocker": 0.0,
+    "tray / bearing_L": 0.0,
+    "tray / bearing_R": 0.0,
+    "tray / cap_A": 0.0,
+    "tray / cap_B": 0.0,
+    "tray / cap_USB": 0.0,
+    "fascia / glass": 0.0,
+    "fascia / keymat": 0.0,
+    "fascia / rocker": 0.0,
+    "fascia / bearing_L": 0.0,
+    "fascia / bearing_R": 0.0,
+    "fascia / cap_A": 0.0,
+    "fascia / cap_B": 0.0,
+    "fascia / cap_USB": 0.0,
+    "glass / keymat": 0.0,
+    "glass / rocker": 0.0,
+    "glass / bearing_L": 0.0,
+    "glass / bearing_R": 0.0,
+    "glass / cap_A": 0.0,
+    "glass / cap_B": 0.0,
+    "glass / cap_USB": 0.0,
+    "keymat / rocker": 0.0,
+    "keymat / bearing_L": 0.0,
+    "keymat / bearing_R": 0.0,
+    "keymat / cap_A": 0.0,
+    "keymat / cap_B": 0.0,
+    "keymat / cap_USB": 0.0,
+    "rocker / bearing_L": 0.0,
+    "rocker / bearing_R": 0.0,
+    "rocker / cap_A": 0.0,
+    "rocker / cap_B": 0.0,
+    "rocker / cap_USB": 0.0,
+    "bearing_L / bearing_R": 0.0,
+    "bearing_L / cap_A": 0.0,
+    "bearing_L / cap_B": 0.0,
+    "bearing_L / cap_USB": 0.0,
+    "bearing_R / cap_A": 0.0,
+    "bearing_R / cap_B": 0.0,
+    "bearing_R / cap_USB": 0.0,
+    "cap_A / cap_B": 0.0,
+    "cap_A / cap_USB": 0.0,
+    "cap_B / cap_USB": 0.0
+  },
+  "swing": {
+    "axis": [
+      0.0,
+      10.5,
+      3.2
+    ],
+    "from_deg": 0,
+    "to_deg": 45.0,
+    "step_deg": 0.5,
+    "samples": 91,
+    "max_overlap_mm3": 0.0,
+    "overtravel_1deg_mm3": 0.058268861738779876,
+    "stop_depth": 9.67002704785691
+  },
+  "table": {
+    "face_above_horizontal_deg": 57.89072563255186,
+    "table_normal": [
+      0,
+      0.8470358937275909,
+      0.5315356946970742
+    ],
+    "height_origin_mm": 26.573612904585836,
+    "rear_foot": [
+      -11.0,
+      -17.961048126220703,
+      -21.37196159362793
+    ],
+    "front_contact": [
+      48.0,
+      -32.0,
+      1.0
+    ]
+  }
+}

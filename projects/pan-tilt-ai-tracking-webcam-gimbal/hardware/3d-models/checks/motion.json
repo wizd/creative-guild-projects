@@ -1,0 +1,139 @@
+{
+  "units": "mm, degrees, mm^3",
+  "step_deg": 1,
+  "tolerance_mm3": 1e-05,
+  "pan": {
+    "count": 281,
+    "min_deck_gap_mm": 0.5,
+    "stop_overlap_max_mm3": 0.0,
+    "overtravel_1deg_mm3": [
+      1.9572149807011225,
+      1.9572149807010935
+    ]
+  },
+  "fold": {
+    "count": 91,
+    "max_overlap_mm3": 0.0,
+    "bare_jaw_mm": {
+      "45": 8.079689783217031,
+      "55": 11.23682804136579,
+      "65": 14.964075784854515,
+      "75": 19.148182477075665,
+      "85": 23.66201615344625,
+      "90": 26.0
+    }
+  },
+  "module": {
+    "home_bounds": [
+      [
+        -32.0,
+        -32.0,
+        0.0
+      ],
+      [
+        43.5,
+        32.0,
+        98.0
+      ]
+    ],
+    "home_pairs": 861,
+    "home_max_mm3": 2.6079832737835318e-14,
+    "failures": {},
+    "tilt": {
+      "count": 151,
+      "min_x_clearance_mm": 0.5,
+      "min_z_mm": 55.994661792958865,
+      "min_at_deg": -26,
+      "max_z_mm": 98.0,
+      "max_at_deg": 0,
+      "lower_bound_to_pad_sample_mm": 0.8946617929588654,
+      "lower_bound_to_pad_continuous_mm": 0.7026282295006112,
+      "park_lock_intersection_mm3": 0.0,
+      "stop_overlap_max_mm3": 0.0,
+      "overtravel_1deg_mm3": [
+        0.7606772906179842,
+        0.7606772906180013
+      ],
+      "stops_at_deg": {
+        "-90": {
+          "zmin_mm": 59.0,
+          "zmax_mm": 90.0,
+          "overlap_mm3": 0.0
+        },
+        "-30": {
+          "zmin_mm": 56.05173509899588,
+          "zmax_mm": 97.99999998724113,
+          "overlap_mm3": 0.0
+        },
+        "0": {
+          "zmin_mm": 58.0,
+          "zmax_mm": 98.0,
+          "overlap_mm3": 0.0
+        },
+        "60": {
+          "zmin_mm": 59.52897643494805,
+          "zmax_mm": 97.90448267190433,
+          "overlap_mm3": 0.0
+        }
+      }
+    },
+    "equivalent_grid_poses": 42431
+  },
+  "usb": {
+    "home_bounds": [
+      [
+        -32.0,
+        -32.0,
+        0.0
+      ],
+      [
+        43.5,
+        32.0,
+        93.3
+      ]
+    ],
+    "home_pairs": 595,
+    "home_max_mm3": 2.2202573303096648e-14,
+    "failures": {},
+    "tilt": {
+      "count": 151,
+      "min_x_clearance_mm": 0.5,
+      "min_z_mm": 55.994661792958865,
+      "min_at_deg": -26,
+      "max_z_mm": 96.27805003971525,
+      "max_at_deg": -33,
+      "lower_bound_to_pad_sample_mm": 0.8946617929588654,
+      "lower_bound_to_pad_continuous_mm": 0.7026282295006112,
+      "park_lock_intersection_mm3": 0.0,
+      "stop_overlap_max_mm3": 0.0,
+      "overtravel_1deg_mm3": [
+        0.7606772906179842,
+        0.7606772906180013
+      ],
+      "stops_at_deg": {
+        "-90": {
+          "zmin_mm": 67.5,
+          "zmax_mm": 88.5,
+          "overlap_mm3": 0.0
+        },
+        "-30": {
+          "zmin_mm": 56.05173509899588,
+          "zmax_mm": 96.25018867790192,
+          "overlap_mm3": 0.0
+        },
+        "0": {
+          "zmin_mm": 58.0,
+          "zmax_mm": 93.3,
+          "overlap_mm3": 0.0
+        },
+        "60": {
+          "zmin_mm": 59.52897643494805,
+          "zmax_mm": 94.31025403784439,
+          "overlap_mm3": 0.0
+        }
+      }
+    },
+    "equivalent_grid_poses": 42431
+  },
+  "passed": true
+}

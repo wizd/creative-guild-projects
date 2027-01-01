@@ -1,0 +1,551 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-60da7ecc/work/build",
+ "params": {
+  "puck_d": 68.0,
+  "height": 21.0,
+  "ground": 1.0,
+  "split": 13.4,
+  "bore": 57.4,
+  "floor": 1.5,
+  "roof": 1.4,
+  "pcb_d": 56.0,
+  "pcb_z": 17.55,
+  "pcb_t": 1.0,
+  "post": 7.4,
+  "mount_x": 18.5,
+  "mount_y": -16.3,
+  "mount_top": 24.5,
+  "pilot": 2.0,
+  "pilot_depth": 9.0,
+  "through": 2.9,
+  "countersink": 5.5,
+  "pcb_hole": 3.0,
+  "gasket_id": 60.0,
+  "gasket_cs": 1.5,
+  "groove_pcd": 62.0,
+  "groove_w": 2.1,
+  "groove_depth": 1.16,
+  "probe_xy": [
+   [
+    -14.0,
+    18.5
+   ],
+   [
+    14.0,
+    18.5
+   ],
+   [
+    10.0,
+    -22.0
+   ]
+  ],
+  "probe_hole": 3.4,
+  "probe_gap": 0.3,
+  "flange_d": 6.0,
+  "probe_length": 6.0,
+  "foot_d": 5.0,
+  "foot_r": 30.0,
+  "foot_angles": [
+   30,
+   150,
+   270
+  ],
+  "dish_y": 13.4,
+  "dish_w": 30.0,
+  "dish_h": 12.0,
+  "dish_bottom_w": 14.0,
+  "dish_bottom_h": 5.4,
+  "dish_depth": 1.0,
+  "dish_skin": 1.25,
+  "pins_pitch": 6.4,
+  "pin_bore": 2.3,
+  "pin_d": 2.0,
+  "pin_length": 5.0,
+  "pin_via": 3.6,
+  "key_y": -3.0,
+  "key_d": 17.6,
+  "key_t": 1.2,
+  "key_recess": 1.25,
+  "key_gap": 0.25,
+  "key_skin": 1.2,
+  "key_drop": 9.5,
+  "sound_y": -18.7,
+  "puck_slots": [
+   4.0,
+   6.6,
+   9.0,
+   6.6,
+   4.0
+  ],
+  "puck_pitch": 3.0,
+  "puck_sw": 1.5,
+  "sound_via": 7.0,
+  "buzzer_d": 12.0,
+  "buzzer_h": 7.5,
+  "hub_w": 78.0,
+  "hub_h": 86.0,
+  "depth": 34.0,
+  "corner": 15.0,
+  "back": 26.0,
+  "wall": 2.4,
+  "hub_x": -77.0,
+  "hub_y": 35.0,
+  "hub_pcb_w": 62.0,
+  "hub_pcb_h": 68.0,
+  "hub_pcb_z": 7.4,
+  "hub_pcb_t": 1.6,
+  "hub_post": 8.4,
+  "hub_mx": 26.0,
+  "hub_my": 29.0,
+  "hub_pilot_depth": 13.0,
+  "head_d": 5.6,
+  "head_depth": 2.2,
+  "port_h": 5.0,
+  "port_w": 11.6,
+  "port_y": -15.0,
+  "port_z": 10.65,
+  "lip": 1.4,
+  "lip_depth": 1.6,
+  "lip_gap": 0.27,
+  "light_y": 15.5,
+  "lens_d": 35.0,
+  "lens_flange": 39.0,
+  "lens_back": 1.8,
+  "lens_gap": 0.25,
+  "lens_step": 0.15,
+  "icon_d": 28.4,
+  "icon_t": 1.6,
+  "icon_gap": 0.24,
+  "icon_glue": 0.1,
+  "icon_drop": 15.0,
+  "wave_y": -17.8,
+  "wave_pitch": 4.1,
+  "wave_sw": 1.85,
+  "wave": [
+   4.5,
+   8.0,
+   13.0,
+   18.0,
+   12.5,
+   17.0,
+   23.0,
+   18.0,
+   11.0,
+   15.0,
+   12.0,
+   7.5,
+   4.5
+  ],
+  "aaa_d": 10.5,
+  "aaa_pitch": 11.2,
+  "aaa_l": 45.5,
+  "li_d": 14.5,
+  "li_l": 52.5,
+  "cell_pad": 0.25,
+  "rim": 4.3,
+  "heel": 1.45,
+  "seam": 0.35,
+  "back_round": 5.0,
+  "front_round": 4.6,
+  "edge": 0.25,
+  "gusset": 3.0,
+  "gusset_len": 5.0,
+  "eps": 0.05
+ },
+ "parts": {
+  "puck_base": {
+   "stl": "parts/puck_base.stl",
+   "step": "parts/puck_base.step",
+   "color": "#123447"
+  },
+  "puck_lid": {
+   "stl": "parts/puck_lid.stl",
+   "step": "parts/puck_lid.step",
+   "color": "#EFF4F2"
+  },
+  "touch_pad": {
+   "stl": "parts/touch_pad.stl",
+   "step": "parts/touch_pad.step",
+   "color": "#00B8AE"
+  },
+  "hub_back": {
+   "stl": "parts/hub_back.stl",
+   "step": "parts/hub_back.step",
+   "color": "#123447"
+  },
+  "hub_face": {
+   "stl": "parts/hub_face.stl",
+   "step": "parts/hub_face.step",
+   "color": "#EFF4F2"
+  },
+  "light_lens": {
+   "stl": "parts/light_lens.stl",
+   "step": "parts/light_lens.step",
+   "color": "#00B8AE"
+  },
+  "light_mask": {
+   "stl": "parts/light_mask.stl",
+   "step": "parts/light_mask.step",
+   "color": "#EFF4F2"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 4,
+  "parts": [
+   {
+    "name": "puck_base",
+    "size_mm": [
+     68.0,
+     67.98,
+     16.55
+    ],
+    "watertight": true,
+    "triangles": 7102,
+    "volume_cm3": 17.966,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.24,
+     "p5": 1.95,
+     "median": 11.24,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 3299.9,
+    "issues": []
+   },
+   {
+    "name": "puck_lid",
+    "size_mm": [
+     68.0,
+     67.98,
+     7.6
+    ],
+    "watertight": true,
+    "triangles": 19886,
+    "volume_cm3": 10.768,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.35,
+     "p5": 2.45,
+     "median": 7.6,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 1139.3,
+    "bed_contact_mm2": 2189.0,
+    "overhang_z_mm": [
+     0.1,
+     1.3
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "1139.3 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "touch_pad",
+    "size_mm": [
+     17.6,
+     17.59,
+     1.2
+    ],
+    "watertight": true,
+    "triangles": 9100,
+    "volume_cm3": 0.239,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.81,
+     "p5": 3.7,
+     "median": 4.97,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 199.4,
+    "issues": []
+   },
+   {
+    "name": "hub_back",
+    "size_mm": [
+     78.0,
+     86.0,
+     26.0
+    ],
+    "watertight": true,
+    "triangles": 24792,
+    "volume_cm3": 31.76,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.18,
+     "p5": 2.4,
+     "median": 2.4,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 1073.1,
+    "bed_contact_mm2": 5117.2,
+    "overhang_z_mm": [
+     0.0,
+     13.2
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "1073.1 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "hub_face",
+    "size_mm": [
+     78.0,
+     86.0,
+     25.0
+    ],
+    "watertight": true,
+    "triangles": 36540,
+    "volume_cm3": 23.536,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.4,
+     "p5": 1.4,
+     "median": 6.35,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 854.2,
+    "bed_contact_mm2": 4002.8,
+    "overhang_z_mm": [
+     0.0,
+     1.3
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "854.2 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "light_lens",
+    "size_mm": [
+     39.0,
+     38.99,
+     4.05
+    ],
+    "watertight": true,
+    "triangles": 9572,
+    "volume_cm3": 3.199,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.8,
+     "p5": 3.06,
+     "median": 22.63,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 1194.1,
+    "issues": []
+   },
+   {
+    "name": "light_mask",
+    "size_mm": [
+     28.4,
+     28.39,
+     1.6
+    ],
+    "watertight": true,
+    "triangles": 9100,
+    "volume_cm3": 0.837,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.85,
+     "p5": 6.24,
+     "median": 8.13,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 524.1,
+    "issues": []
+   }
+  ],
+  "fit": [
+   {
+    "a": "puck_base",
+    "b": "puck_lid",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -25.0,
+     -21.0,
+     13.4
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "puck_base",
+    "b": "touch_pad",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.562,
+    "closest_at": [
+     -15.7,
+     -13.9,
+     17.5
+    ]
+   },
+   {
+    "a": "puck_base",
+    "b": "hub_back",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.334,
+    "closest_at": [
+     -32.8,
+     8.9,
+     12.8
+    ]
+   },
+   {
+    "a": "puck_base",
+    "b": "hub_face",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.645,
+    "closest_at": [
+     -33.8,
+     3.4,
+     12.2
+    ]
+   },
+   {
+    "a": "puck_lid",
+    "b": "touch_pad",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.05,
+    "closest_at": [
+     1.2,
+     1.0,
+     19.8
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "gap 0.05 mm is below half the 0.2 mm clearance: too tight for sliding or snap fits"
+     }
+    ]
+   },
+   {
+    "a": "puck_lid",
+    "b": "hub_back",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.224,
+    "closest_at": [
+     -33.0,
+     7.8,
+     17.5
+    ]
+   },
+   {
+    "a": "puck_lid",
+    "b": "hub_face",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.389,
+    "closest_at": [
+     -33.7,
+     4.1,
+     14.9
+    ]
+   },
+   {
+    "a": "hub_back",
+    "b": "hub_face",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -39.9,
+     9.0,
+     43.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "hub_back",
+    "b": "light_lens",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.035,
+    "closest_at": [
+     -75.1,
+     9.0,
+     83.8
+    ]
+   },
+   {
+    "a": "hub_back",
+    "b": "light_mask",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 12.844,
+    "closest_at": [
+     -75.1,
+     9.0,
+     83.8
+    ]
+   },
+   {
+    "a": "hub_face",
+    "b": "light_lens",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -89.8,
+     3.4,
+     73.2
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "hub_face",
+    "b": "light_mask",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.549,
+    "closest_at": [
+     -93.8,
+     1.7,
+     52.7
+    ]
+   },
+   {
+    "a": "light_lens",
+    "b": "light_mask",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.1,
+    "closest_at": [
+     -70.4,
+     2.9,
+     61.1
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

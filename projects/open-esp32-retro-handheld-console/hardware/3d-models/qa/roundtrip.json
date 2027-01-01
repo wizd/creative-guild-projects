@@ -1,0 +1,1119 @@
+{
+  "01_Front": {
+    "single_stl": {
+      "vertices": 5514,
+      "triangles": 11088,
+      "size_xyz": [
+        74.0,
+        108.0,
+        8.5
+      ],
+      "volume_mm3": 12521.35274,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 5514,
+      "triangles": 11088,
+      "size_xyz": [
+        74.0,
+        108.0,
+        8.5
+      ],
+      "volume_mm3": 12521.35325,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 5514,
+      "triangles": 11088,
+      "size_xyz": [
+        74.0,
+        108.0,
+        8.5
+      ],
+      "volume_mm3": 12521.35274,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "P1_Front": {
+    "stl": {
+      "vertices": 5514,
+      "triangles": 11088,
+      "size_xyz": [
+        74.0,
+        108.0,
+        8.5
+      ],
+      "volume_mm3": 12521.35325,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "stl_3mf_peak_error_mm": 5.000000413701855e-10,
+    "aabb": [
+      [
+        [
+          13.0,
+          87.0
+        ],
+        [
+          11.0,
+          119.0
+        ],
+        [
+          0.0,
+          8.5
+        ]
+      ]
+    ]
+  },
+  "02_Back": {
+    "single_stl": {
+      "vertices": 6883,
+      "triangles": 13822,
+      "size_xyz": [
+        74.0,
+        108.0,
+        9.6
+      ],
+      "volume_mm3": 19777.3515,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 6883,
+      "triangles": 13822,
+      "size_xyz": [
+        74.0,
+        108.0,
+        9.6
+      ],
+      "volume_mm3": 19777.35207,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 6883,
+      "triangles": 13822,
+      "size_xyz": [
+        74.0,
+        108.0,
+        9.6
+      ],
+      "volume_mm3": 19777.3515,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "P2_Back": {
+    "stl": {
+      "vertices": 6883,
+      "triangles": 13822,
+      "size_xyz": [
+        74.0,
+        108.0,
+        9.6
+      ],
+      "volume_mm3": 19777.35207,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "stl_3mf_peak_error_mm": 5.000000413701855e-10,
+    "aabb": [
+      [
+        [
+          13.0,
+          87.0
+        ],
+        [
+          11.0,
+          119.0
+        ],
+        [
+          0.0,
+          9.600000381
+        ]
+      ]
+    ]
+  },
+  "03_Bezel": {
+    "single_stl": {
+      "vertices": 1334,
+      "triangles": 2668,
+      "size_xyz": [
+        66.0,
+        53.0,
+        1.780001
+      ],
+      "volume_mm3": 1618.1435,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 1334,
+      "triangles": 2668,
+      "size_xyz": [
+        66.0,
+        53.0,
+        1.780001
+      ],
+      "volume_mm3": 1618.1435,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 1334,
+      "triangles": 2668,
+      "size_xyz": [
+        66.0,
+        53.0,
+        1.780001
+      ],
+      "volume_mm3": 1618.14351,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "P3_Bezel": {
+    "stl": {
+      "vertices": 1334,
+      "triangles": 2668,
+      "size_xyz": [
+        66.0,
+        53.0,
+        1.780001
+      ],
+      "volume_mm3": 1618.1435,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "stl_3mf_peak_error_mm": 4.999947122996673e-10,
+    "aabb": [
+      [
+        [
+          17.0,
+          83.0
+        ],
+        [
+          12.5,
+          65.5
+        ],
+        [
+          0.0,
+          1.780000687
+        ]
+      ]
+    ]
+  },
+  "04_DPad": {
+    "single_stl": {
+      "vertices": 1729,
+      "triangles": 3454,
+      "size_xyz": [
+        24.880001,
+        24.879999,
+        5.999999
+      ],
+      "volume_mm3": 1352.87761,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 1729,
+      "triangles": 3454,
+      "size_xyz": [
+        24.879999,
+        24.879998,
+        5.999999
+      ],
+      "volume_mm3": 1352.87764,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 1729,
+      "triangles": 3454,
+      "size_xyz": [
+        24.880001,
+        24.879999,
+        5.999999
+      ],
+      "volume_mm3": 1352.87761,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "08_Volume": {
+    "single_stl": {
+      "vertices": 390,
+      "triangles": 780,
+      "size_xyz": [
+        13.986675,
+        13.986671,
+        3.06
+      ],
+      "volume_mm3": 430.80267,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 390,
+      "triangles": 780,
+      "size_xyz": [
+        13.986679,
+        13.986671,
+        3.06
+      ],
+      "volume_mm3": 430.80266,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 390,
+      "triangles": 780,
+      "size_xyz": [
+        13.986675,
+        13.986671,
+        3.06
+      ],
+      "volume_mm3": 430.80267,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "09_Power": {
+    "single_stl": {
+      "vertices": 264,
+      "triangles": 524,
+      "size_xyz": [
+        10.06,
+        4.909999,
+        3.049999
+      ],
+      "volume_mm3": 98.38416,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 264,
+      "triangles": 524,
+      "size_xyz": [
+        10.059998,
+        4.91,
+        3.049999
+      ],
+      "volume_mm3": 98.38416,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 264,
+      "triangles": 524,
+      "size_xyz": [
+        10.06,
+        3.049999,
+        4.909999
+      ],
+      "volume_mm3": 98.38416,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "05_A": {
+    "single_stl": {
+      "vertices": 576,
+      "triangles": 1148,
+      "size_xyz": [
+        10.999998,
+        11.0,
+        4.56
+      ],
+      "volume_mm3": 317.94552,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 576,
+      "triangles": 1148,
+      "size_xyz": [
+        10.999999,
+        11.0,
+        4.56
+      ],
+      "volume_mm3": 317.94549,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 576,
+      "triangles": 1148,
+      "size_xyz": [
+        10.999998,
+        11.0,
+        4.56
+      ],
+      "volume_mm3": 317.94552,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "05_X": {
+    "single_stl": {
+      "vertices": 576,
+      "triangles": 1148,
+      "size_xyz": [
+        11.0,
+        11.0,
+        4.56
+      ],
+      "volume_mm3": 317.94552,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 576,
+      "triangles": 1148,
+      "size_xyz": [
+        11.0,
+        11.0,
+        4.56
+      ],
+      "volume_mm3": 317.94546,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 576,
+      "triangles": 1148,
+      "size_xyz": [
+        11.0,
+        11.0,
+        4.56
+      ],
+      "volume_mm3": 317.94552,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "05_Y": {
+    "single_stl": {
+      "vertices": 576,
+      "triangles": 1148,
+      "size_xyz": [
+        11.0,
+        11.0,
+        4.56
+      ],
+      "volume_mm3": 317.94553,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 576,
+      "triangles": 1148,
+      "size_xyz": [
+        11.0,
+        11.0,
+        4.56
+      ],
+      "volume_mm3": 317.94542,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 576,
+      "triangles": 1148,
+      "size_xyz": [
+        11.0,
+        11.0,
+        4.56
+      ],
+      "volume_mm3": 317.94553,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "05_B": {
+    "single_stl": {
+      "vertices": 576,
+      "triangles": 1148,
+      "size_xyz": [
+        11.0,
+        11.0,
+        4.56
+      ],
+      "volume_mm3": 317.94551,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 576,
+      "triangles": 1148,
+      "size_xyz": [
+        11.0,
+        11.0,
+        4.56
+      ],
+      "volume_mm3": 317.94542,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 576,
+      "triangles": 1148,
+      "size_xyz": [
+        11.0,
+        11.0,
+        4.56
+      ],
+      "volume_mm3": 317.94551,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "06_SELECT": {
+    "single_stl": {
+      "vertices": 308,
+      "triangles": 612,
+      "size_xyz": [
+        10.150589,
+        6.290207,
+        4.179999
+      ],
+      "volume_mm3": 119.67138,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 308,
+      "triangles": 612,
+      "size_xyz": [
+        10.150589,
+        6.290207,
+        4.179999
+      ],
+      "volume_mm3": 119.67142,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 308,
+      "triangles": 612,
+      "size_xyz": [
+        10.150589,
+        6.290207,
+        4.179999
+      ],
+      "volume_mm3": 119.67138,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "06_MENU": {
+    "single_stl": {
+      "vertices": 308,
+      "triangles": 612,
+      "size_xyz": [
+        10.150588,
+        6.290207,
+        4.179999
+      ],
+      "volume_mm3": 119.67138,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 308,
+      "triangles": 612,
+      "size_xyz": [
+        10.150589,
+        6.290207,
+        4.179999
+      ],
+      "volume_mm3": 119.67144,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 308,
+      "triangles": 612,
+      "size_xyz": [
+        10.150588,
+        6.290207,
+        4.179999
+      ],
+      "volume_mm3": 119.67138,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "06_START": {
+    "single_stl": {
+      "vertices": 308,
+      "triangles": 612,
+      "size_xyz": [
+        10.150588,
+        6.290207,
+        4.179999
+      ],
+      "volume_mm3": 119.67138,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 308,
+      "triangles": 612,
+      "size_xyz": [
+        10.150589,
+        6.290207,
+        4.179999
+      ],
+      "volume_mm3": 119.67142,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 308,
+      "triangles": 612,
+      "size_xyz": [
+        10.150588,
+        6.290207,
+        4.179999
+      ],
+      "volume_mm3": 119.67138,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "07_L1": {
+    "single_stl": {
+      "vertices": 3146,
+      "triangles": 6288,
+      "size_xyz": [
+        14.54,
+        18.139999,
+        5.91
+      ],
+      "volume_mm3": 965.83978,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 3146,
+      "triangles": 6288,
+      "size_xyz": [
+        14.54,
+        18.139999,
+        5.91
+      ],
+      "volume_mm3": 965.83981,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 3146,
+      "triangles": 6288,
+      "size_xyz": [
+        14.54,
+        18.14,
+        5.91
+      ],
+      "volume_mm3": 965.83979,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "07_L2": {
+    "single_stl": {
+      "vertices": 3144,
+      "triangles": 6284,
+      "size_xyz": [
+        14.54,
+        18.140001,
+        5.91
+      ],
+      "volume_mm3": 965.83973,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 3144,
+      "triangles": 6284,
+      "size_xyz": [
+        14.540001,
+        18.139999,
+        5.91
+      ],
+      "volume_mm3": 965.83964,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 3144,
+      "triangles": 6284,
+      "size_xyz": [
+        14.54,
+        18.140001,
+        5.91
+      ],
+      "volume_mm3": 965.83972,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "07_R2": {
+    "single_stl": {
+      "vertices": 3146,
+      "triangles": 6288,
+      "size_xyz": [
+        14.54,
+        18.140001,
+        5.91
+      ],
+      "volume_mm3": 965.83973,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 3146,
+      "triangles": 6288,
+      "size_xyz": [
+        14.539997,
+        18.139999,
+        5.91
+      ],
+      "volume_mm3": 965.83967,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 3146,
+      "triangles": 6288,
+      "size_xyz": [
+        14.54,
+        18.140001,
+        5.91
+      ],
+      "volume_mm3": 965.83972,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "07_R1": {
+    "single_stl": {
+      "vertices": 3146,
+      "triangles": 6288,
+      "size_xyz": [
+        14.54,
+        18.139999,
+        5.91
+      ],
+      "volume_mm3": 965.83978,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "plate_3mf": {
+      "vertices": 3146,
+      "triangles": 6288,
+      "size_xyz": [
+        14.539993,
+        18.139999,
+        5.91
+      ],
+      "volume_mm3": 965.83979,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "scene": {
+      "vertices": 3146,
+      "triangles": 6288,
+      "size_xyz": [
+        14.54,
+        18.14,
+        5.91
+      ],
+      "volume_mm3": 965.83979,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    }
+  },
+  "P4_Controls": {
+    "stl": {
+      "vertices": 18193,
+      "triangles": 36334,
+      "size_xyz": [
+        80.769996,
+        83.509999,
+        5.999999
+      ],
+      "volume_mm3": 7376.21946,
+      "bad_edges": 0,
+      "nonmanifold_verts": 0,
+      "degenerates": 0,
+      "self_intersections": 0,
+      "examples": []
+    },
+    "stl_3mf_peak_error_mm": 5.000018177270249e-10,
+    "aabb": [
+      [
+        [
+          9.559999466,
+          34.439998627
+        ],
+        [
+          9.56000042,
+          34.439998627
+        ],
+        [
+          0.0,
+          5.999999046
+        ]
+      ],
+      [
+        [
+          44.006660461,
+          57.993339539
+        ],
+        [
+          15.006664276,
+          28.993335724
+        ],
+        [
+          0.0,
+          3.059999943
+        ]
+      ],
+      [
+        [
+          65.970001221,
+          76.029998779
+        ],
+        [
+          19.545000076,
+          24.454999924
+        ],
+        [
+          0.0,
+          3.049999237
+        ]
+      ],
+      [
+        [
+          7.500000954,
+          18.5
+        ],
+        [
+          41.5,
+          52.5
+        ],
+        [
+          0.0,
+          4.56000042
+        ]
+      ],
+      [
+        [
+          24.5,
+          35.5
+        ],
+        [
+          41.5,
+          52.5
+        ],
+        [
+          0.0,
+          4.56000042
+        ]
+      ],
+      [
+        [
+          41.5,
+          52.5
+        ],
+        [
+          41.5,
+          52.5
+        ],
+        [
+          0.0,
+          4.56000042
+        ]
+      ],
+      [
+        [
+          58.5,
+          69.5
+        ],
+        [
+          41.5,
+          52.5
+        ],
+        [
+          0.0,
+          4.56000042
+        ]
+      ],
+      [
+        [
+          10.924705505,
+          21.075294495
+        ],
+        [
+          58.854896545,
+          65.145103455
+        ],
+        [
+          0.0,
+          4.179999352
+        ]
+      ],
+      [
+        [
+          33.924705505,
+          44.075294495
+        ],
+        [
+          58.854896545,
+          65.145103455
+        ],
+        [
+          0.0,
+          4.179999352
+        ]
+      ],
+      [
+        [
+          56.924705505,
+          67.075294495
+        ],
+        [
+          58.854896545,
+          65.145103455
+        ],
+        [
+          0.0,
+          4.179999352
+        ]
+      ],
+      [
+        [
+          7.730000019,
+          22.270000458
+        ],
+        [
+          74.930000305,
+          93.069999695
+        ],
+        [
+          0.0,
+          5.909999847
+        ]
+      ],
+      [
+        [
+          29.729999542,
+          44.270000458
+        ],
+        [
+          74.930000305,
+          93.069999695
+        ],
+        [
+          0.0,
+          5.909999847
+        ]
+      ],
+      [
+        [
+          51.729999542,
+          66.269996643
+        ],
+        [
+          74.930000305,
+          93.069999695
+        ],
+        [
+          0.0,
+          5.909999847
+        ]
+      ],
+      [
+        [
+          73.730003357,
+          88.269996643
+        ],
+        [
+          74.930000305,
+          93.069999695
+        ],
+        [
+          0.0,
+          5.909999847
+        ]
+      ]
+    ]
+  }
+}

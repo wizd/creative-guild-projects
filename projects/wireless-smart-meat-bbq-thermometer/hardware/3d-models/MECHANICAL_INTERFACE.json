@@ -1,0 +1,46 @@
+{
+  "project": "RoastProbe BLE: Wireless Dual-Probe Smart Meat & BBQ Thermometer Hub",
+  "name_zh": "无线双探针智能烤肉烹饪温度计底座",
+  "slug": "wireless-smart-meat-bbq-thermometer",
+  "category": "hybrid",
+  "guild_batch": 3,
+  "project_number": 85,
+  "phase": 1,
+  "revision": "1.0",
+  "license": "MIT",
+  "units": "mm",
+  "scope": "Mechanical prototype. Reference envelopes, not a PCB, firmware or certification.",
+  "datum": {"origin": "center of flat rear magnetic face", "axes": ["u right", "v top", "d forward to user"], "step_XYZ": ["u", "-d", "v"], "glb_XYZ_numeric_mm": ["u", "v", "d"], "stl": "individual bed coordinates"},
+  "body": {
+    "dimensions_mm": [118,64,26], "width_mm":118, "height_mm":64, "depth_mm":26,
+    "state":"stand folded, caps fitted, including keys, excluding external probes and cords",
+    "bounds":[[-59,-32,0],[59,32,26]], "corner_radius":11, "sloping_bezel":{"chamfer":3.1,"angle_deg":45,"flat_d":24.4},
+    "joint_d":[16.1,16.4],"adhesive_bondline":0.30,"seal_method":"continuous neutral sealant, separate bonded lens and silicone key perimeter; seal connector bodies independently"
+  },
+  "pcb": {
+    "cavity_mm":[104,52],"cavity_corner_r":4,"nominal_cavity_d":[7.8,20.5],"recommended_board_mm":[103.4,51.4,1.6],"board_r":4,"board_d":[12,13.6],"per_side_gap":0.30,
+    "boss_count":4,"thread":"M2.5","hole_pitch_mm":[96,44],"boss_centers_uv":[[-48,-22],[-48,22],[48,-22],[48,22]],"seat_d":12,"boss_od":7.4,"insert_pilot_diameter":3.5,"insert_pilot_depth":4.2,"nominal_insert_od_length":[3.6,4],"board_hole_diameter":2.9,"screw":"M2.5 x 5 pan head, low profile",
+    "underside_keepout":{"u":[-17.2,17.2],"v":[5.55,19.67],"max_d":11.271,"note":"stand stop bridge, leave underside bare and insulated"},
+    "mount_keepout_diameter":8,"nominal_pcb_floor_gap_away_from_features":4.2
+  },
+  "display": {
+    "type":"2.13 inch high contrast LCD or OLED, dual large temperatures A/B", "diagonal_in":2.13, "center_uv":[-20,0], "target_active_mm":[48.4,24.2], "aperture_mm":[51,26], "aperture_r":2, "module_gauge_mm":[56,30,5], "module_d":[15,20], "lens_mm":[63,42,2.2], "lens_r":6.8, "lens_d":[23.45,25.65], "rebate_mm":[63.5,42.5,1.2],"adhesive":0.25,"artwork":"static UI example, text outside aperture is a bezel print"
+  },
+  "buttons": {
+    "count":3,"material":"one-piece oil-resistant silicone keypad, prototype 40-50 Shore A", "membrane_mm":[39,42,1.2],"membrane_d":[19.7,20.9],"pusher_d":16.3,"pusher_diameter":4,"travel_to_hard_stop":0.5,"nominal_switch_top_d":16.1,"max_switch_stroke_design":0.2,
+    "items":[{"function":"target_minus","center_uv":[23.5,10.6],"cap_mm":[16.5,16.5]},{"function":"target_plus","center_uv":[43.5,10.6],"cap_mm":[16.5,16.5]},{"function":"meat_preset","center_uv":[33.5,-10.4],"cap_mm":[36.5,15]}]
+  },
+  "probe_ports": {
+    "count":2,"face":"top +v", "centers_uvd":[[-25,32,16.25],[25,32,16.25]],"pitch":50,"plug_nominal_diameter":2.5,"housing_bore_diameter":5.6,"socket_nose_max_diameter":5,"socket_face_v":28.25,"socket_gauge_uvd":[7,10,5.2],"socket_center_vd":[20.9,16.25],"mating_note":"3.75 recessed. Use an extended 2.5 plug with slim shoulder below 5.6 OD, check full engagement before purchase.","sensor":"food-contact rated stainless PT1000 baseline or thermocouple with matching terminals and dedicated front end", "caps":["A orange","B mint"],"cap_recess_mm":[15.5,8.7,1.8],"free_silicone_stem_od":5.84
+  },
+  "usb_c": {
+    "face":"right +u", "center_uvd":[59,0,16.25], "opening_mm":[12.4,6.4], "opening_r":2.3, "cap_recess_mm":[18.5,8.9,1.8], "free_silicone_stem_mm":[12.64,6.64],"free_stem_r":2.42,
+    "board_gauge_bounds":[[45,-6,14.25],[51.5,6,18.25]], "metal_nose_gauge_bounds":[[51,-4.5,14.55],[55,4.5,17.95]],"mating_note":"4 recessed, verify narrow plug overmold and tongue reach", "power":"external isolated SELV 5 V only, prototype current limit 0.5 A, no mains or battery inside"
+  },
+  "port_seals":{"role":"splash and dust mitigation with plugs seated only; no IP rating", "hard_dummies_radial_clearance":0.12, "production_trial_files":"seals/parts/soft_*.step", "soft_preload_per_side":0.12, "stem_from_outer_face":3.45, "soft_material":"silicone 35-45 Shore A", "tool":"seals/mold.3mf"},
+  "probe_storage":{"axis":"parallel u, both ends open", "centers_vd":[[21.4,2.95],[26.4,2.95]],"diameter":3.5,"count":2,"recommended_cold_shank_od_length":[3,100],"retention":"external tie and handle stop; do not insert a longer exposed point","cord_channel":{"type":"continuous perimeter recess","depth":3,"width":4.7,"d":[5.9,10.6],"root_corner_r":8,"nominal_cord_od_max":1.35,"cord_length_per_channel_mm":800}},
+  "magnets":{"count":4,"face":"rear d=0","type":"NdFeB N52, corrosion protected","magnet_diameter_thickness_mm":[10,3],"pocket_diameter_mm":10.5,"pocket_depth_mm":3.55,"centers_uv":[[-41,-12.5],[-41,12.5],[41,-12.5],[41,12.5]],"retention":"bond and fully encapsulate, finish flush and test vertical sliding on actual cold ferromagnetic surface"},
+  "stand":{"type":"manual press-to-pop rocker, fold flat, positive stop", "angle_deg":45,"angle_reference":"relative to back, about +u", "pivot_uvd":[0,10.5,3.2],"axle_diameter_length":[2,42],"arm_bore":2.5,"bearing_bore":2.4,"ear_side_clearance":0.5,"arm_mm":[30,43.9,5.5],"stop_d":9.670027,"table_face_angle_deg":57.890726,"nominal_support_note":"table angle from CAD contacts only; not tested for stability"},
+  "verification":"checks/validation.json",
+  "assumptions":"All values are nominal CAD dimensions. Select parts to the stated envelopes. Confirm actual connector reach, silicone compression, magnet holding force, tolerances and thermal safety before use."
+}

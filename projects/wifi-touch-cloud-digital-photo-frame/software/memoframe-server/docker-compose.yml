@@ -1,0 +1,22 @@
+services:
+  memoframe:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: memoframe-server:latest
+    container_name: memoframe-wifi
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      PORT: "3000"
+      HOST: "0.0.0.0"
+      DATA_DIR: "/data"
+      PUBLIC_BASE_URL: "${PUBLIC_BASE_URL:-}"
+      UPLOAD_TOKEN: "${UPLOAD_TOKEN:-}"
+      EMAIL_WEBHOOK_SECRET: "${EMAIL_WEBHOOK_SECRET:-}"
+    volumes:
+      - memoframe_data:/data
+
+volumes:
+  memoframe_data:

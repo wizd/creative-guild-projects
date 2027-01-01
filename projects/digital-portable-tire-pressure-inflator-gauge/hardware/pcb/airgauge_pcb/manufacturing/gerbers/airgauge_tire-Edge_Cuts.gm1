@@ -1,0 +1,14 @@
+G04 AirGauge Tire Rev2.0 (Creative Guild #88, MIT)*
+%TF.FileFunction,Profile,NP*%
+%TF.GenerationSoftware,AirGaugeGen,KiCad8,2.0*%
+%FSLAX46Y46*%
+%MOMM*%
+%LPD*%
+%ADD10C,0.150000*%
+D10*
+X0Y0D02*
+X52000000Y0D01*
+X52000000Y78000000D01*
+X0Y78000000D01*
+X0Y0D01*
+M02*

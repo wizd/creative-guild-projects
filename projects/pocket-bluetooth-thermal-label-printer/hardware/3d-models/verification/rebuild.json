@@ -1,0 +1,8 @@
+{
+  "blender": "5.3.0",
+  "external_assembly_library": false,
+  "object_count": 55,
+  "same_triangles_and_dimensions": true,
+  "max_volume_delta_mm3": 0.0001,
+  "matching_pose_tests": 184
+}

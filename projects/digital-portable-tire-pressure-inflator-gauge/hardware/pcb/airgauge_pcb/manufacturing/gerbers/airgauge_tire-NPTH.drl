@@ -1,0 +1,15 @@
+M48
+; AirGauge Tire NPTH Drill File (Phase 1 4x M2.5 mounting holes Ø2.90mm)
+FMAT,2
+METRIC,TZ
+T1C2.900
+%
+G90
+G05
+T1
+X4.000Y4.000
+X4.000Y74.000
+X48.000Y4.000
+X48.000Y74.000
+T0
+M30

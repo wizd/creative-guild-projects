@@ -1,0 +1,48 @@
+{
+  "project": "LabelSnap BT: Pocket Wireless Bluetooth Thermal Label & QR Maker",
+  "slug": "pocket-bluetooth-thermal-label-printer",
+  "validator": "labelsnp_bt deterministic KiCad S-expression ERC/DRC + Phase 1 mechanical auditor",
+  "kicad_cli_available_in_sandbox": false,
+  "status": "PASS",
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "kicad_syntax": {
+      "pro_version": 1,
+      "sch": "balanced",
+      "pcb": "balanced"
+    },
+    "erc": {
+      "components_checked": 52,
+      "critical_nets_verified": 39,
+      "hardware_lid_interlock": true,
+      "errors": 0
+    },
+    "drc": {
+      "board_outline_mm": [
+        92.0,
+        68.0
+      ],
+      "dxf_outline_match": true,
+      "window_cutout_mm": [
+        65.0,
+        29.0
+      ],
+      "npth_holes_matched": 4,
+      "segments_checked": 84,
+      "vias_checked": 32,
+      "phase1_keepouts_checked": 5,
+      "antenna_keepout_clear": true,
+      "errors": 0
+    },
+    "manufacturing": {
+      "gerber_and_drill_files": 9,
+      "zip_archive_valid": true,
+      "bom_components": 52,
+      "cpl_placements": 52,
+      "errors": 0
+    }
+  }
+}

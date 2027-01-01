@@ -1,0 +1,9 @@
+idf_component_register(
+    SRCS
+        "src/roast_presets.cpp"
+        "src/sensor_frontend.cpp"
+        "src/thermal_predictor.cpp"
+        "src/ble_protocol.cpp"
+    INCLUDE_DIRS
+        "include"
+)

@@ -1,0 +1,57 @@
+{
+  "project": "LabelSnap BT: Pocket Wireless Bluetooth Thermal Label & QR Maker",
+  "slug": "pocket-bluetooth-thermal-label-printer",
+  "category": "hybrid",
+  "batch": 3,
+  "sample": 86,
+  "phase": 1,
+  "revision": "A",
+  "license": "MIT",
+  "status": "digital enclosure prototype",
+  "units": {"length": "mm", "angle": "deg", "capacity": "mAh"},
+  "datum": {"origin": "centre of bottom footprint", "x": "right along platen", "y": "towards hinge", "z": "up", "front": "-Y", "assembled_file": "model.glb", "file_unit_blend_glb": "m", "file_unit_stl_3mf_dxf": "mm"},
+  "body": {
+    "dimensions_mm": [106,84,44], "bounds_mm": [[-53,-42,0],[53,42,44]],
+    "state": "closed without emerging media", "nominal_wall_mm": 1.5,
+    "plan_corner_radius_mm": 17, "outer_edge_radius_mm": 8.4,
+    "split_z_mm": [21.7,22.3], "gasket_thickness_mm": 0.49,
+    "parts": ["A01_Keel","A02_Crown","A03_Seal"]
+  },
+  "lid": {
+    "type": "single side push release, manual lift clamshell", "axis_origin_mm": [0,39,22], "axis_direction": [1,0,0],
+    "closed_rotation_x_deg": 0, "open_rotation_x_deg": -90,
+    "pin_diameter_mm": 2.3, "pin_length_mm": 68.52, "bore_diameter_mm": 2.7,
+    "knuckle_od_mm": 5.72, "knuckle_axial_gap_mm": 0.4,
+    "latch": {"side": "+X", "centre_yz_mm": [-16,15.2], "opening_yz_mm": [14.6,6.9], "release_direction": "-X", "model_release_travel_mm": 1.95, "hold_through_opening_deg": 9, "flexure_force_verified": false}
+  },
+  "media": {
+    "roll_max_od_mm": 40, "roll_max_width_mm": 58, "rendered_roll_width_mm": 50,
+    "roll_axis_point_mm": [0,12,22], "roll_axis_direction": [1,0,0], "mandrel_diameter_mm": 5.6, "mandrel_length_mm": 90.64,
+    "example_core_id_mm": 6.10, "example_core_od_mm": 12.12, "nominal_clearance_z_to_shell_mm": 0.5,
+    "adjustable_label_width_mm": [15,50], "full_roll_setting_mm": 58,
+    "guides": {"type": "two sliding flanges and collars", "flange_od_mm": 34.36, "flange_thickness_mm": 1.64, "guide_face_abs_x_mm": "stock_width_mm / 2 + 0.30", "example_abs_x_mm": {"15":7.8,"50":25.3,"58":29.3}, "retention": "fit elastomer collar or shim to measured shaft"}
+  },
+  "print_engine": {
+    "target_families": ["FTP-628MCL","PT48D"], "nominal_media_widths_mm": [58,15],
+    "interface_status": "parametric carrier and line proxy only, revise D02 to measured head, drive and FPC before build",
+    "supplier_drop_in_verified": false, "adapter_size_mm": [76,15.8,2.58], "adapter_centre_mm": [0,-24,27.01],
+    "head_top_z_mm": 29.0, "platen_axis_point_mm": [0,-25,33.25], "platen_axis_direction": [1,0,0],
+    "platen": {"material": "rubber", "od_mm": 8, "length_mm": 61, "shaft_diameter_mm": 2.92, "shaft_length_mm": 71.84, "preload_method": "paired compression springs in sliding shoes", "spring_x_mm": [-33.46,33.46], "spring_od_mm": 3.62, "nominal_spring_seat_gaps_lr_mm": [3.91,2.06], "display_nip_gap_mm": 0.25, "preload_calibrated": false},
+    "outlet": {"centre_mm": [0,-42,29.1], "case_cutout_xz_mm": [68,6.4], "clear_mouth_xz_mm": [61.6,2.64]},
+    "tear_bar": {"material": "stainless steel", "serrated": true, "teeth": 40, "pitch_mm": 1.5, "blade_size_mm": [60,0.5,2.19], "slot_centre_mm": [0,-40.26,30.95], "slot_tool_xyz_mm": [60.7,0.75,2.86], "tooth_tip_z_mm": 29.57}
+  },
+  "controls": {
+    "front_panel": {"face": "forward zone of +Z", "feed_power_button_count": 1, "centre_xy_mm": [32,-20], "bore_diameter_mm": 18.36, "cap_diameter_mm": 13.76, "led": {"form": "breathing ring", "outer_diameter_mm": 16.58, "inner_diameter_mm": 15.10, "render": "static lit sample"}},
+    "usb_c": {"role": "5 V charging input", "side": "+X", "centre_yz_mm": [-0.65,11.8], "case_cutout_yz_mm": [11.8,5.8], "bezel_clear_yz_mm": [9.23,3.7]},
+    "status_insert": {"centre_xy_mm": [0,12], "cutout_xy_mm": [48.34,8.34], "function": "printed index, no sensor model"}
+  },
+  "mainboard_bay": {
+    "position": "bottom", "footprint_mm": [92,68], "outline_r_mm": 4.3, "board_thickness_mm": 1.2, "board_z_mm": [4.4,5.6],
+    "required_through_window": {"centre_xy_mm": [0,12], "size_xy_mm": [65,29], "corner_radius_mm": 3, "reason": "full OD40 roll requires bottom relief"},
+    "boss_count": 4, "screw": "M2.5 x 0.45", "pitch_xy_mm": [84,60], "hole_centres_xy_mm": [[-42,-30],[42,-30],[-42,30],[42,30]],
+    "boss_od_mm": 6.1, "boss_top_z_mm": 4.37, "tap_pilot_diameter_mm": 2.05, "pilot_floor_z_mm": 1.05, "pcb_clearance_hole_mm": 2.9, "threads": "tap after printing, screw shank simplified",
+    "dxf": "PCB_outline_mm.dxf", "template": "PCB_template_A4.pdf"
+  },
+  "battery_bay": {"type": "18650", "count": 1, "capacity_mAh": 2000, "configuration": "1S", "axis_point_mm": [0,-23,16], "axis_direction": [1,0,0], "model_cell_diameter_mm": 18.24, "model_cell_length_mm": 65.14, "saddle_id_mm": 18.78, "pocket_length_mm": 65.86, "tray_size_mm": [68.7,21.48,10.96], "requires": ["insulation", "protected pack or separate 1S PCM", "current limitation", "temperature protection", "measure tabbed length before assembly"]},
+  "verification": {"file": "verification/mesh_audit.json", "step_deg": 1, "swept_widths_mm": [50,58], "extra_closed_widths_mm": [15], "poses": 184, "intersecting_pairs_detected": 0, "non_manifold_edges": 0, "self_intersections_detected": 0, "checked_physical_build": false, "production_released": false}
+}

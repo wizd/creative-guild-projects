@@ -1,0 +1,167 @@
+{
+  "ok": true,
+  "errors": 0,
+  "warnings": 1,
+  "parts": [
+    {
+      "name": "hood",
+      "size_mm": [
+        124.0,
+        82.0,
+        42.4
+      ],
+      "watertight": true,
+      "triangles": 43104,
+      "volume_cm3": 42.325,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.25,
+        "p5": 1.4,
+        "median": 2.5,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 1156.3,
+      "bed_contact_mm2": 8151.1,
+      "overhang_z_mm": [
+        0.0,
+        41.0
+      ],
+      "issues": [
+        {
+          "level": "warn",
+          "msg": "1156.3 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+        }
+      ]
+    },
+    {
+      "name": "tray",
+      "size_mm": [
+        124.0,
+        82.0,
+        4.25
+      ],
+      "watertight": true,
+      "triangles": 10040,
+      "volume_cm3": 10.226,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.6,
+        "p5": 3.39,
+        "median": 20.7,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 203.4,
+      "bed_contact_mm2": 5945.2,
+      "issues": []
+    },
+    {
+      "name": "fascia",
+      "size_mm": [
+        112.0,
+        34.5,
+        1.6
+      ],
+      "watertight": true,
+      "triangles": 8312,
+      "volume_cm3": 3.78,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.55,
+        "p5": 1.65,
+        "median": 11.53,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 2364.7,
+      "issues": []
+    },
+    {
+      "name": "dial",
+      "size_mm": [
+        23.0,
+        23.0,
+        7.4
+      ],
+      "watertight": true,
+      "triangles": 2000,
+      "volume_cm3": 2.541,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 2.04,
+        "p5": 4.75,
+        "median": 7.4,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 3.1,
+      "bed_contact_mm2": 399.7,
+      "issues": []
+    }
+  ],
+  "fit": [
+    {
+      "a": "hood",
+      "b": "tray",
+      "interference_mm3": -0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        59.7,
+        -39.5,
+        1.6
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should"
+        }
+      ]
+    },
+    {
+      "a": "hood",
+      "b": "fascia",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.2,
+      "closest_at": [
+        50.4,
+        -37.8,
+        10.6
+      ]
+    },
+    {
+      "a": "hood",
+      "b": "dial",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.55,
+      "closest_at": [
+        53.9,
+        -14.3,
+        27.9
+      ]
+    },
+    {
+      "a": "tray",
+      "b": "fascia",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 3.994,
+      "closest_at": [
+        -50.9,
+        -38.5,
+        4.2
+      ]
+    },
+    {
+      "a": "tray",
+      "b": "dial",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 10.905,
+      "closest_at": [
+        54.8,
+        -5.6,
+        1.6
+      ]
+    }
+  ]
+}

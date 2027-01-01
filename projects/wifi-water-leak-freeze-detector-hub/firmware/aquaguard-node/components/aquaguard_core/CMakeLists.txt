@@ -1,0 +1,9 @@
+idf_component_register(
+    SRCS
+        "src/aquaguard_fsm.c"
+        "src/aquaguard_sht40.c"
+        "src/aquaguard_power.c"
+        "src/aquaguard_protocol.c"
+    INCLUDE_DIRS
+        "include"
+)

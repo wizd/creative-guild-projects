@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "verifier": "verify_hardware.py (static ERC + geometric DRC + Phase 1 mechanical fit)",
+  "native_kicad_cli_available": false,
+  "erc_errors": 0,
+  "drc_errors": 0,
+  "fab_errors": 0,
+  "total_errors": 0,
+  "warnings": [],
+  "errors": [],
+  "metrics": {
+    "measured_pcb_mm": [
+      114.0,
+      74.0
+    ],
+    "mounting_holes_kicad": [
+      [
+        4.0,
+        4.0
+      ],
+      [
+        4.0,
+        70.0
+      ],
+      [
+        110.0,
+        4.0
+      ],
+      [
+        110.0,
+        70.0
+      ]
+    ],
+    "usbc_alignment": {
+      "x_world_mm": 0.0,
+      "front_y_world_mm": 42.8,
+      "expected_front_y_world_mm": 42.8
+    },
+    "front_keepout_margin_mm": 7.5,
+    "bottom_component_count": 0,
+    "trace_count": 222,
+    "min_trace_width_mm": 0.25,
+    "via_count": 215,
+    "min_via_drill_mm": 0.3,
+    "component_count": 42,
+    "bom_line_items": 42,
+    "net_count": 51
+  }
+}

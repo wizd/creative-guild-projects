@@ -1,0 +1,146 @@
+{
+  "plate_bounds_mm": [
+    [
+      10.0,
+      17.202735198392816,
+      0.0
+    ],
+    [
+      230.5,
+      195.0,
+      26.000000000000007
+    ]
+  ],
+  "plate_objects": 7,
+  "assembly_objects": 40,
+  "printables": {
+    "puck_base": {
+      "stl_closed": true,
+      "solid_count": 1,
+      "step_valid": true,
+      "mesh_volume_mm3": 17966.2759,
+      "step_volume_mm3": 17976.6178
+    },
+    "puck_lid": {
+      "stl_closed": true,
+      "solid_count": 1,
+      "step_valid": true,
+      "mesh_volume_mm3": 10767.5764,
+      "step_volume_mm3": 10773.1771
+    },
+    "touch_pad": {
+      "stl_closed": true,
+      "solid_count": 1,
+      "step_valid": true,
+      "mesh_volume_mm3": 238.5739,
+      "step_volume_mm3": 238.6827
+    },
+    "hub_back": {
+      "stl_closed": true,
+      "solid_count": 1,
+      "step_valid": true,
+      "mesh_volume_mm3": 31760.2417,
+      "step_volume_mm3": 31764.7266
+    },
+    "hub_face": {
+      "stl_closed": true,
+      "solid_count": 1,
+      "step_valid": true,
+      "mesh_volume_mm3": 23535.6348,
+      "step_volume_mm3": 23539.5043
+    },
+    "light_lens": {
+      "stl_closed": true,
+      "solid_count": 1,
+      "step_valid": true,
+      "mesh_volume_mm3": 3198.6083,
+      "step_volume_mm3": 3199.9365
+    },
+    "light_mask": {
+      "stl_closed": true,
+      "solid_count": 1,
+      "step_valid": true,
+      "mesh_volume_mm3": 837.3937,
+      "step_volume_mm3": 837.7719
+    }
+  },
+  "templates": {
+    "sensor_pcb": {
+      "size_mm": [
+        56.0,
+        56.0,
+        0.0
+      ],
+      "entities": 7,
+      "hole_centers_mm": [
+        [
+          -18.5,
+          -16.3
+        ],
+        [
+          0.0,
+          24.5
+        ],
+        [
+          18.5,
+          -16.3
+        ]
+      ]
+    },
+    "gw_pcb": {
+      "size_mm": [
+        62.0,
+        68.0,
+        0.0
+      ],
+      "entities": 12,
+      "hole_centers_mm": [
+        [
+          -26.0,
+          -29.0
+        ],
+        [
+          -26.0,
+          29.0
+        ],
+        [
+          26.0,
+          -29.0
+        ],
+        [
+          26.0,
+          29.0
+        ]
+      ]
+    },
+    "gw_mesh": {
+      "size_mm": [
+        55.0,
+        27.0,
+        0.0
+      ],
+      "entities": 8
+    },
+    "puck_eptfe": {
+      "size_mm": [
+        17.0,
+        12.0,
+        0.0
+      ],
+      "entities": 8
+    }
+  },
+  "min_axis_separation_mm": 12.0,
+  "step_solids": 40,
+  "puck_glb_x_y_z_mm": [
+    68.0,
+    21.0,
+    67.9789
+  ],
+  "glb_floor_gaps_mm": [
+    0.3,
+    0.3,
+    0.3
+  ],
+  "status": "pass"
+}

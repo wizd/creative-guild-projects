@@ -1,0 +1,7 @@
+# Verified direct dependencies under Python 3.11
+cadquery==2.8.0
+trimesh==5.2.0
+numpy==2.4.6
+# Optional studio render (also needs DejaVu Sans and DejaVu Sans Bold)
+numba==0.68.1
+Pillow==13.0.0
