@@ -1,0 +1,34 @@
+{
+  "arm_trim": {
+    "poses_or_pairs": 33,
+    "max_volume_mm3": 0.0
+  },
+  "arm_journal": {
+    "poses_or_pairs": 33,
+    "max_volume_mm3": 0.0
+  },
+  "arm_lock": {
+    "poses_or_pairs": 33,
+    "max_volume_mm3": 0.0
+  },
+  "arm_slot_M4": {
+    "poses_or_pairs": 33,
+    "max_volume_mm3": 0.0
+  },
+  "drive_ring": {
+    "poses_or_pairs": 13,
+    "max_volume_mm3": 0.0
+  },
+  "planet_sun": {
+    "poses_or_pairs": 52,
+    "max_volume_mm3": 0.0
+  },
+  "planet_stator": {
+    "poses_or_pairs": 52,
+    "max_volume_mm3": 0.0
+  },
+  "finger_rotor": {
+    "poses_or_pairs": 65,
+    "max_volume_mm3": 0.0
+  }
+}

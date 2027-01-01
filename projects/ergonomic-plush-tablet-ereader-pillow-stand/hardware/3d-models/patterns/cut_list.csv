@@ -1,0 +1,13 @@
+﻿id,name,material,qty,cut_bbox_mm,sew_area_mm2,allowance_mm,application
+P01,68  CA,V,1,296.00 x 173.30,44042.747,8,both
+P02,52  AB,V,1,296.00 x 233.96,61028.46,8,both
+P03,38  BM,V,1,296.00 x 114.67,27627.949,8,both
+P04,38  MC,V,1,296.00 x 114.67,27627.949,8,both
+P05,Left,V,1,223.42 x 175.07,14984.175,8,both
+P06,Right,V,1,223.42 x 175.07,14984.175,8,both
+P07,Phone,K,1,92.00 x 86.00,5320.0,8,both
+P08,Pod,K,1,62.00 x 49.00,1518.0,8,both
+P09,Rail,K,6,256.00 x 52.00,8640.0,8,both
+L01,Wrap,L,1,292.00 x 577.14,154875.983,8,PP only
+L02,Liner L,L,1,219.47 x 172.03,14390.801,8,PP only
+L03,Liner R,L,1,219.47 x 172.03,14390.801,8,PP only

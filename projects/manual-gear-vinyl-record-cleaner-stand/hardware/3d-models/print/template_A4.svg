@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<title>VinylSpin Clean / 109 / Drill and cut guide / A4 / millimetres</title>
+<g font-family="sans-serif" fill="#123d40">
+<text x="12" y="15" font-size="6" font-weight="bold">VinylSpin Clean   /   109</text>
+<text x="12" y="22" font-size="3.3">A4   •   PRINT AT 100%   •   VERIFY 50 mm FIRST   •   NO KERF OFFSET</text>
+<path stroke="#173e40" stroke-width=".25" d="M145 10v6m0-3h50m0-3v6"/><text x="160" y="11" font-size="3.4">50 mm</text>
+<g font-size="3.5"><text x="12" y="32">E05   /   4 mm clear guard   × 1</text><text x="12" y="153">F   /   Closed-cell silicone foam   × 2</text>
+<text x="128" y="48">OD 102   •   centre Ø8.48</text><text x="128" y="54">4 × Ø3.50 on PCD 93.20</text><text x="128" y="60">45° / 135° / 225° / 315°</text>
+<text x="128" y="85">Fill guide   /   rim datum</text><text x="176" y="93">0</text><text x="176" y="111">12″   −18</text><text x="176" y="118">10″   −25</text><text x="176" y="125">7″     −32</text>
+<text x="132" y="177">OD 111.4   •   ID 103.4</text><text x="132" y="183">Radial width 4.0</text><text x="132" y="189">1.5 free   /   1.1 design</text>
+<text x="132" y="219">Cut solid outlines only.</text><text x="132" y="226">Use centre of each line.</text><text x="132" y="233">Check the actual blank.</text><text x="132" y="240">Dry-fit before bonding.</text>
+<text x="12" y="284">CREATIVE GUILD CONTRIBUTORS    /    MIT    /    2026</text></g></g>
+<g fill="none" stroke="#c05724" stroke-width=".18" stroke-dasharray="1.2,1"><path d="M14 89H122 M68 35V143 M10 215H126 M68 157V273"/><circle cx="68" cy="89" r="46.6"/></g>
+<g fill="none" stroke="#102629" stroke-width=".18" id="cut"><circle cx="68" cy="89" r="51"/><circle cx="68" cy="89" r="4.24"/><g transform="translate(68 89) rotate(45)"><circle cx="46.6" cy="0" r="1.75"/><circle cx="-46.6" cy="0" r="1.75"/><circle cy="46.6" cx="0" r="1.75"/><circle cy="-46.6" cx="0" r="1.75"/></g><circle cx="68" cy="215" r="55.7"/><circle cx="68" cy="215" r="51.7"/></g>
+<path fill="none" stroke="#123d40" stroke-width=".28" d="M130 92H173 M130 92V124H173 M130 110H173 M130 117H173"/></svg>

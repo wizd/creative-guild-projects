@@ -1,0 +1,351 @@
+{
+  "ok": true,
+  "checked": 89,
+  "issues": [],
+  "joints": [
+    {
+      "ok": true,
+      "overlap": 0.15095,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "z",
+      "a": "A01_Chassis",
+      "b": "B01_Palm_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.00797,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "Anchor.M5.L.12"
+    },
+    {
+      "ok": true,
+      "overlap": 0.015,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "B01_Palm_L",
+      "b": "Shaft.M5.L.12"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "Shaft.M5.L.12"
+    },
+    {
+      "ok": true,
+      "overlap": 0.00797,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "Anchor.M5.L.133"
+    },
+    {
+      "ok": true,
+      "overlap": 0.015,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "B01_Palm_L",
+      "b": "Shaft.M5.L.133"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "Shaft.M5.L.133"
+    },
+    {
+      "ok": true,
+      "overlap": 0.15095,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "z",
+      "a": "A01_Chassis",
+      "b": "C01_Palm_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.00797,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "Anchor.M5.R.12"
+    },
+    {
+      "ok": true,
+      "overlap": 0.015,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "C01_Palm_R",
+      "b": "Shaft.M5.R.12"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "Shaft.M5.R.12"
+    },
+    {
+      "ok": true,
+      "overlap": 0.00797,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "Anchor.M5.R.133"
+    },
+    {
+      "ok": true,
+      "overlap": 0.015,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "C01_Palm_R",
+      "b": "Shaft.M5.R.133"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "Shaft.M5.R.133"
+    },
+    {
+      "ok": true,
+      "overlap": 0.042,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "x",
+      "a": "D01_Saddle",
+      "b": "T01_Lower"
+    },
+    {
+      "ok": true,
+      "overlap": 0.046,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "x",
+      "a": "A01_Chassis",
+      "b": "D01_Saddle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0188,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "z",
+      "a": "Saddle threadformer.-1",
+      "b": "A01_Chassis"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.0038900000000000002,
+      "axis": "z",
+      "a": "Saddle threadformer.-1",
+      "b": "D01_Saddle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0188,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "z",
+      "a": "Saddle threadformer.1",
+      "b": "A01_Chassis"
+    },
+    {
+      "ok": true,
+      "overlap": 0.004,
+      "min_overlap": 0.0038900000000000002,
+      "axis": "z",
+      "a": "Saddle threadformer.1",
+      "b": "D01_Saddle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.042,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "x",
+      "a": "E01_Pressure",
+      "b": "T02_Upper"
+    },
+    {
+      "ok": true,
+      "overlap": 0.045,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "z",
+      "a": "Guide.-1",
+      "b": "A01_Chassis"
+    },
+    {
+      "ok": true,
+      "overlap": 0.005,
+      "min_overlap": 0.004980000000000001,
+      "axis": "z",
+      "a": "Guide.-1",
+      "b": "E01_Pressure"
+    },
+    {
+      "ok": true,
+      "overlap": 0.045,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "z",
+      "a": "Guide.1",
+      "b": "A01_Chassis"
+    },
+    {
+      "ok": true,
+      "overlap": 0.005,
+      "min_overlap": 0.004980000000000001,
+      "axis": "z",
+      "a": "Guide.1",
+      "b": "E01_Pressure"
+    },
+    {
+      "ok": true,
+      "overlap": 0.042,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "z",
+      "a": "A01_Chassis",
+      "b": "Lead.M6x55"
+    },
+    {
+      "ok": true,
+      "overlap": 0.002,
+      "min_overlap": 0.00189,
+      "axis": "z",
+      "a": "E01_Pressure",
+      "b": "Lead.M6x55"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "z",
+      "a": "A01_Chassis",
+      "b": "UNC.bottom.0"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "z",
+      "a": "A01_Chassis",
+      "b": "UNC.bottom.55"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "x",
+      "a": "A01_Chassis",
+      "b": "UNC.side.-1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "x",
+      "a": "A01_Chassis",
+      "b": "UNC.side.1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.063,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "z",
+      "a": "F01_Optical_carriage",
+      "b": "A01_Chassis"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0055,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "F01_Optical_carriage",
+      "b": "Cell | M52 x 0.75"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "M4 receiver.0"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0054,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "M4 stem.0"
+    },
+    {
+      "ok": true,
+      "overlap": 0.008,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "F01_Optical_carriage",
+      "b": "M4 stem.0"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "M4 receiver.1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0054,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "M4 stem.1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "M4 receiver.2"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0054,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "A01_Chassis",
+      "b": "M4 stem.2"
+    },
+    {
+      "ok": true,
+      "overlap": 0.082,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "x",
+      "a": "G01_Media_cradle",
+      "b": "A01_Chassis"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0066,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "G01_Media_cradle",
+      "b": "M4 stem.1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0066,
+      "min_overlap": 0.0049900000000000005,
+      "axis": "y",
+      "a": "G01_Media_cradle",
+      "b": "M4 stem.2"
+    }
+  ]
+}

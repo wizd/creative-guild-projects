@@ -1,0 +1,22 @@
+{
+  "pad_A": {
+    "max_overlap_mm3": 0.0,
+    "components": 31,
+    "bounding_box_candidates": 4
+  },
+  "pad_B": {
+    "max_overlap_mm3": 0.0,
+    "components": 31,
+    "bounding_box_candidates": 4
+  },
+  "headset": {
+    "max_overlap_mm3": 0.0,
+    "components": 34,
+    "bounding_box_candidates": 6
+  },
+  "tips": {
+    "max_overlap_mm3": 0.0,
+    "components": 8,
+    "bounding_box_candidates": 10
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "parts": {
+    "arm": {
+      "STEP_mm3": 44766.1773,
+      "STL_mm3": 44759.1822,
+      "difference_percent": 0.01563
+    },
+    "bezel": {
+      "STEP_mm3": 4047.87,
+      "STL_mm3": 4050.8624,
+      "difference_percent": 0.07387
+    },
+    "carrier100": {
+      "STEP_mm3": 36101.3415,
+      "STL_mm3": 36105.0184,
+      "difference_percent": 0.01018
+    },
+    "dial": {
+      "STEP_mm3": 4344.2682,
+      "STL_mm3": 4342.456,
+      "difference_percent": 0.04173
+    },
+    "index": {
+      "STEP_mm3": 2800.5387,
+      "STL_mm3": 2800.5565,
+      "difference_percent": 0.00064
+    },
+    "lock": {
+      "STEP_mm3": 1255.6143,
+      "STL_mm3": 1255.645,
+      "difference_percent": 0.00244
+    },
+    "planet_1": {
+      "STEP_mm3": 1436.841,
+      "STL_mm3": 1436.8855,
+      "difference_percent": 0.00309
+    },
+    "planet_2": {
+      "STEP_mm3": 1436.841,
+      "STL_mm3": 1436.8855,
+      "difference_percent": 0.00309
+    },
+    "planet_3": {
+      "STEP_mm3": 1436.841,
+      "STL_mm3": 1436.8855,
+      "difference_percent": 0.00309
+    },
+    "planet_4": {
+      "STEP_mm3": 1436.841,
+      "STL_mm3": 1436.8855,
+      "difference_percent": 0.00309
+    },
+    "rail_clamp": {
+      "STEP_mm3": 26558.6695,
+      "STL_mm3": 26551.6917,
+      "difference_percent": 0.02628
+    },
+    "shoe_A": {
+      "STEP_mm3": 333.5468,
+      "STL_mm3": 333.4275,
+      "difference_percent": 0.0358
+    },
+    "shoe_B": {
+      "STEP_mm3": 333.5468,
+      "STL_mm3": 333.4275,
+      "difference_percent": 0.0358
+    },
+    "stator60": {
+      "STEP_mm3": 13311.7263,
+      "STL_mm3": 13298.8776,
+      "difference_percent": 0.09661
+    },
+    "stop_A": {
+      "STEP_mm3": 436.3139,
+      "STL_mm3": 436.1748,
+      "difference_percent": 0.03191
+    },
+    "stop_B": {
+      "STEP_mm3": 436.3139,
+      "STL_mm3": 436.1748,
+      "difference_percent": 0.03191
+    },
+    "sun20": {
+      "STEP_mm3": 1138.2264,
+      "STL_mm3": 1138.3677,
+      "difference_percent": 0.01242
+    },
+    "tpu_67": {
+      "STEP_mm3": 6484.8478,
+      "STL_mm3": 6497.9265,
+      "difference_percent": 0.20127
+    },
+    "tpu_72": {
+      "STEP_mm3": 6727.4633,
+      "STL_mm3": 6742.5727,
+      "difference_percent": 0.22409
+    },
+    "tpu_77": {
+      "STEP_mm3": 6942.3582,
+      "STL_mm3": 6959.6442,
+      "difference_percent": 0.24838
+    },
+    "trim": {
+      "STEP_mm3": 3337.382,
+      "STL_mm3": 3337.4834,
+      "difference_percent": 0.00304
+    },
+    "wheel": {
+      "STEP_mm3": 26848.8202,
+      "STL_mm3": 26851.5907,
+      "difference_percent": 0.01032
+    }
+  },
+  "thread_envelopes_mm3": [
+    [
+      "shoe_A",
+      "lock_A",
+      5.755456
+    ],
+    [
+      "shoe_B",
+      "lock_B",
+      5.755455
+    ]
+  ],
+  "plates": {
+    "01_body.3mf": 3,
+    "02_grip.3mf": 4,
+    "03_orange.3mf": 5,
+    "04_teal.3mf": 6,
+    "05_white.3mf": 1,
+    "06_TPU.3mf": 3
+  },
+  "assembly_size_mm": [
+    160.067,
+    155.856,
+    54.505
+  ]
+}

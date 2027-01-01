@@ -1,0 +1,134 @@
+{
+  "threshold_mm3": 0.01,
+  "poses": [
+    {
+      "angles": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "adapter": "1_4",
+      "parts": 109,
+      "pairs": 5886,
+      "boolean_candidates": 157,
+      "max_volume": 2.98e-05,
+      "collisions": []
+    },
+    {
+      "angles": [
+        30,
+        -60,
+        20,
+        10
+      ],
+      "adapter": "3_8",
+      "parts": 110,
+      "pairs": 5995,
+      "boolean_candidates": 309,
+      "max_volume": 2.98e-05,
+      "collisions": []
+    },
+    {
+      "angles": [
+        90,
+        90,
+        40,
+        -10
+      ],
+      "adapter": "5_8",
+      "parts": 110,
+      "pairs": 5995,
+      "boolean_candidates": 187,
+      "max_volume": 2.98e-05,
+      "collisions": []
+    },
+    {
+      "angles": [
+        180,
+        -135,
+        0,
+        0
+      ],
+      "adapter": "1_4",
+      "parts": 109,
+      "pairs": 5886,
+      "boolean_candidates": 233,
+      "max_volume": 2.98e-05,
+      "collisions": []
+    },
+    {
+      "angles": [
+        270,
+        165,
+        20,
+        0
+      ],
+      "adapter": "1_4",
+      "parts": 109,
+      "pairs": 5886,
+      "boolean_candidates": 240,
+      "max_volume": 2.98e-05,
+      "collisions": []
+    },
+    {
+      "angles": [
+        0,
+        180,
+        0,
+        0
+      ],
+      "adapter": "1_4",
+      "parts": 109,
+      "pairs": 5886,
+      "boolean_candidates": 157,
+      "max_volume": 2.98e-05,
+      "collisions": []
+    },
+    {
+      "angles": [
+        0,
+        -180,
+        60,
+        10
+      ],
+      "adapter": "5_8",
+      "parts": 110,
+      "pairs": 5995,
+      "boolean_candidates": 181,
+      "max_volume": 2.98e-05,
+      "collisions": []
+    },
+    {
+      "angles": [
+        360,
+        0,
+        60,
+        -10
+      ],
+      "adapter": "3_8",
+      "parts": 110,
+      "pairs": 5995,
+      "boolean_candidates": 181,
+      "max_volume": 2.98e-05,
+      "collisions": []
+    }
+  ],
+  "clamp": [
+    {
+      "desk": 15,
+      "pressure_shoe_to_jaw": 49.0,
+      "collisions": {}
+    },
+    {
+      "desk": 32,
+      "pressure_shoe_to_jaw": 32.0,
+      "collisions": {}
+    },
+    {
+      "desk": 55,
+      "pressure_shoe_to_jaw": 9.0,
+      "collisions": {}
+    }
+  ]
+}

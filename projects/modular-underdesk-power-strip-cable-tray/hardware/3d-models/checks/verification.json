@@ -1,0 +1,293 @@
+{
+  "parts": {
+    "frame_L": {
+      "step_mm3": 296951.243,
+      "stl_mm3": 296951.705,
+      "stl_triangles": 58996
+    },
+    "screw_L": {
+      "step_mm3": 41821.653,
+      "stl_mm3": 41812.514,
+      "stl_triangles": 95542
+    },
+    "shoe_L": {
+      "step_mm3": 7540.545,
+      "stl_mm3": 7537.243,
+      "stl_triangles": 17132
+    },
+    "liner_L": {
+      "step_mm3": 3338.195,
+      "stl_mm3": 3338.104,
+      "stl_triangles": 524
+    },
+    "basket_L": {
+      "step_mm3": 126080.655,
+      "stl_mm3": 126082.956,
+      "stl_triangles": 45716
+    },
+    "carrier_L": {
+      "step_mm3": 62082.323,
+      "stl_mm3": 62083.794,
+      "stl_triangles": 12716
+    },
+    "comb_L": {
+      "step_mm3": 7645.043,
+      "stl_mm3": 7645.74,
+      "stl_triangles": 4136
+    },
+    "frame_R": {
+      "step_mm3": 296951.243,
+      "stl_mm3": 296951.705,
+      "stl_triangles": 58996
+    },
+    "screw_R": {
+      "step_mm3": 41821.653,
+      "stl_mm3": 41812.514,
+      "stl_triangles": 95540
+    },
+    "shoe_R": {
+      "step_mm3": 7540.545,
+      "stl_mm3": 7537.243,
+      "stl_triangles": 17132
+    },
+    "liner_R": {
+      "step_mm3": 3338.195,
+      "stl_mm3": 3338.104,
+      "stl_triangles": 524
+    },
+    "basket_R": {
+      "step_mm3": 119147.411,
+      "stl_mm3": 119149.713,
+      "stl_triangles": 45716
+    },
+    "carrier_R": {
+      "step_mm3": 62082.323,
+      "stl_mm3": 62083.794,
+      "stl_triangles": 12716
+    },
+    "comb_R": {
+      "step_mm3": 7645.043,
+      "stl_mm3": 7645.74,
+      "stl_triangles": 4136
+    },
+    "comb_C": {
+      "step_mm3": 7645.043,
+      "stl_mm3": 7645.74,
+      "stl_triangles": 4136
+    },
+    "splice": {
+      "step_mm3": 28455.462,
+      "stl_mm3": 28455.434,
+      "stl_triangles": 2556
+    },
+    "leg_duct": {
+      "step_mm3": 72831.142,
+      "stl_mm3": 72830.594,
+      "stl_triangles": 8588
+    }
+  },
+  "checked_pairs": 136,
+  "max_common_volume_mm3": 6.023626042406249e-12,
+  "dovetail": [
+    [
+      0,
+      0.24999913042824454
+    ],
+    [
+      1,
+      0.24999913042824454
+    ],
+    [
+      3,
+      0.24999913042824454
+    ],
+    [
+      5,
+      0.2499991304282438
+    ],
+    [
+      6,
+      0.24999913042824454
+    ],
+    [
+      15,
+      0.25
+    ],
+    [
+      45,
+      1.0
+    ]
+  ],
+  "travel": [
+    {
+      "desk": 15,
+      "turn": 3.0,
+      "gap": 0.30356,
+      "basket_z_clearance": 39.0,
+      "max_common_mm3": 5.129685738680667e-15
+    },
+    {
+      "desk": 15.625,
+      "turn": 2.875,
+      "gap": 0.30366,
+      "basket_z_clearance": 38.375,
+      "max_common_mm3": 9.601694439531627e-15
+    },
+    {
+      "desk": 16.25,
+      "turn": 2.75,
+      "gap": 0.30369,
+      "basket_z_clearance": 37.75,
+      "max_common_mm3": 2.732189474663471e-16
+    },
+    {
+      "desk": 16.875,
+      "turn": 2.625,
+      "gap": 0.30365,
+      "basket_z_clearance": 37.125,
+      "max_common_mm3": 2.2100377083944522e-15
+    },
+    {
+      "desk": 17.5,
+      "turn": 2.5,
+      "gap": 0.30374,
+      "basket_z_clearance": 36.5,
+      "max_common_mm3": 4.163336342344337e-15
+    },
+    {
+      "desk": 18.125,
+      "turn": 2.375,
+      "gap": 0.3035,
+      "basket_z_clearance": 35.875,
+      "max_common_mm3": 9.785575127985169e-15
+    },
+    {
+      "desk": 18.75,
+      "turn": 2.25,
+      "gap": 0.30363,
+      "basket_z_clearance": 35.25,
+      "max_common_mm3": 2.4485621863412632e-15
+    },
+    {
+      "desk": 19.375,
+      "turn": 2.125,
+      "gap": 0.30401,
+      "basket_z_clearance": 34.625,
+      "max_common_mm3": 1.9290125052862095e-15
+    },
+    {
+      "desk": 20,
+      "turn": 2.0,
+      "gap": 0.30359,
+      "basket_z_clearance": 34.0,
+      "max_common_mm3": 2.8167572441173405e-15
+    },
+    {
+      "desk": 22.4,
+      "turn": 1.5200000000000002,
+      "gap": 0.30374,
+      "basket_z_clearance": 31.6,
+      "max_common_mm3": 9.922618282587337e-16
+    },
+    {
+      "desk": 25,
+      "turn": 1.0,
+      "gap": 0.30367,
+      "basket_z_clearance": 29.0,
+      "max_common_mm3": 4.6930775238207545e-15
+    },
+    {
+      "desk": 27.6,
+      "turn": 0.4799999999999997,
+      "gap": 0.30363,
+      "basket_z_clearance": 26.4,
+      "max_common_mm3": 2.0643209364124004e-15
+    },
+    {
+      "desk": 30,
+      "turn": 0.0,
+      "gap": 0.30354,
+      "basket_z_clearance": 24.0,
+      "max_common_mm3": 1.3791051634015616e-14
+    },
+    {
+      "desk": 32.9,
+      "turn": -0.5799999999999997,
+      "gap": 0.3039,
+      "basket_z_clearance": 21.1,
+      "max_common_mm3": 5.828670879282072e-15
+    },
+    {
+      "desk": 35,
+      "turn": -1.0,
+      "gap": 0.30352,
+      "basket_z_clearance": 19.0,
+      "max_common_mm3": 9.963601124707289e-15
+    },
+    {
+      "desk": 38,
+      "turn": -1.6,
+      "gap": 0.30376,
+      "basket_z_clearance": 16.0,
+      "max_common_mm3": 1.0823373447488294e-14
+    },
+    {
+      "desk": 40,
+      "turn": -2.0,
+      "gap": 0.30363,
+      "basket_z_clearance": 14.0,
+      "max_common_mm3": 7.166793200563681e-15
+    },
+    {
+      "desk": 42.7,
+      "turn": -2.5400000000000005,
+      "gap": 0.30355,
+      "basket_z_clearance": 11.3,
+      "max_common_mm3": 2.1996293675385914e-15
+    },
+    {
+      "desk": 45,
+      "turn": -3.0,
+      "gap": 0.30362,
+      "basket_z_clearance": 9.0,
+      "max_common_mm3": 7.526531481394372e-15
+    },
+    {
+      "desk": 47.5,
+      "turn": -3.5,
+      "gap": 0.30382,
+      "basket_z_clearance": 6.5,
+      "max_common_mm3": 1.0602629885170245e-14
+    },
+    {
+      "desk": 48,
+      "turn": -3.6,
+      "gap": 0.30387,
+      "basket_z_clearance": 6.0,
+      "max_common_mm3": 5.077535614184114e-15
+    }
+  ],
+  "carrier_slide": [
+    [
+      -6,
+      0.0
+    ],
+    [
+      0,
+      0.0
+    ],
+    [
+      4,
+      0.0
+    ],
+    [
+      8,
+      0.0
+    ]
+  ],
+  "test_blocks": {
+    "strip": 2.7755575615628914e-17,
+    "brick_R": 6.938893903907228e-18,
+    "brick_L": 1.3877787807814457e-17
+  }
+}

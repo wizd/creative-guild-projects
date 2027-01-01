@@ -1,0 +1,586 @@
+{
+  "ok": true,
+  "out": ".",
+  "params": {
+    "ball_d": 17.0,
+    "stem_r": 4.65,
+    "cup_gap": 0.28,
+    "face": -17.5,
+    "back": -10.5,
+    "head_d": 65.6,
+    "magnet_od": 56.0,
+    "magnet_id": 46.0,
+    "magnet_thickness": 2.2,
+    "ring_gap": 0.25,
+    "pocket": 2.25,
+    "hub": 15.3,
+    "window_r": 21.4,
+    "spoke_count": 6,
+    "drop": 77.0,
+    "keel_width": 34.0,
+    "keel_end_gap": 2.0,
+    "foot_height": 5.0,
+    "shoe_t": 5.0,
+    "toe_x": 13.0,
+    "toe_w": 11.0,
+    "phone_t": 10.0,
+    "lip_gap": 1.4,
+    "lip_h": 3.6,
+    "lip_t": 2.6,
+    "shoe_bolt_x": 10.5,
+    "shoe_bolt_inset": 9.0,
+    "shoe_top_inset": 15.0,
+    "shoe_gap": 0.2,
+    "cable_d": 3.5,
+    "clip_gap": 0.18,
+    "throat": 3.0,
+    "clip_wall": 2.25,
+    "socket_root": 12.0,
+    "socket_end": 1.15,
+    "collar_r": 16.6,
+    "collar_front": -8.0,
+    "collar_bore": 8.85,
+    "seal_id": 14.5,
+    "seal_cs": 3.5,
+    "seal_play": 0.26,
+    "pitch": 3.0,
+    "thread_h": 1.25,
+    "base_width": 2.02,
+    "crest_width": 0.88,
+    "radial_play": 0.28,
+    "flank_play": 0.23,
+    "collar_grips": 40,
+    "grip_r": 1.15,
+    "frame_front": 19.0,
+    "wall": 5.0,
+    "frame_w": 21.0,
+    "rail_y": 18.0,
+    "rail_h": 6.4,
+    "rail_w": 14.0,
+    "guide_start": 48.0,
+    "guide_t": 8.0,
+    "thrust_t": 3.6,
+    "wheel_t": 10.2,
+    "wheel_r": 14.0,
+    "float_gap": 0.34,
+    "wheel_grips": 32,
+    "screw_root": 5.0,
+    "flat_h": 5.4,
+    "guide_gap": 0.28,
+    "min_depth": 14.0,
+    "stroke": 12.0,
+    "extension": 6.0,
+    "tip_gap": 0.8,
+    "blade_w": 9.6,
+    "tip_t": 3.6,
+    "barb": 5.8,
+    "pad": 1.5,
+    "wing_reach": 27.0,
+    "wing_w": 12.0,
+    "pad_drop": 15.0,
+    "pilot": 2.45,
+    "clearance": 3.45,
+    "head_recess": 6.5,
+    "counter_depth": 2.2,
+    "drill": 9.0,
+    "dash_x": 80.0,
+    "dash_z": 26.0,
+    "deck_top": 32.0,
+    "deck_t": 5.6,
+    "curvature": 220.0,
+    "deck_w": 57.0,
+    "deck_len": 50.0,
+    "deck_centre": 42.0,
+    "arm_w": 16.0,
+    "arm_t": 15.0,
+    "edge": 0.7,
+    "round_end": 3.0,
+    "rail_round": 1.5,
+    "spoke_span": 43.0,
+    "spoke_sweep": 13.0,
+    "slot_w": 12.0,
+    "slot_start": 34.0,
+    "slot_end": 60.0,
+    "vane_groove": 1.3,
+    "vane_length": 11.0,
+    "pole_trim": 0.08,
+    "base_round": 10.0,
+    "dash_sweep": 20.0,
+    "seam": 0.2,
+    "clip_offset": 3.2,
+    "heel_skin": 1.5,
+    "foot_round": 1.8,
+    "cap_extra": 4.6,
+    "guide_round": 0.8,
+    "knurl_offset": 0.58,
+    "thread_overlap": 0.16,
+    "seal_clearance": 0.16,
+    "lead": 0.55,
+    "mark_count": 3,
+    "mark_pitch": 4.0,
+    "mark_width": 2.25,
+    "mark_angle": 26.0,
+    "deck_line": 2.0,
+    "deck_inset": 4.0,
+    "line_depth": 0.75,
+    "arch_window": 4.2,
+    "hook_round": 1.2,
+    "shoulder": 2.1,
+    "spoke_fillet": 1.5,
+    "deck_rise": 2.3
+  },
+  "parts": {
+    "01_rotor": {
+      "stl": "parts/01_rotor.stl",
+      "step": "parts/01_rotor.step",
+      "color": "#283949"
+    },
+    "02_saddle": {
+      "stl": "parts/02_saddle.stl",
+      "step": "parts/02_saddle.step",
+      "color": "#466174"
+    },
+    "03_collar": {
+      "stl": "parts/03_collar.stl",
+      "step": "parts/03_collar.step",
+      "color": "#f58535"
+    },
+    "04_yoke": {
+      "stl": "parts/04_yoke.stl",
+      "step": "parts/04_yoke.step",
+      "color": "#283949"
+    },
+    "05_dial": {
+      "stl": "parts/05_dial.stl",
+      "step": "parts/05_dial.step",
+      "color": "#f58535"
+    },
+    "06_hook": {
+      "stl": "parts/06_hook.stl",
+      "step": "parts/06_hook.step",
+      "color": "#93a8b6"
+    },
+    "07_wings": {
+      "stl": "parts/07_wings.stl",
+      "step": "parts/07_wings.step",
+      "color": "#466174"
+    },
+    "08_plinth": {
+      "stl": "parts/08_plinth.stl",
+      "step": "parts/08_plinth.step",
+      "color": "#283949"
+    }
+  },
+  "check": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 8,
+    "parts": [
+      {
+        "name": "01_rotor",
+        "size_mm": [
+          65.6,
+          107.8,
+          18.65
+        ],
+        "watertight": true,
+        "triangles": 47164,
+        "volume_cm3": 30.638,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.23,
+          "p5": 1.75,
+          "median": 7.0,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 1465.3,
+        "bed_contact_mm2": 2974.8,
+        "overhang_z_mm": [
+          0.0,
+          18.6
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "1465.3 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "02_saddle",
+        "size_mm": [
+          44.1,
+          20.0,
+          26.2
+        ],
+        "watertight": true,
+        "triangles": 3600,
+        "volume_cm3": 6.054,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 0.01,
+          "p5": 4.85,
+          "median": 5.0,
+          "thin_share": 0.001
+        },
+        "overhang_mm2": 146.8,
+        "bed_contact_mm2": 657.2,
+        "overhang_z_mm": [
+          0.0,
+          23.6
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "146.8 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "03_collar",
+        "size_mm": [
+          33.14,
+          33.14,
+          16.76
+        ],
+        "watertight": true,
+        "triangles": 69400,
+        "volume_cm3": 6.345,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 0.01,
+          "p5": 1.32,
+          "median": 5.69,
+          "thin_share": 0.038,
+          "thin_at": [
+            [
+              9.7,
+              -7.5,
+              12.7
+            ],
+            [
+              -7.0,
+              10.3,
+              13.9
+            ],
+            [
+              -2.0,
+              -12.3,
+              9.8
+            ],
+            [
+              10.7,
+              6.6,
+              7.1
+            ],
+            [
+              -10.3,
+              -7.0,
+              11.7
+            ]
+          ]
+        },
+        "overhang_mm2": 383.7,
+        "bed_contact_mm2": 558.1,
+        "overhang_z_mm": [
+          0.0,
+          16.7
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "4% of sampled surface is thinner than 1.2 mm (min 0.01); see thin_at, in bed coordinates"
+          },
+          {
+            "level": "warn",
+            "msg": "383.7 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "04_yoke",
+        "size_mm": [
+          21.0,
+          56.42,
+          42.4
+        ],
+        "watertight": true,
+        "triangles": 11622,
+        "volume_cm3": 13.927,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 2.18,
+          "p5": 3.6,
+          "median": 6.4,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 627.9,
+        "bed_contact_mm2": 370.0,
+        "overhang_z_mm": [
+          0.0,
+          40.4
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "627.9 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "05_dial",
+        "size_mm": [
+          27.93,
+          27.93,
+          10.2
+        ],
+        "watertight": true,
+        "triangles": 60014,
+        "volume_cm3": 4.828,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 0.72,
+          "p5": 1.36,
+          "median": 10.2,
+          "thin_share": 0.035,
+          "thin_at": [
+            [
+              -3.5,
+              4.1,
+              1.4
+            ],
+            [
+              -0.2,
+              -5.4,
+              1.9
+            ],
+            [
+              2.3,
+              -4.9,
+              8.2
+            ],
+            [
+              0.8,
+              -5.3,
+              8.6
+            ],
+            [
+              -5.2,
+              1.1,
+              4.2
+            ]
+          ]
+        },
+        "overhang_mm2": 186.7,
+        "bed_contact_mm2": 447.2,
+        "overhang_z_mm": [
+          0.0,
+          10.2
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "4% of sampled surface is thinner than 1.2 mm (min 0.72); see thin_at, in bed coordinates"
+          },
+          {
+            "level": "warn",
+            "msg": "186.7 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "06_hook",
+        "size_mm": [
+          12.5,
+          50.3,
+          11.2
+        ],
+        "watertight": true,
+        "triangles": 4374,
+        "volume_cm3": 2.936,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 0.06,
+          "p5": 1.66,
+          "median": 5.4,
+          "thin_share": 0.01
+        },
+        "overhang_mm2": 15.2,
+        "bed_contact_mm2": 457.4,
+        "issues": []
+      },
+      {
+        "name": "07_wings",
+        "size_mm": [
+          66.0,
+          47.0,
+          7.8
+        ],
+        "watertight": true,
+        "triangles": 4656,
+        "volume_cm3": 10.325,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 2.26,
+          "p5": 2.88,
+          "median": 7.8,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 0.0,
+        "bed_contact_mm2": 1337.2,
+        "issues": []
+      },
+      {
+        "name": "08_plinth",
+        "size_mm": [
+          57.0,
+          47.95,
+          75.42
+        ],
+        "watertight": true,
+        "triangles": 26190,
+        "volume_cm3": 30.58,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 0.03,
+          "p5": 5.23,
+          "median": 7.35,
+          "thin_share": 0.003
+        },
+        "overhang_mm2": 916.0,
+        "bed_contact_mm2": 229.2,
+        "overhang_z_mm": [
+          0.0,
+          60.9
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "916.0 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      }
+    ],
+    "fit": [
+      {
+        "a": "01_rotor",
+        "b": "02_saddle",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.2,
+        "closest_at": [
+          12.1,
+          -10.5,
+          -72.1
+        ]
+      },
+      {
+        "a": "01_rotor",
+        "b": "03_collar",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.277,
+        "closest_at": [
+          -6.3,
+          -6.3,
+          -10.2
+        ]
+      },
+      {
+        "a": "01_rotor",
+        "b": "04_yoke",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.273,
+        "closest_at": [
+          -6.1,
+          0.2,
+          -6.3
+        ]
+      },
+      {
+        "a": "03_collar",
+        "b": "04_yoke",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 2.576,
+        "closest_at": [
+          -7.8,
+          6.7,
+          -4.2
+        ]
+      },
+      {
+        "a": "04_yoke",
+        "b": "05_dial",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.34,
+        "closest_at": [
+          -0.5,
+          37.1,
+          -9.8
+        ]
+      },
+      {
+        "a": "04_yoke",
+        "b": "06_hook",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.278,
+        "closest_at": [
+          -6.1,
+          35.1,
+          2.4
+        ]
+      },
+      {
+        "a": "04_yoke",
+        "b": "07_wings",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.2,
+        "closest_at": [
+          2.9,
+          48.0,
+          -16.6
+        ]
+      },
+      {
+        "a": "05_dial",
+        "b": "06_hook",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.279,
+        "closest_at": [
+          -4.8,
+          45.3,
+          2.3
+        ]
+      },
+      {
+        "a": "05_dial",
+        "b": "07_wings",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.54,
+        "closest_at": [
+          -4.5,
+          47.7,
+          10.6
+        ]
+      },
+      {
+        "a": "06_hook",
+        "b": "07_wings",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.28,
+        "closest_at": [
+          -5.5,
+          49.6,
+          2.7
+        ]
+      }
+    ]
+  },
+  "sheet": "renders/sheet.png"
+}

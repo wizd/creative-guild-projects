@@ -1,0 +1,1730 @@
+{
+  "fdm_open": {
+    "count": 11,
+    "pairs": 55,
+    "max_overlap_mm3": 0,
+    "size_xyz_mm": [
+      72.0,
+      110.99064,
+      103.41573
+    ],
+    "details": {
+      "deck / bridge": {
+        "common_mm3": 0,
+        "gap_mm": 0.15
+      },
+      "deck / drawer": {
+        "common_mm3": 0,
+        "gap_mm": 0.3
+      },
+      "deck / face": {
+        "common_mm3": 0,
+        "gap_mm": 0.6
+      },
+      "deck / halo": {
+        "common_mm3": 0,
+        "gap_mm": 22.623165
+      },
+      "deck / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / wing": {
+        "common_mm3": 0,
+        "gap_mm": 28.260093
+      },
+      "deck / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 35.885093
+      },
+      "deck / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 72.36941
+      },
+      "bridge / drawer": {
+        "common_mm3": 0,
+        "gap_mm": 0.45
+      },
+      "bridge / face": {
+        "common_mm3": 0,
+        "gap_mm": 7.072239
+      },
+      "bridge / halo": {
+        "common_mm3": 0,
+        "gap_mm": 29.185063
+      },
+      "bridge / stay": {
+        "common_mm3": 0,
+        "gap_mm": 47.097181
+      },
+      "bridge / wing": {
+        "common_mm3": 0,
+        "gap_mm": 48.119852
+      },
+      "bridge / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 9.197239
+      },
+      "bridge / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 57.707079
+      },
+      "bridge / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 49.944852
+      },
+      "bridge / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 75.06475
+      },
+      "drawer / face": {
+        "common_mm3": 0,
+        "gap_mm": 9.570601
+      },
+      "drawer / halo": {
+        "common_mm3": 0,
+        "gap_mm": 31.215626
+      },
+      "drawer / stay": {
+        "common_mm3": 0,
+        "gap_mm": 49.659765
+      },
+      "drawer / wing": {
+        "common_mm3": 0,
+        "gap_mm": 50.737085
+      },
+      "drawer / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 11.695601
+      },
+      "drawer / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 59.631942
+      },
+      "drawer / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 52.562085
+      },
+      "drawer / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 77.163016
+      },
+      "face / halo": {
+        "common_mm3": 0,
+        "gap_mm": 0.15
+      },
+      "face / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "face / wing": {
+        "common_mm3": 0,
+        "gap_mm": 41.217787
+      },
+      "face / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "face / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 78.458057
+      },
+      "face / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 43.016601
+      },
+      "face / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "halo / stay": {
+        "common_mm3": 0,
+        "gap_mm": 5.32651
+      },
+      "halo / wing": {
+        "common_mm3": 0,
+        "gap_mm": 41.191601
+      },
+      "halo / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 22.632977
+      },
+      "halo / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 78.458057
+      },
+      "halo / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 43.016601
+      },
+      "halo / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 2.225
+      },
+      "stay / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "stay / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 65.898584
+      },
+      "stay / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "stay / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "stay / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "wing / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 66.649706
+      },
+      "wing / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 30.085093
+      },
+      "wing / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "wing / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 43.614248
+      },
+      "front_pin / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 86.461167
+      },
+      "front_pin / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 68.474706
+      },
+      "front_pin / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 74.49441
+      },
+      "rear_pin / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 39.25
+      },
+      "rear_pin / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 86.439248
+      },
+      "watch_pin / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 45.439248
+      }
+    }
+  },
+  "with_gauges": {
+    "count": 21,
+    "pairs": 210,
+    "max_overlap_mm3": 0,
+    "size_xyz_mm": [
+      160.0,
+      115.52012,
+      109.64471
+    ],
+    "details": {
+      "deck / bridge": {
+        "common_mm3": 0,
+        "gap_mm": 0.15
+      },
+      "deck / drawer": {
+        "common_mm3": 0,
+        "gap_mm": 0.3
+      },
+      "deck / face": {
+        "common_mm3": 0,
+        "gap_mm": 0.6
+      },
+      "deck / halo": {
+        "common_mm3": 0,
+        "gap_mm": 22.623165
+      },
+      "deck / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / wing": {
+        "common_mm3": 0,
+        "gap_mm": 28.260093
+      },
+      "deck / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 35.885093
+      },
+      "deck / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 72.36941
+      },
+      "deck / phone_pad": {
+        "common_mm3": 0,
+        "gap_mm": 26.120237
+      },
+      "deck / phone": {
+        "common_mm3": 0,
+        "gap_mm": 13.468455
+      },
+      "deck / watch_pad": {
+        "common_mm3": 0,
+        "gap_mm": 29.627366
+      },
+      "deck / watch": {
+        "common_mm3": 0,
+        "gap_mm": 35.610093
+      },
+      "deck / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "deck / case": {
+        "common_mm3": 0,
+        "gap_mm": 0.921954
+      },
+      "deck / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 1.55
+      },
+      "deck / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 1.55
+      },
+      "deck / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 1.55
+      },
+      "deck / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 1.55
+      },
+      "bridge / drawer": {
+        "common_mm3": 0,
+        "gap_mm": 0.45
+      },
+      "bridge / face": {
+        "common_mm3": 0,
+        "gap_mm": 7.072239
+      },
+      "bridge / halo": {
+        "common_mm3": 0,
+        "gap_mm": 29.185063
+      },
+      "bridge / stay": {
+        "common_mm3": 0,
+        "gap_mm": 47.097181
+      },
+      "bridge / wing": {
+        "common_mm3": 0,
+        "gap_mm": 48.119852
+      },
+      "bridge / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 9.197239
+      },
+      "bridge / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 57.707079
+      },
+      "bridge / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 49.944852
+      },
+      "bridge / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 75.06475
+      },
+      "bridge / phone_pad": {
+        "common_mm3": 0,
+        "gap_mm": 32.994121
+      },
+      "bridge / phone": {
+        "common_mm3": 0,
+        "gap_mm": 25.364154
+      },
+      "bridge / watch_pad": {
+        "common_mm3": 0,
+        "gap_mm": 57.332717
+      },
+      "bridge / watch": {
+        "common_mm3": 0,
+        "gap_mm": 55.592367
+      },
+      "bridge / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 6.1
+      },
+      "bridge / case": {
+        "common_mm3": 0,
+        "gap_mm": 3.605551
+      },
+      "bridge / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 0.7
+      },
+      "bridge / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 4.5
+      },
+      "bridge / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 4.5
+      },
+      "bridge / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 4.3
+      },
+      "drawer / face": {
+        "common_mm3": 0,
+        "gap_mm": 9.570601
+      },
+      "drawer / halo": {
+        "common_mm3": 0,
+        "gap_mm": 31.215626
+      },
+      "drawer / stay": {
+        "common_mm3": 0,
+        "gap_mm": 49.659765
+      },
+      "drawer / wing": {
+        "common_mm3": 0,
+        "gap_mm": 50.737085
+      },
+      "drawer / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 11.695601
+      },
+      "drawer / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 59.631942
+      },
+      "drawer / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 52.562085
+      },
+      "drawer / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 77.163016
+      },
+      "drawer / phone_pad": {
+        "common_mm3": 0,
+        "gap_mm": 35.024897
+      },
+      "drawer / phone": {
+        "common_mm3": 0,
+        "gap_mm": 27.379897
+      },
+      "drawer / watch_pad": {
+        "common_mm3": 0,
+        "gap_mm": 59.923076
+      },
+      "drawer / watch": {
+        "common_mm3": 0,
+        "gap_mm": 58.208641
+      },
+      "drawer / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 7.9
+      },
+      "drawer / case": {
+        "common_mm3": 0,
+        "gap_mm": 5.793962
+      },
+      "drawer / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "drawer / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "drawer / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "drawer / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "face / halo": {
+        "common_mm3": 0,
+        "gap_mm": 0.15
+      },
+      "face / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "face / wing": {
+        "common_mm3": 0,
+        "gap_mm": 41.217787
+      },
+      "face / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "face / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 78.458057
+      },
+      "face / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 43.016601
+      },
+      "face / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "face / phone_pad": {
+        "common_mm3": 0,
+        "gap_mm": 1.95
+      },
+      "face / phone": {
+        "common_mm3": 0,
+        "gap_mm": 0.9
+      },
+      "face / watch_pad": {
+        "common_mm3": 0,
+        "gap_mm": 52.5859
+      },
+      "face / watch": {
+        "common_mm3": 0,
+        "gap_mm": 36.858409
+      },
+      "face / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 33.068122
+      },
+      "face / case": {
+        "common_mm3": 0,
+        "gap_mm": 21.50475
+      },
+      "face / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 10.828684
+      },
+      "face / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 13.904807
+      },
+      "face / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 13.904807
+      },
+      "face / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 22.453143
+      },
+      "halo / stay": {
+        "common_mm3": 0,
+        "gap_mm": 5.32651
+      },
+      "halo / wing": {
+        "common_mm3": 0,
+        "gap_mm": 41.191601
+      },
+      "halo / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 22.632977
+      },
+      "halo / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 78.458057
+      },
+      "halo / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 43.016601
+      },
+      "halo / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 2.225
+      },
+      "halo / phone_pad": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "halo / phone": {
+        "common_mm3": 0,
+        "gap_mm": 0.9
+      },
+      "halo / watch_pad": {
+        "common_mm3": 0,
+        "gap_mm": 51.008768
+      },
+      "halo / watch": {
+        "common_mm3": 0,
+        "gap_mm": 39.090241
+      },
+      "halo / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 36.98359
+      },
+      "halo / case": {
+        "common_mm3": 0,
+        "gap_mm": 21.50475
+      },
+      "halo / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 31.588915
+      },
+      "halo / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 35.135063
+      },
+      "halo / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 36.465418
+      },
+      "halo / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 35.832811
+      },
+      "stay / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "stay / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 65.898584
+      },
+      "stay / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "stay / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "stay / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "stay / phone_pad": {
+        "common_mm3": 0,
+        "gap_mm": 9.140602
+      },
+      "stay / phone": {
+        "common_mm3": 0,
+        "gap_mm": 7.3
+      },
+      "stay / watch_pad": {
+        "common_mm3": 0,
+        "gap_mm": 4.738983
+      },
+      "stay / watch": {
+        "common_mm3": 0,
+        "gap_mm": 7.35
+      },
+      "stay / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 22.082892
+      },
+      "stay / case": {
+        "common_mm3": 0,
+        "gap_mm": 1.334679
+      },
+      "stay / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 51.280339
+      },
+      "stay / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 59.52515
+      },
+      "stay / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 59.52515
+      },
+      "stay / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 53.265149
+      },
+      "wing / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 66.649706
+      },
+      "wing / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 30.085093
+      },
+      "wing / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "wing / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 43.614248
+      },
+      "wing / phone_pad": {
+        "common_mm3": 0,
+        "gap_mm": 42.591601
+      },
+      "wing / phone": {
+        "common_mm3": 0,
+        "gap_mm": 48.091601
+      },
+      "wing / watch_pad": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "wing / watch": {
+        "common_mm3": 0,
+        "gap_mm": 1.95
+      },
+      "wing / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 33.860093
+      },
+      "wing / case": {
+        "common_mm3": 0,
+        "gap_mm": 11.860093
+      },
+      "wing / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 52.172223
+      },
+      "wing / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 60.137083
+      },
+      "wing / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 60.137083
+      },
+      "wing / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 54.646641
+      },
+      "front_pin / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 86.461167
+      },
+      "front_pin / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 68.474706
+      },
+      "front_pin / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 74.49441
+      },
+      "front_pin / phone_pad": {
+        "common_mm3": 0,
+        "gap_mm": 26.125
+      },
+      "front_pin / phone": {
+        "common_mm3": 0,
+        "gap_mm": 15.593455
+      },
+      "front_pin / watch_pad": {
+        "common_mm3": 0,
+        "gap_mm": 78.186574
+      },
+      "front_pin / watch": {
+        "common_mm3": 0,
+        "gap_mm": 73.096638
+      },
+      "front_pin / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 35.845022
+      },
+      "front_pin / case": {
+        "common_mm3": 0,
+        "gap_mm": 32.225
+      },
+      "front_pin / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 12.953684
+      },
+      "front_pin / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 16.029807
+      },
+      "front_pin / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 16.029807
+      },
+      "front_pin / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 24.578143
+      },
+      "rear_pin / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 39.25
+      },
+      "rear_pin / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 86.439248
+      },
+      "rear_pin / phone_pad": {
+        "common_mm3": 0,
+        "gap_mm": 79.858057
+      },
+      "rear_pin / phone": {
+        "common_mm3": 0,
+        "gap_mm": 85.358057
+      },
+      "rear_pin / watch_pad": {
+        "common_mm3": 0,
+        "gap_mm": 31.435093
+      },
+      "rear_pin / watch": {
+        "common_mm3": 0,
+        "gap_mm": 37.435093
+      },
+      "rear_pin / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 11.859599
+      },
+      "rear_pin / case": {
+        "common_mm3": 0,
+        "gap_mm": 9.025
+      },
+      "rear_pin / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 61.446525
+      },
+      "rear_pin / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 69.21175
+      },
+      "rear_pin / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 69.21175
+      },
+      "rear_pin / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 61.654453
+      },
+      "watch_pin / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 45.439248
+      },
+      "watch_pin / phone_pad": {
+        "common_mm3": 0,
+        "gap_mm": 44.416601
+      },
+      "watch_pin / phone": {
+        "common_mm3": 0,
+        "gap_mm": 49.916601
+      },
+      "watch_pin / watch_pad": {
+        "common_mm3": 0,
+        "gap_mm": 9.125
+      },
+      "watch_pin / watch": {
+        "common_mm3": 0,
+        "gap_mm": 4.186867
+      },
+      "watch_pin / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 35.685093
+      },
+      "watch_pin / case": {
+        "common_mm3": 0,
+        "gap_mm": 13.685093
+      },
+      "watch_pin / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 53.997223
+      },
+      "watch_pin / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 61.962083
+      },
+      "watch_pin / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 61.962083
+      },
+      "watch_pin / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 56.471641
+      },
+      "lock_pin / phone_pad": {
+        "common_mm3": 0,
+        "gap_mm": 3.625
+      },
+      "lock_pin / phone": {
+        "common_mm3": 0,
+        "gap_mm": 9.125
+      },
+      "lock_pin / watch_pad": {
+        "common_mm3": 0,
+        "gap_mm": 49.394441
+      },
+      "lock_pin / watch": {
+        "common_mm3": 0,
+        "gap_mm": 36.150893
+      },
+      "lock_pin / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 74.42642
+      },
+      "lock_pin / case": {
+        "common_mm3": 0,
+        "gap_mm": 52.42642
+      },
+      "lock_pin / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 77.659999
+      },
+      "lock_pin / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 82.796735
+      },
+      "lock_pin / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 82.796735
+      },
+      "lock_pin / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 81.192882
+      },
+      "phone_pad / phone": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "phone_pad / watch_pad": {
+        "common_mm3": 0,
+        "gap_mm": 52.389504
+      },
+      "phone_pad / watch": {
+        "common_mm3": 0,
+        "gap_mm": 40.490241
+      },
+      "phone_pad / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 39.906469
+      },
+      "phone_pad / case": {
+        "common_mm3": 0,
+        "gap_mm": 22.937717
+      },
+      "phone_pad / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 35.39838
+      },
+      "phone_pad / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 38.944121
+      },
+      "phone_pad / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 40.27635
+      },
+      "phone_pad / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 39.509522
+      },
+      "phone / watch_pad": {
+        "common_mm3": 0,
+        "gap_mm": 57.889504
+      },
+      "phone / watch": {
+        "common_mm3": 0,
+        "gap_mm": 45.990241
+      },
+      "phone / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 40.993552
+      },
+      "phone / case": {
+        "common_mm3": 0,
+        "gap_mm": 28.40475
+      },
+      "phone / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 27.893309
+      },
+      "phone / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 31.589428
+      },
+      "phone / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 31.589428
+      },
+      "phone / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 35.622566
+      },
+      "watch_pad / watch": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "watch_pad / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 35.210093
+      },
+      "watch_pad / case": {
+        "common_mm3": 0,
+        "gap_mm": 13.210093
+      },
+      "watch_pad / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 61.777246
+      },
+      "watch_pad / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 69.690868
+      },
+      "watch_pad / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 70.862926
+      },
+      "watch_pad / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 63.604208
+      },
+      "watch / buds_pad": {
+        "common_mm3": 0,
+        "gap_mm": 41.210093
+      },
+      "watch / case": {
+        "common_mm3": 0,
+        "gap_mm": 19.210093
+      },
+      "watch / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 59.608806
+      },
+      "watch / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 67.495836
+      },
+      "watch / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 67.568325
+      },
+      "watch / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 62.157592
+      },
+      "buds_pad / case": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "buds_pad / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 10.434471
+      },
+      "buds_pad / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 17.112349
+      },
+      "buds_pad / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 19.760662
+      },
+      "buds_pad / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 9.510652
+      },
+      "case / adapter": {
+        "common_mm3": 0,
+        "gap_mm": 7.573804
+      },
+      "case / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 15.842427
+      },
+      "case / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 15.842427
+      },
+      "case / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 9.187083
+      },
+      "adapter / tf1": {
+        "common_mm3": 0,
+        "gap_mm": 2.15
+      },
+      "adapter / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 19.5
+      },
+      "adapter / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 3.8
+      },
+      "tf1 / tf2": {
+        "common_mm3": 0,
+        "gap_mm": 2.35
+      },
+      "tf1 / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 2.1
+      },
+      "tf2 / sim_key": {
+        "common_mm3": 0,
+        "gap_mm": 2.1
+      }
+    }
+  },
+  "drawer_55mm": {
+    "count": 11,
+    "pairs": 55,
+    "max_overlap_mm3": 0,
+    "size_xyz_mm": [
+      126.85,
+      110.99064,
+      103.41573
+    ],
+    "details": {
+      "deck / bridge": {
+        "common_mm3": 0,
+        "gap_mm": 0.15
+      },
+      "deck / drawer": {
+        "common_mm3": 0,
+        "gap_mm": 0.3
+      },
+      "deck / face": {
+        "common_mm3": 0,
+        "gap_mm": 0.6
+      },
+      "deck / halo": {
+        "common_mm3": 0,
+        "gap_mm": 22.623165
+      },
+      "deck / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / wing": {
+        "common_mm3": 0,
+        "gap_mm": 28.260093
+      },
+      "deck / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 35.885093
+      },
+      "deck / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 72.36941
+      },
+      "bridge / drawer": {
+        "common_mm3": 0,
+        "gap_mm": 0.45
+      },
+      "bridge / face": {
+        "common_mm3": 0,
+        "gap_mm": 7.072239
+      },
+      "bridge / halo": {
+        "common_mm3": 0,
+        "gap_mm": 29.185063
+      },
+      "bridge / stay": {
+        "common_mm3": 0,
+        "gap_mm": 47.097181
+      },
+      "bridge / wing": {
+        "common_mm3": 0,
+        "gap_mm": 48.119852
+      },
+      "bridge / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 9.197239
+      },
+      "bridge / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 57.707079
+      },
+      "bridge / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 49.944852
+      },
+      "bridge / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 75.06475
+      },
+      "drawer / face": {
+        "common_mm3": 0,
+        "gap_mm": 13.487643
+      },
+      "drawer / halo": {
+        "common_mm3": 0,
+        "gap_mm": 35.162737
+      },
+      "drawer / stay": {
+        "common_mm3": 0,
+        "gap_mm": 49.659765
+      },
+      "drawer / wing": {
+        "common_mm3": 0,
+        "gap_mm": 50.737085
+      },
+      "drawer / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 11.946736
+      },
+      "drawer / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 59.631942
+      },
+      "drawer / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 52.562085
+      },
+      "drawer / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 77.163016
+      },
+      "face / halo": {
+        "common_mm3": 0,
+        "gap_mm": 0.15
+      },
+      "face / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "face / wing": {
+        "common_mm3": 0,
+        "gap_mm": 41.217787
+      },
+      "face / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "face / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 78.458057
+      },
+      "face / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 43.016601
+      },
+      "face / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "halo / stay": {
+        "common_mm3": 0,
+        "gap_mm": 5.32651
+      },
+      "halo / wing": {
+        "common_mm3": 0,
+        "gap_mm": 41.191601
+      },
+      "halo / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 22.632977
+      },
+      "halo / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 78.458057
+      },
+      "halo / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 43.016601
+      },
+      "halo / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 2.225
+      },
+      "stay / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "stay / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 65.898584
+      },
+      "stay / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "stay / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "stay / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "wing / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 66.649706
+      },
+      "wing / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 30.085093
+      },
+      "wing / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "wing / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 43.614248
+      },
+      "front_pin / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 86.461167
+      },
+      "front_pin / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 68.474706
+      },
+      "front_pin / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 74.49441
+      },
+      "rear_pin / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 39.25
+      },
+      "rear_pin / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 86.439248
+      },
+      "watch_pin / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 45.439248
+      }
+    }
+  },
+  "fdm_folded": {
+    "count": 10,
+    "pairs": 45,
+    "max_overlap_mm3": 0,
+    "size_xyz_mm": [
+      72.0,
+      96.0,
+      22.0
+    ],
+    "details": {
+      "deck / bridge": {
+        "common_mm3": 0,
+        "gap_mm": 0.15
+      },
+      "deck / drawer": {
+        "common_mm3": 0,
+        "gap_mm": 0.3
+      },
+      "deck / face": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / halo": {
+        "common_mm3": 0,
+        "gap_mm": 3.11097
+      },
+      "deck / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 2.225
+      },
+      "bridge / drawer": {
+        "common_mm3": 0,
+        "gap_mm": 0.45
+      },
+      "bridge / face": {
+        "common_mm3": 0,
+        "gap_mm": 6.2
+      },
+      "bridge / halo": {
+        "common_mm3": 0,
+        "gap_mm": 6.2
+      },
+      "bridge / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "bridge / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "bridge / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 9.197239
+      },
+      "bridge / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 57.707079
+      },
+      "bridge / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 16.897451
+      },
+      "drawer / face": {
+        "common_mm3": 0,
+        "gap_mm": 8.1
+      },
+      "drawer / halo": {
+        "common_mm3": 0,
+        "gap_mm": 8.1
+      },
+      "drawer / stay": {
+        "common_mm3": 0,
+        "gap_mm": 2.3
+      },
+      "drawer / wing": {
+        "common_mm3": 0,
+        "gap_mm": 2.3
+      },
+      "drawer / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 11.695601
+      },
+      "drawer / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 59.631942
+      },
+      "drawer / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 19.062151
+      },
+      "face / halo": {
+        "common_mm3": 0,
+        "gap_mm": 0.15
+      },
+      "face / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "face / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "face / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "face / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 2.225
+      },
+      "face / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 2.225
+      },
+      "halo / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "halo / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "halo / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 22.632977
+      },
+      "halo / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 2.547353
+      },
+      "halo / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 2.225
+      },
+      "stay / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.6
+      },
+      "stay / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 9.767452
+      },
+      "stay / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "stay / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "wing / front_pin": {
+        "common_mm3": 0,
+        "gap_mm": 5.025197
+      },
+      "wing / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 37.425
+      },
+      "wing / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "front_pin / rear_pin": {
+        "common_mm3": 0,
+        "gap_mm": 86.461167
+      },
+      "front_pin / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 45.644198
+      },
+      "rear_pin / watch_pin": {
+        "common_mm3": 0,
+        "gap_mm": 39.25
+      }
+    }
+  },
+  "linked_open": {
+    "count": 8,
+    "pairs": 28,
+    "max_overlap_mm3": 0,
+    "size_xyz_mm": [
+      72.0,
+      110.99064,
+      103.41573
+    ],
+    "details": {
+      "deck / bridge": {
+        "common_mm3": 0,
+        "gap_mm": 0.15
+      },
+      "deck / drawer": {
+        "common_mm3": 0,
+        "gap_mm": 0.3
+      },
+      "deck / face": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / halo": {
+        "common_mm3": 0,
+        "gap_mm": 22.623165
+      },
+      "deck / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / wing": {
+        "common_mm3": 0,
+        "gap_mm": 28.260093
+      },
+      "deck / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 72.36941
+      },
+      "bridge / drawer": {
+        "common_mm3": 0,
+        "gap_mm": 0.45
+      },
+      "bridge / face": {
+        "common_mm3": 0,
+        "gap_mm": 7.072239
+      },
+      "bridge / halo": {
+        "common_mm3": 0,
+        "gap_mm": 29.185063
+      },
+      "bridge / stay": {
+        "common_mm3": 0,
+        "gap_mm": 47.097181
+      },
+      "bridge / wing": {
+        "common_mm3": 0,
+        "gap_mm": 48.119852
+      },
+      "bridge / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 75.06475
+      },
+      "drawer / face": {
+        "common_mm3": 0,
+        "gap_mm": 9.570601
+      },
+      "drawer / halo": {
+        "common_mm3": 0,
+        "gap_mm": 31.215626
+      },
+      "drawer / stay": {
+        "common_mm3": 0,
+        "gap_mm": 49.659765
+      },
+      "drawer / wing": {
+        "common_mm3": 0,
+        "gap_mm": 50.737085
+      },
+      "drawer / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 77.163016
+      },
+      "face / halo": {
+        "common_mm3": 0,
+        "gap_mm": 0.15
+      },
+      "face / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "face / wing": {
+        "common_mm3": 0,
+        "gap_mm": 41.217787
+      },
+      "face / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "halo / stay": {
+        "common_mm3": 0,
+        "gap_mm": 5.32651
+      },
+      "halo / wing": {
+        "common_mm3": 0,
+        "gap_mm": 41.191601
+      },
+      "halo / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 2.225
+      },
+      "stay / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.0
+      },
+      "stay / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "wing / lock_pin": {
+        "common_mm3": 0,
+        "gap_mm": 43.614248
+      }
+    }
+  },
+  "linked_folded": {
+    "count": 7,
+    "pairs": 21,
+    "max_overlap_mm3": 0,
+    "size_xyz_mm": [
+      72.0,
+      96.0,
+      22.0
+    ],
+    "details": {
+      "deck / bridge": {
+        "common_mm3": 0,
+        "gap_mm": 0.15
+      },
+      "deck / drawer": {
+        "common_mm3": 0,
+        "gap_mm": 0.3
+      },
+      "deck / face": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / halo": {
+        "common_mm3": 0,
+        "gap_mm": 3.11097
+      },
+      "deck / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "deck / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "bridge / drawer": {
+        "common_mm3": 0,
+        "gap_mm": 0.45
+      },
+      "bridge / face": {
+        "common_mm3": 0,
+        "gap_mm": 6.2
+      },
+      "bridge / halo": {
+        "common_mm3": 0,
+        "gap_mm": 6.2
+      },
+      "bridge / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "bridge / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "drawer / face": {
+        "common_mm3": 0,
+        "gap_mm": 8.1
+      },
+      "drawer / halo": {
+        "common_mm3": 0,
+        "gap_mm": 8.1
+      },
+      "drawer / stay": {
+        "common_mm3": 0,
+        "gap_mm": 2.3
+      },
+      "drawer / wing": {
+        "common_mm3": 0,
+        "gap_mm": 2.3
+      },
+      "face / halo": {
+        "common_mm3": 0,
+        "gap_mm": 0.15
+      },
+      "face / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "face / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "halo / stay": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "halo / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      },
+      "stay / wing": {
+        "common_mm3": 0,
+        "gap_mm": 0.4
+      }
+    }
+  }
+}

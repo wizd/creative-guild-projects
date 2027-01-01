@@ -1,0 +1,1288 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-ecc6135c/work/build",
+ "params": {
+  "width": 180.0,
+  "depth": 126.0,
+  "height": 24.0,
+  "corner": 8.0,
+  "skirt": 4.0,
+  "inset": 1.0,
+  "dock_gap": 0.3,
+  "grid_x": 58.5,
+  "grid_y": 42.0,
+  "grid_w": 109.0,
+  "grid_d": 74.0,
+  "plate": 1.5,
+  "grid_r": 4.0,
+  "pitch": 17.8,
+  "cols": 6,
+  "rows": 4,
+  "mx": 14.0,
+  "allowance": 0.15,
+  "relief": 15.9,
+  "well": 12.0,
+  "test_x": 146.0,
+  "test_y": 42.0,
+  "test_w": 62.0,
+  "test_h": 15.0,
+  "test_r": 6.0,
+  "key_pitch": 19.05,
+  "dock": 4.0,
+  "test_well": 9.9,
+  "test_mag": 20.0,
+  "mag_d": 6.3,
+  "mag_z": 2.15,
+  "bin_x": 31.0,
+  "bin_y": 103.0,
+  "bin_w": 54.0,
+  "bin_d": 39.0,
+  "bin_h": 40.0,
+  "bin_r": 5.0,
+  "bin_dock": 16.0,
+  "bin_wall": 2.2,
+  "bin_floor": 3.8,
+  "bin_narrow": 13.4,
+  "bin_mag": 17.0,
+  "pot_x": 77.0,
+  "pot_y": 107.4,
+  "pot_d": 31.6,
+  "pot_drop": 10.0,
+  "brush_x": 69.0,
+  "brush_step": 17.0,
+  "brush_y": 86.8,
+  "brush_d": 7.0,
+  "brush_angle": 16.0,
+  "brush_depth": 17.0,
+  "wheel_x": 110.0,
+  "wheel_y": 103.0,
+  "wheel_r": 14.6,
+  "wheel_h": 12.5,
+  "knurls": 32,
+  "flute": 1.05,
+  "root_r": 11.0,
+  "rise": 0.9,
+  "teeth": 16,
+  "gear_h": 5.0,
+  "gear_face": 0.13,
+  "axle": 4.5,
+  "pilot": 3.2,
+  "pilot_depth": 16.0,
+  "counter": 8.6,
+  "bearing": 4.0,
+  "key": 12.6,
+  "key_depth": 3.5,
+  "key_slack": 0.2,
+  "leaf_offset": 12.65,
+  "leaf_t": 1.25,
+  "leaf_len": 16.0,
+  "leaf_h": 4.0,
+  "leaf_tip": 0.24,
+  "anchor": 7.0,
+  "stem_gap": 4.4,
+  "finger": 1.85,
+  "finger_w": 3.6,
+  "finger_h": 10.0,
+  "band_drop": 3.4,
+  "groove": 0.35,
+  "opener_x": 138.0,
+  "opener_pitch": 26.0,
+  "opener_y": 100.0,
+  "head": 21.0,
+  "head_h": 4.0,
+  "pin_window": 12.5,
+  "pin_depth": 6.0,
+  "jaw_in": 7.2,
+  "jaw_t": 1.25,
+  "jaw_tip": 0.43,
+  "mx_w": 2.35,
+  "mx_pair": 4.15,
+  "mx_lift": 3.65,
+  "box_w": 9.0,
+  "box_lift": 3.45,
+  "ramp_base": 1.15,
+  "pivot_y": 85.0,
+  "pivot_end": 4.0,
+  "contact": 14.0,
+  "arm_w": 19.0,
+  "arm_d": 45.0,
+  "arm_h": 7.0,
+  "window": 11.1,
+  "rail_d": 8.0,
+  "rail_h": 3.0,
+  "ear": 5.0,
+  "ear_extra": 3.5,
+  "pin_bore": 3.25,
+  "bush": 3.7,
+  "stop_y": 119.5,
+  "stop_d": 7.0,
+  "stop_w": 35.0,
+  "open_mx": 0.0,
+  "open_box": 0.0,
+  "register": 1.6,
+  "reg_gap": 0.18,
+  "reg_inset": 1.8,
+  "rail_shoulder": 1.3,
+  "tip_round": 0.12,
+  "edge": 0.85,
+  "engrave": 0.7,
+  "brand_size": 8.0,
+  "arm_type": 4.4,
+  "grip_pitch": 2.5,
+  "grip_w": 1.1,
+  "grip_len": 11.0,
+  "grip_offset": 5.0,
+  "grip_n": 3
+ },
+ "parts": {
+  "plinth": {
+   "stl": "parts/plinth.stl",
+   "step": "parts/plinth.step",
+   "color": "#25384D"
+  },
+  "deck": {
+   "stl": "parts/deck.stl",
+   "step": "parts/deck.step",
+   "color": "#EFEADE"
+  },
+  "matrix": {
+   "stl": "parts/matrix.stl",
+   "step": "parts/matrix.step",
+   "color": "#25384D"
+  },
+  "tester": {
+   "stl": "parts/tester.stl",
+   "step": "parts/tester.step",
+   "color": "#16A9A4"
+  },
+  "tester_plate": {
+   "stl": "parts/tester_plate.stl",
+   "step": "parts/tester_plate.step",
+   "color": "#86DECA"
+  },
+  "caddy": {
+   "stl": "parts/caddy.stl",
+   "step": "parts/caddy.step",
+   "color": "#48647C"
+  },
+  "dial": {
+   "stl": "parts/dial.stl",
+   "step": "parts/dial.step",
+   "color": "#16A9A4"
+  },
+  "collet": {
+   "stl": "parts/collet.stl",
+   "step": "parts/collet.step",
+   "color": "#FFAA3D"
+  },
+  "pawl": {
+   "stl": "parts/pawl.stl",
+   "step": "parts/pawl.step",
+   "color": "#25384D"
+  },
+  "hinge": {
+   "stl": "parts/hinge.stl",
+   "step": "parts/hinge.step",
+   "color": "#48647C"
+  },
+  "stop": {
+   "stl": "parts/stop.stl",
+   "step": "parts/stop.step",
+   "color": "#48647C"
+  },
+  "mx": {
+   "stl": "parts/mx.stl",
+   "step": "parts/mx.step",
+   "color": "#25384D"
+  },
+  "mx_arm": {
+   "stl": "parts/mx_arm.stl",
+   "step": "parts/mx_arm.step",
+   "color": "#FFAA3D"
+  },
+  "box": {
+   "stl": "parts/box.stl",
+   "step": "parts/box.step",
+   "color": "#25384D"
+  },
+  "box_arm": {
+   "stl": "parts/box_arm.stl",
+   "step": "parts/box_arm.step",
+   "color": "#86DECA"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 6,
+  "parts": [
+   {
+    "name": "plinth",
+    "size_mm": [
+     178.0,
+     124.0,
+     4.0
+    ],
+    "watertight": true,
+    "triangles": 1172,
+    "volume_cm3": 87.802,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 4.54,
+     "p5": 26.01,
+     "median": 102.76,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 111.0,
+    "bed_contact_mm2": 21517.5,
+    "issues": []
+   },
+   {
+    "name": "deck",
+    "size_mm": [
+     180.0,
+     126.0,
+     20.0
+    ],
+    "watertight": true,
+    "triangles": 24824,
+    "volume_cm3": 304.092,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.83,
+     "p5": 1.9,
+     "median": 13.09,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 155.1,
+    "bed_contact_mm2": 22371.3,
+    "issues": []
+   },
+   {
+    "name": "matrix",
+    "size_mm": [
+     109.0,
+     74.0,
+     1.5
+    ],
+    "watertight": true,
+    "triangles": 1388,
+    "volume_cm3": 4.856,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.34,
+     "p5": 2.92,
+     "median": 3.65,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 3246.9,
+    "issues": []
+   },
+   {
+    "name": "tester",
+    "size_mm": [
+     62.0,
+     62.0,
+     13.5
+    ],
+    "watertight": true,
+    "triangles": 2180,
+    "volume_cm3": 28.732,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 3.15,
+     "p5": 3.15,
+     "median": 13.47,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 69.2,
+    "bed_contact_mm2": 3551.0,
+    "issues": []
+   },
+   {
+    "name": "tester_plate",
+    "size_mm": [
+     62.0,
+     62.0,
+     1.5
+    ],
+    "watertight": true,
+    "triangles": 9152,
+    "volume_cm3": 3.007,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.36,
+     "p5": 4.65,
+     "median": 4.9,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 2011.0,
+    "issues": []
+   },
+   {
+    "name": "caddy",
+    "size_mm": [
+     54.0,
+     39.0,
+     40.0
+    ],
+    "watertight": true,
+    "triangles": 23852,
+    "volume_cm3": 24.548,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.65,
+     "p5": 2.2,
+     "median": 2.2,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 66.3,
+    "bed_contact_mm2": 1947.4,
+    "issues": []
+   },
+   {
+    "name": "dial",
+    "size_mm": [
+     29.14,
+     29.14,
+     12.5
+    ],
+    "watertight": true,
+    "triangles": 28152,
+    "volume_cm3": 5.905,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.15,
+     "p5": 6.88,
+     "median": 9.76,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 159.2,
+    "bed_contact_mm2": 447.5,
+    "overhang_z_mm": [
+     0.0,
+     8.5
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "159.2 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "collet",
+    "size_mm": [
+     12.2,
+     12.2,
+     13.5
+    ],
+    "watertight": true,
+    "triangles": 7756,
+    "volume_cm3": 0.773,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.5,
+     "p5": 1.85,
+     "median": 3.68,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 2.6,
+    "bed_contact_mm2": 147.2,
+    "issues": []
+   },
+   {
+    "name": "pawl",
+    "size_mm": [
+     23.2,
+     7.0,
+     5.6
+    ],
+    "watertight": true,
+    "triangles": 552,
+    "volume_cm3": 0.36,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.25,
+     "p5": 1.25,
+     "median": 5.6,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 71.0,
+    "issues": []
+   },
+   {
+    "name": "hinge",
+    "size_mm": [
+     57.0,
+     22.6,
+     8.0
+    ],
+    "watertight": true,
+    "triangles": 22280,
+    "volume_cm3": 3.782,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.54,
+     "p5": 3.0,
+     "median": 5.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 199.5,
+    "bed_contact_mm2": 317.9,
+    "overhang_z_mm": [
+     0.0,
+     5.6
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "199.5 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "stop",
+    "size_mm": [
+     35.0,
+     7.0,
+     15.6
+    ],
+    "watertight": true,
+    "triangles": 524,
+    "volume_cm3": 3.768,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 7.0,
+     "p5": 7.0,
+     "median": 7.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 241.6,
+    "issues": []
+   },
+   {
+    "name": "mx",
+    "size_mm": [
+     21.0,
+     21.0,
+     9.25
+    ],
+    "watertight": true,
+    "triangles": 1832,
+    "volume_cm3": 1.598,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.49,
+     "p5": 1.28,
+     "median": 5.6,
+     "thin_share": 0.028,
+     "thin_at": [
+      [
+       -7.9,
+       5.0,
+       8.6
+      ],
+      [
+       -8.0,
+       4.0,
+       8.2
+      ],
+      [
+       7.2,
+       -5.0,
+       8.6
+      ],
+      [
+       -7.2,
+       3.8,
+       7.1
+      ],
+      [
+       -7.2,
+       -3.5,
+       7.5
+      ]
+     ]
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 279.4,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "3% of sampled surface is thinner than 1.2 mm (min 0.49); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "mx_arm",
+    "size_mm": [
+     19.0,
+     45.0,
+     7.0
+    ],
+    "watertight": true,
+    "triangles": 12164,
+    "volume_cm3": 4.798,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.02,
+     "p5": 2.28,
+     "median": 7.0,
+     "thin_share": 0.009
+    },
+    "overhang_mm2": 92.5,
+    "bed_contact_mm2": 675.2,
+    "overhang_z_mm": [
+     0.1,
+     5.3
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "92.5 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "box",
+    "size_mm": [
+     21.0,
+     21.0,
+     9.05
+    ],
+    "watertight": true,
+    "triangles": 1140,
+    "volume_cm3": 1.625,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.48,
+     "p5": 1.18,
+     "median": 5.6,
+     "thin_share": 0.049,
+     "thin_at": [
+      [
+       -7.2,
+       -3.1,
+       8.4
+      ],
+      [
+       -8.3,
+       -1.2,
+       7.2
+      ],
+      [
+       -8.1,
+       2.6,
+       7.7
+      ],
+      [
+       -8.0,
+       3.3,
+       8.1
+      ],
+      [
+       -7.9,
+       2.3,
+       8.3
+      ]
+     ]
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 279.4,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "5% of sampled surface is thinner than 1.2 mm (min 0.48); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "box_arm",
+    "size_mm": [
+     19.0,
+     45.0,
+     7.0
+    ],
+    "watertight": true,
+    "triangles": 16308,
+    "volume_cm3": 4.795,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.26,
+     "p5": 2.36,
+     "median": 7.0,
+     "thin_share": 0.009
+    },
+    "overhang_mm2": 92.5,
+    "bed_contact_mm2": 675.2,
+    "overhang_z_mm": [
+     0.1,
+     5.3
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "92.5 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   }
+  ],
+  "fit": [
+   {
+    "a": "plinth",
+    "b": "deck",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     11.7,
+     110.4,
+     4.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "plinth",
+    "b": "caddy",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.0,
+    "closest_at": [
+     15.5,
+     112.0,
+     4.0
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "matrix",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     100.5,
+     42.4,
+     22.5
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "tester",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     141.1,
+     62.9,
+     20.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "tester_plate",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 9.51,
+    "closest_at": [
+     176.6,
+     14.1,
+     24.0
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "caddy",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     53.4,
+     104.9,
+     8.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "dial",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     119.1,
+     96.0,
+     24.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "collet",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 9.0,
+    "closest_at": [
+     106.9,
+     101.0,
+     24.0
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "pawl",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     127.1,
+     119.0,
+     22.4
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "hinge",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     172.4,
+     82.5,
+     22.4
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "stop",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     140.7,
+     121.0,
+     22.4
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "mx",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     128.9,
+     99.5,
+     22.4
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "box",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     172.2,
+     102.4,
+     22.4
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "matrix",
+    "b": "tester",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.0,
+    "closest_at": [
+     113.0,
+     35.6,
+     22.9
+    ]
+   },
+   {
+    "a": "matrix",
+    "b": "tester_plate",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 9.785,
+    "closest_at": [
+     112.7,
+     34.8,
+     24.0
+    ]
+   },
+   {
+    "a": "matrix",
+    "b": "caddy",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.5,
+    "closest_at": [
+     14.5,
+     79.0,
+     23.6
+    ]
+   },
+   {
+    "a": "matrix",
+    "b": "dial",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 11.013,
+    "closest_at": [
+     106.5,
+     79.0,
+     23.7
+    ]
+   },
+   {
+    "a": "matrix",
+    "b": "hinge",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 11.182,
+    "closest_at": [
+     112.7,
+     76.6,
+     23.7
+    ]
+   },
+   {
+    "a": "tester",
+    "b": "tester_plate",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     119.0,
+     64.6,
+     33.5
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "tester",
+    "b": "hinge",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.0,
+    "closest_at": [
+     151.4,
+     73.0,
+     31.1
+    ]
+   },
+   {
+    "a": "tester",
+    "b": "mx_arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 9.413,
+    "closest_at": [
+     134.6,
+     73.0,
+     33.4
+    ]
+   },
+   {
+    "a": "tester",
+    "b": "box_arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 9.433,
+    "closest_at": [
+     157.8,
+     73.0,
+     33.4
+    ]
+   },
+   {
+    "a": "tester_plate",
+    "b": "hinge",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.0,
+    "closest_at": [
+     125.7,
+     73.0,
+     34.4
+    ]
+   },
+   {
+    "a": "tester_plate",
+    "b": "mx_arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.85,
+    "closest_at": [
+     134.4,
+     73.0,
+     34.6
+    ]
+   },
+   {
+    "a": "tester_plate",
+    "b": "box_arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.831,
+    "closest_at": [
+     160.6,
+     72.9,
+     34.8
+    ]
+   },
+   {
+    "a": "dial",
+    "b": "collet",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     115.6,
+     107.9,
+     33.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "dial",
+    "b": "pawl",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.213,
+    "closest_at": [
+     110.5,
+     114.0,
+     27.8
+    ]
+   },
+   {
+    "a": "dial",
+    "b": "hinge",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.678,
+    "closest_at": [
+     119.5,
+     91.9,
+     33.9
+    ]
+   },
+   {
+    "a": "dial",
+    "b": "stop",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 12.991,
+    "closest_at": [
+     122.7,
+     110.2,
+     33.6
+    ]
+   },
+   {
+    "a": "dial",
+    "b": "mx",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.281,
+    "closest_at": [
+     124.5,
+     104.9,
+     29.3
+    ]
+   },
+   {
+    "a": "dial",
+    "b": "mx_arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.672,
+    "closest_at": [
+     124.5,
+     104.0,
+     36.0
+    ]
+   },
+   {
+    "a": "collet",
+    "b": "pawl",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.191,
+    "closest_at": [
+     110.9,
+     109.1,
+     33.0
+    ]
+   },
+   {
+    "a": "collet",
+    "b": "hinge",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 11.231,
+    "closest_at": [
+     115.6,
+     97.3,
+     33.9
+    ]
+   },
+   {
+    "a": "pawl",
+    "b": "stop",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     132.5,
+     118.3,
+     26.9
+    ]
+   },
+   {
+    "a": "pawl",
+    "b": "mx",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.275,
+    "closest_at": [
+     131.0,
+     112.8,
+     25.9
+    ]
+   },
+   {
+    "a": "pawl",
+    "b": "mx_arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.0,
+    "closest_at": [
+     131.0,
+     115.7,
+     28.0
+    ]
+   },
+   {
+    "a": "hinge",
+    "b": "mx",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.5,
+    "closest_at": [
+     133.3,
+     89.0,
+     24.8
+    ]
+   },
+   {
+    "a": "hinge",
+    "b": "mx_arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     148.5,
+     87.3,
+     39.7
+    ]
+   },
+   {
+    "a": "hinge",
+    "b": "box",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.5,
+    "closest_at": [
+     169.2,
+     89.0,
+     26.2
+    ]
+   },
+   {
+    "a": "hinge",
+    "b": "box_arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     174.5,
+     87.7,
+     43.3
+    ]
+   },
+   {
+    "a": "stop",
+    "b": "mx",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.5,
+    "closest_at": [
+     139.3,
+     116.0,
+     26.2
+    ]
+   },
+   {
+    "a": "stop",
+    "b": "mx_arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     144.5,
+     121.7,
+     38.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "stop",
+    "b": "box",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.5,
+    "closest_at": [
+     161.5,
+     116.0,
+     26.2
+    ]
+   },
+   {
+    "a": "stop",
+    "b": "box_arm",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     166.1,
+     121.8,
+     38.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "mx",
+    "b": "mx_arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.35,
+    "closest_at": [
+     145.4,
+     105.1,
+     31.6
+    ]
+   },
+   {
+    "a": "mx",
+    "b": "box",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.0,
+    "closest_at": [
+     148.5,
+     103.5,
+     27.9
+    ]
+   },
+   {
+    "a": "mx",
+    "b": "box_arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 11.168,
+    "closest_at": [
+     145.6,
+     96.2,
+     31.6
+    ]
+   },
+   {
+    "a": "mx_arm",
+    "b": "box",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 11.29,
+    "closest_at": [
+     147.5,
+     100.8,
+     38.4
+    ]
+   },
+   {
+    "a": "mx_arm",
+    "b": "box_arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.0,
+    "closest_at": [
+     147.5,
+     85.0,
+     44.0
+    ]
+   },
+   {
+    "a": "box",
+    "b": "box_arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.55,
+    "closest_at": [
+     156.5,
+     98.3,
+     31.4
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

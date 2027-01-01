@@ -1,0 +1,347 @@
+{
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "parts": [
+    {
+      "name": "A_bike_base",
+      "size_mm": [
+        44.0,
+        82.0,
+        10.0
+      ],
+      "watertight": true,
+      "triangles": 7640,
+      "volume_cm3": 21.32,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.35,
+        "p5": 5.06,
+        "median": 10.0,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 76.3,
+      "bed_contact_mm2": 2795.8,
+      "issues": []
+    },
+    {
+      "name": "A_bike_lid",
+      "size_mm": [
+        44.0,
+        82.0,
+        4.2
+      ],
+      "watertight": true,
+      "triangles": 10176,
+      "volume_cm3": 8.679,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.4,
+        "p5": 3.87,
+        "median": 15.72,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 82.2,
+      "bed_contact_mm2": 2700.8,
+      "issues": []
+    },
+    {
+      "name": "B_collar_base",
+      "size_mm": [
+        66.0,
+        43.0,
+        10.0
+      ],
+      "watertight": true,
+      "triangles": 32036,
+      "volume_cm3": 13.397,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 3.21,
+        "p5": 3.8,
+        "median": 9.93,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 89.0,
+      "bed_contact_mm2": 2183.3,
+      "issues": []
+    },
+    {
+      "name": "B_collar_lid",
+      "size_mm": [
+        43.0,
+        43.0,
+        3.0
+      ],
+      "watertight": true,
+      "triangles": 18012,
+      "volume_cm3": 4.937,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.94,
+        "p5": 3.34,
+        "median": 7.91,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 0.0,
+      "bed_contact_mm2": 1678.3,
+      "issues": []
+    },
+    {
+      "name": "C_luggage_base",
+      "size_mm": [
+        46.0,
+        69.0,
+        10.0
+      ],
+      "watertight": true,
+      "triangles": 4352,
+      "volume_cm3": 21.433,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 3.92,
+        "p5": 7.05,
+        "median": 10.0,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 78.6,
+      "bed_contact_mm2": 2762.2,
+      "issues": []
+    },
+    {
+      "name": "C_luggage_lid",
+      "size_mm": [
+        46.0,
+        69.0,
+        3.0
+      ],
+      "watertight": true,
+      "triangles": 13844,
+      "volume_cm3": 7.786,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 3.0,
+        "p5": 4.84,
+        "median": 17.17,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 14.5,
+      "bed_contact_mm2": 2750.2,
+      "issues": []
+    },
+    {
+      "name": "C_luggage_shield",
+      "size_mm": [
+        40.0,
+        32.0,
+        2.6
+      ],
+      "watertight": true,
+      "triangles": 16432,
+      "volume_cm3": 3.092,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.5,
+        "p5": 2.6,
+        "median": 11.64,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 3.3,
+      "bed_contact_mm2": 1197.3,
+      "issues": []
+    },
+    {
+      "name": "D_magnetic_base",
+      "size_mm": [
+        56.0,
+        56.0,
+        10.0
+      ],
+      "watertight": true,
+      "triangles": 8596,
+      "volume_cm3": 19.874,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.37,
+        "p5": 3.13,
+        "median": 10.0,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 55.7,
+      "bed_contact_mm2": 2967.4,
+      "issues": []
+    },
+    {
+      "name": "D_magnetic_lid",
+      "size_mm": [
+        56.0,
+        56.0,
+        3.0
+      ],
+      "watertight": true,
+      "triangles": 25318,
+      "volume_cm3": 8.224,
+      "bodies": 1,
+      "fits_bed": true,
+      "wall_mm": {
+        "min": 1.55,
+        "p5": 3.0,
+        "median": 16.69,
+        "thin_share": 0.0
+      },
+      "overhang_mm2": 21.2,
+      "bed_contact_mm2": 2953.6,
+      "issues": []
+    }
+  ],
+  "fit": [
+    {
+      "a": "A_bike_base",
+      "b": "A_bike_lid",
+      "interference_mm3": -0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -51.8,
+        56.4,
+        10.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should (allowed)"
+        }
+      ]
+    },
+    {
+      "a": "B_collar_base",
+      "b": "B_collar_lid",
+      "interference_mm3": -0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        -16.1,
+        -50.9,
+        10.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should (allowed)"
+        }
+      ]
+    },
+    {
+      "a": "C_luggage_base",
+      "b": "C_luggage_lid",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        52.5,
+        -9.2,
+        10.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should (allowed)"
+        }
+      ]
+    },
+    {
+      "a": "C_luggage_base",
+      "b": "C_luggage_shield",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 3.0,
+      "closest_at": [
+        48.3,
+        -25.0,
+        10.0
+      ]
+    },
+    {
+      "a": "C_luggage_base",
+      "b": "D_magnetic_base",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 5.0,
+      "closest_at": [
+        25.6,
+        10.0,
+        6.9
+      ]
+    },
+    {
+      "a": "C_luggage_base",
+      "b": "D_magnetic_lid",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 5.102,
+      "closest_at": [
+        46.2,
+        10.0,
+        9.4
+      ]
+    },
+    {
+      "a": "C_luggage_lid",
+      "b": "C_luggage_shield",
+      "interference_mm3": -0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        52.4,
+        -41.3,
+        13.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should (allowed)"
+        }
+      ]
+    },
+    {
+      "a": "C_luggage_lid",
+      "b": "D_magnetic_base",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 5.061,
+      "closest_at": [
+        33.6,
+        10.0,
+        10.4
+      ]
+    },
+    {
+      "a": "C_luggage_lid",
+      "b": "D_magnetic_lid",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 5.0,
+      "closest_at": [
+        46.0,
+        10.0,
+        10.5
+      ]
+    },
+    {
+      "a": "D_magnetic_base",
+      "b": "D_magnetic_lid",
+      "interference_mm3": 0.0,
+      "min_gap_mm": 0.0,
+      "closest_at": [
+        50.7,
+        69.4,
+        10.0
+      ],
+      "issues": [
+        {
+          "level": "info",
+          "msg": "the parts touch (faces resting on each other); check that is where they should (allowed)"
+        }
+      ]
+    }
+  ]
+}

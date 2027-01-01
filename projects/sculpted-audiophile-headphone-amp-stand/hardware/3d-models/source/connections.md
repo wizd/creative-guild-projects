@@ -1,0 +1,7 @@
+# Headphone Arch / 102 — Connection plan (mm)
+Front −Y, +Z up. Units in geometry functions are mm, world in metres. Separate solid interfaces use zero contact, never fictional overlapping solids. Check projected overlap across each load path, then test solid collisions.
+- A01 graphite ballast shell z0–12 → A02 walnut deck z12–27. Shoulder contact on perimeter & solid rear land, overlap X>130. Top-loaded rounded void 114 × 65, floor z2.8. 2 front screw axes (±38, −54.5) M2.5 × 16, heads hidden. 4 rear axes (±36,31/47) M4 × 35, head pockets to 3.5, thread into ribs by 11.5. Brass-coloured layer on plinth.
+- A02 tray seat z17 → F01 adhesive felt z17–18, centre (0,−15), plan overlap X119. Deck → B01/B02 rib shoulders z27, Y32, X24. Upright ribs, two bores from below each. Upper shoulders at z223, centres (±22,15).
+- B01/B02 → C01 arch. Two pairs of opposed cantilevers, insertion 13 along +Z with lead-in and receiving recess, Y depth 12. C01 underside locally planar. C01 → C02 conformal cap bonded full area, projected Y46, 2.24 vertical centre section over 0.16 adhesive, maximum stack 248. Both arch parts print on front edge.
+- B01 → D01/D02 cable returns at X−28 Z80/182. Rear datum Y48. Blind Y channels. 30 deep tongues with M3×10 side pins (threaded into left wall), travel windows, 18 working extension, 12 nominal remaining engagement; upper lip faces up, lower down. Print on back flanges.
+- Camera, lighting, ground isolated from engineering geometry. No other assets.

@@ -1,0 +1,635 @@
+{
+  "ok": true,
+  "error_count": 0,
+  "warning_count": 7,
+  "errors": [],
+  "warnings": [
+    "High piece count (66 cut pieces > 18 senior-DFM target): check sewing labor cost (+30%+) and consider consolidating panels with darts",
+    "SN (Tab): tight turning width (20.0 mm < 22 mm); turning inside-out requires hemostat/turning tool",
+    "SQ (Wrist): tight turning width (20.0 mm < 22 mm); turning inside-out requires hemostat/turning tool",
+    "MN (Tab): tight turning width (20.0 mm < 22 mm); turning inside-out requires hemostat/turning tool",
+    "MQ (Wrist): tight turning width (20.0 mm < 22 mm); turning inside-out requires hemostat/turning tool",
+    "LN (Tab): tight turning width (20.0 mm < 22 mm); turning inside-out requires hemostat/turning tool",
+    "LQ (Wrist): tight turning width (20.0 mm < 22 mm); turning inside-out requires hemostat/turning tool"
+  ],
+  "max_seam_delta_mm": 0.0,
+  "total_cut_pieces": 66,
+  "dxf_check": {
+    "exists": true,
+    "polylines": 1177,
+    "lines": 0,
+    "splines": 0,
+    "layers_found": [
+      "0",
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "4",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  "sim_summary": null,
+  "pieces": [
+    {
+      "id": "SA",
+      "name": "Lid",
+      "min_channel_width_mm": 111.6,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SB",
+      "name": "Base",
+      "min_channel_width_mm": 111.6,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SC",
+      "name": "Liner",
+      "min_channel_width_mm": 111.6,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SD",
+      "name": "Loft",
+      "min_channel_width_mm": 117.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SE",
+      "name": "Rail",
+      "min_channel_width_mm": 26.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SF",
+      "name": "Spine",
+      "min_channel_width_mm": 74.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SG",
+      "name": "Net",
+      "min_channel_width_mm": 76.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SH",
+      "name": "Leaf",
+      "min_channel_width_mm": 93.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SI",
+      "name": "Insert",
+      "min_channel_width_mm": 89.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SJ",
+      "name": "Slots",
+      "min_channel_width_mm": 22.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SK",
+      "name": "Guard",
+      "min_channel_width_mm": 48.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SL",
+      "name": "Hinge",
+      "min_channel_width_mm": 52.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "SN",
+      "name": "Tab",
+      "min_channel_width_mm": 20.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": [
+        "tight turning width (20.0 mm < 22 mm); turning inside-out requires hemostat/turning tool"
+      ]
+    },
+    {
+      "id": "SQ",
+      "name": "Wrist",
+      "min_channel_width_mm": 20.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": [
+        "tight turning width (20.0 mm < 22 mm); turning inside-out requires hemostat/turning tool"
+      ]
+    },
+    {
+      "id": "ST",
+      "name": "Stay",
+      "min_channel_width_mm": 36.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "MA",
+      "name": "Lid",
+      "min_channel_width_mm": 141.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "MB",
+      "name": "Base",
+      "min_channel_width_mm": 141.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "MC",
+      "name": "Liner",
+      "min_channel_width_mm": 141.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "MD",
+      "name": "Loft",
+      "min_channel_width_mm": 137.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "ME",
+      "name": "Rail",
+      "min_channel_width_mm": 31.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "MF",
+      "name": "Spine",
+      "min_channel_width_mm": 84.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "MG",
+      "name": "Net",
+      "min_channel_width_mm": 112.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "MH",
+      "name": "Leaf",
+      "min_channel_width_mm": 113.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "MI",
+      "name": "Insert",
+      "min_channel_width_mm": 109.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "MJ",
+      "name": "Slots",
+      "min_channel_width_mm": 22.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "MK",
+      "name": "Guard",
+      "min_channel_width_mm": 48.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "ML",
+      "name": "Hinge",
+      "min_channel_width_mm": 52.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "MN",
+      "name": "Tab",
+      "min_channel_width_mm": 20.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": [
+        "tight turning width (20.0 mm < 22 mm); turning inside-out requires hemostat/turning tool"
+      ]
+    },
+    {
+      "id": "MQ",
+      "name": "Wrist",
+      "min_channel_width_mm": 20.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": [
+        "tight turning width (20.0 mm < 22 mm); turning inside-out requires hemostat/turning tool"
+      ]
+    },
+    {
+      "id": "MT",
+      "name": "Stay",
+      "min_channel_width_mm": 36.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "LA",
+      "name": "Lid",
+      "min_channel_width_mm": 151.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "LB",
+      "name": "Base",
+      "min_channel_width_mm": 151.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "LC",
+      "name": "Liner",
+      "min_channel_width_mm": 151.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "LD",
+      "name": "Loft",
+      "min_channel_width_mm": 147.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "LE",
+      "name": "Rail",
+      "min_channel_width_mm": 37.5,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "LF",
+      "name": "Spine",
+      "min_channel_width_mm": 97.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "LG",
+      "name": "Net",
+      "min_channel_width_mm": 120.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "LH",
+      "name": "Leaf",
+      "min_channel_width_mm": 123.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "LI",
+      "name": "Insert",
+      "min_channel_width_mm": 119.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "LJ",
+      "name": "Slots",
+      "min_channel_width_mm": 22.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "LK",
+      "name": "Guard",
+      "min_channel_width_mm": 48.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "LL",
+      "name": "Hinge",
+      "min_channel_width_mm": 52.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "LN",
+      "name": "Tab",
+      "min_channel_width_mm": 20.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": [
+        "tight turning width (20.0 mm < 22 mm); turning inside-out requires hemostat/turning tool"
+      ]
+    },
+    {
+      "id": "LQ",
+      "name": "Wrist",
+      "min_channel_width_mm": 20.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": [
+        "tight turning width (20.0 mm < 22 mm); turning inside-out requires hemostat/turning tool"
+      ]
+    },
+    {
+      "id": "LT",
+      "name": "Stay",
+      "min_channel_width_mm": 36.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

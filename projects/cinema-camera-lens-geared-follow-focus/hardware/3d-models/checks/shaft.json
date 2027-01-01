@@ -1,0 +1,57 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-536e7e5e/work/turned",
+ "params": {
+  "radius": 4.0,
+  "bottom": -18.0,
+  "length": 37.0,
+  "to_flat": 3.3,
+  "flat_length": 28.4,
+  "pilot": 3.3,
+  "depth": 9.0,
+  "break_edge": 0.2
+ },
+ "parts": {
+  "input_shaft": {
+   "stl": "parts/input_shaft.stl",
+   "step": "parts/input_shaft.step",
+   "color": "#91A4B7"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 1,
+  "parts": [
+   {
+    "name": "input_shaft",
+    "size_mm": [
+     8.0,
+     8.0,
+     37.0
+    ],
+    "watertight": true,
+    "triangles": 1992,
+    "volume_cm3": 1.643,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.65,
+     "p5": 2.35,
+     "median": 2.35,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 8.5,
+    "bed_contact_mm2": 36.8,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "only 36.8 mm² flat on the bed: poor adhesion, consider a flat base or brim"
+     }
+    ]
+   }
+  ],
+  "fit": []
+ },
+ "sheet": "sheet.png"
+}

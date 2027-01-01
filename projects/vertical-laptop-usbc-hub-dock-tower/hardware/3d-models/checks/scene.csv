@@ -1,0 +1,147 @@
+﻿object,collection,material,vertices,faces,triangles,X_mm,Y_mm,Z_mm
+A1_Ballast_tub,01   |   Printed · structure,Blue graphite · PETG,1538,3072,3072,186.0,118.0,18.0
+A2_Track_deck,01   |   Printed · structure,Porcelain · PETG,960,1916,1916,186.0,87.5,9.0
+B1_Incline_20,01   |   Printed · structure,Blue graphite · PETG,174,344,344,147.6,29.785,16.2191
+C1_Blade,01   |   Printed · structure,Porcelain · PETG,4905,9874,9874,176.0,11.05,44.8
+C2_Blade,01   |   Printed · structure,Porcelain · PETG,4346,8748,8748,148.0,6.4,57.8
+C3_Blade,01   |   Printed · structure,Porcelain · PETG,4864,9792,9792,176.0,11.05,64.8
+B2_Pen_saddle,01   |   Printed · structure,Blue graphite · PETG,342,680,680,12.0,8.8,52.0
+T1_Hub_grip_L,02   |   Printed · TPU,Petrol · TPU 95A,18,32,32,10.45,31.6859,25.7989
+T1_Hub_grip_R,02   |   Printed · TPU,Petrol · TPU 95A,18,32,32,10.45,31.6859,25.7989
+T2_Floor_LA,02   |   Printed · TPU,Petrol · TPU 95A,288,572,572,14.0,28.0,2.4
+T2_Floor_RA,02   |   Printed · TPU,Petrol · TPU 95A,288,572,572,14.0,28.0,2.4
+T2_Floor_LB,02   |   Printed · TPU,Petrol · TPU 95A,288,572,572,14.0,28.0,2.4
+T2_Floor_RB,02   |   Printed · TPU,Petrol · TPU 95A,288,572,572,14.0,28.0,2.4
+T3_C1Lb,02   |   Printed · TPU,Petrol · TPU 95A,288,572,572,11.0,1.4,31.0
+T3_C1Rb,02   |   Printed · TPU,Petrol · TPU 95A,288,572,572,11.0,1.4,31.0
+T3_C2La,02   |   Printed · TPU,Petrol · TPU 95A,288,572,572,11.0,1.4,44.0
+T3_C2Ra,02   |   Printed · TPU,Petrol · TPU 95A,288,572,572,11.0,1.4,44.0
+T3_C2Lb,02   |   Printed · TPU,Petrol · TPU 95A,288,572,572,11.0,1.4,44.0
+T3_C2Rb,02   |   Printed · TPU,Petrol · TPU 95A,288,572,572,11.0,1.4,44.0
+T3_C3La,02   |   Printed · TPU,Petrol · TPU 95A,288,572,572,11.0,1.4,51.0
+T3_C3Ra,02   |   Printed · TPU,Petrol · TPU 95A,288,572,572,11.0,1.4,51.0
+Steel_L,03   |   Purchased · hardware,Satin aluminium,152,150,300,32.0,70.0,12.0
+Foot_L-1,03   |   Purchased · hardware,Carbon rubber,384,338,764,12.0,12.0,2.0
+Foot_L1,03   |   Purchased · hardware,Carbon rubber,384,338,764,12.0,12.0,2.0
+Steel_R,03   |   Purchased · hardware,Satin aluminium,152,150,300,32.0,70.0,12.0
+Foot_R-1,03   |   Purchased · hardware,Carbon rubber,384,338,764,12.0,12.0,2.0
+Foot_R1,03   |   Purchased · hardware,Carbon rubber,384,338,764,12.0,12.0,2.0
+C1_Insert_L,03   |   Purchased · hardware,Brass,768,676,1536,5.54,5.54,5.7
+C1_M4_L,03   |   Purchased · hardware,Satin aluminium,384,338,764,3.98,3.98,8.5
+C1_Dial_L,03   |   Purchased · hardware,Tangerine · anodized,2304,2306,4604,12.438,12.438,5.0
+C1_Cap_L,03   |   Purchased · hardware,Basalt alloy,384,338,764,7.56,7.56,0.38
+C1_Index_L,03   |   Purchased · hardware,Silk screen,8,6,12,4.2,0.62,0.08
+C1_Insert_R,03   |   Purchased · hardware,Brass,768,676,1536,5.54,5.54,5.7
+C1_M4_R,03   |   Purchased · hardware,Satin aluminium,384,338,764,3.98,3.98,8.5
+C1_Dial_R,03   |   Purchased · hardware,Tangerine · anodized,2304,2306,4604,12.438,12.438,5.0
+C1_Cap_R,03   |   Purchased · hardware,Basalt alloy,384,338,764,7.56,7.56,0.38
+C1_Index_R,03   |   Purchased · hardware,Silk screen,8,6,12,4.2,0.62,0.08
+C3_Insert_L,03   |   Purchased · hardware,Brass,768,676,1536,5.54,5.54,5.7
+C3_M4_L,03   |   Purchased · hardware,Satin aluminium,384,338,764,3.98,3.98,8.5
+C3_Dial_L,03   |   Purchased · hardware,Tangerine · anodized,2304,2306,4604,12.438,12.438,5.0
+C3_Cap_L,03   |   Purchased · hardware,Basalt alloy,384,338,764,7.56,7.56,0.38
+C3_Index_L,03   |   Purchased · hardware,Silk screen,8,6,12,4.2,0.62,0.08
+C3_Insert_R,03   |   Purchased · hardware,Brass,768,676,1536,5.54,5.54,5.7
+C3_M4_R,03   |   Purchased · hardware,Satin aluminium,384,338,764,3.98,3.98,8.5
+C3_Dial_R,03   |   Purchased · hardware,Tangerine · anodized,2304,2306,4604,12.438,12.438,5.0
+C3_Cap_R,03   |   Purchased · hardware,Basalt alloy,384,338,764,7.56,7.56,0.38
+C3_Index_R,03   |   Purchased · hardware,Silk screen,8,6,12,4.2,0.62,0.08
+Magnet_43,03   |   Purchased · hardware,Satin aluminium,384,338,764,2.0,6.0,6.0
+Magnet_69,03   |   Purchased · hardware,Satin aluminium,384,338,764,2.0,6.0,6.0
+Transfer_Stripe,03   |   Purchased · hardware,Tangerine · anodized,8,6,12,2.6,0.03,3.5
+Transfer_Stripe.001,03   |   Purchased · hardware,Tangerine · anodized,8,6,12,2.6,0.03,3.5
+Reference_hub,04   |   Example · hub,Basalt alloy,2956,2627,5908,130.0,31.0351,23.2654
+Socket_0,04   |   Example · hub,Socket interior,144,110,284,9.52,5.4701,4.8664
+Bus_0,04   |   Example · hub,Satin aluminium,72,38,140,7.3,0.5342,0.8629
+Socket_1,04   |   Example · hub,Socket interior,144,110,284,14.12,6.308,7.1687
+Bus_1,04   |   Example · hub,Connector insert,72,38,140,11.9,0.7599,1.4831
+Pin,04   |   Example · hub,Brass,72,38,140,0.7,0.1564,0.3178
+Pin.001,04   |   Example · hub,Brass,72,38,140,0.7,0.1564,0.3178
+Pin.002,04   |   Example · hub,Brass,72,38,140,0.7,0.1564,0.3178
+Pin.003,04   |   Example · hub,Brass,72,38,140,0.7,0.1564,0.3178
+Socket_2,04   |   Example · hub,Socket interior,144,110,284,14.12,6.308,7.1687
+Bus_2,04   |   Example · hub,Connector insert,72,38,140,11.9,0.7599,1.4831
+Pin.004,04   |   Example · hub,Brass,72,38,140,0.7,0.1564,0.3178
+Pin.005,04   |   Example · hub,Brass,72,38,140,0.7,0.1564,0.3178
+Pin.006,04   |   Example · hub,Brass,72,38,140,0.7,0.1564,0.3178
+Pin.007,04   |   Example · hub,Brass,72,38,140,0.7,0.1564,0.3178
+Socket_3,04   |   Example · hub,Socket interior,144,110,284,25.32,5.1452,3.9737
+Socket_4,04   |   Example · hub,Socket interior,144,110,284,12.42,4.9742,3.5039
+Rear_0,04   |   Example · hub,Socket interior,72,38,140,15.9,5.4008,6.7755
+Rear_1,04   |   Example · hub,Socket interior,72,38,140,15.9,7.1109,11.4739
+Rear_2,04   |   Example · hub,Socket interior,72,38,140,9.9,4.7168,4.8961
+LED,04   |   Example · hub,Signal,72,38,140,1.08,0.4352,1.0388
+LED.001,04   |   Example · hub,Satin aluminium,72,38,140,1.08,0.4352,1.0388
+LED.002,04   |   Example · hub,Satin aluminium,72,38,140,1.08,0.4352,1.0388
+Laptop_A_lid,05   |   Example · devices,Mist · aluminium,608,534,1212,296.0,4.1,196.0
+Laptop_A_gasket,05   |   Example · devices,Socket interior,608,534,1212,294.1,0.85,194.1
+Laptop_A_base,05   |   Example · devices,Mist · aluminium,608,534,1212,296.0,11.6,196.0
+Laptop_A_TypeC,05   |   Example · devices,Socket interior,72,38,140,0.1,3.4,9.1
+Laptop_A_Contact,05   |   Example · devices,Satin aluminium,72,38,140,0.08,1.05,6.9
+Laptop_A_TypeC.001,05   |   Example · devices,Socket interior,72,38,140,0.1,3.4,9.1
+Laptop_A_Contact.001,05   |   Example · devices,Satin aluminium,72,38,140,0.08,1.05,6.9
+Laptop_A_exhaust,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_A_exhaust.001,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_A_exhaust.002,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_A_exhaust.003,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_A_exhaust.004,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_A_exhaust.005,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_A_exhaust.006,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_A_exhaust.007,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_A_exhaust.008,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_A_exhaust.009,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_A_exhaust.010,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_A_exhaust.011,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_B_lid,05   |   Example · devices,Ink · aluminium,608,534,1212,332.0,4.1,224.0
+Laptop_B_gasket,05   |   Example · devices,Socket interior,608,534,1212,330.1,0.85,222.1
+Laptop_B_base,05   |   Example · devices,Ink · aluminium,608,534,1212,332.0,15.6,224.0
+Laptop_B_TypeC,05   |   Example · devices,Socket interior,72,38,140,0.1,3.4,9.1
+Laptop_B_Contact,05   |   Example · devices,Satin aluminium,72,38,140,0.08,1.05,6.9
+Laptop_B_TypeC.001,05   |   Example · devices,Socket interior,72,38,140,0.1,3.4,9.1
+Laptop_B_Contact.001,05   |   Example · devices,Satin aluminium,72,38,140,0.08,1.05,6.9
+Laptop_B_exhaust,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_B_exhaust.001,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_B_exhaust.002,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_B_exhaust.003,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_B_exhaust.004,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_B_exhaust.005,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_B_exhaust.006,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_B_exhaust.007,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_B_exhaust.008,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_B_exhaust.009,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_B_exhaust.010,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Laptop_B_exhaust.011,05   |   Example · devices,Carbon rubber,72,38,140,1.55,5.0,0.05
+Stylus,05   |   Example · devices,Silk screen,512,450,1020,8.64,8.64,151.0
+Stylus_band,05   |   Example · devices,Satin aluminium,384,338,764,8.38,8.38,2.0
+Stylus_point,05   |   Example · devices,Silk screen,288,218,572,8.2,8.2,13.0
+Nib,05   |   Example · devices,Carbon rubber,384,338,764,1.28,1.28,1.0
+Cable_plug,05   |   Example · devices,Carbon rubber,288,254,572,17.0,17.1442,11.7651
+Cable_plug.001,05   |   Example · devices,Carbon rubber,288,254,572,15.2,18.7859,16.2757
+Cable_plug.002,05   |   Example · devices,Carbon rubber,288,254,572,11.0,16.4602,9.8858
+Desk,06   |   Studio,White oak,152,150,300,9000.0,8500.0,32.0
+Journal,06   |   Studio,Linen folio,288,254,572,177.5452,218.7888,1.9
+Journal.001,06   |   Studio,Book block,288,254,572,173.6172,218.0334,13.0
+Journal.002,06   |   Studio,Linen folio,288,254,572,177.5452,218.7888,1.9
+Pages,06   |   Studio,Bisque,72,38,140,173.7407,218.0855,0.25
+Pages.001,06   |   Studio,Bisque,72,38,140,173.7407,218.0855,0.25
+Pages.002,06   |   Studio,Bisque,72,38,140,173.7407,218.0855,0.25
+Pages.003,06   |   Studio,Bisque,72,38,140,173.7407,218.0855,0.25
+Cup,06   |   Studio,Bisque,720,650,1436,86.0,86.0,70.5
+Soil,06   |   Studio,Basalt alloy,96,50,188,75.2,75.2,1.0
+Leaf,06   |   Studio,Spring,90,88,176,49.4427,27.5323,57.9376
+Leaf.001,06   |   Studio,Emerald,90,88,176,33.8865,32.3408,82.7318
+Leaf.002,06   |   Studio,Emerald,90,88,176,27.4815,61.9665,41.8015
+Leaf.003,06   |   Studio,Spring,90,88,176,27.525,30.9036,51.6942
+Leaf.004,06   |   Studio,Emerald,90,88,176,59.705,27.8541,85.2141
+Leaf.005,06   |   Studio,Emerald,90,88,176,39.0664,30.033,46.0406
+Leaf.006,06   |   Studio,Spring,90,88,176,27.6319,45.3931,46.1891
+Leaf.007,06   |   Studio,Emerald,90,88,176,33.1322,53.0848,85.2527
+Leaf.008,06   |   Studio,Emerald,90,88,176,34.3358,26.9292,51.5062
+Leaf.009,06   |   Studio,Spring,90,88,176,58.6361,31.0227,41.9174
+Leaf.010,06   |   Studio,Emerald,90,88,176,27.1086,37.3057,82.8446
+Leaf.011,06   |   Studio,Emerald,90,88,176,27.9416,49.499,57.722
+Leaf.012,06   |   Studio,Spring,90,88,176,48.6296,33.249,38.8352
+Leaf.013,06   |   Studio,Emerald,90,88,176,37.1809,27.2539,78.1849
+Leaf.014,06   |   Studio,Emerald,90,88,176,40.2353,52.8969,64.5364
+Leaf.015,06   |   Studio,Spring,90,88,176,27.3363,37.3271,37.295
+Leaf.016,06   |   Studio,Emerald,90,88,176,44.4866,39.323,71.9025

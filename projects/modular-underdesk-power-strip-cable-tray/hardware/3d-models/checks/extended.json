@@ -1,0 +1,1115 @@
+{
+ "ok": true,
+ "out": "work/extended",
+ "params": {
+  "length": 340.0,
+  "depth": 98.0,
+  "front": 14.0,
+  "floor_z": -192.0,
+  "wall": 4.0,
+  "base": 6.0,
+  "height": 44.0,
+  "desk": 48,
+  "datum": 30.0,
+  "post": 142.0,
+  "clamp_width": 38.0,
+  "spine": 20.0,
+  "setback": 2.0,
+  "reach": 60.0,
+  "top": 14.0,
+  "lining": 2.0,
+  "throat": 58.0,
+  "jaw": 22.0,
+  "arm": 16.0,
+  "axis": 33.0,
+  "pad_d": 36.0,
+  "pad_h": 8.0,
+  "top_pad_l": 50.0,
+  "top_pad_w": 34.0,
+  "major": 20.0,
+  "pitch": 5.0,
+  "tooth": 2.2,
+  "crest": 1.9,
+  "flank": 15.0,
+  "radial": 0.35,
+  "axial": 0.32,
+  "shaft": 72.0,
+  "spigot": 11.5,
+  "tip_h": 4.0,
+  "socket": 0.25,
+  "wheel": 48.0,
+  "grip_h": 14.0,
+  "bridge": 58.0,
+  "bridge_depth": 84.0,
+  "bridge_t": 6.0,
+  "bolt_x": 20.0,
+  "bolt_y": 26.0,
+  "hole": 5.6,
+  "head": 10.8,
+  "thread_end": 2.0,
+  "scallops": 10,
+  "flute": 9.0,
+  "flute_offset": 2.0,
+  "slot_start": 39.0,
+  "slots": 6,
+  "slot_pitch": 14.0,
+  "slot_len": 64.0,
+  "slot_width": 8.0,
+  "vent_len": 27.0,
+  "vent_width": 8.0,
+  "vent_angle": 63.0,
+  "vent_start": 18.0,
+  "vent_step": 15.0,
+  "vents": 10,
+  "exit_width": 40.0,
+  "exit_height": 12.0,
+  "frame_slot": 68.0,
+  "frame_open": 14.0,
+  "rail_step": 15.0,
+  "rail_vents": 9,
+  "rail_hole": 9.0,
+  "rail_len": 48.0,
+  "tab_half": 17.0,
+  "tab_pos": 45.0,
+  "belt_len": 15.0,
+  "belt_gap": 4.0,
+  "magnet": 12.0,
+  "magnet_fit": 0.2,
+  "magnet_depth": 3.15,
+  "magnet_pitch": 50.0,
+  "tie_offset": 52.0,
+  "tie_slot": 7.0,
+  "tie_width": 3.5,
+  "tie_inset": 9.0,
+  "root_r": 6.0,
+  "corner": 3.0,
+  "rim": 0.85,
+  "relief": 0.35,
+  "lead": 1.0,
+  "snap_inset": 6.0,
+  "nose": 0.85,
+  "fit": 0.25,
+  "tongue": 11.0,
+  "neck": 13.0,
+  "flare": 4.0,
+  "spread": 28.0,
+  "rack": 148.0,
+  "rack_depth": 81.0,
+  "rack_base": 4.0,
+  "fence": 15.0,
+  "hook": 4.0,
+  "hook_drop": 14.0,
+  "slide": 0.35,
+  "rack_x": 82.0,
+  "comb_w": 16.0,
+  "comb_depth": 12.0,
+  "comb_pitch": 8.8,
+  "ports": 5,
+  "cable": 6.0,
+  "mouth": 3.6,
+  "comb_x": 83.0,
+  "channel_x": 226.0,
+  "channel_back": 36.0,
+  "channel_w": 36.0,
+  "channel_d": 28.0,
+  "channel_h": 190.0,
+  "channel_z": -134.0,
+  "back": 6.0,
+  "lip": 3.0,
+  "entry": 4.0,
+  "feed": 18.0,
+  "feed_len": 42.0,
+  "feed_pitch": 61.0,
+  "round_over": 1.6,
+  "extension": 120,
+  "wheel_r": 1.6
+ },
+ "parts": {
+  "frame_L": {
+   "stl": "parts/frame_L.stl",
+   "step": "parts/frame_L.step",
+   "color": "#203E4D"
+  },
+  "screw_L": {
+   "stl": "parts/screw_L.stl",
+   "step": "parts/screw_L.step",
+   "color": "#FF8044"
+  },
+  "shoe_L": {
+   "stl": "parts/shoe_L.stl",
+   "step": "parts/shoe_L.step",
+   "color": "#354F5A"
+  },
+  "liner_L": {
+   "stl": "parts/liner_L.stl",
+   "step": "parts/liner_L.step",
+   "color": "#354F5A"
+  },
+  "basket_L": {
+   "stl": "parts/basket_L.stl",
+   "step": "parts/basket_L.step",
+   "color": "#E5E8DE"
+  },
+  "carrier_L": {
+   "stl": "parts/carrier_L.stl",
+   "step": "parts/carrier_L.step",
+   "color": "#3C8986"
+  },
+  "comb_L": {
+   "stl": "parts/comb_L.stl",
+   "step": "parts/comb_L.step",
+   "color": "#FF8044"
+  },
+  "frame_R": {
+   "stl": "parts/frame_R.stl",
+   "step": "parts/frame_R.step",
+   "color": "#203E4D"
+  },
+  "screw_R": {
+   "stl": "parts/screw_R.stl",
+   "step": "parts/screw_R.step",
+   "color": "#FF8044"
+  },
+  "shoe_R": {
+   "stl": "parts/shoe_R.stl",
+   "step": "parts/shoe_R.step",
+   "color": "#354F5A"
+  },
+  "liner_R": {
+   "stl": "parts/liner_R.stl",
+   "step": "parts/liner_R.step",
+   "color": "#354F5A"
+  },
+  "basket_R": {
+   "stl": "parts/basket_R.stl",
+   "step": "parts/basket_R.step",
+   "color": "#E5E8DE"
+  },
+  "carrier_R": {
+   "stl": "parts/carrier_R.stl",
+   "step": "parts/carrier_R.step",
+   "color": "#3C8986"
+  },
+  "comb_R": {
+   "stl": "parts/comb_R.stl",
+   "step": "parts/comb_R.step",
+   "color": "#FF8044"
+  },
+  "comb_C": {
+   "stl": "parts/comb_C.stl",
+   "step": "parts/comb_C.step",
+   "color": "#FF8044"
+  },
+  "splice": {
+   "stl": "parts/splice.stl",
+   "step": "parts/splice.step",
+   "color": "#203E4D"
+  },
+  "extension": {
+   "stl": "parts/extension.stl",
+   "step": "parts/extension.step",
+   "color": "#E5E8DE"
+  },
+  "splice_extra": {
+   "stl": "parts/splice_extra.stl",
+   "step": "parts/splice_extra.step",
+   "color": "#203E4D"
+  },
+  "leg_duct": {
+   "stl": "parts/leg_duct.stl",
+   "step": "parts/leg_duct.step",
+   "color": "#203E4D"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 7,
+  "parts": [
+   {
+    "name": "frame_L",
+    "size_mm": [
+     224.0,
+     134.0,
+     38.0
+    ],
+    "watertight": true,
+    "triangles": 58996,
+    "volume_cm3": 296.952,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.0,
+     "p5": 12.0,
+     "median": 20.0,
+     "thin_share": 0.003
+    },
+    "overhang_mm2": 2503.0,
+    "bed_contact_mm2": 7237.8,
+    "overhang_z_mm": [
+     0.1,
+     29.3
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "2503.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "screw_L",
+    "size_mm": [
+     47.07,
+     47.99,
+     90.0
+    ],
+    "watertight": true,
+    "triangles": 95512,
+    "volume_cm3": 41.812,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.09,
+     "p5": 2.3,
+     "median": 17.79,
+     "thin_share": 0.002
+    },
+    "overhang_mm2": 1876.3,
+    "bed_contact_mm2": 1554.3,
+    "overhang_z_mm": [
+     0.0,
+     86.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "1876.3 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "shoe_L",
+    "size_mm": [
+     36.0,
+     35.99,
+     8.0
+    ],
+    "watertight": true,
+    "triangles": 17132,
+    "volume_cm3": 7.537,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 8.0,
+     "p5": 8.0,
+     "median": 8.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 93.2,
+    "bed_contact_mm2": 869.1,
+    "overhang_z_mm": [
+     0.1,
+     0.5
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "93.2 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "liner_L",
+    "size_mm": [
+     34.0,
+     50.0,
+     2.0
+    ],
+    "watertight": true,
+    "triangles": 524,
+    "volume_cm3": 3.338,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.0,
+     "p5": 9.27,
+     "median": 30.38,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 1669.1,
+    "issues": []
+   },
+   {
+    "name": "basket_L",
+    "size_mm": [
+     181.0,
+     98.0,
+     44.0
+    ],
+    "watertight": true,
+    "triangles": 45716,
+    "volume_cm3": 126.083,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.34,
+     "p5": 4.0,
+     "median": 6.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 560.0,
+    "bed_contact_mm2": 14110.2,
+    "issues": []
+   },
+   {
+    "name": "carrier_L",
+    "size_mm": [
+     148.0,
+     89.7,
+     48.0
+    ],
+    "watertight": true,
+    "triangles": 12716,
+    "volume_cm3": 62.084,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 4.0,
+     "p5": 4.0,
+     "median": 6.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 767.5,
+    "bed_contact_mm2": 8030.4,
+    "issues": []
+   },
+   {
+    "name": "comb_L",
+    "size_mm": [
+     49.0,
+     20.7,
+     16.0
+    ],
+    "watertight": true,
+    "triangles": 4136,
+    "volume_cm3": 7.646,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.4,
+     "p5": 3.0,
+     "median": 5.27,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 477.9,
+    "issues": []
+   },
+   {
+    "name": "frame_R",
+    "size_mm": [
+     224.0,
+     134.0,
+     38.0
+    ],
+    "watertight": true,
+    "triangles": 58996,
+    "volume_cm3": 296.952,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.0,
+     "p5": 12.0,
+     "median": 20.0,
+     "thin_share": 0.003
+    },
+    "overhang_mm2": 2503.0,
+    "bed_contact_mm2": 7237.8,
+    "overhang_z_mm": [
+     0.1,
+     29.3
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "2503.0 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "screw_R",
+    "size_mm": [
+     47.07,
+     47.99,
+     90.0
+    ],
+    "watertight": true,
+    "triangles": 95512,
+    "volume_cm3": 41.812,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.09,
+     "p5": 2.3,
+     "median": 17.79,
+     "thin_share": 0.002
+    },
+    "overhang_mm2": 1876.3,
+    "bed_contact_mm2": 1554.3,
+    "overhang_z_mm": [
+     0.0,
+     86.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "1876.3 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "shoe_R",
+    "size_mm": [
+     36.0,
+     35.99,
+     8.0
+    ],
+    "watertight": true,
+    "triangles": 17132,
+    "volume_cm3": 7.537,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 8.0,
+     "p5": 8.0,
+     "median": 8.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 93.2,
+    "bed_contact_mm2": 869.1,
+    "overhang_z_mm": [
+     0.1,
+     0.5
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "93.2 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "liner_R",
+    "size_mm": [
+     34.0,
+     50.0,
+     2.0
+    ],
+    "watertight": true,
+    "triangles": 524,
+    "volume_cm3": 3.338,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.0,
+     "p5": 9.27,
+     "median": 30.38,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 1669.1,
+    "issues": []
+   },
+   {
+    "name": "basket_R",
+    "size_mm": [
+     169.88,
+     98.0,
+     44.0
+    ],
+    "watertight": true,
+    "triangles": 45716,
+    "volume_cm3": 119.15,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.45,
+     "p5": 4.0,
+     "median": 6.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 560.0,
+    "bed_contact_mm2": 12954.6,
+    "issues": []
+   },
+   {
+    "name": "carrier_R",
+    "size_mm": [
+     148.0,
+     89.7,
+     48.0
+    ],
+    "watertight": true,
+    "triangles": 12716,
+    "volume_cm3": 62.084,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 4.0,
+     "p5": 4.0,
+     "median": 6.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 767.5,
+    "bed_contact_mm2": 8030.4,
+    "issues": []
+   },
+   {
+    "name": "comb_R",
+    "size_mm": [
+     49.0,
+     20.7,
+     16.0
+    ],
+    "watertight": true,
+    "triangles": 4136,
+    "volume_cm3": 7.646,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.4,
+     "p5": 3.0,
+     "median": 5.27,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 477.9,
+    "issues": []
+   },
+   {
+    "name": "comb_C",
+    "size_mm": [
+     49.0,
+     20.7,
+     16.0
+    ],
+    "watertight": true,
+    "triangles": 4136,
+    "volume_cm3": 7.646,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.4,
+     "p5": 3.0,
+     "median": 5.27,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 477.9,
+    "issues": []
+   },
+   {
+    "name": "splice",
+    "size_mm": [
+     58.0,
+     84.0,
+     6.0
+    ],
+    "watertight": true,
+    "triangles": 2556,
+    "volume_cm3": 28.455,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 6.0,
+     "p5": 6.0,
+     "median": 6.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 4742.6,
+    "issues": []
+   },
+   {
+    "name": "extension",
+    "size_mm": [
+     130.88,
+     98.0,
+     44.0
+    ],
+    "watertight": true,
+    "triangles": 13444,
+    "volume_cm3": 84.032,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.55,
+     "p5": 4.0,
+     "median": 6.0,
+     "thin_share": 0.002
+    },
+    "overhang_mm2": 306.3,
+    "bed_contact_mm2": 9620.2,
+    "issues": []
+   },
+   {
+    "name": "splice_extra",
+    "size_mm": [
+     58.0,
+     84.0,
+     6.0
+    ],
+    "watertight": true,
+    "triangles": 2556,
+    "volume_cm3": 28.455,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 6.0,
+     "p5": 6.0,
+     "median": 6.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 4742.6,
+    "issues": []
+   },
+   {
+    "name": "leg_duct",
+    "size_mm": [
+     36.0,
+     28.0,
+     190.0
+    ],
+    "watertight": true,
+    "triangles": 8588,
+    "volume_cm3": 72.831,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.85,
+     "p5": 3.0,
+     "median": 3.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 272.5,
+    "bed_contact_mm2": 418.3,
+    "issues": []
+   }
+  ],
+  "fit": [
+   {
+    "a": "frame_L",
+    "b": "screw_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.305,
+    "closest_at": [
+     -193.9,
+     37.1,
+     -70.1
+    ]
+   },
+   {
+    "a": "frame_L",
+    "b": "shoe_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.0,
+    "closest_at": [
+     -212.9,
+     43.8,
+     -58.0
+    ]
+   },
+   {
+    "a": "frame_L",
+    "b": "liner_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -201.0,
+     53.0,
+     2.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "frame_L",
+    "b": "basket_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -185.8,
+     90.0,
+     -192.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "frame_L",
+    "b": "carrier_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.74,
+    "closest_at": [
+     -197.1,
+     110.4,
+     -194.0
+    ]
+   },
+   {
+    "a": "screw_L",
+    "b": "shoe_L",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -208.0,
+     34.3,
+     -56.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "screw_L",
+    "b": "basket_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.0,
+    "closest_at": [
+     -199.4,
+     16.0,
+     -142.0
+    ]
+   },
+   {
+    "a": "basket_L",
+    "b": "carrier_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -91.7,
+     109.6,
+     -148.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "basket_L",
+    "b": "comb_L",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.042,
+    "closest_at": [
+     -139.2,
+     17.4,
+     -148.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "gap 0.042 mm is below half the 0.2 mm clearance: too tight for sliding or snap fits"
+     }
+    ]
+   },
+   {
+    "a": "basket_L",
+    "b": "splice",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -71.5,
+     81.2,
+     -192.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "basket_L",
+    "b": "extension",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     -58.9,
+     56.1,
+     -189.3
+    ]
+   },
+   {
+    "a": "carrier_L",
+    "b": "splice",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.45,
+    "closest_at": [
+     -78.0,
+     112.4,
+     -192.0
+    ]
+   },
+   {
+    "a": "carrier_L",
+    "b": "extension",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.142,
+    "closest_at": [
+     -68.0,
+     112.5,
+     -148.4
+    ]
+   },
+   {
+    "a": "frame_R",
+    "b": "screw_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.305,
+    "closest_at": [
+     210.1,
+     37.1,
+     -70.1
+    ]
+   },
+   {
+    "a": "frame_R",
+    "b": "shoe_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.0,
+    "closest_at": [
+     191.1,
+     43.8,
+     -58.0
+    ]
+   },
+   {
+    "a": "frame_R",
+    "b": "liner_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     203.0,
+     53.0,
+     2.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "frame_R",
+    "b": "basket_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     186.2,
+     53.0,
+     -192.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "frame_R",
+    "b": "carrier_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.74,
+    "closest_at": [
+     206.9,
+     110.4,
+     -194.0
+    ]
+   },
+   {
+    "a": "screw_R",
+    "b": "shoe_R",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     196.0,
+     34.3,
+     -56.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "screw_R",
+    "b": "basket_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.0,
+    "closest_at": [
+     212.9,
+     16.2,
+     -142.0
+    ]
+   },
+   {
+    "a": "basket_R",
+    "b": "carrier_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     99.2,
+     109.6,
+     -148.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "basket_R",
+    "b": "comb_R",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     146.7,
+     15.7,
+     -148.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "basket_R",
+    "b": "extension",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.25,
+    "closest_at": [
+     60.5,
+     56.1,
+     -191.0
+    ]
+   },
+   {
+    "a": "basket_R",
+    "b": "splice_extra",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     83.4,
+     42.6,
+     -192.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "carrier_R",
+    "b": "extension",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.159,
+    "closest_at": [
+     68.0,
+     112.7,
+     -178.0
+    ]
+   },
+   {
+    "a": "carrier_R",
+    "b": "splice_extra",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.371,
+    "closest_at": [
+     78.8,
+     112.3,
+     -191.4
+    ]
+   },
+   {
+    "a": "comb_C",
+    "b": "extension",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     5.9,
+     15.5,
+     -148.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "splice",
+    "b": "extension",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -50.6,
+     21.2,
+     -192.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "extension",
+    "b": "splice_extra",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     34.2,
+     88.5,
+     -192.0
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

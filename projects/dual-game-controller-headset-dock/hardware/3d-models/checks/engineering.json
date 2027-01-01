@@ -1,0 +1,800 @@
+{
+  "step_pairs_mm3": {
+    "arch / chassis": 0,
+    "arch / column_A": 0,
+    "arch / column_B": 0,
+    "arch / cradle_A": 0,
+    "arch / cradle_B": 0,
+    "arch / deck": 0,
+    "arch / drawer": 0,
+    "arch / guide_A": 0,
+    "arch / guide_B": 0,
+    "arch / lock_A": 0,
+    "arch / lock_B": 0,
+    "arch / lock_cap": 0,
+    "arch / lock_joint": 0,
+    "chassis / column_A": 0,
+    "chassis / column_B": 0,
+    "chassis / cradle_A": 0,
+    "chassis / cradle_B": 0,
+    "chassis / deck": 0,
+    "chassis / drawer": 0,
+    "chassis / guide_A": 0,
+    "chassis / guide_B": 0,
+    "chassis / lock_A": 0,
+    "chassis / lock_B": 0,
+    "chassis / lock_cap": 0,
+    "chassis / lock_joint": 0,
+    "column_A / column_B": 0,
+    "column_A / cradle_A": 0,
+    "column_A / cradle_B": 0,
+    "column_A / deck": 0,
+    "column_A / drawer": 0,
+    "column_A / guide_A": 0,
+    "column_A / guide_B": 0,
+    "column_A / lock_A": 0,
+    "column_A / lock_B": 0,
+    "column_A / lock_cap": 0,
+    "column_A / lock_joint": 0,
+    "column_B / cradle_A": 0,
+    "column_B / cradle_B": 0,
+    "column_B / deck": 0,
+    "column_B / drawer": 0,
+    "column_B / guide_A": 0,
+    "column_B / guide_B": 0,
+    "column_B / lock_A": 0,
+    "column_B / lock_B": 0,
+    "column_B / lock_cap": 0,
+    "column_B / lock_joint": 0,
+    "cradle_A / cradle_B": 0,
+    "cradle_A / deck": 0,
+    "cradle_A / drawer": 0,
+    "cradle_A / guide_A": 0,
+    "cradle_A / guide_B": 0,
+    "cradle_A / lock_A": 0,
+    "cradle_A / lock_B": 0,
+    "cradle_A / lock_cap": 0,
+    "cradle_A / lock_joint": 0,
+    "cradle_B / deck": 0,
+    "cradle_B / drawer": 0,
+    "cradle_B / guide_A": 0,
+    "cradle_B / guide_B": 0,
+    "cradle_B / lock_A": 0,
+    "cradle_B / lock_B": 0,
+    "cradle_B / lock_cap": 0,
+    "cradle_B / lock_joint": 0,
+    "deck / drawer": 0,
+    "deck / guide_A": 0,
+    "deck / guide_B": 0,
+    "deck / lock_A": 0,
+    "deck / lock_B": 0,
+    "deck / lock_cap": 0,
+    "deck / lock_joint": 0,
+    "drawer / guide_A": 0,
+    "drawer / guide_B": 0,
+    "drawer / lock_A": 0,
+    "drawer / lock_B": 0,
+    "drawer / lock_cap": 0,
+    "drawer / lock_joint": 0,
+    "guide_A / guide_B": 0,
+    "guide_A / lock_A": 0,
+    "guide_A / lock_B": 0,
+    "guide_A / lock_cap": 0,
+    "guide_A / lock_joint": 0,
+    "guide_B / lock_A": 0,
+    "guide_B / lock_B": 0,
+    "guide_B / lock_cap": 0,
+    "guide_B / lock_joint": 0,
+    "lock_A / lock_B": 0,
+    "lock_A / lock_cap": 0,
+    "lock_A / lock_joint": 0,
+    "lock_B / lock_cap": 0,
+    "lock_B / lock_joint": 0,
+    "lock_cap / lock_joint": 0
+  },
+  "envelope_overlap_mm3": {
+    "drawer_full_sweep": 0,
+    "hub_80x26x17": 0,
+    "ballast_pair": 0,
+    "card_0": 0,
+    "card_1": 0,
+    "card_2": 0,
+    "card_3": 0,
+    "plug_A": 0,
+    "wire_lane_A": 0,
+    "plug_B": 0,
+    "wire_lane_B": 0
+  },
+  "support_half_mm": [
+    72.0,
+    86.0
+  ],
+  "estimated_parts": {
+    "arch": {
+      "g": 77.39134435980475,
+      "center": [
+        -1.5591053255246469e-06,
+        59.996887232875345,
+        303.5301811915184
+      ],
+      "fraction": 0.5,
+      "density": 1.24
+    },
+    "chassis": {
+      "g": 224.19311045200885,
+      "center": [
+        3.137016806754968e-13,
+        -0.019577942637477516,
+        8.699936187869392
+      ],
+      "fraction": 0.84,
+      "density": 1.24
+    },
+    "column_A": {
+      "g": 104.79702366216993,
+      "center": [
+        1.4101872851809805e-15,
+        27.76971201553167,
+        82.36227870129404
+      ],
+      "fraction": 0.84,
+      "density": 1.24
+    },
+    "column_B": {
+      "g": 98.12168670935608,
+      "center": [
+        -3.2584414127358135e-16,
+        28.130883516880843,
+        221.1403056925175
+      ],
+      "fraction": 0.84,
+      "density": 1.24
+    },
+    "cradle_A": {
+      "g": 90.67307422821747,
+      "center": [
+        2.0461534982026115e-08,
+        -24.695279577129217,
+        80.00661602676118
+      ],
+      "fraction": 0.48,
+      "density": 1.24
+    },
+    "cradle_B": {
+      "g": 90.67307422821635,
+      "center": [
+        2.0461767865376174e-08,
+        -24.695279577129078,
+        191.0066160267611
+      ],
+      "fraction": 0.48,
+      "density": 1.24
+    },
+    "deck": {
+      "g": 129.70037495085097,
+      "center": [
+        -7.66183469758811e-13,
+        -4.168959279218237,
+        32.20746491028886
+      ],
+      "fraction": 0.6,
+      "density": 1.27
+    },
+    "drawer": {
+      "g": 56.30198372800028,
+      "center": [
+        9.93883598751165e-10,
+        -78.7603272339636,
+        12.98411995072409
+      ],
+      "fraction": 0.92,
+      "density": 1.24
+    },
+    "guide_A": {
+      "g": 8.243599057841118,
+      "center": [
+        1.2544538850247675e-10,
+        -9.483001714380485,
+        106.55094610746605
+      ],
+      "fraction": 1.0,
+      "density": 1.27
+    },
+    "guide_B": {
+      "g": 8.24359905784112,
+      "center": [
+        1.2544464194811273e-10,
+        -9.48300171438049,
+        217.55094610746605
+      ],
+      "fraction": 1.0,
+      "density": 1.27
+    },
+    "lock_A": {
+      "g": 7.117908406388638,
+      "center": [
+        -6.50961780896208,
+        34.04511190940006,
+        98.00000000000003
+      ],
+      "fraction": 1.0,
+      "density": 1.27
+    },
+    "lock_B": {
+      "g": 7.117908406388638,
+      "center": [
+        -6.50961780896208,
+        34.04511190940006,
+        209.00000000000014
+      ],
+      "fraction": 1.0,
+      "density": 1.27
+    },
+    "lock_cap": {
+      "g": 7.117908406388638,
+      "center": [
+        -6.50961780896208,
+        34.04511190940006,
+        287.00000000000017
+      ],
+      "fraction": 1.0,
+      "density": 1.27
+    },
+    "lock_joint": {
+      "g": 5.553268406388675,
+      "center": [
+        -5.930398778418855,
+        34.05782224370389,
+        149.50000000000009
+      ],
+      "fraction": 1.0,
+      "density": 1.27
+    }
+  },
+  "cases": [
+    {
+      "ballast_g": 0,
+      "lower_g": 0,
+      "upper_g": 0,
+      "headset_g": 0,
+      "drawer_open_mm": 0,
+      "total_g": 915.2458640598617,
+      "cg_mm": [
+        -0.18785968862812308,
+        1.765192802370282,
+        101.59349723567189
+      ],
+      "edge_mm": 71.81214031137188,
+      "tilt_deg": 35.2548723043716,
+      "restoring_Nm": 0.6447697488549345,
+      "top_force_N": 1.9597864706836916
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 0,
+      "upper_g": 0,
+      "headset_g": 0,
+      "drawer_open_mm": 40,
+      "total_g": 915.2458640598617,
+      "cg_mm": [
+        -0.18785968862812308,
+        -0.6954349235286397,
+        101.59349723567189
+      ],
+      "edge_mm": 71.81214031137188,
+      "tilt_deg": 35.2548723043716,
+      "restoring_Nm": 0.6447697488549345,
+      "top_force_N": 1.9597864706836916
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 0,
+      "upper_g": 0,
+      "headset_g": 400,
+      "drawer_open_mm": 0,
+      "total_g": 1315.2458640598616,
+      "cg_mm": [
+        5.951786210371427,
+        27.079032434058004,
+        141.86171061917412
+      ],
+      "edge_mm": 58.92096756594199,
+      "tilt_deg": 22.555109439028215,
+      "restoring_Nm": 0.7602314327845774,
+      "top_force_N": 2.3107338382509948
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 0,
+      "upper_g": 0,
+      "headset_g": 400,
+      "drawer_open_mm": 40,
+      "total_g": 1315.2458640598616,
+      "cg_mm": [
+        5.951786210371427,
+        25.366744708500473,
+        141.86171061917412
+      ],
+      "edge_mm": 60.63325529149952,
+      "tilt_deg": 23.14239620794537,
+      "restoring_Nm": 0.7823243311994448,
+      "top_force_N": 2.377885505165486
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 0,
+      "upper_g": 300,
+      "headset_g": 0,
+      "drawer_open_mm": 0,
+      "total_g": 1215.2458640598616,
+      "cg_mm": [
+        3.561470419245419,
+        -14.716704756858485,
+        129.095710423745
+      ],
+      "edge_mm": 68.43852958075458,
+      "tilt_deg": 27.92975801352952,
+      "restoring_Nm": 0.8158941685505883,
+      "top_force_N": 2.4799214849561952
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 0,
+      "upper_g": 300,
+      "headset_g": 0,
+      "drawer_open_mm": 40,
+      "total_g": 1215.2458640598616,
+      "cg_mm": [
+        3.561470419245419,
+        -16.56989300108449,
+        129.095710423745
+      ],
+      "edge_mm": 68.43852958075458,
+      "tilt_deg": 27.92975801352952,
+      "restoring_Nm": 0.8158941685505883,
+      "top_force_N": 2.4799214849561952
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 0,
+      "upper_g": 300,
+      "headset_g": 400,
+      "drawer_open_mm": 0,
+      "total_g": 1615.2458640598616,
+      "cg_mm": [
+        7.632313117938221,
+        9.977171754603166,
+        155.07424209138398
+      ],
+      "edge_mm": 64.36768688206178,
+      "tilt_deg": 22.54219326247301,
+      "restoring_Nm": 1.0199421685505883,
+      "top_force_N": 3.1001281718862863
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 0,
+      "upper_g": 300,
+      "headset_g": 400,
+      "drawer_open_mm": 40,
+      "total_g": 1615.2458640598616,
+      "cg_mm": [
+        7.632313117938221,
+        8.582907637152037,
+        155.07424209138398
+      ],
+      "edge_mm": 64.36768688206178,
+      "tilt_deg": 22.54219326247301,
+      "restoring_Nm": 1.0199421685505883,
+      "top_force_N": 3.1001281718862863
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 300,
+      "upper_g": 0,
+      "headset_g": 0,
+      "drawer_open_mm": 0,
+      "total_g": 1215.2458640598616,
+      "cg_mm": [
+        3.561470419245419,
+        -14.716704756858485,
+        101.6938479818913
+      ],
+      "edge_mm": 68.43852958075458,
+      "tilt_deg": 33.93999912175643,
+      "restoring_Nm": 0.8158941685505883,
+      "top_force_N": 2.4799214849561952
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 300,
+      "upper_g": 0,
+      "headset_g": 0,
+      "drawer_open_mm": 40,
+      "total_g": 1215.2458640598616,
+      "cg_mm": [
+        3.561470419245419,
+        -16.56989300108449,
+        101.6938479818913
+      ],
+      "edge_mm": 68.43852958075458,
+      "tilt_deg": 33.93999912175643,
+      "restoring_Nm": 0.8158941685505883,
+      "top_force_N": 2.4799214849561952
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 300,
+      "upper_g": 0,
+      "headset_g": 400,
+      "drawer_open_mm": 0,
+      "total_g": 1615.2458640598616,
+      "cg_mm": [
+        7.632313117938221,
+        9.977171754603166,
+        134.45818558819528
+      ],
+      "edge_mm": 64.36768688206178,
+      "tilt_deg": 25.581323522955795,
+      "restoring_Nm": 1.0199421685505883,
+      "top_force_N": 3.1001281718862863
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 300,
+      "upper_g": 0,
+      "headset_g": 400,
+      "drawer_open_mm": 40,
+      "total_g": 1615.2458640598616,
+      "cg_mm": [
+        7.632313117938221,
+        8.582907637152037,
+        134.45818558819528
+      ],
+      "edge_mm": 64.36768688206178,
+      "tilt_deg": 25.581323522955795,
+      "restoring_Nm": 1.0199421685505883,
+      "top_force_N": 3.1001281718862863
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 300,
+      "upper_g": 300,
+      "headset_g": 0,
+      "drawer_open_mm": 0,
+      "total_g": 1515.2458640598616,
+      "cg_mm": [
+        5.826158253490388,
+        -24.67217728494354,
+        123.73109381601913
+      ],
+      "edge_mm": 61.327822715056456,
+      "tilt_deg": 26.365503256505534,
+      "restoring_Nm": 0.9116112185609079,
+      "top_force_N": 2.770854767662334
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 300,
+      "upper_g": 300,
+      "headset_g": 0,
+      "drawer_open_mm": 40,
+      "total_g": 1515.2458640598616,
+      "cg_mm": [
+        5.826158253490388,
+        -26.15845710430297,
+        123.73109381601913
+      ],
+      "edge_mm": 59.84154289569703,
+      "tilt_deg": 25.810356916545665,
+      "restoring_Nm": 0.8895183201460406,
+      "top_force_N": 2.703703100747844
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 300,
+      "upper_g": 300,
+      "headset_g": 400,
+      "drawer_open_mm": 0,
+      "total_g": 1915.2458640598616,
+      "cg_mm": [
+        8.786371772284152,
+        -1.767091448608179,
+        146.76080676373172
+      ],
+      "edge_mm": 63.213628227715844,
+      "tilt_deg": 23.302779179905905,
+      "restoring_Nm": 1.1876931685505883,
+      "top_force_N": 3.610009630852852
+    },
+    {
+      "ballast_g": 0,
+      "lower_g": 300,
+      "upper_g": 300,
+      "headset_g": 400,
+      "drawer_open_mm": 40,
+      "total_g": 1915.2458640598616,
+      "cg_mm": [
+        8.786371772284152,
+        -2.942961028269426,
+        146.76080676373172
+      ],
+      "edge_mm": 63.213628227715844,
+      "tilt_deg": 23.302779179905905,
+      "restoring_Nm": 1.1876931685505883,
+      "top_force_N": 3.610009630852852
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 0,
+      "upper_g": 0,
+      "headset_g": 0,
+      "drawer_open_mm": 0,
+      "total_g": 1165.2458640598616,
+      "cg_mm": [
+        -0.1475549567208163,
+        -4.406292909269314,
+        82.58602851851184
+      ],
+      "edge_mm": 71.85244504327919,
+      "tilt_deg": 41.024295797743655,
+      "restoring_Nm": 0.8213497488549344,
+      "top_force_N": 2.496503795911655
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 0,
+      "upper_g": 0,
+      "headset_g": 0,
+      "drawer_open_mm": 40,
+      "total_g": 1165.2458640598616,
+      "cg_mm": [
+        -0.1475549567208163,
+        -6.339000347743703,
+        82.58602851851184
+      ],
+      "edge_mm": 71.85244504327919,
+      "tilt_deg": 41.024295797743655,
+      "restoring_Nm": 0.8213497488549344,
+      "top_force_N": 2.496503795911655
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 0,
+      "upper_g": 0,
+      "headset_g": 400,
+      "drawer_open_mm": 0,
+      "total_g": 1565.2458640598616,
+      "cg_mm": [
+        5.0011709832316535,
+        18.4415663215793,
+        121.28000624000734
+      ],
+      "edge_mm": 66.99882901676834,
+      "tilt_deg": 28.917619204676864,
+      "restoring_Nm": 1.028771168550588,
+      "top_force_N": 3.126964038147684
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 0,
+      "upper_g": 0,
+      "headset_g": 400,
+      "drawer_open_mm": 40,
+      "total_g": 1565.2458640598616,
+      "cg_mm": [
+        5.0011709832316535,
+        17.002764021678203,
+        121.28000624000734
+      ],
+      "edge_mm": 66.99882901676834,
+      "tilt_deg": 28.917619204676864,
+      "restoring_Nm": 1.028771168550588,
+      "top_force_N": 3.126964038147684
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 0,
+      "upper_g": 300,
+      "headset_g": 0,
+      "drawer_open_mm": 0,
+      "total_g": 1465.2458640598616,
+      "cg_mm": [
+        2.9538129423327395,
+        -16.812478501120644,
+        109.28748006606457
+      ],
+      "edge_mm": 69.04618705766725,
+      "tilt_deg": 32.28408170270062,
+      "restoring_Nm": 0.9924741685505881,
+      "top_force_N": 3.0166388101841584
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 0,
+      "upper_g": 300,
+      "headset_g": 0,
+      "drawer_open_mm": 40,
+      "total_g": 1465.2458640598616,
+      "cg_mm": [
+        2.9538129423327395,
+        -18.349476082454885,
+        109.28748006606457
+      ],
+      "edge_mm": 67.65052391754512,
+      "tilt_deg": 31.758104070363622,
+      "restoring_Nm": 0.9724128201460406,
+      "top_force_N": 2.955662067313193
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 0,
+      "upper_g": 300,
+      "headset_g": 400,
+      "drawer_open_mm": 0,
+      "total_g": 1865.2458640598616,
+      "cg_mm": [
+        6.609349702631959,
+        5.021099680260202,
+        136.03194787847153
+      ],
+      "edge_mm": 65.39065029736804,
+      "tilt_deg": 25.673625477492184,
+      "restoring_Nm": 1.1965221685505882,
+      "top_force_N": 3.63684549711425
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 0,
+      "upper_g": 300,
+      "headset_g": 400,
+      "drawer_open_mm": 40,
+      "total_g": 1865.2458640598616,
+      "cg_mm": [
+        6.609349702631959,
+        3.8137096023547756,
+        136.03194787847153
+      ],
+      "edge_mm": 65.39065029736804,
+      "tilt_deg": 25.673625477492184,
+      "restoring_Nm": 1.1965221685505882,
+      "top_force_N": 3.63684549711425
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 300,
+      "upper_g": 0,
+      "headset_g": 0,
+      "drawer_open_mm": 0,
+      "total_g": 1465.2458640598616,
+      "cg_mm": [
+        2.9538129423327395,
+        -16.812478501120644,
+        86.56091873134542
+      ],
+      "edge_mm": 69.04618705766725,
+      "tilt_deg": 38.577965461744874,
+      "restoring_Nm": 0.9924741685505881,
+      "top_force_N": 3.0166388101841584
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 300,
+      "upper_g": 0,
+      "headset_g": 0,
+      "drawer_open_mm": 40,
+      "total_g": 1465.2458640598616,
+      "cg_mm": [
+        2.9538129423327395,
+        -18.349476082454885,
+        86.56091873134542
+      ],
+      "edge_mm": 67.65052391754512,
+      "tilt_deg": 38.00892725431767,
+      "restoring_Nm": 0.9724128201460406,
+      "top_force_N": 2.955662067313193
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 300,
+      "upper_g": 0,
+      "headset_g": 400,
+      "drawer_open_mm": 0,
+      "total_g": 1865.2458640598616,
+      "cg_mm": [
+        6.609349702631959,
+        5.021099680260202,
+        118.17907355148077
+      ],
+      "edge_mm": 65.39065029736804,
+      "tilt_deg": 28.956560464404248,
+      "restoring_Nm": 1.1965221685505882,
+      "top_force_N": 3.63684549711425
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 300,
+      "upper_g": 0,
+      "headset_g": 400,
+      "drawer_open_mm": 40,
+      "total_g": 1865.2458640598616,
+      "cg_mm": [
+        6.609349702631959,
+        3.8137096023547756,
+        118.17907355148077
+      ],
+      "edge_mm": 65.39065029736804,
+      "tilt_deg": 28.956560464404248,
+      "restoring_Nm": 1.1965221685505882,
+      "top_force_N": 3.63684549711425
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 300,
+      "upper_g": 300,
+      "headset_g": 0,
+      "drawer_open_mm": 0,
+      "total_g": 1765.2458640598616,
+      "cg_mm": [
+        5.001038312394634,
+        -25.001851292747578,
+        108.04898742074475
+      ],
+      "edge_mm": 60.998148707252426,
+      "tilt_deg": 29.446535605104856,
+      "restoring_Nm": 1.056308718560908,
+      "top_force_N": 3.2106647980574707
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 300,
+      "upper_g": 300,
+      "headset_g": 0,
+      "drawer_open_mm": 40,
+      "total_g": 1765.2458640598616,
+      "cg_mm": [
+        5.001038312394634,
+        -26.27763921270366,
+        108.04898742074475
+      ],
+      "edge_mm": 59.72236078729634,
+      "tilt_deg": 28.930925816255275,
+      "restoring_Nm": 1.0342158201460405,
+      "top_force_N": 3.14351313114298
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 300,
+      "upper_g": 300,
+      "headset_g": 400,
+      "drawer_open_mm": 0,
+      "total_g": 2165.2458640598616,
+      "cg_mm": [
+        7.771894396051043,
+        -4.680491373557096,
+        131.31673999699873
+      ],
+      "edge_mm": 64.22810560394896,
+      "tilt_deg": 26.063640029352584,
+      "restoring_Nm": 1.3642731685505884,
+      "top_force_N": 4.146726956080816
+    },
+    {
+      "ballast_g": 250,
+      "lower_g": 300,
+      "upper_g": 300,
+      "headset_g": 400,
+      "drawer_open_mm": 40,
+      "total_g": 2165.2458640598616,
+      "cg_mm": [
+        7.771894396051043,
+        -5.720594664597374,
+        131.31673999699873
+      ],
+      "edge_mm": 64.22810560394896,
+      "tilt_deg": 26.063640029352584,
+      "restoring_Nm": 1.3642731685505884,
+      "top_force_N": 4.146726956080816
+    }
+  ]
+}

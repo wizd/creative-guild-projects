@@ -1,0 +1,558 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-70d1c3a3/work/folded",
+ "params": {
+  "folded": true,
+  "width": 72.0,
+  "depth": 96.0,
+  "height": 22.0,
+  "deck_t": 9.8,
+  "face_t": 6.0,
+  "stay_t": 5.4,
+  "running": 0.4,
+  "front_y": 4.0,
+  "rear_inset": 4.0,
+  "tilt": 65.0,
+  "lock_s": 76.0,
+  "watch_s": 41.0,
+  "arm_in": 31.25,
+  "arm_out": 35.8,
+  "lug_in": 15.0,
+  "lug_out": 22.3,
+  "boss_end": 14.4,
+  "panel_start": 12.0,
+  "lock_in": 26.2,
+  "lock_out": 30.65,
+  "pin_d": 1.75,
+  "pin_gap": 0.4,
+  "stop_len": 4.6,
+  "wing_r": 18.4,
+  "wing_reach": 24.0,
+  "corner": 6.0,
+  "flank_r": 2.0,
+  "wing_shoulder": 9.0,
+  "wing_half": 30.65,
+  "phone_d": 56.0,
+  "watch_d": 28.0,
+  "buds_d": 40.0,
+  "fit": 0.3,
+  "phone_s": 55.0,
+  "phone_depth": 4.6,
+  "watch_depth": 4.05,
+  "buds_depth": 4.25,
+  "relief": 4.8,
+  "sleeve_wall": 1.4,
+  "rim": 1.85,
+  "rim_t": 1.35,
+  "glue": 0.25,
+  "glue_z": 0.15,
+  "tray_y": 59.6,
+  "tray_w": 63.0,
+  "tray_d": 46.8,
+  "tray_r": 10.0,
+  "tray_drop": 1.05,
+  "buds_y": 59.6,
+  "spool_y": 61.8,
+  "spool_od": 57.0,
+  "spool_id": 43.5,
+  "spool_depth": 3.1,
+  "spool_exit": 4.0,
+  "spool_x": 10.0,
+  "slot_y": 9.6,
+  "slot_depth": 22.4,
+  "slot_left": -31.8,
+  "floor": 1.3,
+  "roof": 1.45,
+  "ledge": 1.75,
+  "play": 0.3,
+  "end_gap": 0.15,
+  "drawer_floor": 1.25,
+  "adapter_end": -5.5,
+  "divider": 1.35,
+  "tf_depth": 11.6,
+  "tf_width": 16.0,
+  "slot_corner": 1.05,
+  "tray_wall": 1.3,
+  "pull_length": 4.5,
+  "grip_r": 4.45,
+  "grip_cut": 0.8,
+  "grip_count": 7,
+  "grip_pitch": 2.4,
+  "grip_offset": 0.4,
+  "mark_y": 20.0,
+  "mark_width": 2.4,
+  "mark_pitch": 5.0,
+  "mark_len": 7.0,
+  "mark_tilt": -24.0,
+  "bevel": 0.55,
+  "rounding": 0.85,
+  "edge": 0.3,
+  "shell_radius": 0.45,
+  "vent_count": 5,
+  "vent_step": 6.0,
+  "vent_w": 3.2,
+  "vent_l": 31.0,
+  "vent_delta": 4.0,
+  "wing_hole": 11.0,
+  "base_hole": 13.0,
+  "pin_inset": 0.4,
+  "pin_seat": 2.25,
+  "integral": false,
+  "deck_color": "#174355",
+  "face_color": "#ABCBC5",
+  "accent": "#F57942",
+  "brace_color": "#286579",
+  "cover_color": "#316479",
+  "overcut": 1.0
+ },
+ "parts": {
+  "deck": {
+   "stl": "parts/deck.stl",
+   "step": "parts/deck.step",
+   "color": "#174355"
+  },
+  "bridge": {
+   "stl": "parts/bridge.stl",
+   "step": "parts/bridge.step",
+   "color": "#316479"
+  },
+  "drawer": {
+   "stl": "parts/drawer.stl",
+   "step": "parts/drawer.step",
+   "color": "#F57942"
+  },
+  "face": {
+   "stl": "parts/face.stl",
+   "step": "parts/face.step",
+   "color": "#ABCBC5"
+  },
+  "halo": {
+   "stl": "parts/halo.stl",
+   "step": "parts/halo.step",
+   "color": "#F57942"
+  },
+  "stay": {
+   "stl": "parts/stay.stl",
+   "step": "parts/stay.step",
+   "color": "#286579"
+  },
+  "wing": {
+   "stl": "parts/wing.stl",
+   "step": "parts/wing.step",
+   "color": "#F57942"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 2,
+  "parts": [
+   {
+    "name": "deck",
+    "size_mm": [
+     72.0,
+     96.0,
+     22.0
+    ],
+    "watertight": true,
+    "triangles": 15550,
+    "volume_cm3": 42.614,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.31,
+     "p5": 2.76,
+     "median": 9.78,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 1240.4,
+    "bed_contact_mm2": 5422.8,
+    "overhang_z_mm": [
+     0.2,
+     20.3
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "1240.4 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   },
+   {
+    "name": "bridge",
+    "size_mm": [
+     69.3,
+     25.4,
+     1.45
+    ],
+    "watertight": true,
+    "triangles": 268,
+    "volume_cm3": 2.507,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.45,
+     "p5": 8.4,
+     "median": 25.4,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 1729.1,
+    "issues": []
+   },
+   {
+    "name": "drawer",
+    "size_mm": [
+     67.35,
+     21.8,
+     6.3
+    ],
+    "watertight": true,
+    "triangles": 4414,
+    "volume_cm3": 3.848,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.3,
+     "p5": 1.3,
+     "median": 6.3,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 37.9,
+    "bed_contact_mm2": 1414.3,
+    "issues": []
+   },
+   {
+    "name": "face",
+    "size_mm": [
+     72.0,
+     95.0,
+     11.8
+    ],
+    "watertight": true,
+    "triangles": 14378,
+    "volume_cm3": 20.014,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.42,
+     "p5": 2.17,
+     "median": 6.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 181.1,
+    "bed_contact_mm2": 3221.1,
+    "issues": []
+   },
+   {
+    "name": "halo",
+    "size_mm": [
+     63.1,
+     63.08,
+     6.0
+    ],
+    "watertight": true,
+    "triangles": 21166,
+    "volume_cm3": 4.923,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.39,
+     "p5": 1.4,
+     "median": 14.46,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 2717.4,
+    "issues": []
+   },
+   {
+    "name": "stay",
+    "size_mm": [
+     71.6,
+     93.59,
+     5.4
+    ],
+    "watertight": true,
+    "triangles": 5668,
+    "volume_cm3": 5.922,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 1.13,
+     "p5": 1.66,
+     "median": 4.6,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 81.6,
+    "bed_contact_mm2": 996.1,
+    "issues": []
+   },
+   {
+    "name": "wing",
+    "size_mm": [
+     61.3,
+     45.1,
+     5.4
+    ],
+    "watertight": true,
+    "triangles": 43100,
+    "volume_cm3": 6.065,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.58,
+     "p5": 1.42,
+     "median": 5.4,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 248.9,
+    "bed_contact_mm2": 1450.2,
+    "overhang_z_mm": [
+     0.0,
+     4.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "248.9 mm² faces downward steeper than 45.0° from vertical: supports needed, or change the print orientation / add chamfers"
+     }
+    ]
+   }
+  ],
+  "fit": [
+   {
+    "a": "deck",
+    "b": "bridge",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.15,
+    "closest_at": [
+     -33.1,
+     27.3,
+     8.2
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "drawer",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.3,
+    "closest_at": [
+     23.5,
+     30.0,
+     1.3
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "face",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.401,
+    "closest_at": [
+     -27.3,
+     92.1,
+     15.6
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "halo",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.356,
+    "closest_at": [
+     15.5,
+     90.0,
+     14.7
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "stay",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     32.3,
+     46.4,
+     9.8
+    ]
+   },
+   {
+    "a": "deck",
+    "b": "wing",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     -15.4,
+     36.1,
+     9.8
+    ]
+   },
+   {
+    "a": "bridge",
+    "b": "drawer",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.45,
+    "closest_at": [
+     -15.6,
+     10.6,
+     8.4
+    ]
+   },
+   {
+    "a": "bridge",
+    "b": "face",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.2,
+    "closest_at": [
+     -29.3,
+     23.3,
+     9.8
+    ]
+   },
+   {
+    "a": "bridge",
+    "b": "halo",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.2,
+    "closest_at": [
+     -11.5,
+     32.8,
+     9.8
+    ]
+   },
+   {
+    "a": "bridge",
+    "b": "stay",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     34.8,
+     33.2,
+     9.8
+    ]
+   },
+   {
+    "a": "bridge",
+    "b": "wing",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     13.9,
+     33.3,
+     9.8
+    ]
+   },
+   {
+    "a": "drawer",
+    "b": "face",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.1,
+    "closest_at": [
+     -5.4,
+     23.8,
+     7.9
+    ]
+   },
+   {
+    "a": "drawer",
+    "b": "halo",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 8.1,
+    "closest_at": [
+     5.2,
+     30.9,
+     7.9
+    ]
+   },
+   {
+    "a": "drawer",
+    "b": "stay",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.3,
+    "closest_at": [
+     32.4,
+     26.2,
+     7.9
+    ]
+   },
+   {
+    "a": "drawer",
+    "b": "wing",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.3,
+    "closest_at": [
+     -14.1,
+     30.7,
+     7.9
+    ]
+   },
+   {
+    "a": "face",
+    "b": "halo",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.15,
+    "closest_at": [
+     -30.5,
+     55.6,
+     17.5
+    ]
+   },
+   {
+    "a": "face",
+    "b": "stay",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     31.6,
+     28.7,
+     16.0
+    ]
+   },
+   {
+    "a": "face",
+    "b": "wing",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     6.2,
+     14.3,
+     16.0
+    ]
+   },
+   {
+    "a": "halo",
+    "b": "stay",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     -30.8,
+     57.0,
+     16.0
+    ]
+   },
+   {
+    "a": "halo",
+    "b": "wing",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.4,
+    "closest_at": [
+     -10.0,
+     37.2,
+     16.0
+    ]
+   },
+   {
+    "a": "stay",
+    "b": "wing",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.6,
+    "closest_at": [
+     31.2,
+     48.5,
+     13.6
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

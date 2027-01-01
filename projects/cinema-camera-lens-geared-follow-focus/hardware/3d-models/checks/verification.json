@@ -1,0 +1,194 @@
+{
+  "steps": 256,
+  "pairs": [
+    {
+      "pair": [
+        20,
+        20
+      ],
+      "internal": false,
+      "center_mm": 16.0,
+      "ring_scale": 1,
+      "min_mm": 0.080391,
+      "continuous_lower_mm": 0.069592
+    },
+    {
+      "pair": [
+        60,
+        20
+      ],
+      "internal": true,
+      "center_mm": 16.0,
+      "ring_scale": 1,
+      "min_mm": 0.078962,
+      "continuous_lower_mm": 0.068449
+    },
+    {
+      "pair": [
+        48,
+        18
+      ],
+      "internal": false,
+      "center_mm": 33.14,
+      "ring_scale": 1,
+      "min_mm": 0.128514,
+      "continuous_lower_mm": 0.115305
+    },
+    {
+      "pair": [
+        100,
+        77
+      ],
+      "internal": false,
+      "center_mm": 70.89999999999999,
+      "ring_scale": 1.0,
+      "min_mm": 0.114258,
+      "continuous_lower_mm": 0.104214
+    },
+    {
+      "pair": [
+        100,
+        77
+      ],
+      "internal": false,
+      "center_mm": 70.89999999999999,
+      "ring_scale": 1.003283473184969,
+      "min_mm": 0.072711,
+      "continuous_lower_mm": 0.062651
+    },
+    {
+      "pair": [
+        100,
+        92
+      ],
+      "internal": false,
+      "center_mm": 76.9,
+      "ring_scale": 1.0,
+      "min_mm": 0.114396,
+      "continuous_lower_mm": 0.104374
+    },
+    {
+      "pair": [
+        100,
+        92
+      ],
+      "internal": false,
+      "center_mm": 76.9,
+      "ring_scale": 1.0026938042502247,
+      "min_mm": 0.07465,
+      "continuous_lower_mm": 0.064615
+    },
+    {
+      "pair": [
+        100,
+        98
+      ],
+      "internal": false,
+      "center_mm": 79.3,
+      "ring_scale": 1.0,
+      "min_mm": 0.114446,
+      "continuous_lower_mm": 0.104431
+    },
+    {
+      "pair": [
+        100,
+        98
+      ],
+      "internal": false,
+      "center_mm": 79.3,
+      "ring_scale": 1.0025062656641606,
+      "min_mm": 0.075358,
+      "continuous_lower_mm": 0.065329
+    },
+    {
+      "pair": [
+        100,
+        104
+      ],
+      "internal": false,
+      "center_mm": 81.7,
+      "ring_scale": 1.0,
+      "min_mm": 0.114466,
+      "continuous_lower_mm": 0.104456
+    },
+    {
+      "pair": [
+        100,
+        104
+      ],
+      "internal": false,
+      "center_mm": 81.7,
+      "ring_scale": 1.002343139807342,
+      "min_mm": 0.075975,
+      "continuous_lower_mm": 0.065953
+    },
+    {
+      "pair": [
+        100,
+        114
+      ],
+      "internal": false,
+      "center_mm": 85.7,
+      "ring_scale": 1.0,
+      "min_mm": 0.114481,
+      "continuous_lower_mm": 0.104479
+    },
+    {
+      "pair": [
+        100,
+        114
+      ],
+      "internal": false,
+      "center_mm": 85.7,
+      "ring_scale": 1.00212214100448,
+      "min_mm": 0.076693,
+      "continuous_lower_mm": 0.066681
+    }
+  ],
+  "stops": {
+    "range_deg": [
+      -94.0,
+      94.0
+    ],
+    "samples": 753,
+    "max_intersection_mm3": 7.127645954192998e-06,
+    "past_by_quarter_deg_mm3": [
+      2.568597793684257,
+      2.5686128385046825
+    ]
+  },
+  "angles": [
+    [
+      55,
+      77,
+      23.961,
+      70.9
+    ],
+    [
+      67,
+      92,
+      27.922,
+      76.9
+    ],
+    [
+      72,
+      98,
+      29.521,
+      79.3
+    ],
+    [
+      77,
+      104,
+      31.13,
+      81.7
+    ],
+    [
+      85,
+      114,
+      33.834,
+      85.7
+    ]
+  ],
+  "static_pairs": 62,
+  "watertight": 22
+}

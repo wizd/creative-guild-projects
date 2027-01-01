@@ -1,0 +1,82 @@
+{
+  "S": {
+    "a4_landscape": 10,
+    "ruler_count": 10,
+    "ruler_mm": 100.0,
+    "master_contours": 15,
+    "total_cuts": 22,
+    "dxf_entities": 387,
+    "dxf_types": [
+      "POLYLINE"
+    ],
+    "dxf_max_perimeter_or_height_mismatch_mm": 0.0,
+    "hpgl_max_xy_distance_mm": 0.01692,
+    "seam_paths_in_bounds": 28
+  },
+  "M": {
+    "a4_landscape": 16,
+    "ruler_count": 16,
+    "ruler_mm": 100.0,
+    "master_contours": 15,
+    "total_cuts": 22,
+    "dxf_entities": 395,
+    "dxf_types": [
+      "POLYLINE"
+    ],
+    "dxf_max_perimeter_or_height_mismatch_mm": 0.0,
+    "hpgl_max_xy_distance_mm": 0.01559,
+    "seam_paths_in_bounds": 28
+  },
+  "L": {
+    "a4_landscape": 18,
+    "ruler_count": 18,
+    "ruler_mm": 100.0,
+    "master_contours": 15,
+    "total_cuts": 22,
+    "dxf_entities": 395,
+    "dxf_types": [
+      "POLYLINE"
+    ],
+    "dxf_max_perimeter_or_height_mismatch_mm": 0.0,
+    "hpgl_max_xy_distance_mm": 0.01537,
+    "seam_paths_in_bounds": 28
+  },
+  "all": {
+    "a4_landscape": 44,
+    "ruler_count": 44,
+    "ruler_mm": 100.0,
+    "master_contours": 45,
+    "total_cuts": 66,
+    "dxf_entities": 1177,
+    "dxf_types": [
+      "POLYLINE"
+    ],
+    "dxf_max_perimeter_or_height_mismatch_mm": 0.0,
+    "hpgl_max_xy_distance_mm": 0.01692,
+    "seam_paths_in_bounds": 84
+  },
+  "model.glb": {
+    "extents_gltf_xyz_mm": [
+      357.143,
+      78.619,
+      215.106
+    ],
+    "meshes": 42
+  },
+  "model_open.glb": {
+    "extents_gltf_xyz_mm": [
+      280.24,
+      171.632,
+      222.19
+    ],
+    "meshes": 51
+  },
+  "model_inflated.glb": {
+    "extents_gltf_xyz_mm": [
+      276.381,
+      70.728,
+      141.407
+    ],
+    "meshes": 1
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "ok": true,
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": [],
+  "max_seam_delta_mm": 0.0,
+  "total_cut_pieces": 17,
+  "dxf_check": {
+    "exists": true,
+    "polylines": 1390,
+    "lines": 0,
+    "splines": 0,
+    "layers_found": [
+      "0",
+      "1",
+      "11",
+      "13",
+      "15",
+      "4",
+      "7",
+      "8"
+    ]
+  },
+  "sim_summary": {
+    "ok": true,
+    "note": "Qualitative Blender Cloth+Pressure preview (trend-level only; physical stuffing test still required)",
+    "pressure": 0.06,
+    "frames": 24,
+    "target_dims_mm": [
+      280.0,
+      197.3,
+      151.9
+    ],
+    "inflated_dims_mm": [
+      280.1,
+      197.3,
+      156.9
+    ],
+    "delta_w_pct": 0.03,
+    "delta_d_pct": 0.0,
+    "delta_h_pct": 3.32,
+    "glb": "model_inflated.glb"
+  },
+  "pieces": [
+    {
+      "id": "P01",
+      "name": "68  CA",
+      "min_channel_width_mm": 260.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P02",
+      "name": "52  AB",
+      "min_channel_width_mm": 260.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P03",
+      "name": "38  BM",
+      "min_channel_width_mm": 260.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P04",
+      "name": "38  MC",
+      "min_channel_width_mm": 260.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P05",
+      "name": "Left",
+      "min_channel_width_mm": 260.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P06",
+      "name": "Right",
+      "min_channel_width_mm": 260.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1.0,
+        "max_stretch": 1.0,
+        "max_angle_deg": 0.0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P07",
+      "name": "Phone",
+      "min_channel_width_mm": 76.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P08",
+      "name": "Pod",
+      "min_channel_width_mm": 46.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "P09",
+      "name": "Rail",
+      "min_channel_width_mm": 24.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "L01",
+      "name": "Wrap",
+      "min_channel_width_mm": 120.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "L02",
+      "name": "Liner L",
+      "min_channel_width_mm": 120.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "id": "L03",
+      "name": "Liner R",
+      "min_channel_width_mm": 120.0,
+      "min_inner_radius_mm": 999.0,
+      "distortion": {
+        "min_stretch": 1,
+        "max_stretch": 1,
+        "max_angle_deg": 0
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "scene_meshes": 146,
+  "unpacked_links": [],
+  "materials": 20,
+  "body_dimensions_mm": [
+    186.0,
+    118.00001,
+    88.00001
+  ],
+  "nominal": {
+    "samples": 74721,
+    "interior_pairs": []
+  },
+  "10": {
+    "samples": 200,
+    "interior_pairs": []
+  },
+  "26": {
+    "samples": 1055,
+    "interior_pairs": []
+  },
+  "plug_boxes_mm": {
+    "Cable_plug": [
+      [
+        -29.5,
+        -28.678,
+        9.1524
+      ],
+      [
+        -12.5,
+        -11.5338,
+        20.9175
+      ]
+    ],
+    "Cable_plug.001": [
+      [
+        -7.6,
+        -29.4989,
+        6.8971
+      ],
+      [
+        7.6,
+        -10.713,
+        23.1728
+      ]
+    ],
+    "Cable_plug.002": [
+      [
+        14.5,
+        -28.336,
+        10.0921
+      ],
+      [
+        25.5,
+        -11.8758,
+        19.9778
+      ]
+    ]
+  },
+  "glb": {
+    "meshes": 82,
+    "materials": 12,
+    "triangles": 90258,
+    "roundtrip_mm": [
+      186.0,
+      118.00001,
+      88.00001
+    ]
+  }
+}

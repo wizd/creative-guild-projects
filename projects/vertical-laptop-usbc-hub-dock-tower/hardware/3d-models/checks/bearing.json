@@ -1,0 +1,380 @@
+[
+  {
+    "a": "A1_Ballast_tub",
+    "b": "Steel_L",
+    "axis": "x",
+    "overlap_mm": 32.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "A1_Ballast_tub",
+    "b": "Foot_L-1",
+    "axis": "x",
+    "overlap_mm": 12.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "A1_Ballast_tub",
+    "b": "Foot_L1",
+    "axis": "x",
+    "overlap_mm": 12.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "A1_Ballast_tub",
+    "b": "Steel_R",
+    "axis": "x",
+    "overlap_mm": 32.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "A1_Ballast_tub",
+    "b": "Foot_R-1",
+    "axis": "x",
+    "overlap_mm": 12.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "A1_Ballast_tub",
+    "b": "Foot_R1",
+    "axis": "x",
+    "overlap_mm": 12.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "A2_Track_deck",
+    "b": "A1_Ballast_tub",
+    "axis": "x",
+    "overlap_mm": 186.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "A1_Ballast_tub",
+    "b": "B1_Incline_20",
+    "axis": "x",
+    "overlap_mm": 147.6,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T1_Hub_grip_L",
+    "b": "B1_Incline_20",
+    "axis": "y",
+    "overlap_mm": 29.3621,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T1_Hub_grip_R",
+    "b": "B1_Incline_20",
+    "axis": "y",
+    "overlap_mm": 29.3621,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T2_Floor_LA",
+    "b": "A2_Track_deck",
+    "axis": "x",
+    "overlap_mm": 14.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T2_Floor_RA",
+    "b": "A2_Track_deck",
+    "axis": "x",
+    "overlap_mm": 14.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T2_Floor_LB",
+    "b": "A2_Track_deck",
+    "axis": "x",
+    "overlap_mm": 14.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T2_Floor_RB",
+    "b": "A2_Track_deck",
+    "axis": "x",
+    "overlap_mm": 14.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C1_Insert_L",
+    "b": "C1_Blade",
+    "axis": "z",
+    "overlap_mm": 5.7,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C1_M4_L",
+    "b": "C1_Insert_L",
+    "axis": "z",
+    "overlap_mm": 5.7,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C1_Dial_L",
+    "b": "C1_Blade",
+    "axis": "x",
+    "overlap_mm": 12.438,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C1_M4_L",
+    "b": "C1_Dial_L",
+    "axis": "x",
+    "overlap_mm": 3.98,
+    "minimum_mm": 3
+  },
+  {
+    "a": "C1_Cap_L",
+    "b": "C1_Dial_L",
+    "axis": "x",
+    "overlap_mm": 7.56,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C1_Cap_L",
+    "b": "C1_Index_L",
+    "axis": "x",
+    "overlap_mm": 4.2,
+    "minimum_mm": 4
+  },
+  {
+    "a": "C1_Insert_R",
+    "b": "C1_Blade",
+    "axis": "z",
+    "overlap_mm": 5.7,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C1_M4_R",
+    "b": "C1_Insert_R",
+    "axis": "z",
+    "overlap_mm": 5.7,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C1_Dial_R",
+    "b": "C1_Blade",
+    "axis": "x",
+    "overlap_mm": 12.438,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C1_M4_R",
+    "b": "C1_Dial_R",
+    "axis": "x",
+    "overlap_mm": 3.98,
+    "minimum_mm": 3
+  },
+  {
+    "a": "C1_Cap_R",
+    "b": "C1_Dial_R",
+    "axis": "x",
+    "overlap_mm": 7.56,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C1_Cap_R",
+    "b": "C1_Index_R",
+    "axis": "x",
+    "overlap_mm": 4.2,
+    "minimum_mm": 4
+  },
+  {
+    "a": "C1_Blade",
+    "b": "A2_Track_deck",
+    "axis": "x",
+    "overlap_mm": 176.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T3_C1Lb",
+    "b": "C1_Blade",
+    "axis": "z",
+    "overlap_mm": 31.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T3_C1Rb",
+    "b": "C1_Blade",
+    "axis": "z",
+    "overlap_mm": 31.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C2_Blade",
+    "b": "A2_Track_deck",
+    "axis": "x",
+    "overlap_mm": 148.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T3_C2La",
+    "b": "C2_Blade",
+    "axis": "z",
+    "overlap_mm": 44.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T3_C2Ra",
+    "b": "C2_Blade",
+    "axis": "z",
+    "overlap_mm": 44.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T3_C2Lb",
+    "b": "C2_Blade",
+    "axis": "z",
+    "overlap_mm": 44.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T3_C2Rb",
+    "b": "C2_Blade",
+    "axis": "z",
+    "overlap_mm": 44.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C3_Insert_L",
+    "b": "C3_Blade",
+    "axis": "z",
+    "overlap_mm": 5.7,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C3_M4_L",
+    "b": "C3_Insert_L",
+    "axis": "z",
+    "overlap_mm": 5.7,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C3_Dial_L",
+    "b": "C3_Blade",
+    "axis": "x",
+    "overlap_mm": 12.438,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C3_M4_L",
+    "b": "C3_Dial_L",
+    "axis": "x",
+    "overlap_mm": 3.98,
+    "minimum_mm": 3
+  },
+  {
+    "a": "C3_Cap_L",
+    "b": "C3_Dial_L",
+    "axis": "x",
+    "overlap_mm": 7.56,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C3_Cap_L",
+    "b": "C3_Index_L",
+    "axis": "x",
+    "overlap_mm": 4.2,
+    "minimum_mm": 4
+  },
+  {
+    "a": "C3_Insert_R",
+    "b": "C3_Blade",
+    "axis": "z",
+    "overlap_mm": 5.7,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C3_M4_R",
+    "b": "C3_Insert_R",
+    "axis": "z",
+    "overlap_mm": 5.7,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C3_Dial_R",
+    "b": "C3_Blade",
+    "axis": "x",
+    "overlap_mm": 12.438,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C3_M4_R",
+    "b": "C3_Dial_R",
+    "axis": "x",
+    "overlap_mm": 3.98,
+    "minimum_mm": 3
+  },
+  {
+    "a": "C3_Cap_R",
+    "b": "C3_Dial_R",
+    "axis": "x",
+    "overlap_mm": 7.56,
+    "minimum_mm": 5
+  },
+  {
+    "a": "C3_Cap_R",
+    "b": "C3_Index_R",
+    "axis": "x",
+    "overlap_mm": 4.2,
+    "minimum_mm": 4
+  },
+  {
+    "a": "C3_Blade",
+    "b": "A2_Track_deck",
+    "axis": "x",
+    "overlap_mm": 176.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T3_C3La",
+    "b": "C3_Blade",
+    "axis": "z",
+    "overlap_mm": 51.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "T3_C3Ra",
+    "b": "C3_Blade",
+    "axis": "z",
+    "overlap_mm": 51.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "Magnet_43",
+    "b": "B2_Pen_saddle",
+    "axis": "z",
+    "overlap_mm": 6.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "Magnet_69",
+    "b": "B2_Pen_saddle",
+    "axis": "z",
+    "overlap_mm": 6.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "B2_Pen_saddle",
+    "b": "C2_Blade",
+    "axis": "z",
+    "overlap_mm": 52.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "B2_Pen_saddle",
+    "b": "A2_Track_deck",
+    "axis": "x",
+    "overlap_mm": 12.0,
+    "minimum_mm": 5
+  },
+  {
+    "a": "Reference_hub",
+    "b": "B1_Incline_20",
+    "axis": "x",
+    "overlap_mm": 130.0,
+    "minimum_mm": 5
+  }
+]

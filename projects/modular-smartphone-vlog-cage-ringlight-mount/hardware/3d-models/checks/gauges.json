@@ -1,0 +1,97 @@
+{
+  "shoe_-157": [
+    0.0,
+    0.0
+  ],
+  "shoe_-72": [
+    0.0,
+    0.0
+  ],
+  "shoe_-35": [
+    0.0,
+    0.0
+  ],
+  "shoe_70": [
+    0.0,
+    0.0
+  ],
+  "shoe_157": [
+    0.0,
+    0.0
+  ],
+  "62": {
+    "pad_gap_mm": 62.0,
+    "guide_overlap_mm": 16,
+    "clearance_to_beam_mm": 34.0,
+    "overlap_mm3": {
+      "A01_Chassis": 0.0,
+      "B01_Palm_L": 0.0,
+      "C01_Palm_R": 0.0,
+      "D01_Saddle": 0.0,
+      "T01_Lower": 0.0,
+      "E01_Pressure": 0.0,
+      "T02_Upper": 0.0,
+      "F01_Optical_carriage": 0.0,
+      "G01_Media_cradle": 0.0,
+      "E01_Pressure vs A": 0.0,
+      "T02_Upper vs A": 0.0,
+      "Guide.-1 vs A": 0.0,
+      "Guide.1 vs A": 0.0,
+      "Lead.M6x55 vs A": 0.0,
+      "Lead thread | display vs A": 0.0,
+      "Dial apron vs A": 0.0,
+      "Dial | M6 vs A": 0.0,
+      "Dial crown vs A": 0.0
+    }
+  },
+  "78": {
+    "pad_gap_mm": 78.0,
+    "guide_overlap_mm": 16,
+    "clearance_to_beam_mm": 18.0,
+    "overlap_mm3": {
+      "A01_Chassis": 0.0,
+      "B01_Palm_L": 0.0,
+      "C01_Palm_R": 0.0,
+      "D01_Saddle": 0.0,
+      "T01_Lower": 0.0,
+      "E01_Pressure": 0.0,
+      "T02_Upper": 0.0,
+      "F01_Optical_carriage": 0.0,
+      "G01_Media_cradle": 0.0,
+      "E01_Pressure vs A": 0.0,
+      "T02_Upper vs A": 0.0,
+      "Guide.-1 vs A": 0.0,
+      "Guide.1 vs A": 0.0,
+      "Lead.M6x55 vs A": 0.0,
+      "Lead thread | display vs A": 0.0,
+      "Dial apron vs A": 0.0,
+      "Dial | M6 vs A": 0.0,
+      "Dial crown vs A": 0.0
+    }
+  },
+  "92": {
+    "pad_gap_mm": 92.0,
+    "guide_overlap_mm": 16,
+    "clearance_to_beam_mm": 4.0,
+    "overlap_mm3": {
+      "A01_Chassis": 0.0,
+      "B01_Palm_L": 0.0,
+      "C01_Palm_R": 0.0,
+      "D01_Saddle": 0.0,
+      "T01_Lower": 0.0,
+      "E01_Pressure": 0.0,
+      "T02_Upper": 0.0,
+      "F01_Optical_carriage": 0.0,
+      "G01_Media_cradle": 0.0,
+      "E01_Pressure vs A": 0.0,
+      "T02_Upper vs A": 0.0,
+      "Guide.-1 vs A": 0.0,
+      "Guide.1 vs A": 0.0,
+      "Lead.M6x55 vs A": 0.0,
+      "Lead thread | display vs A": 0.0,
+      "Dial apron vs A": 0.0,
+      "Dial | M6 vs A": 0.0,
+      "Dial crown vs A": 0.0
+    }
+  }
+}

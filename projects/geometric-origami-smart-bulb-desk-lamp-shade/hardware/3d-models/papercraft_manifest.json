@@ -1,0 +1,425 @@
+{
+  "title": "OrigamiGlow Lamp",
+  "slug": "geometric-origami-smart-bulb-desk-lamp-shade",
+  "category": "papercraft",
+  "project": 114,
+  "license": "MIT",
+  "paper": "A4",
+  "paper_mm": [
+    210,
+    297
+  ],
+  "dpi": 300,
+  "pixels": [
+    2480,
+    3508
+  ],
+  "difficulty": "hard",
+  "target_height_mm": 235,
+  "diameter_mm": 185,
+  "face_count": 144,
+  "shade_triangles": 120,
+  "base_wall_triangles": 24,
+  "additional_flat_base_parts": 5,
+  "island_count": 28,
+  "page_count": 8,
+  "glue_tab_pairs": 108,
+  "estimated_build_minutes": 210,
+  "recommended_paper_gsm": "180–200",
+  "qa": {
+    "status": "PASS",
+    "zero_overlap": true,
+    "all_fit_paper": true,
+    "stock_clearance_mm": 4.0225,
+    "part_bounds_mm": [
+      17.3142,
+      23.517,
+      192.6858,
+      275.3
+    ],
+    "max_net_area_difference_mm2": 1.8189894035458565e-12,
+    "max_matching_edge_error_mm": 1.2789769243681803e-13,
+    "max_prepped_vertex_error_mm": 4.416549531634185e-06,
+    "glb_height_mm": 234.99999940395355,
+    "glb_diameter_mm": 185.00000555124996,
+    "top_clear_across_flats_mm": 100.4562859340631,
+    "top_area_mm2": 8112,
+    "tab_footprints_checked": 108,
+    "physical_validation": false
+  },
+  "islands": [
+    {
+      "id": "P1",
+      "page": 1,
+      "panels": 6,
+      "glue_tabs": 7,
+      "fold_lines": 12,
+      "bounds_mm": [
+        34.2963,
+        209.7298,
+        175.7037,
+        270.3702
+      ]
+    },
+    {
+      "id": "P2",
+      "page": 1,
+      "panels": 6,
+      "glue_tabs": 7,
+      "fold_lines": 12,
+      "bounds_mm": [
+        34.2963,
+        149.0298,
+        175.7037,
+        209.6702
+      ]
+    },
+    {
+      "id": "P3",
+      "page": 1,
+      "panels": 6,
+      "glue_tabs": 7,
+      "fold_lines": 12,
+      "bounds_mm": [
+        34.2963,
+        88.3298,
+        175.7037,
+        148.9702
+      ]
+    },
+    {
+      "id": "P4",
+      "page": 1,
+      "panels": 6,
+      "glue_tabs": 7,
+      "fold_lines": 12,
+      "bounds_mm": [
+        34.2963,
+        27.6298,
+        175.7037,
+        88.2702
+      ]
+    },
+    {
+      "id": "P5",
+      "page": 2,
+      "panels": 6,
+      "glue_tabs": 4,
+      "fold_lines": 9,
+      "bounds_mm": [
+        21.9649,
+        206.2997,
+        188.0351,
+        264.2003
+      ]
+    },
+    {
+      "id": "P6",
+      "page": 2,
+      "panels": 6,
+      "glue_tabs": 4,
+      "fold_lines": 9,
+      "bounds_mm": [
+        21.9649,
+        148.7997,
+        188.0351,
+        206.7003
+      ]
+    },
+    {
+      "id": "P7",
+      "page": 2,
+      "panels": 6,
+      "glue_tabs": 4,
+      "fold_lines": 9,
+      "bounds_mm": [
+        21.9649,
+        91.2997,
+        188.0351,
+        149.2003
+      ]
+    },
+    {
+      "id": "P8",
+      "page": 2,
+      "panels": 6,
+      "glue_tabs": 4,
+      "fold_lines": 9,
+      "bounds_mm": [
+        21.9649,
+        33.7997,
+        188.0351,
+        91.7003
+      ]
+    },
+    {
+      "id": "P9",
+      "page": 3,
+      "panels": 6,
+      "glue_tabs": 4,
+      "fold_lines": 9,
+      "bounds_mm": [
+        17.3142,
+        207.2291,
+        192.6858,
+        259.3709
+      ]
+    },
+    {
+      "id": "P10",
+      "page": 3,
+      "panels": 6,
+      "glue_tabs": 4,
+      "fold_lines": 9,
+      "bounds_mm": [
+        17.3142,
+        151.0291,
+        192.6858,
+        203.1709
+      ]
+    },
+    {
+      "id": "P11",
+      "page": 3,
+      "panels": 6,
+      "glue_tabs": 4,
+      "fold_lines": 9,
+      "bounds_mm": [
+        17.3142,
+        94.8291,
+        192.6858,
+        146.9709
+      ]
+    },
+    {
+      "id": "P12",
+      "page": 3,
+      "panels": 6,
+      "glue_tabs": 4,
+      "fold_lines": 9,
+      "bounds_mm": [
+        17.3142,
+        38.6291,
+        192.6858,
+        90.7709
+      ]
+    },
+    {
+      "id": "P13",
+      "page": 4,
+      "panels": 6,
+      "glue_tabs": 4,
+      "fold_lines": 9,
+      "bounds_mm": [
+        26.1031,
+        208.434,
+        183.8969,
+        273.166
+      ]
+    },
+    {
+      "id": "P14",
+      "page": 4,
+      "panels": 6,
+      "glue_tabs": 4,
+      "fold_lines": 9,
+      "bounds_mm": [
+        26.1031,
+        147.234,
+        183.8969,
+        211.966
+      ]
+    },
+    {
+      "id": "P15",
+      "page": 4,
+      "panels": 6,
+      "glue_tabs": 4,
+      "fold_lines": 9,
+      "bounds_mm": [
+        26.1031,
+        86.034,
+        183.8969,
+        150.766
+      ]
+    },
+    {
+      "id": "P16",
+      "page": 4,
+      "panels": 6,
+      "glue_tabs": 4,
+      "fold_lines": 9,
+      "bounds_mm": [
+        26.1031,
+        24.834,
+        183.8969,
+        89.566
+      ]
+    },
+    {
+      "id": "P17",
+      "page": 5,
+      "panels": 6,
+      "glue_tabs": 1,
+      "fold_lines": 6,
+      "bounds_mm": [
+        44.226,
+        205.3561,
+        165.774,
+        269.0439
+      ]
+    },
+    {
+      "id": "P18",
+      "page": 5,
+      "panels": 6,
+      "glue_tabs": 1,
+      "fold_lines": 6,
+      "bounds_mm": [
+        44.226,
+        146.5561,
+        165.774,
+        210.2439
+      ]
+    },
+    {
+      "id": "P19",
+      "page": 5,
+      "panels": 6,
+      "glue_tabs": 1,
+      "fold_lines": 6,
+      "bounds_mm": [
+        44.226,
+        87.7561,
+        165.774,
+        151.4439
+      ]
+    },
+    {
+      "id": "P20",
+      "page": 5,
+      "panels": 6,
+      "glue_tabs": 1,
+      "fold_lines": 6,
+      "bounds_mm": [
+        44.226,
+        28.9561,
+        165.774,
+        92.6439
+      ]
+    },
+    {
+      "id": "P21",
+      "page": 6,
+      "panels": 4,
+      "glue_tabs": 10,
+      "fold_lines": 13,
+      "bounds_mm": [
+        31.6012,
+        239.3,
+        178.3988,
+        275.3
+      ]
+    },
+    {
+      "id": "P22",
+      "page": 6,
+      "panels": 4,
+      "glue_tabs": 9,
+      "fold_lines": 12,
+      "bounds_mm": [
+        31.6012,
+        199.2,
+        178.3988,
+        235.2
+      ]
+    },
+    {
+      "id": "P23",
+      "page": 6,
+      "panels": 4,
+      "glue_tabs": 9,
+      "fold_lines": 12,
+      "bounds_mm": [
+        31.6012,
+        159.1,
+        178.3988,
+        195.1
+      ]
+    },
+    {
+      "id": "P24",
+      "page": 6,
+      "panels": 1,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bounds_mm": [
+        39.317,
+        23.517,
+        170.683,
+        154.883
+      ]
+    },
+    {
+      "id": "P25",
+      "page": 7,
+      "panels": 1,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bounds_mm": [
+        39.317,
+        135.317,
+        170.683,
+        266.683
+      ]
+    },
+    {
+      "id": "P26",
+      "page": 8,
+      "panels": 1,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bounds_mm": [
+        39.317,
+        135.317,
+        170.683,
+        266.683
+      ]
+    },
+    {
+      "id": "P27",
+      "page": 7,
+      "panels": 1,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bounds_mm": [
+        61.2807,
+        36.0,
+        148.7193,
+        124.0
+      ]
+    },
+    {
+      "id": "P28",
+      "page": 8,
+      "panels": 1,
+      "glue_tabs": 0,
+      "fold_lines": 0,
+      "bounds_mm": [
+        61.2807,
+        36.0,
+        148.7193,
+        124.0
+      ]
+    }
+  ],
+  "files": {
+    "color_pdf": "papercraft_a4_color.pdf",
+    "coloring_pdf": "papercraft_a4_coloring.pdf",
+    "preview_sheet": "preview_sheet.png",
+    "assembly_guide": "assembly_guide.png",
+    "model": "model.glb",
+    "thumbnail": "thumbnail.png",
+    "seams": "seams.csv"
+  }
+}

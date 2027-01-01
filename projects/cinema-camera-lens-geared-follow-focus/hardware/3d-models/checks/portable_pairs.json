@@ -1,0 +1,1230 @@
+{
+ "parts": {
+  "carrier100": {
+   "color": "#42576A"
+  },
+  "tpu_72": {
+   "color": "#202C3C"
+  },
+  "tpu_67": {
+   "color": "#202C3C"
+  },
+  "tpu_77": {
+   "color": "#202C3C"
+  },
+  "stator60": {
+   "color": "#FF6A27"
+  },
+  "sun20": {
+   "color": "#FF6A27"
+  },
+  "planet_1": {
+   "color": "#148F9B"
+  },
+  "planet_2": {
+   "color": "#148F9B"
+  },
+  "planet_3": {
+   "color": "#148F9B"
+  },
+  "planet_4": {
+   "color": "#148F9B"
+  },
+  "index": {
+   "color": "#FF6A27"
+  },
+  "arm": {
+   "color": "#42576A"
+  },
+  "rail_clamp": {
+   "color": "#42576A"
+  },
+  "lock": {
+   "color": "#FF6A27"
+  },
+  "trim": {
+   "color": "#148F9B"
+  },
+  "wheel": {
+   "color": "#131D29"
+  },
+  "bezel": {
+   "color": "#202C3C"
+  },
+  "dial": {
+   "color": "#F5F5ED"
+  },
+  "shoe_A": {
+   "color": "#202C3C"
+  },
+  "stop_A": {
+   "color": "#FF6A27"
+  },
+  "shoe_B": {
+   "color": "#202C3C"
+  },
+  "stop_B": {
+   "color": "#148F9B"
+  }
+ },
+ "check": {
+  "ok": true,
+  "fit": [
+   {
+    "a": "carrier100",
+    "b": "tpu_72",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "tpu_67",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "tpu_77",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "stator60",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "sun20",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "planet_1",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "planet_2",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "planet_3",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "planet_4",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "index",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "arm",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "rail_clamp",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "lock",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "carrier100",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "tpu_67",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "tpu_77",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "stator60",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "sun20",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "planet_1",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "planet_2",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "planet_3",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "planet_4",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "index",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "arm",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "rail_clamp",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "lock",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_72",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "tpu_77",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "stator60",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "sun20",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "planet_1",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "planet_2",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "planet_3",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "planet_4",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "index",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "arm",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "rail_clamp",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "lock",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_67",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "stator60",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "sun20",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "planet_1",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "planet_2",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "planet_3",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "planet_4",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "index",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "arm",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "rail_clamp",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "lock",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "tpu_77",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "sun20",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "planet_1",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "planet_2",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "planet_3",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "planet_4",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "index",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "arm",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "rail_clamp",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "lock",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stator60",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "planet_1",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "planet_2",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "planet_3",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "planet_4",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "index",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "arm",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "rail_clamp",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "lock",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "sun20",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "planet_2",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "planet_3",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "planet_4",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "index",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "arm",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "rail_clamp",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "lock",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_1",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "planet_3",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "planet_4",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "index",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "arm",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "rail_clamp",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "lock",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_2",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_3",
+    "b": "planet_4",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_3",
+    "b": "index",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_3",
+    "b": "arm",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_3",
+    "b": "rail_clamp",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_3",
+    "b": "lock",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_3",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_3",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_3",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_3",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_3",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_3",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_3",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_3",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_4",
+    "b": "index",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_4",
+    "b": "arm",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_4",
+    "b": "rail_clamp",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_4",
+    "b": "lock",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_4",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_4",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_4",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_4",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_4",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_4",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_4",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "planet_4",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "index",
+    "b": "arm",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "index",
+    "b": "rail_clamp",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "index",
+    "b": "lock",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "index",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "index",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "index",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "index",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "index",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "index",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "index",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "index",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "arm",
+    "b": "rail_clamp",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "arm",
+    "b": "lock",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "arm",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "arm",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "arm",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "arm",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "arm",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "arm",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "arm",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "arm",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "rail_clamp",
+    "b": "lock",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "rail_clamp",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "rail_clamp",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "rail_clamp",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "rail_clamp",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "rail_clamp",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "rail_clamp",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "rail_clamp",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "rail_clamp",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "lock",
+    "b": "trim",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "lock",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "lock",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "lock",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "lock",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "lock",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "lock",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "lock",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "trim",
+    "b": "wheel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "trim",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "trim",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "trim",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "trim",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "trim",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "trim",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "wheel",
+    "b": "bezel",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "wheel",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "wheel",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "wheel",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "wheel",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "wheel",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "bezel",
+    "b": "dial",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "bezel",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "bezel",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "bezel",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "bezel",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "dial",
+    "b": "shoe_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "dial",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "dial",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "dial",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "shoe_A",
+    "b": "stop_A",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "shoe_A",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "shoe_A",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stop_A",
+    "b": "shoe_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "stop_A",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   },
+   {
+    "a": "shoe_B",
+    "b": "stop_B",
+    "interference_mm3": 0.0
+   }
+  ]
+ }
+}

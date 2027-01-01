@@ -1,0 +1,63 @@
+{
+  "load_per_side_N": 24.525000000000002,
+  "lever_mm": 120,
+  "composite_deflection_mm": 0.0863405941867265,
+  "unreinforced_mm": 0.3131246892857143,
+  "settings": {
+    "15": {
+      "foot_center_mm": 80.20510907915853,
+      "brace_N": 68.5795625144996,
+      "horizontal_N": 60.360389711138964,
+      "seat_bearing_MPa": 2.406300439105249,
+      "pin_bend_MPa": 135.82832815081926,
+      "stop_force_N": 6.347537081139322,
+      "stop_torque_Nm": 0.12695074162278644
+    },
+    "21": {
+      "foot_center_mm": 86.68362054703759,
+      "brace_N": 49.39185128716827,
+      "horizontal_N": 38.01089296174625,
+      "seat_bearing_MPa": 1.7330474135848517,
+      "pin_bend_MPa": 97.82524616122377,
+      "stop_force_N": 8.78897396259849,
+      "stop_torque_Nm": 0.1757794792519698
+    },
+    "25": {
+      "foot_center_mm": 93.10793775647214,
+      "brace_N": 40.329304162602995,
+      "horizontal_N": 26.93330501077123,
+      "seat_bearing_MPa": 1.4150633039509823,
+      "pin_bend_MPa": 79.87601202229995,
+      "stop_force_N": 10.364712869190654,
+      "stop_torque_Nm": 0.2072942573838131
+    },
+    "29": {
+      "foot_center_mm": 102.55129408632672,
+      "brace_N": 32.78944782888849,
+      "horizontal_N": 17.44746002337407,
+      "seat_bearing_MPa": 1.1505069413645084,
+      "pin_bend_MPa": 64.94261141786656,
+      "stop_force_N": 11.889955936541417,
+      "stop_torque_Nm": 0.23779911873082835
+    },
+    "32": {
+      "foot_center_mm": 113.6974263312181,
+      "brace_N": 27.54308397821218,
+      "horizontal_N": 10.734373322411992,
+      "seat_bearing_MPa": 0.9664239992355151,
+      "pin_bend_MPa": 54.551690207810815,
+      "stop_force_N": 12.99626995531935,
+      "stop_torque_Nm": 0.259925399106387
+    },
+    "35": {
+      "foot_center_mm": 138.8169101625873,
+      "brace_N": 21.252893338856246,
+      "horizontal_N": 2.547595623387796,
+      "seat_bearing_MPa": 0.745715555749342,
+      "pin_bend_MPa": 42.0933710385538,
+      "stop_force_N": 14.066962101509406,
+      "stop_torque_Nm": 0.2813392420301881
+    }
+  },
+  "open_per_fan_mm2": 2625.752739181235
+}

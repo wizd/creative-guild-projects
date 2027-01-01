@@ -1,0 +1,758 @@
+{
+  "ok": true,
+  "out": ".",
+  "params": {
+    "reach": 540.0,
+    "desk": 32.0,
+    "arm_z": 26.0,
+    "step_z": 47.0,
+    "H": 32.0,
+    "W": 44.0,
+    "end": 66.0,
+    "seam": 0.4,
+    "lid_inset": 46.0,
+    "lid_w": 34.0,
+    "lid_t": 2.8,
+    "hub_r": 22.0,
+    "land": 13.0,
+    "back": 69.0,
+    "throat": 45.0,
+    "front": 38.0,
+    "clamp_w": 66.0,
+    "top_z": 24.0,
+    "pad": 2.0,
+    "gap": 80.0,
+    "jaw": 22.0,
+    "cup_r": 23.0,
+    "cup_h": 14.0,
+    "cup_bore": 9.2,
+    "cup_depth": 9.0,
+    "stud_l": 130.0,
+    "stud_set": 10.0,
+    "wheel_r": 28.0,
+    "wheel_h": 18.0,
+    "wheel_lip": 3.0,
+    "lug_r": 20.0,
+    "split": 1.4,
+    "disc_y": -15.0,
+    "rim": 22.0,
+    "head_r": 23.0,
+    "grip": 17.0,
+    "shelf": 43.0,
+    "shelf_r": 18.0,
+    "shelf_t": 8.0,
+    "shaft_r": 4.25,
+    "m8_pocket": 11.0,
+    "m8_depth": 9.0,
+    "m12_hole": 6.6,
+    "m12_hex": 19.5,
+    "m12_depth": 10.0,
+    "m6_hole": 3.3,
+    "m6_hex": 10.4,
+    "m6_depth": 6.0,
+    "m6_washer": 2.0,
+    "camera_r": 3.45,
+    "seat_r": 11.1,
+    "seat_h": 7.0,
+    "inner_r": 7.4,
+    "bar_start": 26.0,
+    "bar_y": 14.5,
+    "bar_t": 5.0,
+    "bar_h": 20.0,
+    "bar_z": 3.0,
+    "bar_fit": 0.2,
+    "pin_a": 36.0,
+    "pin_b": 56.0,
+    "pin_z": 12.0,
+    "channel": 20.0,
+    "floor": 19.5,
+    "exit": 23.0,
+    "clip_len": 12.0,
+    "clip_wall": 1.8,
+    "clip_play": 0.25,
+    "clip_drop": 8.75,
+    "detent": 0.4,
+    "clip_x": 83.0,
+    "bays": 7,
+    "window_h": 14.0,
+    "web": 5.0,
+    "relief": 14.0,
+    "bridge": 3.0,
+    "teeth": 18,
+    "tooth_root": 5.55,
+    "tooth_tip": 3.65,
+    "tooth_min": 11.5,
+    "tooth_max": 18.6,
+    "tooth_depth": 2.6,
+    "neck_x": -15.0,
+    "neck_w": 8.0,
+    "fork_gap": 24.0,
+    "flutes": 12,
+    "scallop_r": 5.0,
+    "bite": 2.4,
+    "edge": 0.9,
+    "crown": 4.0,
+    "jaw_fillet": 7.0,
+    "notch": 1.2,
+    "stripe_pitch": 6.0,
+    "stripe_len": 13.0,
+    "stripe_depth": 0.7,
+    "stripe_w": 2.4
+  },
+  "parts": {
+    "C_frame": {
+      "stl": "parts/C_frame.stl",
+      "step": "parts/C_frame.step",
+      "color": "#253544"
+    },
+    "C_shoe": {
+      "stl": "parts/C_shoe.stl",
+      "step": "parts/C_shoe.step",
+      "color": "#415B6A"
+    },
+    "C_wheel": {
+      "stl": "parts/C_wheel.stl",
+      "step": "parts/C_wheel.step",
+      "color": "#FB7838"
+    },
+    "A_root": {
+      "stl": "parts/A_root.stl",
+      "step": "parts/A_root.step",
+      "color": "#253544"
+    },
+    "A_truss": {
+      "stl": "parts/A_truss.stl",
+      "step": "parts/A_truss.step",
+      "color": "#415B6A"
+    },
+    "A_end": {
+      "stl": "parts/A_end.stl",
+      "step": "parts/A_end.step",
+      "color": "#253544"
+    },
+    "A_lid": {
+      "stl": "parts/A_lid.stl",
+      "step": "parts/A_lid.step",
+      "color": "#D7E1E1"
+    },
+    "B_root": {
+      "stl": "parts/B_root.stl",
+      "step": "parts/B_root.step",
+      "color": "#253544"
+    },
+    "B_truss": {
+      "stl": "parts/B_truss.stl",
+      "step": "parts/B_truss.step",
+      "color": "#415B6A"
+    },
+    "B_end": {
+      "stl": "parts/B_end.stl",
+      "step": "parts/B_end.step",
+      "color": "#253544"
+    },
+    "B_lid": {
+      "stl": "parts/B_lid.stl",
+      "step": "parts/B_lid.step",
+      "color": "#D7E1E1"
+    },
+    "H_cradle": {
+      "stl": "parts/H_cradle.stl",
+      "step": "parts/H_cradle.step",
+      "color": "#415B6A"
+    },
+    "H_knob": {
+      "stl": "parts/H_knob.stl",
+      "step": "parts/H_knob.step",
+      "color": "#FB7838"
+    }
+  },
+  "check": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 9,
+    "parts": [
+      {
+        "name": "C_frame",
+        "size_mm": [
+          107.0,
+          126.0,
+          66.0
+        ],
+        "watertight": true,
+        "triangles": 5668,
+        "volume_cm3": 427.972,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 3.6,
+          "p5": 22.0,
+          "median": 24.0,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 946.9,
+        "bed_contact_mm2": 6089.3,
+        "issues": []
+      },
+      {
+        "name": "C_shoe",
+        "size_mm": [
+          46.0,
+          45.99,
+          14.0
+        ],
+        "watertight": true,
+        "triangles": 9320,
+        "volume_cm3": 20.33,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 5.0,
+          "p5": 5.0,
+          "median": 14.0,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 0.0,
+        "bed_contact_mm2": 1533.7,
+        "issues": []
+      },
+      {
+        "name": "C_wheel",
+        "size_mm": [
+          55.26,
+          55.26,
+          18.0
+        ],
+        "watertight": true,
+        "triangles": 9696,
+        "volume_cm3": 36.942,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 8.0,
+          "p5": 15.86,
+          "median": 18.0,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 31.5,
+        "bed_contact_mm2": 2076.7,
+        "issues": []
+      },
+      {
+        "name": "A_root",
+        "size_mm": [
+          87.99,
+          44.0,
+          32.0
+        ],
+        "watertight": true,
+        "triangles": 5136,
+        "volume_cm3": 86.695,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.8,
+          "p5": 4.8,
+          "median": 14.61,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 987.8,
+        "bed_contact_mm2": 3097.3,
+        "overhang_z_mm": [
+          7.0,
+          23.2
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "987.8 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "A_truss",
+        "size_mm": [
+          137.2,
+          44.0,
+          32.0
+        ],
+        "watertight": true,
+        "triangles": 7588,
+        "volume_cm3": 83.635,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.77,
+          "p5": 1.8,
+          "median": 8.8,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 5431.7,
+        "bed_contact_mm2": 3869.0,
+        "overhang_z_mm": [
+          11.8,
+          26.4
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "5431.7 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "A_end",
+        "size_mm": [
+          87.99,
+          44.0,
+          45.0
+        ],
+        "watertight": true,
+        "triangles": 5262,
+        "volume_cm3": 107.869,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.8,
+          "p5": 4.8,
+          "median": 17.75,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 1096.1,
+        "bed_contact_mm2": 3104.3,
+        "overhang_z_mm": [
+          9.0,
+          23.2
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "1096.1 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "A_lid",
+        "size_mm": [
+          178.0,
+          34.0,
+          11.55
+        ],
+        "watertight": true,
+        "triangles": 2732,
+        "volume_cm3": 17.894,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.8,
+          "p5": 1.8,
+          "median": 32.3,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 485.3,
+        "bed_contact_mm2": 5575.5,
+        "overhang_z_mm": [
+          0.3,
+          0.8
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "485.3 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "B_root",
+        "size_mm": [
+          87.99,
+          44.0,
+          32.0
+        ],
+        "watertight": true,
+        "triangles": 5136,
+        "volume_cm3": 86.695,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.8,
+          "p5": 4.8,
+          "median": 14.61,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 987.8,
+        "bed_contact_mm2": 3097.3,
+        "overhang_z_mm": [
+          7.0,
+          23.2
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "987.8 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "B_truss",
+        "size_mm": [
+          137.2,
+          44.0,
+          32.0
+        ],
+        "watertight": true,
+        "triangles": 7588,
+        "volume_cm3": 83.635,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.77,
+          "p5": 1.8,
+          "median": 8.8,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 5431.7,
+        "bed_contact_mm2": 3869.0,
+        "overhang_z_mm": [
+          11.8,
+          26.4
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "5431.7 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "B_end",
+        "size_mm": [
+          86.0,
+          39.99,
+          44.0
+        ],
+        "watertight": true,
+        "triangles": 4494,
+        "volume_cm3": 67.62,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 0.47,
+          "p5": 2.8,
+          "median": 16.69,
+          "thin_share": 0.001
+        },
+        "overhang_mm2": 2114.4,
+        "bed_contact_mm2": 2606.6,
+        "overhang_z_mm": [
+          0.3,
+          39.2
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "2114.4 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "B_lid",
+        "size_mm": [
+          178.0,
+          34.0,
+          11.55
+        ],
+        "watertight": true,
+        "triangles": 2732,
+        "volume_cm3": 17.894,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 1.8,
+          "p5": 1.8,
+          "median": 32.3,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 527.3,
+        "bed_contact_mm2": 5575.5,
+        "overhang_z_mm": [
+          0.3,
+          0.8
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "527.3 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "H_cradle",
+        "size_mm": [
+          39.99,
+          35.99,
+          71.0
+        ],
+        "watertight": true,
+        "triangles": 3206,
+        "volume_cm3": 28.009,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 0.86,
+          "p5": 2.83,
+          "median": 13.6,
+          "thin_share": 0.001
+        },
+        "overhang_mm2": 576.3,
+        "bed_contact_mm2": 880.9,
+        "overhang_z_mm": [
+          31.0,
+          62.5
+        ],
+        "issues": [
+          {
+            "level": "warn",
+            "msg": "576.3 mm\u00b2 faces downward steeper than 45.0\u00b0 from vertical: supports needed, or change the print orientation / add chamfers"
+          }
+        ]
+      },
+      {
+        "name": "H_knob",
+        "size_mm": [
+          45.12,
+          45.12,
+          17.0
+        ],
+        "watertight": true,
+        "triangles": 9328,
+        "volume_cm3": 24.52,
+        "bodies": 1,
+        "fits_bed": true,
+        "wall_mm": {
+          "min": 11.0,
+          "p5": 15.54,
+          "median": 17.0,
+          "thin_share": 0.0
+        },
+        "overhang_mm2": 15.0,
+        "bed_contact_mm2": 1395.1,
+        "issues": []
+      }
+    ],
+    "fit": [
+      {
+        "a": "C_frame",
+        "b": "C_shoe",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 22.006,
+        "closest_at": [
+          -45.0,
+          0.4,
+          -44.3
+        ]
+      },
+      {
+        "a": "C_frame",
+        "b": "A_root",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 2.0,
+        "closest_at": [
+          1.5,
+          -13.7,
+          24.0
+        ]
+      },
+      {
+        "a": "A_root",
+        "b": "A_truss",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.4,
+        "closest_at": [
+          66.0,
+          -7.3,
+          37.6
+        ]
+      },
+      {
+        "a": "A_root",
+        "b": "A_lid",
+        "interference_mm3": -0.0,
+        "min_gap_mm": 0.0,
+        "closest_at": [
+          48.9,
+          11.4,
+          58.0
+        ],
+        "issues": [
+          {
+            "level": "info",
+            "msg": "the parts touch (faces resting on each other); check that is where they should"
+          }
+        ]
+      },
+      {
+        "a": "A_truss",
+        "b": "A_end",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.4,
+        "closest_at": [
+          203.6,
+          -4.3,
+          43.7
+        ]
+      },
+      {
+        "a": "A_truss",
+        "b": "A_lid",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.0,
+        "closest_at": [
+          72.4,
+          10.1,
+          58.0
+        ],
+        "issues": [
+          {
+            "level": "info",
+            "msg": "the parts touch (faces resting on each other); check that is where they should"
+          }
+        ]
+      },
+      {
+        "a": "A_end",
+        "b": "A_lid",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.0,
+        "closest_at": [
+          206.5,
+          11.8,
+          58.0
+        ],
+        "issues": [
+          {
+            "level": "info",
+            "msg": "the parts touch (faces resting on each other); check that is where they should"
+          }
+        ]
+      },
+      {
+        "a": "A_end",
+        "b": "B_root",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 2.0,
+        "closest_at": [
+          274.9,
+          -15.4,
+          71.0
+        ]
+      },
+      {
+        "a": "B_root",
+        "b": "B_truss",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.4,
+        "closest_at": [
+          336.0,
+          -7.3,
+          84.6
+        ]
+      },
+      {
+        "a": "B_root",
+        "b": "B_lid",
+        "interference_mm3": -0.0,
+        "min_gap_mm": 0.0,
+        "closest_at": [
+          317.2,
+          -13.4,
+          105.0
+        ],
+        "issues": [
+          {
+            "level": "info",
+            "msg": "the parts touch (faces resting on each other); check that is where they should"
+          }
+        ]
+      },
+      {
+        "a": "B_truss",
+        "b": "B_end",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.4,
+        "closest_at": [
+          473.6,
+          -4.3,
+          90.7
+        ]
+      },
+      {
+        "a": "B_truss",
+        "b": "B_lid",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.0,
+        "closest_at": [
+          342.4,
+          10.1,
+          105.0
+        ],
+        "issues": [
+          {
+            "level": "info",
+            "msg": "the parts touch (faces resting on each other); check that is where they should"
+          }
+        ]
+      },
+      {
+        "a": "B_end",
+        "b": "B_lid",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.0,
+        "closest_at": [
+          484.8,
+          12.5,
+          105.0
+        ],
+        "issues": [
+          {
+            "level": "info",
+            "msg": "the parts touch (faces resting on each other); check that is where they should"
+          }
+        ]
+      },
+      {
+        "a": "B_end",
+        "b": "H_cradle",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 0.188,
+        "closest_at": [
+          546.5,
+          0.0,
+          98.5
+        ]
+      },
+      {
+        "a": "B_end",
+        "b": "H_knob",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 1.441,
+        "closest_at": [
+          516.0,
+          -19.7,
+          93.5
+        ]
+      },
+      {
+        "a": "H_cradle",
+        "b": "H_knob",
+        "interference_mm3": 0.0,
+        "min_gap_mm": 2.0,
+        "closest_at": [
+          545.3,
+          -15.0,
+          102.4
+        ]
+      }
+    ]
+  },
+  "sheet": "sheet.png"
+}

@@ -1,0 +1,317 @@
+{
+  "parts": {
+    "A01": {
+      "name": "A01 • Ballast hull",
+      "dimensions": [
+        137.0,
+        117.0,
+        12.0
+      ],
+      "vertices": 1788,
+      "triangles": 3596,
+      "volume_mm3": 118078.55,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 214.83,
+      "materials": [
+        "01",
+        "03"
+      ]
+    },
+    "A02": {
+      "name": "A02 • Recess deck",
+      "dimensions": [
+        138.0,
+        118.0,
+        15.0
+      ],
+      "vertices": 2044,
+      "triangles": 4100,
+      "volume_mm3": 154189.59,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 6.77,
+      "materials": [
+        "02"
+      ]
+    },
+    "B01": {
+      "name": "B01 • Port / sliders",
+      "dimensions": [
+        44.079,
+        54.5,
+        209.0
+      ],
+      "vertices": 5514,
+      "triangles": 11032,
+      "volume_mm3": 116171.01,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 540.72,
+      "materials": [
+        "01",
+        "03"
+      ]
+    },
+    "B02": {
+      "name": "B02 • Starboard",
+      "dimensions": [
+        46.96,
+        54.5,
+        209.0
+      ],
+      "vertices": 5280,
+      "triangles": 10556,
+      "volume_mm3": 103027.94,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 18.08,
+      "materials": [
+        "01",
+        "03"
+      ]
+    },
+    "C01": {
+      "name": "C01 • Arched saddle",
+      "dimensions": [
+        128.0,
+        48.0,
+        31.848
+      ],
+      "vertices": 9822,
+      "triangles": 19640,
+      "volume_mm3": 90316.67,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 350.45,
+      "materials": [
+        "02"
+      ]
+    },
+    "C02": {
+      "name": "C02 • Comfort skin",
+      "dimensions": [
+        123.0,
+        46.0,
+        24.639
+      ],
+      "vertices": 9898,
+      "triangles": 19792,
+      "volume_mm3": 12644.28,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 0,
+      "materials": [
+        "04"
+      ]
+    },
+    "D01": {
+      "name": "D01 • Lower return",
+      "dimensions": [
+        18.4,
+        34.85,
+        28.4
+      ],
+      "vertices": 257,
+      "triangles": 514,
+      "volume_mm3": 6080.06,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 34.17,
+      "materials": [
+        "01",
+        "03"
+      ]
+    },
+    "D02": {
+      "name": "D02 • Upper return",
+      "dimensions": [
+        18.4,
+        34.85,
+        28.4
+      ],
+      "vertices": 257,
+      "triangles": 514,
+      "volume_mm3": 6080.06,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 34.17,
+      "materials": [
+        "01",
+        "03"
+      ]
+    },
+    "F01": {
+      "name": "F01 • Flock insert",
+      "dimensions": [
+        119.0,
+        69.0,
+        1.0
+      ],
+      "vertices": 204,
+      "triangles": 404,
+      "volume_mm3": 8107.16,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 0,
+      "materials": [
+        "05"
+      ]
+    },
+    "H01": {
+      "name": "H01 • M4 shoulder",
+      "dimensions": [
+        7.8,
+        7.8,
+        38.0
+      ],
+      "vertices": 170,
+      "triangles": 336,
+      "volume_mm3": 435.76,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 3.97,
+      "materials": [
+        "06"
+      ]
+    },
+    "H02": {
+      "name": "H02 • M4 shoulder",
+      "dimensions": [
+        7.8,
+        7.8,
+        38.0
+      ],
+      "vertices": 170,
+      "triangles": 336,
+      "volume_mm3": 435.76,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 3.97,
+      "materials": [
+        "06"
+      ]
+    },
+    "H03": {
+      "name": "H03 • M4 shoulder",
+      "dimensions": [
+        7.8,
+        7.8,
+        38.0
+      ],
+      "vertices": 170,
+      "triangles": 336,
+      "volume_mm3": 435.76,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 3.97,
+      "materials": [
+        "06"
+      ]
+    },
+    "H04": {
+      "name": "H04 • M4 shoulder",
+      "dimensions": [
+        7.8,
+        7.8,
+        38.0
+      ],
+      "vertices": 170,
+      "triangles": 336,
+      "volume_mm3": 435.76,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 3.97,
+      "materials": [
+        "06"
+      ]
+    },
+    "H05": {
+      "name": "H05 • M2.5 lid",
+      "dimensions": [
+        4.7,
+        4.7,
+        17.8
+      ],
+      "vertices": 170,
+      "triangles": 336,
+      "volume_mm3": 78.51,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 2.39,
+      "materials": [
+        "06"
+      ]
+    },
+    "H06": {
+      "name": "H06 • M2.5 lid",
+      "dimensions": [
+        4.7,
+        4.7,
+        17.8
+      ],
+      "vertices": 170,
+      "triangles": 336,
+      "volume_mm3": 78.51,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 2.39,
+      "materials": [
+        "06"
+      ]
+    },
+    "H07": {
+      "name": "H07 • M3 travel stop",
+      "dimensions": [
+        12.25,
+        5.7,
+        5.7
+      ],
+      "vertices": 170,
+      "triangles": 336,
+      "volume_mm3": 99.01,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 29.87,
+      "materials": [
+        "06"
+      ]
+    },
+    "H08": {
+      "name": "H08 • M3 travel stop",
+      "dimensions": [
+        12.25,
+        5.7,
+        5.7
+      ],
+      "vertices": 170,
+      "triangles": 336,
+      "volume_mm3": 99.01,
+      "non_manifold": 0,
+      "inconsistent": 0,
+      "self_hits": 0,
+      "below_45_mm2": 29.87,
+      "materials": [
+        "06"
+      ]
+    }
+  },
+  "strict_crossings": {},
+  "pass": true
+}

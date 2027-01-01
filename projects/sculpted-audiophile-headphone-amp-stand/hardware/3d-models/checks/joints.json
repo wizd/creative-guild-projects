@@ -1,0 +1,241 @@
+[
+  {
+    "ok": true,
+    "checked": 17,
+    "issues": []
+  },
+  [
+    {
+      "ok": true,
+      "overlap": 0.137,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "A01 \u2022 Ballast hull",
+      "b": "A02 \u2022 Recess deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.119,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "A02 \u2022 Recess deck",
+      "b": "F01 \u2022 Flock insert"
+    },
+    {
+      "ok": true,
+      "overlap": 0.046,
+      "min_overlap": 0.005,
+      "axis": "y",
+      "a": "C01 \u2022 Arched saddle",
+      "b": "C02 \u2022 Comfort skin"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0545,
+      "min_overlap": 0.005,
+      "axis": "y",
+      "a": "A02 \u2022 Recess deck",
+      "b": "B01 \u2022 Port / sliders"
+    },
+    {
+      "ok": true,
+      "overlap": 0.02207,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "B01 \u2022 Port / sliders",
+      "b": "C01 \u2022 Arched saddle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0545,
+      "min_overlap": 0.005,
+      "axis": "y",
+      "a": "A02 \u2022 Recess deck",
+      "b": "B02 \u2022 Starboard"
+    },
+    {
+      "ok": true,
+      "overlap": 0.02207,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "B02 \u2022 Starboard",
+      "b": "C01 \u2022 Arched saddle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03485,
+      "min_overlap": 0.005,
+      "axis": "y",
+      "a": "B01 \u2022 Port / sliders",
+      "b": "D01 \u2022 Lower return"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03485,
+      "min_overlap": 0.005,
+      "axis": "y",
+      "a": "B01 \u2022 Port / sliders",
+      "b": "D02 \u2022 Upper return"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0115,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H01 \u2022 M4 shoulder",
+      "b": "A01 \u2022 Ballast hull"
+    },
+    {
+      "ok": true,
+      "overlap": 0.015,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H01 \u2022 M4 shoulder",
+      "b": "A02 \u2022 Recess deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0115,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H01 \u2022 M4 shoulder",
+      "b": "B01 \u2022 Port / sliders"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0115,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H02 \u2022 M4 shoulder",
+      "b": "A01 \u2022 Ballast hull"
+    },
+    {
+      "ok": true,
+      "overlap": 0.015,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H02 \u2022 M4 shoulder",
+      "b": "A02 \u2022 Recess deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0115,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H02 \u2022 M4 shoulder",
+      "b": "B01 \u2022 Port / sliders"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0115,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H03 \u2022 M4 shoulder",
+      "b": "A01 \u2022 Ballast hull"
+    },
+    {
+      "ok": true,
+      "overlap": 0.015,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H03 \u2022 M4 shoulder",
+      "b": "A02 \u2022 Recess deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0115,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H03 \u2022 M4 shoulder",
+      "b": "B02 \u2022 Starboard"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0115,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H04 \u2022 M4 shoulder",
+      "b": "A01 \u2022 Ballast hull"
+    },
+    {
+      "ok": true,
+      "overlap": 0.015,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H04 \u2022 M4 shoulder",
+      "b": "A02 \u2022 Recess deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0115,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H04 \u2022 M4 shoulder",
+      "b": "B02 \u2022 Starboard"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0113,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H05 \u2022 M2.5 lid",
+      "b": "A01 \u2022 Ballast hull"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0065,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H05 \u2022 M2.5 lid",
+      "b": "A02 \u2022 Recess deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0113,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H06 \u2022 M2.5 lid",
+      "b": "A01 \u2022 Ballast hull"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0065,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "H06 \u2022 M2.5 lid",
+      "b": "A02 \u2022 Recess deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01225,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "H07 \u2022 M3 travel stop",
+      "b": "B01 \u2022 Port / sliders"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0082,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "H07 \u2022 M3 travel stop",
+      "b": "D01 \u2022 Lower return"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01225,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "H08 \u2022 M3 travel stop",
+      "b": "B01 \u2022 Port / sliders"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0082,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "H08 \u2022 M3 travel stop",
+      "b": "D02 \u2022 Upper return"
+    }
+  ]
+]

@@ -1,0 +1,1908 @@
+{
+ "ok": true,
+ "out": "/workspace/jobs/20261231-536e7e5e/work/build",
+ "params": {
+  "lens": 72.0,
+  "spares": [
+   67.0,
+   77.0
+  ],
+  "bore_relief": 0.18,
+  "rim": 3.0,
+  "mod": 0.8,
+  "pressure": 20.0,
+  "sun": 20,
+  "planet": 20,
+  "nplanet": 4,
+  "drive": 100,
+  "thin": 0.085,
+  "mesh_extra": 0.1,
+  "samples": 8,
+  "arm": 100.0,
+  "rail_x": 30.0,
+  "rail_drop": 85.0,
+  "rail": 15.0,
+  "rail_slack": 0.1,
+  "split": 1.6,
+  "arm_w": 22.0,
+  "arm_h": 9.0,
+  "case_r": 32.0,
+  "case_h": 9.7,
+  "bolt_circle": 27.85,
+  "arm_window": 22.0,
+  "window_offset": 9.5,
+  "ball_r": 11.07,
+  "shaft_r": 4.1,
+  "flat": 3.42,
+  "pin_r": 2.02,
+  "planet_bore": 2.065,
+  "carrier_z": -19.0,
+  "carrier_h": 9.0,
+  "ports": 6,
+  "port_r": 5.4,
+  "port_circle": 30.0,
+  "gear_z": -9.0,
+  "gear_h": 8.0,
+  "lens_width": 9.0,
+  "wheel": 35.0,
+  "wheel_z": 10.0,
+  "wheel_h": 9.0,
+  "scallop": 1.05,
+  "lobes": 40,
+  "track": 25.0,
+  "channel_half": 5.0,
+  "channel_depth": 4.0,
+  "gap_half": 2.5,
+  "cap_h": 3.0,
+  "dial_hole": 6.5,
+  "marks": 60,
+  "minor": 1.5,
+  "major": 3.1,
+  "etch": 0.48,
+  "line": 0.55,
+  "pad_h": 4.0,
+  "pad_angle": 12.0,
+  "pad_half": 5.8,
+  "shoe_half": 4.55,
+  "shoe_h": 3.7,
+  "finger_angle": 7.0,
+  "finger_inner": 16.0,
+  "stop_a": -203.0,
+  "stop_b": 23.0,
+  "post_y": -41.0,
+  "post_w": 12.0,
+  "post_l": 10.0,
+  "bridge_h": 5.0,
+  "bridge_gap": 1.1,
+  "post_pitch": 6.4,
+  "pin_hole": 1.7,
+  "m3tap": 1.28,
+  "head": 3.0,
+  "head_h": 3.5,
+  "pivot_r": 10.0,
+  "pivot_slack": 0.2,
+  "shim": 1.0,
+  "journal_h": 8.65,
+  "clamp_r": 24.0,
+  "clamp_h": 14.0,
+  "jaw_x": 12.0,
+  "jaw_y": -16.0,
+  "clamp_flat": 10.65,
+  "m4hole": 2.25,
+  "m4tap": 1.68,
+  "sector": 48,
+  "adjust": 18,
+  "pivot_mod": 1.0,
+  "pivot_gap": 0.14,
+  "slot_r": 16.7,
+  "sweep": 8.0,
+  "knob_h": 6.0,
+  "knob_r": 8.6,
+  "grip_h": 2.6,
+  "adjust_h": 9.4,
+  "finish": true,
+  "thumb_r": 8.0,
+  "thumb_h": 8.0,
+  "hex_af": 7.22,
+  "hex_h": 3.35,
+  "edge": 0.55,
+  "knurl": 0.65,
+  "thumb_lobes": 16,
+  "post_round": 1.25,
+  "point": 3.0,
+  "washer": 0.6,
+  "rim_chamfer": 0.36
+ },
+ "parts": {
+  "carrier100": {
+   "stl": "parts/carrier100.stl",
+   "step": "parts/carrier100.step",
+   "color": "#42576A"
+  },
+  "tpu_72": {
+   "stl": "parts/tpu_72.stl",
+   "step": "parts/tpu_72.step",
+   "color": "#202C3C"
+  },
+  "tpu_67": {
+   "stl": "parts/tpu_67.stl",
+   "step": "parts/tpu_67.step",
+   "color": "#202C3C"
+  },
+  "tpu_77": {
+   "stl": "parts/tpu_77.stl",
+   "step": "parts/tpu_77.step",
+   "color": "#202C3C"
+  },
+  "stator60": {
+   "stl": "parts/stator60.stl",
+   "step": "parts/stator60.step",
+   "color": "#FF6A27"
+  },
+  "sun20": {
+   "stl": "parts/sun20.stl",
+   "step": "parts/sun20.step",
+   "color": "#FF6A27"
+  },
+  "planet_1": {
+   "stl": "parts/planet_1.stl",
+   "step": "parts/planet_1.step",
+   "color": "#148F9B"
+  },
+  "planet_2": {
+   "stl": "parts/planet_2.stl",
+   "step": "parts/planet_2.step",
+   "color": "#148F9B"
+  },
+  "planet_3": {
+   "stl": "parts/planet_3.stl",
+   "step": "parts/planet_3.step",
+   "color": "#148F9B"
+  },
+  "planet_4": {
+   "stl": "parts/planet_4.stl",
+   "step": "parts/planet_4.step",
+   "color": "#148F9B"
+  },
+  "index": {
+   "stl": "parts/index.stl",
+   "step": "parts/index.step",
+   "color": "#FF6A27"
+  },
+  "arm": {
+   "stl": "parts/arm.stl",
+   "step": "parts/arm.step",
+   "color": "#42576A"
+  },
+  "rail_clamp": {
+   "stl": "parts/rail_clamp.stl",
+   "step": "parts/rail_clamp.step",
+   "color": "#42576A"
+  },
+  "lock": {
+   "stl": "parts/lock.stl",
+   "step": "parts/lock.step",
+   "color": "#FF6A27"
+  },
+  "trim": {
+   "stl": "parts/trim.stl",
+   "step": "parts/trim.step",
+   "color": "#148F9B"
+  },
+  "wheel": {
+   "stl": "parts/wheel.stl",
+   "step": "parts/wheel.step",
+   "color": "#131D29"
+  },
+  "bezel": {
+   "stl": "parts/bezel.stl",
+   "step": "parts/bezel.step",
+   "color": "#202C3C"
+  },
+  "dial": {
+   "stl": "parts/dial.stl",
+   "step": "parts/dial.step",
+   "color": "#F5F5ED"
+  },
+  "shoe_A": {
+   "stl": "parts/shoe_A.stl",
+   "step": "parts/shoe_A.step",
+   "color": "#202C3C"
+  },
+  "stop_A": {
+   "stl": "parts/stop_A.stl",
+   "step": "parts/stop_A.step",
+   "color": "#FF6A27"
+  },
+  "shoe_B": {
+   "stl": "parts/shoe_B.stl",
+   "step": "parts/shoe_B.step",
+   "color": "#202C3C"
+  },
+  "stop_B": {
+   "stl": "parts/stop_B.stl",
+   "step": "parts/stop_B.step",
+   "color": "#148F9B"
+  }
+ },
+ "check": {
+  "ok": true,
+  "errors": 0,
+  "warnings": 20,
+  "parts": [
+   {
+    "name": "carrier100",
+    "size_mm": [
+     81.59,
+     81.59,
+     9.0
+    ],
+    "watertight": true,
+    "triangles": 13184,
+    "volume_cm3": 36.105,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.72,
+     "p5": 1.08,
+     "median": 9.0,
+     "thin_share": 0.058,
+     "thin_at": [
+      [
+       -6.2,
+       39.9,
+       4.5
+      ],
+      [
+       -40.0,
+       6.5,
+       4.5
+      ],
+      [
+       -39.9,
+       -6.1,
+       2.4
+      ],
+      [
+       -39.7,
+       8.2,
+       1.0
+      ],
+      [
+       35.0,
+       20.6,
+       8.0
+      ]
+     ]
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 4011.7,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "6% of sampled surface is thinner than 1.2 mm (min 0.72); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "tpu_72",
+    "size_mm": [
+     80.0,
+     79.98,
+     9.0
+    ],
+    "watertight": true,
+    "triangles": 7952,
+    "volume_cm3": 6.743,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.72,
+     "p5": 0.95,
+     "median": 2.99,
+     "thin_share": 0.108,
+     "thin_at": [
+      [
+       -22.2,
+       32.9,
+       7.1
+      ],
+      [
+       22.4,
+       -33.0,
+       8.2
+      ],
+      [
+       35.9,
+       17.4,
+       3.5
+      ],
+      [
+       37.9,
+       12.7,
+       5.9
+      ],
+      [
+       -18.6,
+       35.2,
+       7.0
+      ]
+     ]
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 749.2,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "11% of sampled surface is thinner than 1.2 mm (min 0.72); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "tpu_67",
+    "size_mm": [
+     75.18,
+     75.18,
+     9.0
+    ],
+    "watertight": true,
+    "triangles": 7496,
+    "volume_cm3": 6.498,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.72,
+     "p5": 0.96,
+     "median": 3.36,
+     "thin_share": 0.102,
+     "thin_at": [
+      [
+       -22.4,
+       -29.9,
+       7.5
+      ],
+      [
+       24.3,
+       28.2,
+       1.2
+      ],
+      [
+       -16.1,
+       -34.0,
+       3.7
+      ],
+      [
+       -35.1,
+       -13.2,
+       9.0
+      ],
+      [
+       -31.6,
+       -20.0,
+       7.5
+      ]
+     ]
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 722.0,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "10% of sampled surface is thinner than 1.2 mm (min 0.72); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "tpu_77",
+    "size_mm": [
+     84.78,
+     84.78,
+     9.0
+    ],
+    "watertight": true,
+    "triangles": 8408,
+    "volume_cm3": 6.96,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.72,
+     "p5": 0.96,
+     "median": 2.96,
+     "thin_share": 0.103,
+     "thin_at": [
+      [
+       -29.3,
+       -30.5,
+       7.4
+      ],
+      [
+       39.7,
+       14.0,
+       7.4
+      ],
+      [
+       -11.5,
+       40.7,
+       7.6
+      ],
+      [
+       23.3,
+       35.3,
+       1.5
+      ],
+      [
+       35.2,
+       -23.3,
+       4.8
+      ]
+     ]
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 773.3,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "10% of sampled surface is thinner than 1.2 mm (min 0.72); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "stator60",
+    "size_mm": [
+     64.0,
+     63.98,
+     9.7
+    ],
+    "watertight": true,
+    "triangles": 7096,
+    "volume_cm3": 13.299,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.73,
+     "p5": 0.98,
+     "median": 8.79,
+     "thin_share": 0.079,
+     "thin_at": [
+      [
+       -11.9,
+       -20.0,
+       9.7
+      ],
+      [
+       -5.2,
+       22.7,
+       3.6
+      ],
+      [
+       22.4,
+       -6.9,
+       2.5
+      ],
+      [
+       -10.0,
+       -21.3,
+       3.1
+      ],
+      [
+       20.0,
+       12.0,
+       9.5
+      ]
+     ]
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 1371.0,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "8% of sampled surface is thinner than 1.2 mm (min 0.73); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "sun20",
+    "size_mm": [
+     17.59,
+     17.59,
+     8.0
+    ],
+    "watertight": true,
+    "triangles": 2096,
+    "volume_cm3": 1.138,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.71,
+     "p5": 0.93,
+     "median": 2.9,
+     "thin_share": 0.123,
+     "thin_at": [
+      [
+       7.9,
+       3.0,
+       6.7
+      ],
+      [
+       -8.0,
+       -3.0,
+       7.6
+      ],
+      [
+       -7.1,
+       4.8,
+       1.7
+      ],
+      [
+       -2.9,
+       8.3,
+       2.0
+      ],
+      [
+       -2.2,
+       8.1,
+       6.6
+      ]
+     ]
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 142.3,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "12% of sampled surface is thinner than 1.2 mm (min 0.71); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "planet_1",
+    "size_mm": [
+     17.45,
+     17.45,
+     8.0
+    ],
+    "watertight": true,
+    "triangles": 2184,
+    "volume_cm3": 1.437,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.72,
+     "p5": 0.96,
+     "median": 4.93,
+     "thin_share": 0.122,
+     "thin_at": [
+      [
+       1.1,
+       8.7,
+       4.5
+      ],
+      [
+       -5.8,
+       -6.3,
+       2.5
+      ],
+      [
+       -3.6,
+       7.8,
+       4.0
+      ],
+      [
+       8.4,
+       -1.7,
+       7.9
+      ],
+      [
+       -7.8,
+       3.6,
+       5.2
+      ]
+     ]
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 179.6,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "12% of sampled surface is thinner than 1.2 mm (min 0.72); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "planet_2",
+    "size_mm": [
+     17.45,
+     17.45,
+     8.0
+    ],
+    "watertight": true,
+    "triangles": 2184,
+    "volume_cm3": 1.437,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.72,
+     "p5": 0.96,
+     "median": 4.93,
+     "thin_share": 0.122,
+     "thin_at": [
+      [
+       -1.1,
+       -8.7,
+       4.5
+      ],
+      [
+       5.8,
+       6.3,
+       2.5
+      ],
+      [
+       3.6,
+       -7.8,
+       4.0
+      ],
+      [
+       -8.4,
+       1.7,
+       7.9
+      ],
+      [
+       7.8,
+       -3.6,
+       5.2
+      ]
+     ]
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 179.6,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "12% of sampled surface is thinner than 1.2 mm (min 0.72); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "planet_3",
+    "size_mm": [
+     17.45,
+     17.45,
+     8.0
+    ],
+    "watertight": true,
+    "triangles": 2184,
+    "volume_cm3": 1.437,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.72,
+     "p5": 0.96,
+     "median": 4.93,
+     "thin_share": 0.122,
+     "thin_at": [
+      [
+       1.1,
+       8.7,
+       4.5
+      ],
+      [
+       -5.8,
+       -6.3,
+       2.5
+      ],
+      [
+       -3.6,
+       7.8,
+       4.0
+      ],
+      [
+       8.4,
+       -1.7,
+       7.9
+      ],
+      [
+       -7.8,
+       3.6,
+       5.2
+      ]
+     ]
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 179.6,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "12% of sampled surface is thinner than 1.2 mm (min 0.72); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "planet_4",
+    "size_mm": [
+     17.45,
+     17.45,
+     8.0
+    ],
+    "watertight": true,
+    "triangles": 2184,
+    "volume_cm3": 1.437,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.72,
+     "p5": 0.96,
+     "median": 4.93,
+     "thin_share": 0.122,
+     "thin_at": [
+      [
+       -1.1,
+       -8.7,
+       4.5
+      ],
+      [
+       5.8,
+       6.3,
+       2.5
+      ],
+      [
+       3.6,
+       -7.8,
+       4.0
+      ],
+      [
+       -8.4,
+       1.7,
+       7.9
+      ],
+      [
+       7.8,
+       -3.6,
+       5.2
+      ]
+     ]
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 179.6,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "12% of sampled surface is thinner than 1.2 mm (min 0.72); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "index",
+    "size_mm": [
+     12.0,
+     33.0,
+     19.1
+    ],
+    "watertight": true,
+    "triangles": 1576,
+    "volume_cm3": 2.801,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.18,
+     "p5": 1.85,
+     "median": 6.93,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 252.3,
+    "issues": []
+   },
+   {
+    "name": "arm",
+    "size_mm": [
+     63.98,
+     157.0,
+     9.0
+    ],
+    "watertight": true,
+    "triangles": 12322,
+    "volume_cm3": 44.759,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.41,
+     "p5": 1.68,
+     "median": 9.0,
+     "thin_share": 0.013,
+     "thin_at": [
+      [
+       -22.5,
+       69.2,
+       7.7
+      ],
+      [
+       -15.4,
+       -73.0,
+       6.1
+      ],
+      [
+       0.3,
+       6.2,
+       1.2
+      ],
+      [
+       -17.9,
+       -36.2,
+       3.8
+      ],
+      [
+       0.2,
+       5.4,
+       3.3
+      ]
+     ]
+    },
+    "overhang_mm2": 38.4,
+    "bed_contact_mm2": 4984.3,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "1% of sampled surface is thinner than 1.2 mm (min 0.41); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "rail_clamp",
+    "size_mm": [
+     67.33,
+     47.99,
+     23.65
+    ],
+    "watertight": true,
+    "triangles": 3644,
+    "volume_cm3": 26.552,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.38,
+     "p5": 2.4,
+     "median": 14.0,
+     "thin_share": 0.002
+    },
+    "overhang_mm2": 77.9,
+    "bed_contact_mm2": 1833.2,
+    "issues": []
+   },
+   {
+    "name": "lock",
+    "size_mm": [
+     16.0,
+     16.0,
+     8.0
+    ],
+    "watertight": true,
+    "triangles": 1040,
+    "volume_cm3": 1.256,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 3.36,
+     "p5": 3.82,
+     "median": 8.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 169.2,
+    "issues": []
+   },
+   {
+    "name": "trim",
+    "size_mm": [
+     19.79,
+     19.99,
+     15.4
+    ],
+    "watertight": true,
+    "triangles": 2600,
+    "volume_cm3": 3.337,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.93,
+     "p5": 1.28,
+     "median": 5.74,
+     "thin_share": 0.027,
+     "thin_at": [
+      [
+       -3.7,
+       9.2,
+       1.6
+      ],
+      [
+       8.4,
+       -5.2,
+       8.6
+      ],
+      [
+       -0.3,
+       -9.9,
+       1.7
+      ],
+      [
+       -8.8,
+       -4.7,
+       9.1
+      ],
+      [
+       -6.6,
+       7.4,
+       9.1
+      ]
+     ]
+    },
+    "overhang_mm2": 11.8,
+    "bed_contact_mm2": 227.9,
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "3% of sampled surface is thinner than 1.2 mm (min 0.93); see thin_at, in bed coordinates"
+     }
+    ]
+   },
+   {
+    "name": "wheel",
+    "size_mm": [
+     70.0,
+     70.0,
+     9.0
+    ],
+    "watertight": true,
+    "triangles": 3668,
+    "volume_cm3": 26.852,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 3.96,
+     "p5": 4.39,
+     "median": 9.0,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 57.1,
+    "bed_contact_mm2": 3589.6,
+    "issues": []
+   },
+   {
+    "name": "bezel",
+    "size_mm": [
+     70.0,
+     70.0,
+     3.0
+    ],
+    "watertight": true,
+    "triangles": 2676,
+    "volume_cm3": 4.051,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 2.64,
+     "p5": 3.91,
+     "median": 6.71,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 1359.1,
+    "issues": []
+   },
+   {
+    "name": "dial",
+    "size_mm": [
+     45.0,
+     44.99,
+     3.0
+    ],
+    "watertight": true,
+    "triangles": 1968,
+    "volume_cm3": 4.342,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.64,
+     "p5": 3.0,
+     "median": 16.0,
+     "thin_share": 0.006
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 1457.1,
+    "issues": []
+   },
+   {
+    "name": "shoe_A",
+    "size_mm": [
+     12.26,
+     13.05,
+     3.7
+    ],
+    "watertight": true,
+    "triangles": 584,
+    "volume_cm3": 0.333,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.49,
+     "p5": 3.49,
+     "median": 4.22,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 90.1,
+    "issues": []
+   },
+   {
+    "name": "stop_A",
+    "size_mm": [
+     13.81,
+     13.29,
+     4.0
+    ],
+    "watertight": true,
+    "triangles": 2238,
+    "volume_cm3": 0.436,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 3.46,
+     "p5": 3.68,
+     "median": 4.44,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 111.0,
+    "issues": []
+   },
+   {
+    "name": "shoe_B",
+    "size_mm": [
+     12.26,
+     13.05,
+     3.7
+    ],
+    "watertight": true,
+    "triangles": 584,
+    "volume_cm3": 0.333,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 0.49,
+     "p5": 3.49,
+     "median": 4.21,
+     "thin_share": 0.001
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 90.1,
+    "issues": []
+   },
+   {
+    "name": "stop_B",
+    "size_mm": [
+     13.81,
+     13.29,
+     4.0
+    ],
+    "watertight": true,
+    "triangles": 2238,
+    "volume_cm3": 0.436,
+    "bodies": 1,
+    "fits_bed": true,
+    "wall_mm": {
+     "min": 3.47,
+     "p5": 3.67,
+     "median": 4.44,
+     "thin_share": 0.0
+    },
+    "overhang_mm2": 0.0,
+    "bed_contact_mm2": 111.0,
+    "issues": []
+   }
+  ],
+  "fit": [
+   {
+    "a": "carrier100",
+    "b": "tpu_72",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.115,
+    "closest_at": [
+     -39.3,
+     18.1,
+     -2.7
+    ]
+   },
+   {
+    "a": "carrier100",
+    "b": "stator60",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.3,
+    "closest_at": [
+     30.1,
+     10.0,
+     8.9
+    ]
+   },
+   {
+    "a": "carrier100",
+    "b": "sun20",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.545,
+    "closest_at": [
+     -4.0,
+     10.0,
+     10.4
+    ]
+   },
+   {
+    "a": "carrier100",
+    "b": "planet_1",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     17.4,
+     10.0,
+     -9.7
+    ]
+   },
+   {
+    "a": "carrier100",
+    "b": "planet_2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     8.3,
+     10.0,
+     9.4
+    ]
+   },
+   {
+    "a": "carrier100",
+    "b": "planet_3",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     -17.3,
+     10.0,
+     11.2
+    ]
+   },
+   {
+    "a": "carrier100",
+    "b": "planet_4",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     -6.8,
+     10.0,
+     -20.3
+    ]
+   },
+   {
+    "a": "carrier100",
+    "b": "arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.0,
+    "closest_at": [
+     21.0,
+     10.0,
+     -17.5
+    ]
+   },
+   {
+    "a": "tpu_72",
+    "b": "stator60",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 7.408,
+    "closest_at": [
+     -39.3,
+     10.6,
+     0.4
+    ]
+   },
+   {
+    "a": "tpu_72",
+    "b": "arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 12.544,
+    "closest_at": [
+     -39.5,
+     10.1,
+     0.6
+    ]
+   },
+   {
+    "a": "stator60",
+    "b": "sun20",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 14.401,
+    "closest_at": [
+     23.1,
+     3.0,
+     2.3
+    ]
+   },
+   {
+    "a": "stator60",
+    "b": "planet_1",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.081,
+    "closest_at": [
+     20.7,
+     6.2,
+     -13.6
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "gap 0.081 mm is below half the 0.2 mm clearance: too tight for sliding or snap fits"
+     }
+    ]
+   },
+   {
+    "a": "stator60",
+    "b": "planet_2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.08,
+    "closest_at": [
+     11.3,
+     7.3,
+     21.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "gap 0.08 mm is below half the 0.2 mm clearance: too tight for sliding or snap fits"
+     }
+    ]
+   },
+   {
+    "a": "stator60",
+    "b": "planet_3",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.08,
+    "closest_at": [
+     -21.0,
+     6.4,
+     11.3
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "gap 0.08 mm is below half the 0.2 mm clearance: too tight for sliding or snap fits"
+     }
+    ]
+   },
+   {
+    "a": "stator60",
+    "b": "planet_4",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.08,
+    "closest_at": [
+     -11.3,
+     4.6,
+     -21.0
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "gap 0.08 mm is below half the 0.2 mm clearance: too tight for sliding or snap fits"
+     }
+    ]
+   },
+   {
+    "a": "stator60",
+    "b": "index",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 9.9,
+    "closest_at": [
+     -14.4,
+     -0.0,
+     -28.5
+    ]
+   },
+   {
+    "a": "stator60",
+    "b": "arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     19.4,
+     -0.0,
+     -20.2
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "sun20",
+    "b": "planet_1",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.082,
+    "closest_at": [
+     5.6,
+     4.1,
+     -5.1
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "gap 0.082 mm is below half the 0.2 mm clearance: too tight for sliding or snap fits"
+     }
+    ]
+   },
+   {
+    "a": "sun20",
+    "b": "planet_2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.082,
+    "closest_at": [
+     5.1,
+     4.6,
+     5.6
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "gap 0.082 mm is below half the 0.2 mm clearance: too tight for sliding or snap fits"
+     }
+    ]
+   },
+   {
+    "a": "sun20",
+    "b": "planet_3",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.082,
+    "closest_at": [
+     -7.2,
+     1.1,
+     2.1
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "gap 0.082 mm is below half the 0.2 mm clearance: too tight for sliding or snap fits"
+     }
+    ]
+   },
+   {
+    "a": "sun20",
+    "b": "planet_4",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.082,
+    "closest_at": [
+     -5.1,
+     5.1,
+     -5.6
+    ],
+    "issues": [
+     {
+      "level": "warn",
+      "msg": "gap 0.082 mm is below half the 0.2 mm clearance: too tight for sliding or snap fits"
+     }
+    ]
+   },
+   {
+    "a": "sun20",
+    "b": "index",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 24.467,
+    "closest_at": [
+     -4.1,
+     1.0,
+     -7.7
+    ]
+   },
+   {
+    "a": "sun20",
+    "b": "arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 2.483,
+    "closest_at": [
+     -7.7,
+     1.0,
+     4.2
+    ]
+   },
+   {
+    "a": "planet_1",
+    "b": "planet_2",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.033,
+    "closest_at": [
+     11.4,
+     8.0,
+     0.6
+    ]
+   },
+   {
+    "a": "planet_1",
+    "b": "planet_4",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.033,
+    "closest_at": [
+     5.5,
+     3.7,
+     -10.3
+    ]
+   },
+   {
+    "a": "planet_1",
+    "b": "arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     17.5,
+     1.0,
+     -5.4
+    ]
+   },
+   {
+    "a": "planet_2",
+    "b": "planet_3",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.033,
+    "closest_at": [
+     -0.5,
+     2.7,
+     11.4
+    ]
+   },
+   {
+    "a": "planet_2",
+    "b": "arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     3.9,
+     1.0,
+     10.6
+    ]
+   },
+   {
+    "a": "planet_3",
+    "b": "planet_4",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 5.033,
+    "closest_at": [
+     -11.4,
+     3.4,
+     -0.5
+    ]
+   },
+   {
+    "a": "planet_3",
+    "b": "arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     -17.6,
+     1.0,
+     9.6
+    ]
+   },
+   {
+    "a": "planet_4",
+    "b": "arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     -10.6,
+     1.0,
+     -17.4
+    ]
+   },
+   {
+    "a": "index",
+    "b": "arm",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -15.4,
+     -9.0,
+     -38.9
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "index",
+    "b": "wheel",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     -17.7,
+     -16.2,
+     -31.3
+    ]
+   },
+   {
+    "a": "index",
+    "b": "bezel",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     -17.7,
+     -19.8,
+     -31.3
+    ]
+   },
+   {
+    "a": "index",
+    "b": "dial",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.1,
+    "closest_at": [
+     -9.6,
+     -23.1,
+     -15.1
+    ]
+   },
+   {
+    "a": "arm",
+    "b": "rail_clamp",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.199,
+    "closest_at": [
+     -56.2,
+     -2.8,
+     -94.5
+    ]
+   },
+   {
+    "a": "arm",
+    "b": "lock",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.6,
+    "closest_at": [
+     -34.2,
+     -9.0,
+     -72.6
+    ]
+   },
+   {
+    "a": "arm",
+    "b": "trim",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.133,
+    "closest_at": [
+     -27.7,
+     -0.6,
+     -98.5
+    ]
+   },
+   {
+    "a": "arm",
+    "b": "wheel",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     -0.7,
+     -9.0,
+     30.0
+    ]
+   },
+   {
+    "a": "arm",
+    "b": "bezel",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.0,
+    "closest_at": [
+     19.9,
+     -9.0,
+     19.3
+    ]
+   },
+   {
+    "a": "arm",
+    "b": "dial",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 10.0,
+    "closest_at": [
+     1.7,
+     -9.0,
+     -19.5
+    ]
+   },
+   {
+    "a": "arm",
+    "b": "shoe_A",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.3,
+    "closest_at": [
+     -12.7,
+     -9.0,
+     17.9
+    ]
+   },
+   {
+    "a": "arm",
+    "b": "shoe_B",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 6.3,
+    "closest_at": [
+     22.6,
+     -9.0,
+     -0.6
+    ]
+   },
+   {
+    "a": "rail_clamp",
+    "b": "lock",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.95,
+    "closest_at": [
+     -44.7,
+     -8.7,
+     -78.5
+    ]
+   },
+   {
+    "a": "rail_clamp",
+    "b": "trim",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 1.0,
+    "closest_at": [
+     -11.5,
+     1.0,
+     -106.8
+    ]
+   },
+   {
+    "a": "wheel",
+    "b": "bezel",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -20.0,
+     -19.0,
+     28.1
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "wheel",
+    "b": "dial",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     8.0,
+     -19.0,
+     11.2
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "wheel",
+    "b": "shoe_A",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.3,
+    "closest_at": [
+     -10.0,
+     -15.0,
+     20.8
+    ]
+   },
+   {
+    "a": "wheel",
+    "b": "stop_A",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.0,
+    "closest_at": [
+     -13.6,
+     -19.0,
+     14.0
+    ]
+   },
+   {
+    "a": "wheel",
+    "b": "shoe_B",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.3,
+    "closest_at": [
+     27.3,
+     -15.0,
+     -4.5
+    ]
+   },
+   {
+    "a": "wheel",
+    "b": "stop_B",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.0,
+    "closest_at": [
+     19.8,
+     -19.0,
+     0.0
+    ]
+   },
+   {
+    "a": "bezel",
+    "b": "dial",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 4.998,
+    "closest_at": [
+     -15.8,
+     -19.9,
+     22.5
+    ]
+   },
+   {
+    "a": "bezel",
+    "b": "shoe_A",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -15.5,
+     -19.0,
+     24.9
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "bezel",
+    "b": "stop_A",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -15.2,
+     -22.0,
+     26.4
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "bezel",
+    "b": "shoe_B",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     28.2,
+     -19.0,
+     -8.4
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "bezel",
+    "b": "stop_B",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     27.8,
+     -22.0,
+     1.6
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "dial",
+    "b": "shoe_A",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -10.6,
+     -19.0,
+     17.8
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "dial",
+    "b": "stop_A",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     -10.8,
+     -22.0,
+     19.5
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "dial",
+    "b": "shoe_B",
+    "interference_mm3": -0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     22.1,
+     -19.0,
+     0.9
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "dial",
+    "b": "stop_B",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 0.0,
+    "closest_at": [
+     20.9,
+     -22.0,
+     -3.1
+    ],
+    "issues": [
+     {
+      "level": "info",
+      "msg": "the parts touch (faces resting on each other); check that is where they should"
+     }
+    ]
+   },
+   {
+    "a": "shoe_A",
+    "b": "stop_A",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.0,
+    "closest_at": [
+     -14.1,
+     -19.0,
+     16.8
+    ]
+   },
+   {
+    "a": "shoe_B",
+    "b": "stop_B",
+    "interference_mm3": 0.0,
+    "min_gap_mm": 3.0,
+    "closest_at": [
+     25.3,
+     -19.0,
+     -5.6
+    ]
+   }
+  ]
+ },
+ "sheet": "sheet.png"
+}

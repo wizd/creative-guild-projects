@@ -1,0 +1,26 @@
+[
+  {
+    "action": "lift",
+    "poses": 251,
+    "tested": 299,
+    "collisions": {}
+  },
+  {
+    "action": "raise",
+    "poses": 112,
+    "tested": 188,
+    "collisions": {}
+  },
+  {
+    "action": "extend",
+    "poses": 251,
+    "tested": 251,
+    "collisions": {}
+  },
+  {
+    "action": "lock",
+    "poses": 121,
+    "tested": 138,
+    "collisions": {}
+  }
+]

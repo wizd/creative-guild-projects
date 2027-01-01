@@ -1,0 +1,56 @@
+{
+  "A01_Chassis": {
+    "triangles": 11416,
+    "candidate_pairs": 119164,
+    "intersection_count": 0,
+    "examples": []
+  },
+  "B01_Palm_L": {
+    "triangles": 22282,
+    "candidate_pairs": 152986,
+    "intersection_count": 0,
+    "examples": []
+  },
+  "C01_Palm_R": {
+    "triangles": 22304,
+    "candidate_pairs": 153154,
+    "intersection_count": 0,
+    "examples": []
+  },
+  "D01_Saddle": {
+    "triangles": 832,
+    "candidate_pairs": 8879,
+    "intersection_count": 0,
+    "examples": []
+  },
+  "E01_Pressure": {
+    "triangles": 1026,
+    "candidate_pairs": 11066,
+    "intersection_count": 0,
+    "examples": []
+  },
+  "F01_Optical_carriage": {
+    "triangles": 3784,
+    "candidate_pairs": 28829,
+    "intersection_count": 0,
+    "examples": []
+  },
+  "G01_Media_cradle": {
+    "triangles": 1482,
+    "candidate_pairs": 15989,
+    "intersection_count": 0,
+    "examples": []
+  },
+  "T01_Lower": {
+    "triangles": 572,
+    "candidate_pairs": 4365,
+    "intersection_count": 0,
+    "examples": []
+  },
+  "T02_Upper": {
+    "triangles": 572,
+    "candidate_pairs": 4383,
+    "intersection_count": 0,
+    "examples": []
+  }
+}

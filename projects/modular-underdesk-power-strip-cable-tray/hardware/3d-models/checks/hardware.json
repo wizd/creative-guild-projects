@@ -1,0 +1,43 @@
+{
+  "bolt_-142_37": {
+    "max_common_mm3": 1.5265566588595902e-16,
+    "thread_beyond_nut_mm": 2.39
+  },
+  "bolt_-142_89": {
+    "max_common_mm3": 2.796374243274613e-15,
+    "thread_beyond_nut_mm": 2.39
+  },
+  "bolt_-20_37": {
+    "max_common_mm3": 1.6289053439422219e-15,
+    "thread_beyond_nut_mm": 2.39
+  },
+  "bolt_-20_89": {
+    "max_common_mm3": 8.604228440844963e-16,
+    "thread_beyond_nut_mm": 2.39
+  },
+  "bolt_20_37": {
+    "max_common_mm3": 1.457167719820518e-16,
+    "thread_beyond_nut_mm": 2.39
+  },
+  "bolt_20_89": {
+    "max_common_mm3": 1.6826817716975029e-15,
+    "thread_beyond_nut_mm": 2.39
+  },
+  "bolt_142_37": {
+    "max_common_mm3": 6.140921104957897e-16,
+    "thread_beyond_nut_mm": 2.39
+  },
+  "bolt_142_89": {
+    "max_common_mm3": 2.1545265571631944e-15,
+    "thread_beyond_nut_mm": 2.39
+  },
+  "magnet_-209": 0.0,
+  "magnet_-159": 0.0,
+  "magnet_-109": 0.0,
+  "magnet_-59": 0.0,
+  "cable_0": 0.0,
+  "cable_1": 0.0,
+  "cable_2": 0.0,
+  "cable_3": 0.0,
+  "cable_4": 0.0
+}

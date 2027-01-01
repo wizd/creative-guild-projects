@@ -1,0 +1,174 @@
+{
+  "step_pair_overlap_mm3": {
+    "A_bike_base / A_bike_lid": 0,
+    "A_bike_base / B_collar_base": 0.0,
+    "A_bike_base / B_collar_lid": 0.0,
+    "A_bike_base / C_luggage_base": 0.0,
+    "A_bike_base / C_luggage_lid": 0.0,
+    "A_bike_base / C_luggage_shield": 0.0,
+    "A_bike_base / D_magnetic_base": 0.0,
+    "A_bike_base / D_magnetic_lid": 0.0,
+    "A_bike_lid / B_collar_base": 0.0,
+    "A_bike_lid / B_collar_lid": 0.0,
+    "A_bike_lid / C_luggage_base": 0.0,
+    "A_bike_lid / C_luggage_lid": 0.0,
+    "A_bike_lid / C_luggage_shield": 0.0,
+    "A_bike_lid / D_magnetic_base": 0.0,
+    "A_bike_lid / D_magnetic_lid": 0.0,
+    "B_collar_base / B_collar_lid": 0,
+    "B_collar_base / C_luggage_base": 0.0,
+    "B_collar_base / C_luggage_lid": 0.0,
+    "B_collar_base / C_luggage_shield": 0.0,
+    "B_collar_base / D_magnetic_base": 0.0,
+    "B_collar_base / D_magnetic_lid": 0.0,
+    "B_collar_lid / C_luggage_base": 0.0,
+    "B_collar_lid / C_luggage_lid": 0.0,
+    "B_collar_lid / C_luggage_shield": 0.0,
+    "B_collar_lid / D_magnetic_base": 0.0,
+    "B_collar_lid / D_magnetic_lid": 0.0,
+    "C_luggage_base / C_luggage_lid": 0,
+    "C_luggage_base / C_luggage_shield": 0.0,
+    "C_luggage_base / D_magnetic_base": 0.0,
+    "C_luggage_base / D_magnetic_lid": 0.0,
+    "C_luggage_lid / C_luggage_shield": 0,
+    "C_luggage_lid / D_magnetic_base": 0.0,
+    "C_luggage_lid / D_magnetic_lid": 0.0,
+    "C_luggage_shield / D_magnetic_base": 0.0,
+    "C_luggage_shield / D_magnetic_lid": 0.0,
+    "D_magnetic_base / D_magnetic_lid": 0
+  },
+  "gauge_overlap_mm3": {
+    "A_bike tracker": 0,
+    "A_bike screw_head_and_shank_0": 0,
+    "A_bike pilot_0": 0,
+    "A_bike screw_head_and_shank_1": 0,
+    "A_bike pilot_1": 0,
+    "A_bike screw_head_and_shank_2": 0,
+    "A_bike pilot_2": 0,
+    "A_bike screw_head_and_shank_3": 0,
+    "A_bike pilot_3": 0,
+    "A_bike sleeve_-1": 0,
+    "A_bike sleeve_1": 0,
+    "B_collar tracker": 0.0,
+    "B_collar screw_head_and_shank_0": 0,
+    "B_collar pilot_0": 0,
+    "B_collar screw_head_and_shank_1": 0,
+    "B_collar pilot_1": 0,
+    "B_collar screw_head_and_shank_2": 0,
+    "B_collar pilot_2": 0,
+    "B_collar screw_head_and_shank_3": 0,
+    "B_collar pilot_3": 0,
+    "B_collar strap_20_-1": 0.0,
+    "B_collar strap_25.0_-1": 0.0,
+    "B_collar strap_20_1": 0.0,
+    "B_collar strap_25.0_1": 0.0,
+    "C_luggage tracker": 0.0,
+    "C_luggage screw_head_and_shank_0": 0.0,
+    "C_luggage pilot_0": 0.0,
+    "C_luggage screw_head_and_shank_1": 0,
+    "C_luggage pilot_1": 0.0,
+    "C_luggage screw_head_and_shank_2": 0.0,
+    "C_luggage pilot_2": 0.0,
+    "C_luggage screw_head_and_shank_3": 0,
+    "C_luggage pilot_3": 0.0,
+    "C_luggage card_and_PET": 0.0,
+    "C_luggage cable_end": 0.0,
+    "C_luggage zip_tie": 0.0,
+    "D_magnetic tracker": 0.0,
+    "D_magnetic screw_head_and_shank_0": 0,
+    "D_magnetic pilot_0": 0,
+    "D_magnetic screw_head_and_shank_1": 0,
+    "D_magnetic pilot_1": 0,
+    "D_magnetic screw_head_and_shank_2": 0,
+    "D_magnetic pilot_2": 0,
+    "D_magnetic screw_head_and_shank_3": 0,
+    "D_magnetic pilot_3": 0,
+    "D_magnetic magnet_0": 0.0,
+    "D_magnetic magnet_1": 0.0,
+    "D_magnetic magnet_2": 0.0,
+    "D_magnetic magnet_3": 0.0,
+    "D_magnetic gland_free_space": 0
+  },
+  "plates": {
+    "A_bike": {
+      "n": 2,
+      "bounds_mm": [
+        [
+          81.0,
+          87.0,
+          0.0
+        ],
+        [
+          175.0,
+          169.0,
+          10.0
+        ]
+      ],
+      "min_box_spacing_mm": 6
+    },
+    "B_collar": {
+      "n": 2,
+      "bounds_mm": [
+        [
+          70.5,
+          106.5,
+          0.0
+        ],
+        [
+          185.5,
+          149.5,
+          10.0
+        ]
+      ],
+      "min_box_spacing_mm": 6
+    },
+    "C_luggage": {
+      "n": 3,
+      "bounds_mm": [
+        [
+          56.0,
+          93.5,
+          0.0
+        ],
+        [
+          200.0,
+          162.5,
+          10.0
+        ]
+      ],
+      "min_box_spacing_mm": 6
+    },
+    "D_magnetic": {
+      "n": 2,
+      "bounds_mm": [
+        [
+          69.0,
+          100.0,
+          0.0
+        ],
+        [
+          187.0,
+          156.0,
+          10.0
+        ]
+      ],
+      "min_box_spacing_mm": 6
+    },
+    "kit": {
+      "n": 9,
+      "bounds_mm": [
+        [
+          6.0,
+          56.0,
+          0.0
+        ],
+        [
+          250.0,
+          200.0,
+          10.0
+        ]
+      ],
+      "min_box_spacing_mm": 6
+    }
+  }
+}

@@ -1,0 +1,322 @@
+[
+ {
+  "ok": true,
+  "overlap": 0.04,
+  "min_overlap": 0.039998,
+  "axis": "x",
+  "a": "A01_Bath",
+  "b": "A02_Wing0"
+ },
+ {
+  "ok": true,
+  "overlap": 0.03,
+  "min_overlap": 0.029998,
+  "axis": "x",
+  "a": "AntiSlip",
+  "b": "A02_Wing0"
+ },
+ {
+  "ok": true,
+  "overlap": 0.03,
+  "min_overlap": 0.029998,
+  "axis": "x",
+  "a": "AntiSlip.001",
+  "b": "A02_Wing0"
+ },
+ {
+  "ok": true,
+  "overlap": 0.04,
+  "min_overlap": 0.039998,
+  "axis": "x",
+  "a": "A01_Bath",
+  "b": "A02_Wing1"
+ },
+ {
+  "ok": true,
+  "overlap": 0.03,
+  "min_overlap": 0.029998,
+  "axis": "x",
+  "a": "AntiSlip.002",
+  "b": "A02_Wing1"
+ },
+ {
+  "ok": true,
+  "overlap": 0.03,
+  "min_overlap": 0.029998,
+  "axis": "x",
+  "a": "AntiSlip.003",
+  "b": "A02_Wing1"
+ },
+ {
+  "ok": true,
+  "overlap": 0.08,
+  "min_overlap": 0.07899800000000001,
+  "axis": "x",
+  "a": "C01_Sled0",
+  "b": "C02_Web00"
+ },
+ {
+  "ok": true,
+  "overlap": 0.08,
+  "min_overlap": 0.07899800000000001,
+  "axis": "x",
+  "a": "C01_Sled0",
+  "b": "C02_Web01"
+ },
+ {
+  "ok": true,
+  "overlap": 0.0112,
+  "min_overlap": 0.010997999999999999,
+  "axis": "y",
+  "a": "C03_Idler0",
+  "b": "Roller pin"
+ },
+ {
+  "ok": true,
+  "overlap": 0.098,
+  "min_overlap": 0.097998,
+  "axis": "z",
+  "a": "B01_Track0",
+  "b": "B02_Spline0"
+ },
+ {
+  "ok": true,
+  "overlap": 0.098,
+  "min_overlap": 0.097998,
+  "axis": "z",
+  "a": "B02_Spline0",
+  "b": "Microfibre 0"
+ },
+ {
+  "ok": true,
+  "overlap": 0.08,
+  "min_overlap": 0.07899800000000001,
+  "axis": "x",
+  "a": "C01_Sled1",
+  "b": "C02_Web10"
+ },
+ {
+  "ok": true,
+  "overlap": 0.08,
+  "min_overlap": 0.07899800000000001,
+  "axis": "x",
+  "a": "C01_Sled1",
+  "b": "C02_Web11"
+ },
+ {
+  "ok": true,
+  "overlap": 0.0112,
+  "min_overlap": 0.010997999999999999,
+  "axis": "y",
+  "a": "C03_Idler1",
+  "b": "Roller pin.001"
+ },
+ {
+  "ok": true,
+  "overlap": 0.098,
+  "min_overlap": 0.097998,
+  "axis": "z",
+  "a": "B01_Track1",
+  "b": "B02_Spline1"
+ },
+ {
+  "ok": true,
+  "overlap": 0.098,
+  "min_overlap": 0.097998,
+  "axis": "z",
+  "a": "B02_Spline1",
+  "b": "Microfibre 1"
+ },
+ {
+  "ok": true,
+  "overlap": 0.022,
+  "min_overlap": 0.019998000000000002,
+  "axis": "x",
+  "a": "D02_Slide0",
+  "b": "D01_Stop"
+ },
+ {
+  "ok": true,
+  "overlap": 0.022,
+  "min_overlap": 0.019998000000000002,
+  "axis": "x",
+  "a": "D02_Slide1",
+  "b": "D01_Stop"
+ },
+ {
+  "ok": true,
+  "overlap": 0.032,
+  "min_overlap": 0.031998,
+  "axis": "z",
+  "a": "D03_Bearing",
+  "b": "D02_Slide1"
+ },
+ {
+  "ok": true,
+  "overlap": 0.008,
+  "min_overlap": 0.007998,
+  "axis": "y",
+  "a": "D04_Clutch",
+  "b": "D03_Bearing"
+ },
+ {
+  "ok": true,
+  "overlap": 0.10119,
+  "min_overlap": 0.08999800000000001,
+  "axis": "x",
+  "a": "D03_Bearing",
+  "b": "E01_Annulus54"
+ },
+ {
+  "ok": true,
+  "overlap": 0.016,
+  "min_overlap": 0.015998,
+  "axis": "x",
+  "a": "E02_Spider",
+  "b": "D04_Clutch"
+ },
+ {
+  "ok": true,
+  "overlap": 0.008,
+  "min_overlap": 0.007998,
+  "axis": "y",
+  "a": "Planet dowel",
+  "b": "E03_Planet0"
+ },
+ {
+  "ok": true,
+  "overlap": 0.004,
+  "min_overlap": 0.003998000000000001,
+  "axis": "y",
+  "a": "Planet dowel",
+  "b": "E02_Spider"
+ },
+ {
+  "ok": true,
+  "overlap": 0.008,
+  "min_overlap": 0.007998,
+  "axis": "y",
+  "a": "Planet dowel.001",
+  "b": "E03_Planet1"
+ },
+ {
+  "ok": true,
+  "overlap": 0.004,
+  "min_overlap": 0.003998000000000001,
+  "axis": "y",
+  "a": "Planet dowel.001",
+  "b": "E02_Spider"
+ },
+ {
+  "ok": true,
+  "overlap": 0.008,
+  "min_overlap": 0.007998,
+  "axis": "y",
+  "a": "Planet dowel.002",
+  "b": "E03_Planet2"
+ },
+ {
+  "ok": true,
+  "overlap": 0.004,
+  "min_overlap": 0.003998000000000001,
+  "axis": "y",
+  "a": "Planet dowel.002",
+  "b": "E02_Spider"
+ },
+ {
+  "ok": true,
+  "overlap": 0.008,
+  "min_overlap": 0.007998,
+  "axis": "y",
+  "a": "E07_Handle",
+  "b": "Input arbor"
+ },
+ {
+  "ok": true,
+  "overlap": 0.1114,
+  "min_overlap": 0.10999800000000001,
+  "axis": "x",
+  "a": "F01_Pocket0",
+  "b": "Silicone ring 0"
+ },
+ {
+  "ok": true,
+  "overlap": 0.112,
+  "min_overlap": 0.10999800000000001,
+  "axis": "x",
+  "a": "F02_Lid0",
+  "b": "F01_Pocket0"
+ },
+ {
+  "ok": true,
+  "overlap": 0.1114,
+  "min_overlap": 0.10999800000000001,
+  "axis": "x",
+  "a": "F01_Pocket1",
+  "b": "Silicone ring 1"
+ },
+ {
+  "ok": true,
+  "overlap": 0.112,
+  "min_overlap": 0.10999800000000001,
+  "axis": "x",
+  "a": "F02_Lid1",
+  "b": "F01_Pocket1"
+ },
+ {
+  "ok": true,
+  "overlap": 0.112,
+  "min_overlap": 0.10999800000000001,
+  "axis": "x",
+  "a": "F02_Lid1",
+  "b": "F01_Pocket1"
+ },
+ {
+  "ok": true,
+  "overlap": 0.18715,
+  "min_overlap": 0.181998,
+  "axis": "y",
+  "a": "G01_Runner0",
+  "b": "G02_Comb0"
+ },
+ {
+  "ok": true,
+  "overlap": 0.18715,
+  "min_overlap": 0.181998,
+  "axis": "y",
+  "a": "G01_Runner1",
+  "b": "G02_Comb1"
+ },
+ {
+  "ok": true,
+  "overlap": 0.01,
+  "min_overlap": 0.009998,
+  "axis": "z",
+  "a": "G03_Link0",
+  "b": "Hinge pin"
+ },
+ {
+  "ok": true,
+  "overlap": 0.01,
+  "min_overlap": 0.009998,
+  "axis": "z",
+  "a": "G03_Link0",
+  "b": "Hinge pin.001"
+ },
+ {
+  "ok": true,
+  "overlap": 0.01,
+  "min_overlap": 0.009998,
+  "axis": "z",
+  "a": "G03_Link1",
+  "b": "Hinge pin.002"
+ },
+ {
+  "ok": true,
+  "overlap": 0.01,
+  "min_overlap": 0.009998,
+  "axis": "z",
+  "a": "G03_Link1",
+  "b": "Hinge pin.003"
+ }
+]

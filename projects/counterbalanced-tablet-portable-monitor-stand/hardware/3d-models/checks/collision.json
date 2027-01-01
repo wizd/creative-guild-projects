@@ -1,0 +1,1090 @@
+{
+ "self": {
+  "P01_Hatch": [
+   0,
+   0,
+   0
+  ],
+  "P02_Ballast_frame": [
+   0,
+   0,
+   0
+  ],
+  "P03_Fan_deck": [
+   0,
+   0,
+   0
+  ],
+  "Case tie M4": [
+   0,
+   0,
+   0
+  ],
+  "Low button": [
+   0,
+   0,
+   0
+  ],
+  "Case insert": [
+   0,
+   0,
+   0
+  ],
+  "Case tie M4.001": [
+   0,
+   0,
+   0
+  ],
+  "Low button.001": [
+   0,
+   0,
+   0
+  ],
+  "Case insert.001": [
+   0,
+   0,
+   0
+  ],
+  "Case tie M4.002": [
+   0,
+   0,
+   0
+  ],
+  "Low button.002": [
+   0,
+   0,
+   0
+  ],
+  "Case insert.002": [
+   0,
+   0,
+   0
+  ],
+  "Case tie M4.003": [
+   0,
+   0,
+   0
+  ],
+  "Low button.003": [
+   0,
+   0,
+   0
+  ],
+  "Case insert.003": [
+   0,
+   0,
+   0
+  ],
+  "Case tie M4.004": [
+   0,
+   0,
+   0
+  ],
+  "Low button.004": [
+   0,
+   0,
+   0
+  ],
+  "Case insert.004": [
+   0,
+   0,
+   0
+  ],
+  "Case tie M4.005": [
+   0,
+   0,
+   0
+  ],
+  "Low button.005": [
+   0,
+   0,
+   0
+  ],
+  "Case insert.005": [
+   0,
+   0,
+   0
+  ],
+  "Grip foot": [
+   0,
+   0,
+   0
+  ],
+  "Grip foot.001": [
+   0,
+   0,
+   0
+  ],
+  "Grip foot.002": [
+   0,
+   0,
+   0
+  ],
+  "Grip foot.003": [
+   0,
+   0,
+   0
+  ],
+  "S235 \u2022 2.155 kg": [
+   0,
+   0,
+   0
+  ],
+  "Compression liner": [
+   0,
+   0,
+   0
+  ],
+  "P04_Dual_saddle": [
+   0,
+   0,
+   0
+  ],
+  "Acrylic bond": [
+   0,
+   0,
+   0
+  ],
+  "P05_Pedestal": [
+   0,
+   0,
+   0
+  ],
+  "Deck bolt M5": [
+   0,
+   0,
+   0
+  ],
+  "Anchor cap": [
+   0,
+   0,
+   0
+  ],
+  "Pedestal insert": [
+   0,
+   0,
+   0
+  ],
+  "Deck bolt M5.001": [
+   0,
+   0,
+   0
+  ],
+  "Anchor cap.001": [
+   0,
+   0,
+   0
+  ],
+  "Pedestal insert.001": [
+   0,
+   0,
+   0
+  ],
+  "Deck bolt M5.002": [
+   0,
+   0,
+   0
+  ],
+  "Anchor cap.002": [
+   0,
+   0,
+   0
+  ],
+  "Pedestal insert.002": [
+   0,
+   0,
+   0
+  ],
+  "Deck bolt M5.003": [
+   0,
+   0,
+   0
+  ],
+  "Anchor cap.003": [
+   0,
+   0,
+   0
+  ],
+  "Pedestal insert.003": [
+   0,
+   0,
+   0
+  ],
+  "P06_Delta": [
+   0,
+   0,
+   0
+  ],
+  "P07_Link_L": [
+   0,
+   0,
+   0
+  ],
+  "Silk \u2022 hash": [
+   0,
+   0,
+   0
+  ],
+  "Silk \u2022 hash.001": [
+   0,
+   0,
+   0
+  ],
+  "Silk \u2022 hash.002": [
+   0,
+   0,
+   0
+  ],
+  "P08_Link_L": [
+   0,
+   0,
+   0
+  ],
+  "Silk \u2022 hash.003": [
+   0,
+   0,
+   0
+  ],
+  "Silk \u2022 hash.004": [
+   0,
+   0,
+   0
+  ],
+  "Silk \u2022 hash.005": [
+   0,
+   0,
+   0
+  ],
+  "P07_Link_R": [
+   0,
+   0,
+   0
+  ],
+  "Silk \u2022 hash.006": [
+   0,
+   0,
+   0
+  ],
+  "Silk \u2022 hash.007": [
+   0,
+   0,
+   0
+  ],
+  "Silk \u2022 hash.008": [
+   0,
+   0,
+   0
+  ],
+  "P08_Link_R": [
+   0,
+   0,
+   0
+  ],
+  "Silk \u2022 hash.009": [
+   0,
+   0,
+   0
+  ],
+  "Silk \u2022 hash.010": [
+   0,
+   0,
+   0
+  ],
+  "Silk \u2022 hash.011": [
+   0,
+   0,
+   0
+  ],
+  "P09_Pitch_fork": [
+   0,
+   0,
+   0
+  ],
+  "Acetal thrust": [
+   0,
+   0,
+   0
+  ],
+  "P10_Index_90": [
+   0,
+   0,
+   0
+  ],
+  "Roll axle": [
+   0,
+   0,
+   0
+  ],
+  "Roll cap": [
+   0,
+   0,
+   0
+  ],
+  "Roll lock": [
+   0,
+   0,
+   0
+  ],
+  "M6 detent cartridge": [
+   0,
+   0,
+   0
+  ],
+  "Index \u2022 spring ball": [
+   0,
+   0,
+   0
+  ],
+  "Stud insert": [
+   0,
+   0,
+   0
+  ],
+  "M5 mushroom": [
+   0,
+   0,
+   0
+  ],
+  "Shoulder head": [
+   0,
+   0,
+   0
+  ],
+  "Stud insert.001": [
+   0,
+   0,
+   0
+  ],
+  "M5 mushroom.001": [
+   0,
+   0,
+   0
+  ],
+  "Shoulder head.001": [
+   0,
+   0,
+   0
+  ],
+  "Safety insert": [
+   0,
+   0,
+   0
+  ],
+  "M4 keeper": [
+   0,
+   0,
+   0
+  ],
+  "Safety cap": [
+   0,
+   0,
+   0
+  ],
+  "A friction": [
+   0,
+   0,
+   0
+  ],
+  "A load spreader": [
+   0,
+   0,
+   0
+  ],
+  "A friction.001": [
+   0,
+   0,
+   0
+  ],
+  "A load spreader.001": [
+   0,
+   0,
+   0
+  ],
+  "A \u2022 axle M6": [
+   0,
+   0,
+   0
+  ],
+  "A \u2022 drive": [
+   0,
+   0,
+   0
+  ],
+  "A \u2022 Belleville": [
+   0,
+   0,
+   0
+  ],
+  "Pressure washer": [
+   0,
+   0,
+   0
+  ],
+  "A \u2022 coupling": [
+   0,
+   0,
+   0
+  ],
+  "P11_Saw_24_A": [
+   0,
+   0,
+   0
+  ],
+  "P12_Return_knob_A": [
+   0,
+   0,
+   0
+  ],
+  "Wave spring": [
+   0,
+   0,
+   0
+  ],
+  "Retainer": [
+   0,
+   0,
+   0
+  ],
+  "M6 keeper shank": [
+   0,
+   0,
+   0
+  ],
+  "M6 keeper cap": [
+   0,
+   0,
+   0
+  ],
+  "Index mark": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.001": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.002": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.003": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.004": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.005": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.006": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.007": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.008": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.009": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.010": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.011": [
+   0,
+   0,
+   0
+  ],
+  "B friction": [
+   0,
+   0,
+   0
+  ],
+  "B load spreader": [
+   0,
+   0,
+   0
+  ],
+  "B friction.001": [
+   0,
+   0,
+   0
+  ],
+  "B load spreader.001": [
+   0,
+   0,
+   0
+  ],
+  "B \u2022 axle M6": [
+   0,
+   0,
+   0
+  ],
+  "B \u2022 Nyloc": [
+   0,
+   0,
+   0
+  ],
+  "B \u2022 spring": [
+   0,
+   0,
+   0
+  ],
+  "B \u2022 pivot cap": [
+   0,
+   0,
+   0
+  ],
+  "B \u2022 trim": [
+   0,
+   0,
+   0
+  ],
+  "C friction": [
+   0,
+   0,
+   0
+  ],
+  "C load spreader": [
+   0,
+   0,
+   0
+  ],
+  "C friction.001": [
+   0,
+   0,
+   0
+  ],
+  "C load spreader.001": [
+   0,
+   0,
+   0
+  ],
+  "C \u2022 axle M6": [
+   0,
+   0,
+   0
+  ],
+  "C \u2022 Nyloc": [
+   0,
+   0,
+   0
+  ],
+  "C \u2022 spring": [
+   0,
+   0,
+   0
+  ],
+  "C \u2022 pivot cap": [
+   0,
+   0,
+   0
+  ],
+  "C \u2022 trim": [
+   0,
+   0,
+   0
+  ],
+  "D friction": [
+   0,
+   0,
+   0
+  ],
+  "D load spreader": [
+   0,
+   0,
+   0
+  ],
+  "D friction.001": [
+   0,
+   0,
+   0
+  ],
+  "D load spreader.001": [
+   0,
+   0,
+   0
+  ],
+  "D \u2022 axle M6": [
+   0,
+   0,
+   0
+  ],
+  "D \u2022 Nyloc": [
+   0,
+   0,
+   0
+  ],
+  "D \u2022 spring": [
+   0,
+   0,
+   0
+  ],
+  "D \u2022 pivot cap": [
+   0,
+   0,
+   0
+  ],
+  "D \u2022 trim": [
+   0,
+   0,
+   0
+  ],
+  "E friction": [
+   0,
+   0,
+   0
+  ],
+  "E load spreader": [
+   0,
+   0,
+   0
+  ],
+  "E friction.001": [
+   0,
+   0,
+   0
+  ],
+  "E load spreader.001": [
+   0,
+   0,
+   0
+  ],
+  "E \u2022 axle M6": [
+   0,
+   0,
+   0
+  ],
+  "E \u2022 drive": [
+   0,
+   0,
+   0
+  ],
+  "E \u2022 Belleville": [
+   0,
+   0,
+   0
+  ],
+  "Pressure washer.001": [
+   0,
+   0,
+   0
+  ],
+  "E \u2022 coupling": [
+   0,
+   0,
+   0
+  ],
+  "P11_Saw_24_E": [
+   0,
+   0,
+   0
+  ],
+  "P12_Return_knob_E": [
+   0,
+   0,
+   0
+  ],
+  "Wave spring.001": [
+   0,
+   0,
+   0
+  ],
+  "Retainer.001": [
+   0,
+   0,
+   0
+  ],
+  "M6 keeper shank.001": [
+   0,
+   0,
+   0
+  ],
+  "M6 keeper cap.001": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.012": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.013": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.014": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.015": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.016": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.017": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.018": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.019": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.020": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.021": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.022": [
+   0,
+   0,
+   0
+  ],
+  "Index mark.023": [
+   0,
+   0,
+   0
+  ],
+  "P13_VESA75": [
+   0,
+   0,
+   0
+  ],
+  "Isolation \u2022 75": [
+   0,
+   0,
+   0
+  ],
+  "Bush \u2022 75": [
+   0,
+   0,
+   0
+  ],
+  "Isolation \u2022 75.001": [
+   0,
+   0,
+   0
+  ],
+  "Bush \u2022 75.001": [
+   0,
+   0,
+   0
+  ],
+  "Isolation \u2022 75.002": [
+   0,
+   0,
+   0
+  ],
+  "Bush \u2022 75.002": [
+   0,
+   0,
+   0
+  ],
+  "Isolation \u2022 75.003": [
+   0,
+   0,
+   0
+  ],
+  "Bush \u2022 75.003": [
+   0,
+   0,
+   0
+  ],
+  "P14_Carrier": [
+   0,
+   0,
+   0
+  ],
+  "Guide insert": [
+   0,
+   0,
+   0
+  ],
+  "Standoff": [
+   0,
+   0,
+   0
+  ],
+  "Sleeve": [
+   0,
+   0,
+   0
+  ],
+  "Keeper washer": [
+   0,
+   0,
+   0
+  ],
+  "Guide M4": [
+   0,
+   0,
+   0
+  ],
+  "Guide cap": [
+   0,
+   0,
+   0
+  ],
+  "Guide insert.001": [
+   0,
+   0,
+   0
+  ],
+  "Standoff.001": [
+   0,
+   0,
+   0
+  ],
+  "Sleeve.001": [
+   0,
+   0,
+   0
+  ],
+  "Keeper washer.001": [
+   0,
+   0,
+   0
+  ],
+  "Guide M4.001": [
+   0,
+   0,
+   0
+  ],
+  "Guide cap.001": [
+   0,
+   0,
+   0
+  ],
+  "Guide insert.002": [
+   0,
+   0,
+   0
+  ],
+  "Standoff.002": [
+   0,
+   0,
+   0
+  ],
+  "Sleeve.002": [
+   0,
+   0,
+   0
+  ],
+  "Keeper washer.002": [
+   0,
+   0,
+   0
+  ],
+  "Guide M4.002": [
+   0,
+   0,
+   0
+  ],
+  "Guide cap.002": [
+   0,
+   0,
+   0
+  ],
+  "Guide insert.003": [
+   0,
+   0,
+   0
+  ],
+  "Standoff.003": [
+   0,
+   0,
+   0
+  ],
+  "Sleeve.003": [
+   0,
+   0,
+   0
+  ],
+  "Keeper washer.003": [
+   0,
+   0,
+   0
+  ],
+  "Guide M4.003": [
+   0,
+   0,
+   0
+  ],
+  "Guide cap.003": [
+   0,
+   0,
+   0
+  ],
+  "P15_S_jaw": [
+   0,
+   0,
+   0
+  ],
+  "Ledge rubber": [
+   0,
+   0,
+   0
+  ],
+  "Jaw backing": [
+   0,
+   0,
+   0
+  ],
+  "Fence cushion": [
+   0,
+   0,
+   0
+  ],
+  "Anchor M3": [
+   0,
+   0,
+   0
+  ],
+  "Spring anchor": [
+   0,
+   0,
+   0
+  ],
+  "Stop M3": [
+   0,
+   0,
+   0
+  ],
+  "Hook bearing": [
+   0,
+   0,
+   0
+  ],
+  "Anchor M3.001": [
+   0,
+   0,
+   0
+  ],
+  "Spring anchor.001": [
+   0,
+   0,
+   0
+  ],
+  "Stop M3.001": [
+   0,
+   0,
+   0
+  ],
+  "Hook bearing.001": [
+   0,
+   0,
+   0
+  ],
+  "P15_N_jaw": [
+   0,
+   0,
+   0
+  ],
+  "Ledge rubber.001": [
+   0,
+   0,
+   0
+  ],
+  "Jaw backing.001": [
+   0,
+   0,
+   0
+  ],
+  "Fence cushion.001": [
+   0,
+   0,
+   0
+  ],
+  "Anchor M3.002": [
+   0,
+   0,
+   0
+  ],
+  "Spring anchor.002": [
+   0,
+   0,
+   0
+  ],
+  "Stop M3.002": [
+   0,
+   0,
+   0
+  ],
+  "Hook bearing.002": [
+   0,
+   0,
+   0
+  ],
+  "Anchor M3.003": [
+   0,
+   0,
+   0
+  ],
+  "Spring anchor.003": [
+   0,
+   0,
+   0
+  ],
+  "Stop M3.003": [
+   0,
+   0,
+   0
+  ],
+  "Hook bearing.003": [
+   0,
+   0,
+   0
+  ],
+  "Extension spring": [
+   0,
+   0,
+   0
+  ],
+  "Extension spring.001": [
+   0,
+   0,
+   0
+  ]
+ },
+ "crossings": []
+}

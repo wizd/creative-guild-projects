@@ -1,0 +1,82 @@
+{
+  "tablet_130": {
+    "pairs": 8849,
+    "crossings": []
+  },
+  "tablet_174": {
+    "pairs": 8849,
+    "crossings": []
+  },
+  "tablet_230": {
+    "pairs": 8849,
+    "crossings": []
+  },
+  "pitch_-12": {
+    "pairs": 3640,
+    "crossings": []
+  },
+  "pitch_12": {
+    "pairs": 3640,
+    "crossings": []
+  },
+  "lift_45": {
+    "pairs": 8080,
+    "crossings": []
+  },
+  "lift_55": {
+    "pairs": 8080,
+    "crossings": []
+  },
+  "lift_70": {
+    "pairs": 8080,
+    "crossings": []
+  },
+  "roll_0": {
+    "pairs": 3168,
+    "crossings": []
+  },
+  "roll_30": {
+    "pairs": 3168,
+    "crossings": []
+  },
+  "roll_60": {
+    "pairs": 3168,
+    "crossings": []
+  },
+  "roll_90": {
+    "pairs": 3168,
+    "crossings": []
+  },
+  "roll_120": {
+    "pairs": 3168,
+    "crossings": []
+  },
+  "roll_150": {
+    "pairs": 3168,
+    "crossings": []
+  },
+  "roll_180": {
+    "pairs": 3168,
+    "crossings": []
+  },
+  "roll_210": {
+    "pairs": 3168,
+    "crossings": []
+  },
+  "roll_240": {
+    "pairs": 3168,
+    "crossings": []
+  },
+  "roll_270": {
+    "pairs": 3168,
+    "crossings": []
+  },
+  "roll_300": {
+    "pairs": 3168,
+    "crossings": []
+  },
+  "roll_330": {
+    "pairs": 3168,
+    "crossings": []
+  }
+}

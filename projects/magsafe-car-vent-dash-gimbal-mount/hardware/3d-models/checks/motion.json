@@ -1,0 +1,224 @@
+{
+  "units": "mm",
+  "motion": {
+    "screw_dial": {
+      "count": 49,
+      "minimum_mm": 0.24060564428675343,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": 0.0
+    },
+    "screw_yoke": {
+      "count": 49,
+      "minimum_mm": 0.27796328485407273,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": 1.25
+    },
+    "screw_guide": {
+      "count": 49,
+      "minimum_mm": 0.2799999713897705,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": 12.0
+    },
+    "wheel_yoke": {
+      "count": 49,
+      "minimum_mm": 0.3400001525878906,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": 12.0
+    },
+    "wheel_guide": {
+      "count": 49,
+      "minimum_mm": 0.5400009155273438,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": 12.0
+    },
+    "collar_thread": {
+      "count": 50,
+      "minimum_mm": 0.21000006198883048,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": -0.6
+    },
+    "collar_vent": {
+      "count": 50,
+      "minimum_mm": 0.6,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": 9.2
+    },
+    "collar_dash": {
+      "count": 50,
+      "minimum_mm": 0.6,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": 9.2
+    },
+    "dial_side_entry": {
+      "count": 13,
+      "minimum_mm": 0.3400001525878906,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": 1.0
+    },
+    "nut_over_ball": {
+      "count": 13,
+      "minimum_mm": 0.3492640584055234,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": 0.41666666666666663
+    },
+    "guide_entry": {
+      "count": 13,
+      "minimum_mm": 0.2799999713897705,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": 1.0
+    },
+    "vent_head_tilt": {
+      "count": 25,
+      "minimum_mm": 0.20006330861664168,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": [
+        20,
+        180
+      ]
+    },
+    "vent_collar_tilt": {
+      "count": 25,
+      "minimum_mm": 0.6,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": [
+        20,
+        315
+      ]
+    },
+    "vent_shoe_tilt": {
+      "count": 25,
+      "minimum_mm": 0.6,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": [
+        20,
+        315
+      ]
+    },
+    "dash_head_tilt": {
+      "count": 25,
+      "minimum_mm": 0.20006330861664168,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": [
+        20,
+        180
+      ]
+    },
+    "dash_collar_tilt": {
+      "count": 25,
+      "minimum_mm": 0.6,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": [
+        20,
+        315
+      ]
+    },
+    "dash_shoe_tilt": {
+      "count": 25,
+      "minimum_mm": 0.6,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": [
+        20,
+        315
+      ]
+    },
+    "phone_face": {
+      "count": 1,
+      "minimum_mm": 0.14999999999999858,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": 0
+    },
+    "phone_saddle": {
+      "count": 1,
+      "minimum_mm": 0.20000000000000284,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": 0
+    },
+    "leaf_hook": {
+      "count": 3,
+      "minimum_mm": 0.19999995231628365,
+      "search_cap": 0.6,
+      "common_volume_max_mm3": 0,
+      "closest_pose": 12.0
+    }
+  },
+  "solids": {
+    "01_rotor": {
+      "step_volume_mm3": 30641.401,
+      "stl_volume_mm3": 30637.699,
+      "difference_percent": 0.01208
+    },
+    "02_saddle": {
+      "step_volume_mm3": 6053.601,
+      "stl_volume_mm3": 6053.557,
+      "difference_percent": 0.00073
+    },
+    "03_collar": {
+      "step_volume_mm3": 6342.004,
+      "stl_volume_mm3": 6344.635,
+      "difference_percent": 0.04148
+    },
+    "04_yoke": {
+      "step_volume_mm3": 13931.928,
+      "stl_volume_mm3": 13927.279,
+      "difference_percent": 0.03337
+    },
+    "05_dial": {
+      "step_volume_mm3": 4827.838,
+      "stl_volume_mm3": 4828.008,
+      "difference_percent": 0.00353
+    },
+    "06_hook": {
+      "step_volume_mm3": 2936.432,
+      "stl_volume_mm3": 2936.07,
+      "difference_percent": 0.01231
+    },
+    "07_wings": {
+      "step_volume_mm3": 10325.197,
+      "stl_volume_mm3": 10325.199,
+      "difference_percent": 3e-05
+    },
+    "08_plinth": {
+      "step_volume_mm3": 30513.208,
+      "stl_volume_mm3": 30580.257,
+      "difference_percent": 0.21974
+    }
+  },
+  "plate_bounds": [
+    [
+      24.631,
+      43.95,
+      0.0
+    ],
+    [
+      231.369,
+      212.05,
+      75.42
+    ]
+  ],
+  "plate_size": [
+    206.739,
+    168.1,
+    75.42
+  ],
+  "sample_pairs": 589,
+  "passed": true
+}

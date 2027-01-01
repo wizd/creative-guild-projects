@@ -1,0 +1,90 @@
+﻿name,collection,plate,X_mm,Y_mm,Z_mm,triangles,material,volume_cm3
+A01_Chassis,01    /    Chassis,01,218.0,22.0,151.0,11416,Obsidian | PA satin,197.8895
+Anchor.M5.L.12,02    /    Grip L,-,7.16,7.97,7.16,1536,Brass,0.1597
+Anchor.M5.L.133,02    /    Grip L,-,7.16,7.97,7.16,1536,Brass,0.1597
+Anchor.M5.R.12,02    /    Grip R,-,7.16,7.97,7.16,1536,Brass,0.1597
+Anchor.M5.R.133,02    /    Grip R,-,7.16,7.97,7.16,1536,Brass,0.1597
+B01_Palm_L,02    /    Grip L,02,84.5,37.018,150.95,22282,Obsidian | PA satin/Elastomer | graphite/Safety orange,151.9612
+C01_Palm_R,02    /    Grip R,02,84.5,37.018,150.95,22304,Obsidian | PA satin/Elastomer | graphite/Safety orange,151.9821
+Cam dial.0,05    /    Optics,-,13.366,6.0,13.366,2556,Gunmetal,0.7798
+Cam dial.1,05    /    Optics,-,13.366,6.0,13.366,2556,Tangerine | anodized,0.7798
+Cam dial.2,05    /    Optics,-,13.366,6.0,13.366,2556,Tangerine | anodized,0.7798
+Cell | M52 x 0.75,05    /    Optics,-,54.0,7.0,54.0,4608,Gunmetal,1.4436
+Cell | witness,05    /    Optics,-,57.0,0.75,57.0,4608,Tangerine | anodized,0.3481
+Coating.0.0,08    /    DEMO    •    phone and SSD,-,11.661,0.13,11.661,1024,Optics | cyan,0.0037
+Coating.0.1,08    /    DEMO    •    phone and SSD,-,9.971,0.13,9.971,1024,Carbon | smooth,0.0036
+Coating.0.2,08    /    DEMO    •    phone and SSD,-,7.943,0.13,7.943,1024,Iris | violet,0.0026
+Coating.0.3,08    /    DEMO    •    phone and SSD,-,6.084,0.13,6.084,1024,Optics | cyan,0.0013
+Coating.1.0,08    /    DEMO    •    phone and SSD,-,9.991,0.13,9.991,1024,Optics | cyan,0.0027
+Coating.1.1,08    /    DEMO    •    phone and SSD,-,8.543,0.13,8.543,1024,Carbon | smooth,0.0027
+Coating.1.2,08    /    DEMO    •    phone and SSD,-,6.806,0.13,6.806,1024,Iris | violet,0.0019
+Coating.1.3,08    /    DEMO    •    phone and SSD,-,5.213,0.13,5.213,1024,Optics | cyan,0.0009
+Coating.2.0,08    /    DEMO    •    phone and SSD,-,9.991,0.13,9.991,1024,Optics | cyan,0.0027
+Coating.2.1,08    /    DEMO    •    phone and SSD,-,8.543,0.13,8.543,1024,Carbon | smooth,0.0027
+Coating.2.2,08    /    DEMO    •    phone and SSD,-,6.806,0.13,6.806,1024,Iris | violet,0.0019
+Coating.2.3,08    /    DEMO    •    phone and SSD,-,5.213,0.13,5.213,1024,Optics | cyan,0.0009
+D01_Saddle,03    /    Focus clamp,03,46.0,20.0,12.0,832,Obsidian | PA satin,7.4259
+Dial apron,03    /    Focus clamp,-,18.8,18.8,1.8,764,Gunmetal,0.4947
+Dial crown,03    /    Focus clamp,-,17.6,17.6,0.6,764,Carbon | smooth,0.1438
+Dial | M6,03    /    Focus clamp,-,22.459,22.459,8.2,4604,Tangerine | anodized,3.1102
+Display | standby,08    /    DEMO    •    phone and SSD,-,149.5,0.17,71.5,572,Optics | sapphire,1.8064
+E01_Pressure,03    /    Focus clamp,03,46.0,20.0,12.0,1026,Obsidian | PA satin,7.831
+F01_Optical_carriage,05    /    Optics,03,75.5,8.0,63.0,3784,Obsidian | PA satin,11.6179
+Fork lock.L.12,02    /    Grip L,-,17.686,6.0,17.686,3868,Tangerine | anodized/Carbon | smooth,1.284
+Fork lock.L.133,02    /    Grip L,-,17.686,6.0,17.686,3868,Tangerine | anodized/Carbon | smooth,1.284
+Fork lock.R.12,02    /    Grip R,-,17.686,6.0,17.686,3868,Tangerine | anodized/Carbon | smooth,1.284
+Fork lock.R.133,02    /    Grip R,-,17.686,6.0,17.686,3868,Tangerine | anodized/Carbon | smooth,1.284
+G01_Media_cradle,06    /    Media sled,03,82.0,27.0,76.0,1482,Obsidian | PA satin,38.601
+Guide.-1,03    /    Focus clamp,-,4.0,4.0,55.0,764,Nickel,0.6889
+Guide.1,03    /    Focus clamp,-,4.0,4.0,55.0,764,Nickel,0.6889
+Hook and loop | 20,06    /    Media sled,-,70.0,23.8,20.0,1152,Woven band,4.8597
+Lead thread | display,03    /    Focus clamp,-,5.97,5.97,54.955,14084,Nickel,0.154
+Lead.M6x55,03    /    Focus clamp,-,5.322,5.322,55.0,764,Gunmetal,1.2198
+Lens glass.0,08    /    DEMO    •    phone and SSD,-,14.86,0.3,14.86,1276,Optics | sapphire,0.0517
+Lens glass.1,08    /    DEMO    •    phone and SSD,-,12.44,0.3,12.44,1276,Optics | sapphire,0.0362
+Lens glass.2,08    /    DEMO    •    phone and SSD,-,12.44,0.3,12.44,1276,Optics | sapphire,0.0362
+Lens rim.0,08    /    DEMO    •    phone and SSD,-,16.26,0.5,16.26,2560,Nickel,0.0158
+Lens rim.1,08    /    DEMO    •    phone and SSD,-,13.84,0.5,13.84,2560,Nickel,0.0133
+Lens rim.2,08    /    DEMO    •    phone and SSD,-,13.84,0.5,13.84,2560,Nickel,0.0133
+Loop return,06    /    Media sled,-,38.0,1.4,20.0,572,Elastomer | graphite,1.0545
+M4 receiver.0,05    /    Optics,-,5.56,6.0,5.56,1536,Brass,0.0691
+M4 receiver.1,05    /    Optics,-,5.56,6.0,5.56,1536,Brass,0.0691
+M4 receiver.2,05    /    Optics,-,5.56,6.0,5.56,1536,Brass,0.0691
+M4 stem.0,05    /    Optics,-,3.96,14.0,3.96,764,Nickel,0.1719
+M4 stem.1,05    /    Optics,-,3.96,12.0,3.96,764,Nickel,0.1473
+M4 stem.2,05    /    Optics,-,3.96,12.0,3.96,764,Nickel,0.1473
+M6 bush,03    /    Focus clamp,-,8.04,8.04,9.0,3072,Brass,0.1931
+Media | blank,08    /    DEMO    •    phone and SSD,-,54.0,13.2,70.0,572,Gunmetal/Titanium | Arctic,49.4206
+Ocular.0,08    /    DEMO    •    phone and SSD,-,16.9,3.2,16.9,1276,Gunmetal,0.7108
+Ocular.1,08    /    DEMO    •    phone and SSD,-,14.48,3.2,14.48,1276,Gunmetal,0.521
+Ocular.2,08    /    DEMO    •    phone and SSD,-,14.48,3.2,14.48,1276,Gunmetal,0.521
+Phone | bezel,08    /    DEMO    •    phone and SSD,-,153.2,0.5,75.2,572,Carbon | smooth,5.7141
+Phone | flash,08    /    DEMO    •    phone and SSD,-,6.4,0.65,6.4,764,Porcelain | ink,0.02
+Phone | radiused hull,08    /    DEMO    •    phone and SSD,-,156.0,9.95,78.0,1436,Titanium | Arctic,119.4752
+Phone | range,08    /    DEMO    •    phone and SSD,-,4.7,0.65,4.7,764,Carbon | smooth,0.0108
+Pupil.0,08    /    DEMO    •    phone and SSD,-,4.901,0.15,4.901,764,Pupil,0.0028
+Pupil.1,08    /    DEMO    •    phone and SSD,-,4.199,0.15,4.199,764,Pupil,0.0021
+Pupil.2,08    /    DEMO    •    phone and SSD,-,4.199,0.15,4.199,764,Pupil,0.0021
+Saddle threadformer.-1,03    /    Focus clamp,-,5.9,5.9,18.8,1820,Gunmetal,0.1438
+Saddle threadformer.1,03    /    Focus clamp,-,5.9,5.9,18.8,1820,Gunmetal,0.1438
+Shaft.M5.L.12,02    /    Grip L,-,4.96,16.0,4.96,764,Nickel,0.3082
+Shaft.M5.L.133,02    /    Grip L,-,4.96,16.0,4.96,764,Nickel,0.3082
+Shaft.M5.R.12,02    /    Grip R,-,4.96,16.0,4.96,764,Nickel,0.3082
+Shaft.M5.R.133,02    /    Grip R,-,4.96,16.0,4.96,764,Nickel,0.3082
+Shim.L.12,02    /    Grip L,-,15.2,1.0,15.2,3072,Gunmetal,0.1557
+Shim.L.133,02    /    Grip L,-,15.2,1.0,15.2,3072,Gunmetal,0.1557
+Shim.R.12,02    /    Grip R,-,15.2,1.0,15.2,3072,Gunmetal,0.1557
+Shim.R.133,02    /    Grip R,-,15.2,1.0,15.2,3072,Gunmetal,0.1557
+T01_Lower,03    /    Focus clamp,04,42.0,11.8,2.0,572,Safety orange,0.9835
+T02_Upper,03    /    Focus clamp,04,42.0,11.8,2.0,572,Safety orange,0.9835
+Thread land 0,05    /    Optics,-,51.5,0.31,51.5,2304,Nickel,0.0088
+Thread land 1,05    /    Optics,-,51.5,0.31,51.5,2304,Nickel,0.0088
+Thread land 2,05    /    Optics,-,51.5,0.31,51.5,2304,Nickel,0.0088
+Thread land 3,05    /    Optics,-,51.5,0.31,51.5,2304,Nickel,0.0088
+UNC.bottom.0,04    /    Sockets,-,9.56,9.56,10.0,3072,Brass,0.4021
+UNC.bottom.55,04    /    Sockets,-,9.56,9.56,10.0,3072,Brass,0.4021
+UNC.side.-1,04    /    Sockets,-,10.0,9.56,9.56,3072,Brass,0.4024
+UNC.side.1,04    /    Sockets,-,10.0,9.56,9.56,3072,Brass,0.4024
+Washer.0,05    /    Optics,-,12.4,0.6,12.4,2048,Nickel,0.0628
+Washer.1,05    /    Optics,-,12.4,0.6,12.4,2048,Nickel,0.0628
+Washer.2,05    /    Optics,-,12.4,0.6,12.4,2048,Nickel,0.0628

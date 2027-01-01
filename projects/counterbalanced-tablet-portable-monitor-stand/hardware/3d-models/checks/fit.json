@@ -1,0 +1,613 @@
+{
+  "ok": true,
+  "checked": 217,
+  "issues": [],
+  "links": [
+    {
+      "ok": true,
+      "overlap": 0.206,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "P02_Ballast_frame",
+      "b": "P01_Hatch"
+    },
+    {
+      "ok": true,
+      "overlap": 0.2048,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "P03_Fan_deck",
+      "b": "P02_Ballast_frame"
+    },
+    {
+      "ok": true,
+      "overlap": 0.007,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Case tie M4",
+      "b": "P03_Fan_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.007,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Case tie M4.001",
+      "b": "P03_Fan_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.007,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Case tie M4.002",
+      "b": "P03_Fan_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.007,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Case tie M4.003",
+      "b": "P03_Fan_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.007,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Case tie M4.004",
+      "b": "P03_Fan_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.007,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Case tie M4.005",
+      "b": "P03_Fan_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.12,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "P01_Hatch",
+      "b": "S235 \u2022 2.155 kg"
+    },
+    {
+      "ok": true,
+      "overlap": 0.034,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "Acrylic bond",
+      "b": "P04_Dual_saddle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.093,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "P05_Pedestal",
+      "b": "P03_Fan_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Deck bolt M5",
+      "b": "P05_Pedestal"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Deck bolt M5.001",
+      "b": "P05_Pedestal"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Deck bolt M5.002",
+      "b": "P05_Pedestal"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Deck bolt M5.003",
+      "b": "P05_Pedestal"
+    },
+    {
+      "ok": true,
+      "overlap": 0.028,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "Acetal thrust",
+      "b": "P09_Pitch_fork"
+    },
+    {
+      "ok": true,
+      "overlap": 0.028,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "P10_Index_90",
+      "b": "Acetal thrust"
+    },
+    {
+      "ok": true,
+      "overlap": 0.011,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "Roll axle",
+      "b": "P10_Index_90"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "Roll axle",
+      "b": "P09_Pitch_fork"
+    },
+    {
+      "ok": true,
+      "overlap": 0.036,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "A friction",
+      "b": "P05_Pedestal"
+    },
+    {
+      "ok": true,
+      "overlap": 0.036,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "A friction",
+      "b": "P07_Link_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.036,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "A friction.001",
+      "b": "P05_Pedestal"
+    },
+    {
+      "ok": true,
+      "overlap": 0.036,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "A friction.001",
+      "b": "P07_Link_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "A \u2022 axle M6",
+      "b": "P05_Pedestal"
+    },
+    {
+      "ok": true,
+      "overlap": 0.011,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "A \u2022 axle M6",
+      "b": "P07_Link_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.011,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "A \u2022 axle M6",
+      "b": "P07_Link_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.044,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "P11_Saw_24_A",
+      "b": "P12_Return_knob_A"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "B friction",
+      "b": "P05_Pedestal"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "B friction",
+      "b": "P08_Link_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "B friction.001",
+      "b": "P05_Pedestal"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "B friction.001",
+      "b": "P08_Link_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "B \u2022 axle M6",
+      "b": "P05_Pedestal"
+    },
+    {
+      "ok": true,
+      "overlap": 0.011,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "B \u2022 axle M6",
+      "b": "P08_Link_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.011,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "B \u2022 axle M6",
+      "b": "P08_Link_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "C friction",
+      "b": "P06_Delta"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "C friction",
+      "b": "P07_Link_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "C friction.001",
+      "b": "P06_Delta"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "C friction.001",
+      "b": "P07_Link_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "C \u2022 axle M6",
+      "b": "P06_Delta"
+    },
+    {
+      "ok": true,
+      "overlap": 0.011,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "C \u2022 axle M6",
+      "b": "P07_Link_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.011,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "C \u2022 axle M6",
+      "b": "P07_Link_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "D friction",
+      "b": "P06_Delta"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "D friction",
+      "b": "P08_Link_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "D friction.001",
+      "b": "P06_Delta"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "D friction.001",
+      "b": "P08_Link_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "D \u2022 axle M6",
+      "b": "P06_Delta"
+    },
+    {
+      "ok": true,
+      "overlap": 0.011,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "D \u2022 axle M6",
+      "b": "P08_Link_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.011,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "D \u2022 axle M6",
+      "b": "P08_Link_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.036,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "E friction",
+      "b": "P06_Delta"
+    },
+    {
+      "ok": true,
+      "overlap": 0.036,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "E friction",
+      "b": "P09_Pitch_fork"
+    },
+    {
+      "ok": true,
+      "overlap": 0.036,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "E friction.001",
+      "b": "P06_Delta"
+    },
+    {
+      "ok": true,
+      "overlap": 0.036,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "E friction.001",
+      "b": "P09_Pitch_fork"
+    },
+    {
+      "ok": true,
+      "overlap": 0.03,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "E \u2022 axle M6",
+      "b": "P06_Delta"
+    },
+    {
+      "ok": true,
+      "overlap": 0.055,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "E \u2022 axle M6",
+      "b": "P09_Pitch_fork"
+    },
+    {
+      "ok": true,
+      "overlap": 0.055,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "E \u2022 axle M6",
+      "b": "P09_Pitch_fork"
+    },
+    {
+      "ok": true,
+      "overlap": 0.044,
+      "min_overlap": 0.004998000000000001,
+      "axis": "x",
+      "a": "P11_Saw_24_E",
+      "b": "P12_Return_knob_E"
+    },
+    {
+      "ok": true,
+      "overlap": 0.066,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "P13_VESA75",
+      "b": "P10_Index_90"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0146,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Isolation \u2022 75",
+      "b": "P13_VESA75"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0146,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Isolation \u2022 75.001",
+      "b": "P13_VESA75"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0146,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Isolation \u2022 75.002",
+      "b": "P13_VESA75"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0146,
+      "min_overlap": 0.004998000000000001,
+      "axis": "z",
+      "a": "Isolation \u2022 75.003",
+      "b": "P13_VESA75"
+    },
+    {
+      "ok": true,
+      "overlap": 0.078,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "P15_S_jaw",
+      "b": "P14_Carrier"
+    },
+    {
+      "ok": true,
+      "overlap": 0.078,
+      "min_overlap": 0.004998000000000001,
+      "axis": "y",
+      "a": "P15_N_jaw",
+      "b": "P14_Carrier"
+    }
+  ],
+  "limits": [
+    {
+      "name": "P03_Fan_deck",
+      "x": [
+        -0.09540000557899475,
+        0.11340001225471497
+      ],
+      "y": [
+        -0.10240000486373901,
+        0.10240000486373901
+      ],
+      "z": [
+        0.030000001192092896,
+        0.04000000283122063
+      ],
+      "size": [
+        0.20880001783370972,
+        0.20480000972747803,
+        0.010000001639127731
+      ]
+    },
+    {
+      "name": "P02_Ballast_frame",
+      "x": [
+        -0.09600000083446503,
+        0.11400000751018524
+      ],
+      "y": [
+        -0.10300000756978989,
+        0.10300000756978989
+      ],
+      "z": [
+        0.006000000052154064,
+        0.030000001192092896
+      ],
+      "size": [
+        0.21000000834465027,
+        0.20600001513957977,
+        0.02400000113993883
+      ]
+    },
+    {
+      "name": "P13_VESA75",
+      "x": [
+        0.16200000047683716,
+        0.17000000178813934
+      ],
+      "y": [
+        -0.047699928283691406,
+        0.047699928283691406
+      ],
+      "z": [
+        0.2163000851869583,
+        0.31169992685317993
+      ],
+      "size": [
+        0.008000001311302185,
+        0.09539985656738281,
+        0.09539984166622162
+      ]
+    },
+    {
+      "name": "P10_Index_90",
+      "x": [
+        0.15000000596046448,
+        0.16200000047683716
+      ],
+      "y": [
+        -0.032999999821186066,
+        0.032999999821186066
+      ],
+      "z": [
+        0.23100000619888306,
+        0.2970000207424164
+      ],
+      "size": [
+        0.01199999451637268,
+        0.06599999964237213,
+        0.06600001454353333
+      ]
+    },
+    {
+      "name": "P14_Carrier",
+      "x": [
+        -0.018000002950429916,
+        0.05000000074505806
+      ],
+      "y": [
+        0.1720000058412552,
+        0.2900000214576721
+      ],
+      "z": [
+        0.0,
+        0.00800000037997961
+      ],
+      "size": [
+        0.06800000369548798,
+        0.11800001561641693,
+        0.00800000037997961
+      ]
+    }
+  ]
+}

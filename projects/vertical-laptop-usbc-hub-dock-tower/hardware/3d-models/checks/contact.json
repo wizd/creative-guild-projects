@@ -1,0 +1,441 @@
+[
+  [
+    {
+      "ok": true,
+      "overlap": 0.032,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "A1_Ballast_tub",
+      "b": "Steel_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.012,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "A1_Ballast_tub",
+      "b": "Foot_L-1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.012,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "A1_Ballast_tub",
+      "b": "Foot_L1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.032,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "A1_Ballast_tub",
+      "b": "Steel_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.012,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "A1_Ballast_tub",
+      "b": "Foot_R-1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.012,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "A1_Ballast_tub",
+      "b": "Foot_R1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.186,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "A2_Track_deck",
+      "b": "A1_Ballast_tub"
+    },
+    {
+      "ok": true,
+      "overlap": 0.1476,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "A1_Ballast_tub",
+      "b": "B1_Incline_20"
+    },
+    {
+      "ok": true,
+      "overlap": 0.02936,
+      "min_overlap": 0.005,
+      "axis": "y",
+      "a": "T1_Hub_grip_L",
+      "b": "B1_Incline_20"
+    },
+    {
+      "ok": true,
+      "overlap": 0.02936,
+      "min_overlap": 0.005,
+      "axis": "y",
+      "a": "T1_Hub_grip_R",
+      "b": "B1_Incline_20"
+    },
+    {
+      "ok": true,
+      "overlap": 0.014,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "T2_Floor_LA",
+      "b": "A2_Track_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.014,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "T2_Floor_RA",
+      "b": "A2_Track_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.014,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "T2_Floor_LB",
+      "b": "A2_Track_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.014,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "T2_Floor_RB",
+      "b": "A2_Track_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0057,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "C1_Insert_L",
+      "b": "C1_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0057,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "C1_M4_L",
+      "b": "C1_Insert_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01244,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "C1_Dial_L",
+      "b": "C1_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.00398,
+      "min_overlap": 0.003,
+      "axis": "x",
+      "a": "C1_M4_L",
+      "b": "C1_Dial_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.00756,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "C1_Cap_L",
+      "b": "C1_Dial_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0042,
+      "min_overlap": 0.004,
+      "axis": "x",
+      "a": "C1_Cap_L",
+      "b": "C1_Index_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0057,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "C1_Insert_R",
+      "b": "C1_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0057,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "C1_M4_R",
+      "b": "C1_Insert_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01244,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "C1_Dial_R",
+      "b": "C1_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.00398,
+      "min_overlap": 0.003,
+      "axis": "x",
+      "a": "C1_M4_R",
+      "b": "C1_Dial_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.00756,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "C1_Cap_R",
+      "b": "C1_Dial_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0042,
+      "min_overlap": 0.004,
+      "axis": "x",
+      "a": "C1_Cap_R",
+      "b": "C1_Index_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.176,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "C1_Blade",
+      "b": "A2_Track_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.031,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "T3_C1Lb",
+      "b": "C1_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.031,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "T3_C1Rb",
+      "b": "C1_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.148,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "C2_Blade",
+      "b": "A2_Track_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.044,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "T3_C2La",
+      "b": "C2_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.044,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "T3_C2Ra",
+      "b": "C2_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.044,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "T3_C2Lb",
+      "b": "C2_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.044,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "T3_C2Rb",
+      "b": "C2_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0057,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "C3_Insert_L",
+      "b": "C3_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0057,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "C3_M4_L",
+      "b": "C3_Insert_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01244,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "C3_Dial_L",
+      "b": "C3_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.00398,
+      "min_overlap": 0.003,
+      "axis": "x",
+      "a": "C3_M4_L",
+      "b": "C3_Dial_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.00756,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "C3_Cap_L",
+      "b": "C3_Dial_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0042,
+      "min_overlap": 0.004,
+      "axis": "x",
+      "a": "C3_Cap_L",
+      "b": "C3_Index_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0057,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "C3_Insert_R",
+      "b": "C3_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0057,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "C3_M4_R",
+      "b": "C3_Insert_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01244,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "C3_Dial_R",
+      "b": "C3_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.00398,
+      "min_overlap": 0.003,
+      "axis": "x",
+      "a": "C3_M4_R",
+      "b": "C3_Dial_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.00756,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "C3_Cap_R",
+      "b": "C3_Dial_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0042,
+      "min_overlap": 0.004,
+      "axis": "x",
+      "a": "C3_Cap_R",
+      "b": "C3_Index_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.176,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "C3_Blade",
+      "b": "A2_Track_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.051,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "T3_C3La",
+      "b": "C3_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.051,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "T3_C3Ra",
+      "b": "C3_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "Magnet_43",
+      "b": "B2_Pen_saddle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.006,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "Magnet_69",
+      "b": "B2_Pen_saddle"
+    },
+    {
+      "ok": true,
+      "overlap": 0.052,
+      "min_overlap": 0.005,
+      "axis": "z",
+      "a": "B2_Pen_saddle",
+      "b": "C2_Blade"
+    },
+    {
+      "ok": true,
+      "overlap": 0.012,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "B2_Pen_saddle",
+      "b": "A2_Track_deck"
+    },
+    {
+      "ok": true,
+      "overlap": 0.13,
+      "min_overlap": 0.005,
+      "axis": "x",
+      "a": "Reference_hub",
+      "b": "B1_Incline_20"
+    }
+  ],
+  {
+    "ok": true,
+    "checked": 72,
+    "issues": []
+  }
+]

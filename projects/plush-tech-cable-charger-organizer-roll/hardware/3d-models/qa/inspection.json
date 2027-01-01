@@ -1,0 +1,102 @@
+{
+  "cut_count": 12,
+  "min_gap": 6.0,
+  "svg_dxf_max_coord_delta": 0.0,
+  "plt_dxf_max_coord_delta": 0.0119,
+  "material_files": {
+    "DWR": {
+      "count": 2,
+      "width_height_with_margin_mm": [
+        639.0,
+        220.0
+      ]
+    },
+    "ESD": {
+      "count": 3,
+      "width_height_with_margin_mm": [
+        742.0,
+        220.0
+      ]
+    },
+    "PAD": {
+      "count": 1,
+      "width_height_with_margin_mm": [
+        330.0,
+        220.0
+      ]
+    },
+    "SOFT": {
+      "count": 4,
+      "width_height_with_margin_mm": [
+        789.82,
+        165.0
+      ]
+    },
+    "NET": {
+      "count": 1,
+      "width_height_with_margin_mm": [
+        108.0,
+        88.0
+      ]
+    },
+    "STAY": {
+      "count": 1,
+      "width_height_with_margin_mm": [
+        66.0,
+        50.0
+      ]
+    }
+  },
+  "max_pair_delta": 0.0,
+  "min_flat_width": 22,
+  "page_mm": [
+    210,
+    297
+  ],
+  "rulers_mm": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+  ],
+  "glb_meshes": 203,
+  "shell_open_xyz": [
+    320.0,
+    5.6,
+    210.0
+  ],
+  "roll_textile": {
+    "local_xyz_mm": [
+      88.052,
+      90.648,
+      210.084
+    ],
+    "twice_max_radius": 94.741
+  },
+  "roll_all": {
+    "local_xyz_mm": [
+      89.328,
+      93.097,
+      210.084
+    ],
+    "twice_max_radius": 94.741
+  },
+  "coupon_W_D_H_mm": [
+    319.9847,
+    9.0437,
+    209.9924
+  ],
+  "coupon_pct": [
+    -0.005,
+    50.728,
+    -0.004
+  ],
+  "cover_pixels": [
+    2048,
+    1536
+  ]
+}
