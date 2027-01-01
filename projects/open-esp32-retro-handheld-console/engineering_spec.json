@@ -1,0 +1,1265 @@
+{
+  "slug": "open-esp32-retro-handheld-console",
+  "scene_previews": [
+    {
+      "url": "docs/scenes/scene_01_desk_hero.png",
+      "title_zh": "桌面创作与暖侧逆光主视觉（数字渲染预览）",
+      "title_en": "Warm Side-Lit Desk Hero Scene (Digital Render Preview)",
+      "caption_zh": "PocketBit Retro 74×108×20 mm（R8 外角）竖版掌机置于实木桌面、机械键盘与笔记本旁，清晰呈现暖灰细砂 PETG 前壳、深墨屏框与 12°/14° 倾斜按键人体工学布局；2.8\" IPS 亮屏画面为原创像素射击展示图，非实机固件截屏。",
+      "caption_en": "PocketBit Retro (74×108×20 mm, R8 corners) staged on a wood desk beside a mechanical keyboard and laptop in warm side-backlighting, showing the matte warm-gray PETG front shell, dark bezel, and angled 12°/14° controls. Displayed pixel shooter artwork is a render preview, not live firmware output.",
+      "resolution": "2400×1350"
+    },
+    {
+      "url": "docs/scenes/scene_02_handheld_commute.png",
+      "title_zh": "咖啡馆休憩随身尺度参考场景（无人物手持）",
+      "title_en": "Cafe Intermission Pocket-Scale Scene (No-Hands Reference)",
+      "caption_zh": "置于咖啡馆桌面，以标准随身交通卡与陶瓷杯碟作真实口袋尺寸比例参照，凸显便携竖版握持形态与双色键帽触感；当前工程处于硬件 HOLD，本图为数字外观预览。",
+      "caption_en": "PocketBit Retro arranged on a cafe table with a transit card and ceramic cup/saucer for real pocket-scale reference, highlighting front button textures and pocketable proportions. Digital visual preview only; hardware remains on HOLD.",
+      "resolution": "2400×1350"
+    },
+    {
+      "url": "docs/scenes/scene_03_workbench_open_source.png",
+      "title_zh": "开源硬件防静电工作台与主板示意并排场景",
+      "title_en": "Open-Source ESD Workbench & Mainboard Reference Scene",
+      "caption_zh": "整机与青绿阻焊 4 层 66×98×1.20 mm 主板示意并排展示于 ESD 工作垫，搭配 USB-C 线、M2×12 螺钉及 PH1 螺丝刀表现刷机准备状态（未接电；芯片与走线为展示重建层，投板前须先解除 E1–E3 与 M1–M5 HOLD）。",
+      "caption_en": "Assembled console placed alongside the 4-layer 66×98×1.20 mm teal-mask mainboard visualization on an ESD mat with USB-C cable, M2×12 screws, and PH1 driver in an unpowered pre-flash state. PCB layer is a visual reference; E1–E3 and M1–M5 HOLD blockers must be resolved before fabrication.",
+      "resolution": "2400×1350"
+    }
+  ],
+  "pcb": {
+    "eda_tool": "KiCad 8 · P2 Rev A (HOLD · 禁止投板/上电)",
+    "fab_ready": false,
+    "revision": "P2 Rev A (HOLD)",
+    "board_size_mm": "66.0 × 98.0 mm (R3, 6×Ø2.30 NPTH)",
+    "layers": 4,
+    "thickness_mm": "1.20 mm",
+    "copper_oz": "1 oz",
+    "surface_finish": "ENIG (待修版签核)",
+    "summary_zh": "【工程 HOLD · 禁止使用当前版投板、接真电芯或上电】本页图册与数据仅用于断电结构试配（绝缘假板 + 绝缘假芯）与工程评审。静态解析上游 P2 板文件（commit eed1012）验出以下硬阻断项：① E1 天线禁区冲突：U1（ESP32-S3-WROOM-1-N16R8）14–19 号焊盘中心（USB_DP / PWR_SENSE / LCD_CS / LCD_MOSI / LCD_SCLK / LCD_DC）共 6 处落入四层 ESP32_ANTENNA_KEEPOUT 禁区（X 10.50–18.00, Y 25.50–44.50 mm）；② E2 未完成布线与精简封装：74 个具名网络仅 26 网含显式走线（39 段 / 24 过孔），USB_DP/USB_DN/SD_CLK 等关键高速网缺失显式走线，且 U1(32 盘)/J_USB(8 盘)/J_SD(7 盘) 须补全原厂封装焊盘与屏蔽脚并完成原生 ERC/DRC 签核；③ E3 电源与串口审校：J_BAT 2P 未体现独立 NTC 温感针，R_TX/R_RX 各以 100 Ω 接地可能重载串口；④ M2 声腔净空冲突：J_SPK 与喇叭密封区同心（21.6, −43.1 mm），距 PCB 顶面名义净空仅 1.50 mm。须全部修订并通过原生规则检查与实测复核后方可放行打板与上电。",
+    "summary_en": "[HARD HOLD — DO NOT FABRICATE, CONNECT LIVE LIPO, OR POWER ON] These plates and records are strictly for unpowered mechanical dry-fit (insulated dummy PCB & dummy cell) and design review. Static audit of upstream P2 PCB (commit eed1012) identified critical blockers: (1) E1 RF Keepout Conflict: 6 pad centers of U1 (ESP32-S3-WROOM-1-N16R8, pads 14–19: USB_DP, PWR_SENSE, LCD_CS, LCD_MOSI, LCD_SCLK, LCD_DC) fall inside the 4-layer ESP32_ANTENNA_KEEPOUT zone (X 10.50–18.00, Y 25.50–44.50 mm); (2) E2 Incomplete Routing & Simplified Footprints: only 26 of 74 named nets contain explicit copper tracks (39 segments, 24 vias), leaving USB_DP/USB_DN/SD_CLK unrouted, while U1 (32 pads), J_USB (8 pads), and J_SD (7 pads) require full manufacturer footprints and native ERC/DRC sign-off; (3) E3 Power/IO Audit: 2P J_BAT lacks a dedicated NTC sense pin and R_TX/R_RX pull UART lines to GND via 100 Ω; (4) M2 Speaker Clearance: J_SPK is concentric with the speaker seal zone (21.6, −43.1 mm) with only 1.50 mm nominal Z clearance above PCB top.",
+    "metrics": [
+      {
+        "label_zh": "E1 U1 天线禁区焊盘中心冲突",
+        "label_en": "E1 U1 Pads Inside RF Antenna Keepout",
+        "value": "6 处 (U1.14–19)",
+        "target": "0 处 (原生 DRC 签核)",
+        "status": "hold"
+      },
+      {
+        "label_zh": "E2 显式走线网络覆盖率",
+        "label_en": "E2 Explicitly Routed Net Coverage",
+        "value": "26 / 74 网 (39 段 / 24 过孔)",
+        "target": "74 / 74 (0 未连接)",
+        "status": "hold"
+      },
+      {
+        "label_zh": "M2 扬声器座 J_SPK 距 PCB 名义净空",
+        "label_en": "M2 J_SPK vs Speaker Seal Z Clearance",
+        "value": "1.50 mm (同心 21.6, −43.1)",
+        "target": "满足插合高 + 线根 + 拆卸余量",
+        "status": "hold"
+      },
+      {
+        "label_zh": "M1 2.8\" IPS 下缘与 J_LCD 投影交叠",
+        "label_en": "M1 IPS Bottom vs J_LCD Projection Overlap",
+        "value": "约 0.65 mm (Y −1.85 / −1.20)",
+        "target": "实测剖面无干涉 + FPC 弧度",
+        "status": "hold"
+      },
+      {
+        "label_zh": "M5 内置电池仓垂向名义净余",
+        "label_en": "M5 Battery Bay Nominal Z Margin",
+        "value": "1.20 mm (未扣公差/膨胀)",
+        "target": "保护包最大包络与 EOL 膨胀合规",
+        "status": "hold"
+      },
+      {
+        "label_zh": "机械-电气 XY 坐标基准偏差（6 孔 + 15 键）",
+        "label_en": "Mech-Elec XY Alignment (6 Holes + 15 Keys)",
+        "value": "≤ 0.000014 mm",
+        "target": "文件级基准对齐",
+        "status": "pass"
+      }
+    ]
+  },
+  "assembly_gallery": [
+    {
+      "step": 0,
+      "url": "docs/assembly/assembly_00_exploded_master.png",
+      "title_zh": "00 总装爆炸图与 01–12 部件索引（HOLD 设计评审）",
+      "title_en": "00 Exploded Master & Parts Index 01–12 (HOLD Review)",
+      "caption_zh": "74×108×20 mm（R8 外角）整机 12 组部件前后轴向展开（17 个打印件 + 4 层主板 + 1S 保护电池包），标注 M08 PMMA 阶梯盖片、P2 微动不叠装 07 备选导电胶、12 一体化后壳无独立电池门及上游合并 BOM ¥183.62。",
+      "caption_en": "Axial front-to-rear exploded view of all 12 part groups (74×108×20 mm, R8, 17 printed parts, 4-layer PCB, 1S protected LiPo pack). Notes M08 stepped PMMA lens, tactile-switch build (do not stack optional rubber dome 07), unified rear battery bay (no separate battery door), and ¥183.62 BOM reference.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 1,
+      "url": "docs/assembly/assembly_step_01_front_screen_keys.png",
+      "title_zh": "01 前壳清洁、2.8\" IPS 试放与全套按键定位",
+      "title_en": "01 Front Housing Prep, 2.8\" IPS Dry-Fit & Key Placement",
+      "caption_zh": "前壳内侧视角（左右反向）：净窗 58×44 mm 对准窗心 (0, 21.5)，FPC 向 J_LCD 预留自然弯曲弧；十字键居中对正 3 mm 弹性支点与四向微动，按 B 图核对 12° ABXY 与 14° 功能键帽，单边间隙 0.30 mm；C 图备选导电胶仅作方向参考，P2 微动版禁叠装。",
+      "caption_en": "Inside front-shell view (mirrored left-right): clean 58×44 mm window centered at (0, 21.5) and dry-fit IPS with gentle FPC bend radius; center D-Pad over 3 mm pivot and four tactile switches; place 12° ABXY and 14° function caps (0.30 mm side clearance). Optional silicone pad (View C) is reference-only and must not be stacked onto P2 tactile switches.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 2,
+      "url": "docs/assembly/assembly_step_02_pcb_fpc_speaker.png",
+      "title_zh": "02 主板六孔预对位、18P ZIF 锁扣与声腔净空（HOLD）",
+      "title_en": "02 Mainboard Alignment, 18P ZIF Lock & Speaker Clearance (HOLD)",
+      "caption_zh": "66×98×1.20 mm（R3）假板 F.Cu 朝屏、6×Ø2.30 NPTH 孔自然套准，下沿 3.5 mm / USB-C / microSD 先对窗；先核实 18P 0.5 mm ZIF 实物上/下接后平齐闭锁；8 Ω 1 W 喇叭密封垫对准七条声孔，J_SPK（1=SPK_P, 2=SPK_N 禁接地）距板面仅 1.50 mm 且 U1.14–19 落入天线禁区，暂停投板。",
+      "caption_en": "Dry-fit 66×98×1.20 mm (R3) dummy PCB with F.Cu facing display across 6×Ø2.30 NPTH holes and align bottom audio/USB-C/microSD ports; verify real 18P 0.5 mm ZIF contact orientation before locking FPC; align 8 Ω 1 W speaker gasket to 7 grille slots. HOLD: J_SPK clearance is only 1.50 mm and U1 pads 14–19 violate RF keepout.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 3,
+      "url": "docs/assembly/assembly_step_03_battery_harness.png",
+      "title_zh": "03 绝缘假芯试装、J_BAT 极性核对与仓口走线（HOLD）",
+      "title_en": "03 Dummy Cell Dry-Fit, J_BAT Polarity & Harness Routing (HOLD)",
+      "caption_zh": "内置电池仓净空 53×37 mm（电芯总成含保护板与封边 ≤51.8×35.8×6.0 mm），配 0.30 mm 底胶与 0.30 mm 阻燃麦拉绝缘片，Z 向名义净余 1.20 mm 未扣膨胀量；J_BAT 正面投影 P1=VBAT(红正 X+11)、P2=GND(黑负 X+13)，无独立 NTC 针，未核准前保持断开，仓顶 X=+8–+16 槽出线避开螺柱。",
+      "caption_en": "53×37 mm integrated battery bay (protected pack ≤51.8×35.8×6.0 mm) with 0.30 mm adhesive and 0.30 mm flame-retardant Mylar sheet leaving 1.20 mm nominal Z margin (excluding tolerance/swelling). J_BAT front projection: P1=VBAT (red +, X+11), P2=GND (black −, X+13); lacks dedicated NTC pin — verify polarity by DMM and keep disconnected during HOLD. Route leads through X=+8..+16 notch clear of bosses.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 4,
+      "url": "docs/assembly/assembly_step_04_rear_shell_shoulders.png",
+      "title_zh": "04 肩键背视次序、顶边操作件与六点交叉紧固",
+      "title_en": "04 Rear Shoulder Keys, Top Controls & 6-Point Cross Fastening",
+      "caption_zh": "半透靛蓝后壳内侧装入四枚肩键（背视自左至右 R1 / R2 / L2 / L1，横肋朝外），顶边套合 36 齿 D 轴音量拨轮与电源键帽；先无钉试合排查硬点，同材试柱定扭获批后装入 6×M2×12 低盘头塑料成形螺钉（底孔 Ø1.65 咬合 3.30 mm），按 1→2→3→4→5→6 对角分轮终紧，最后贴 0.12 mm 屏框胶。",
+      "caption_en": "Install 4 shoulder triggers inside translucent-indigo rear shell (rear view left-to-right: R1, R2, L2, L1, ribs outward) plus top 36-tooth D-shaft volume wheel and power key. Dry-close without screws first; once sample-boss torque is approved, fasten 6×M2×12 plastic-forming screws in cross sequence 1→2→3→4→5→6 (Ø1.65 pilot, 3.30 mm engagement) and apply 0.12 mm bezel tape last.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 5,
+      "url": "docs/assembly/assembly_step_05_qc_sheet.png",
+      "title_zh": "05 成品三视图（74×108×20 R8）与 H0–H6 产测门禁",
+      "title_en": "05 Orthographic 3-View (74×108×20 R8) & H0–H6 QC Gates",
+      "caption_zh": "正视、右视、背视三视图标定 74×108×20 mm（R8）整机外形包络，并汇列 H0 结构合缝至 H6 热稳定与终审共 7 项门禁（对应 QC_RECORD.csv 32 条记录）；当前为数字样机，实机 7 项全部保持【待测 / HOLD】，任一项未签核不得放行。",
+      "caption_en": "Front, right, and rear orthographic views showing the 74×108×20 mm (R8) envelope alongside all 7 QC gates (H0 Mechanical Seam through H6 Thermal Stability & Sign-Off, backed by 32 rows in QC_RECORD.csv). Digital prototype only — all 7 gates remain HOLD / Bench Pending until signed off.",
+      "resolution": "2400×1350"
+    }
+  ],
+  "pin_check": [
+    {
+      "group": "00-HOLD · U1 RF Keepout Conflict (6 Pins)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "14",
+      "signal": "USB_DP",
+      "note_zh": "【RF 禁区冲突 HOLD】XY (10.55, 26.4) mm · 意图 GPIO20 · seg=0/via=0 · 天线禁区内有焊盘中心，暂停投板。仅 P2 逻辑盘号，须重核模组封装。D+ 至 GPIO20，复核 U6 及差分走线（状态：HOLD / RF 禁区冲突）",
+      "note_en": "[RF KEEPOUT HOLD] Pad center falls inside ESP32_ANTENNA_KEEPOUT (X 10.50–18.00, Y 25.50–44.50 mm) — DO NOT FAB/POWER. XY (10.55, 26.4) mm (B.Cu) · intent GPIO20 · seg=0/via=0. Re-verify WROOM footprint & native DRC. Status: HOLD."
+    },
+    {
+      "group": "00-HOLD · U1 RF Keepout Conflict (6 Pins)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "15",
+      "signal": "PWR_SENSE",
+      "note_zh": "【RF 禁区冲突 HOLD】XY (11.65, 26.4) mm · 意图 GPIO9 · seg=0/via=0 · 天线禁区内有焊盘中心，暂停投板。仅 P2 逻辑盘号，须重核模组封装。核按键电平及输入耐压（状态：HOLD / RF 禁区冲突）",
+      "note_en": "[RF KEEPOUT HOLD] Pad center falls inside ESP32_ANTENNA_KEEPOUT (X 10.50–18.00, Y 25.50–44.50 mm) — DO NOT FAB/POWER. XY (11.65, 26.4) mm (B.Cu) · intent GPIO9 · seg=0/via=0. Re-verify WROOM footprint & native DRC. Status: HOLD."
+    },
+    {
+      "group": "00-HOLD · U1 RF Keepout Conflict (6 Pins)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "16",
+      "signal": "LCD_CS",
+      "note_zh": "【RF 禁区冲突 HOLD】XY (12.75, 26.4) mm · 意图 GPIO10 · seg=1/via=1 · 天线禁区内有焊盘中心，暂停投板。仅 P2 逻辑盘号，须重核模组封装。按屏厂脚表核 SPI 时序和方向（状态：HOLD / RF 禁区冲突）",
+      "note_en": "[RF KEEPOUT HOLD] Pad center falls inside ESP32_ANTENNA_KEEPOUT (X 10.50–18.00, Y 25.50–44.50 mm) — DO NOT FAB/POWER. XY (12.75, 26.4) mm (B.Cu) · intent GPIO10 · seg=1/via=1. Re-verify WROOM footprint & native DRC. Status: HOLD."
+    },
+    {
+      "group": "00-HOLD · U1 RF Keepout Conflict (6 Pins)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "17",
+      "signal": "LCD_MOSI",
+      "note_zh": "【RF 禁区冲突 HOLD】XY (12.75, 43.6) mm · 意图 GPIO11 · seg=1/via=1 · 天线禁区内有焊盘中心，暂停投板。仅 P2 逻辑盘号，须重核模组封装。按屏厂脚表核 SPI 时序和方向（状态：HOLD / RF 禁区冲突）",
+      "note_en": "[RF KEEPOUT HOLD] Pad center falls inside ESP32_ANTENNA_KEEPOUT (X 10.50–18.00, Y 25.50–44.50 mm) — DO NOT FAB/POWER. XY (12.75, 43.6) mm (B.Cu) · intent GPIO11 · seg=1/via=1. Re-verify WROOM footprint & native DRC. Status: HOLD."
+    },
+    {
+      "group": "00-HOLD · U1 RF Keepout Conflict (6 Pins)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "18",
+      "signal": "LCD_SCLK",
+      "note_zh": "【RF 禁区冲突 HOLD】XY (11.65, 43.6) mm · 意图 GPIO12 · seg=1/via=1 · 天线禁区内有焊盘中心，暂停投板。仅 P2 逻辑盘号，须重核模组封装。按屏厂脚表核 SPI 时序和方向（状态：HOLD / RF 禁区冲突）",
+      "note_en": "[RF KEEPOUT HOLD] Pad center falls inside ESP32_ANTENNA_KEEPOUT (X 10.50–18.00, Y 25.50–44.50 mm) — DO NOT FAB/POWER. XY (11.65, 43.6) mm (B.Cu) · intent GPIO12 · seg=1/via=1. Re-verify WROOM footprint & native DRC. Status: HOLD."
+    },
+    {
+      "group": "00-HOLD · U1 RF Keepout Conflict (6 Pins)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "19",
+      "signal": "LCD_DC",
+      "note_zh": "【RF 禁区冲突 HOLD】XY (10.55, 43.6) mm · 意图 GPIO13 · seg=1/via=1 · 天线禁区内有焊盘中心，暂停投板。仅 P2 逻辑盘号，须重核模组封装。按屏厂脚表核 SPI 时序和方向（状态：HOLD / RF 禁区冲突）",
+      "note_en": "[RF KEEPOUT HOLD] Pad center falls inside ESP32_ANTENNA_KEEPOUT (X 10.50–18.00, Y 25.50–44.50 mm) — DO NOT FAB/POWER. XY (10.55, 43.6) mm (B.Cu) · intent GPIO13 · seg=1/via=1. Re-verify WROOM footprint & native DRC. Status: HOLD."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "1",
+      "signal": "GND",
+      "note_zh": "XY (-3.75, 26.4) mm · seg=0/via=8 · 仅 P2 逻辑盘号，须重核模组封装。断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (-3.75, 26.4) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on U1.1 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "2",
+      "signal": "+3V3",
+      "note_zh": "XY (-2.65, 26.4) mm · seg=1/via=3 · 仅 P2 逻辑盘号，须重核模组封装。3.3 V 轨，断电排短，获批后按器件范围核压降（状态：HOLD / 待核对）",
+      "note_en": "XY (-2.65, 26.4) mm (B.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on U1.2 (net +3V3) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "3",
+      "signal": "ESP_EN",
+      "note_zh": "XY (-1.55, 26.4) mm · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。核复位上拉与 RC 时序（状态：HOLD / 待核对）",
+      "note_en": "XY (-1.55, 26.4) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.3 (net ESP_EN) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "4",
+      "signal": "I2S_BCLK",
+      "note_zh": "XY (-0.45, 26.4) mm · 意图 GPIO4 · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。核时钟、帧同步及 U4/U5 共用数据（状态：HOLD / 待核对）",
+      "note_en": "XY (-0.45, 26.4) mm (B.Cu) · intent GPIO4 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.4 (net I2S_BCLK) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "5",
+      "signal": "I2S_LRCK",
+      "note_zh": "XY (0.65, 26.4) mm · 意图 GPIO5 · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。核时钟、帧同步及 U4/U5 共用数据（状态：HOLD / 待核对）",
+      "note_en": "XY (0.65, 26.4) mm (B.Cu) · intent GPIO5 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.5 (net I2S_LRCK) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "6",
+      "signal": "I2S_DOUT",
+      "note_zh": "XY (1.75, 26.4) mm · 意图 GPIO6 · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。核时钟、帧同步及 U4/U5 共用数据（状态：HOLD / 待核对）",
+      "note_en": "XY (1.75, 26.4) mm (B.Cu) · intent GPIO6 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.6 (net I2S_DOUT) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "7",
+      "signal": "HP_DET",
+      "note_zh": "XY (2.85, 26.4) mm · 意图 GPIO7 · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。核插入检测极性与 Q1 静音（状态：HOLD / 待核对）",
+      "note_en": "XY (2.85, 26.4) mm (B.Cu) · intent GPIO7 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.7 (net HP_DET) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "8",
+      "signal": "LED_STAT",
+      "note_zh": "XY (3.95, 26.4) mm · 意图 GPIO15 · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。核 LED 极性及串阻（状态：HOLD / 待核对）",
+      "note_en": "XY (3.95, 26.4) mm (B.Cu) · intent GPIO15 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.8 (net LED_STAT) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "9",
+      "signal": "UART_TX",
+      "note_zh": "XY (5.05, 26.4) mm · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。查 R_TX 100 Ω 对地负载，HOLD；E3 需审核 100 Ω 对地负载（状态：HOLD / 待核对）",
+      "note_en": "XY (5.05, 26.4) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.9 (net UART_TX) before power-on; E3 review 100-ohm GND load. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "10",
+      "signal": "UART_RX",
+      "note_zh": "XY (6.15, 26.4) mm · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。查 R_RX 100 Ω 对地负载，HOLD；E3 需审核 100 Ω 对地负载（状态：HOLD / 待核对）",
+      "note_en": "XY (6.15, 26.4) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.10 (net UART_RX) before power-on; E3 review 100-ohm GND load. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "11",
+      "signal": "BTN_INT",
+      "note_zh": "XY (7.25, 26.4) mm · 意图 GPIO18 · seg=2/via=1 · 仅 P2 逻辑盘号，须重核模组封装。核 U7 中断输出与上拉、触发及清除（状态：HOLD / 待核对）",
+      "note_en": "XY (7.25, 26.4) mm (B.Cu) · intent GPIO18 · seg=2/via=1. Verify datasheet pinout, continuity & isolation on U1.11 (net BTN_INT) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "12",
+      "signal": "BAT_ADC",
+      "note_zh": "XY (8.35, 26.4) mm · 意图 GPIO8 · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。核 100k/100k 分压及 ADC 量程，理想 VBAT/2（状态：HOLD / 待核对）",
+      "note_en": "XY (8.35, 26.4) mm (B.Cu) · intent GPIO8 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.12 (net BAT_ADC) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "13",
+      "signal": "USB_DN",
+      "note_zh": "XY (9.45, 26.4) mm · 意图 GPIO19 · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。D− 至 GPIO19，复核 U6 及差分走线（状态：HOLD / 待核对）",
+      "note_en": "XY (9.45, 26.4) mm (B.Cu) · intent GPIO19 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.13 (net USB_DN) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "20",
+      "signal": "LCD_RST",
+      "note_zh": "XY (9.45, 43.6) mm · 意图 GPIO14 · seg=1/via=1 · 仅 P2 逻辑盘号，须重核模组封装。按屏厂脚表核 SPI 时序和方向（状态：HOLD / 待核对）",
+      "note_en": "XY (9.45, 43.6) mm (B.Cu) · intent GPIO14 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on U1.20 (net LCD_RST) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "21",
+      "signal": "LCD_BL_PWM",
+      "note_zh": "XY (8.35, 43.6) mm · 意图 GPIO21 · seg=1/via=1 · 仅 P2 逻辑盘号，须重核模组封装。背光使能，核 Q2 栅极波形及极性（状态：HOLD / 待核对）",
+      "note_en": "XY (8.35, 43.6) mm (B.Cu) · intent GPIO21 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on U1.21 (net LCD_BL_PWM) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "22",
+      "signal": "I2C_SDA",
+      "note_zh": "XY (7.25, 43.6) mm · 意图 GPIO47 · seg=2/via=1 · 仅 P2 逻辑盘号，须重核模组封装。核 4.7 kΩ 上拉、时序和应答（状态：HOLD / 待核对）",
+      "note_en": "XY (7.25, 43.6) mm (B.Cu) · intent GPIO47 · seg=2/via=1. Verify datasheet pinout, continuity & isolation on U1.22 (net I2C_SDA) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "23",
+      "signal": "I2C_SCL",
+      "note_zh": "XY (6.15, 43.6) mm · 意图 GPIO48 · seg=2/via=1 · 仅 P2 逻辑盘号，须重核模组封装。核 4.7 kΩ 上拉、时序和应答（状态：HOLD / 待核对）",
+      "note_en": "XY (6.15, 43.6) mm (B.Cu) · intent GPIO48 · seg=2/via=1. Verify datasheet pinout, continuity & isolation on U1.23 (net I2C_SCL) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "24",
+      "signal": "ESP_BOOT",
+      "note_zh": "XY (5.05, 43.6) mm · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。核启动上拉与下载条件（状态：HOLD / 待核对）",
+      "note_en": "XY (5.05, 43.6) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.24 (net ESP_BOOT) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "25",
+      "signal": "SD_CLK",
+      "note_zh": "XY (3.95, 43.6) mm · 意图 GPIO38 · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。查 SPI 信号与卡座脚序，验证读写（状态：HOLD / 待核对）",
+      "note_en": "XY (3.95, 43.6) mm (B.Cu) · intent GPIO38 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.25 (net SD_CLK) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "26",
+      "signal": "SD_MOSI",
+      "note_zh": "XY (2.85, 43.6) mm · 意图 GPIO39 · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。查 SPI 信号与卡座脚序，验证读写（状态：HOLD / 待核对）",
+      "note_en": "XY (2.85, 43.6) mm (B.Cu) · intent GPIO39 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.26 (net SD_MOSI) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "27",
+      "signal": "SD_MISO",
+      "note_zh": "XY (1.75, 43.6) mm · 意图 GPIO40 · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。查 SPI 信号与卡座脚序，验证读写（状态：HOLD / 待核对）",
+      "note_en": "XY (1.75, 43.6) mm (B.Cu) · intent GPIO40 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.27 (net SD_MISO) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "28",
+      "signal": "SD_CS",
+      "note_zh": "XY (0.65, 43.6) mm · 意图 GPIO41 · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。查 SPI 信号与卡座脚序，验证读写（状态：HOLD / 待核对）",
+      "note_en": "XY (0.65, 43.6) mm (B.Cu) · intent GPIO41 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.28 (net SD_CS) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "29",
+      "signal": "VOL_A",
+      "note_zh": "XY (-0.45, 43.6) mm · 意图 GPIO1 · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。对照拨轮两相正反转脉冲（状态：HOLD / 待核对）",
+      "note_en": "XY (-0.45, 43.6) mm (B.Cu) · intent GPIO1 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.29 (net VOL_A) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "U1 ESP32-S3-WROOM-1 (Core / Bus / IO)",
+      "endpoint": "U1 (B.Cu)",
+      "pin": "30",
+      "signal": "VOL_B",
+      "note_zh": "XY (-1.55, 43.6) mm · 意图 GPIO2 · seg=0/via=0 · 仅 P2 逻辑盘号，须重核模组封装。对照拨轮两相正反转脉冲（状态：HOLD / 待核对）",
+      "note_en": "XY (-1.55, 43.6) mm (B.Cu) · intent GPIO2 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U1.30 (net VOL_B) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "endpoint": "J_LCD (F.Cu)",
+      "pin": "1",
+      "signal": "GND",
+      "note_zh": "XY (-4.25, -4.9) mm · seg=0/via=8 · 18P 逐脚对屏厂表，确认 P1 及触点面。断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.25, -4.9) mm (F.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_LCD.1 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "endpoint": "J_LCD (F.Cu)",
+      "pin": "2",
+      "signal": "+3V3",
+      "note_zh": "XY (-3.75, -4.9) mm · seg=1/via=3 · 18P 逐脚对屏厂表，确认 P1 及触点面。3.3 V 轨，断电排短，获批后按器件范围核压降（状态：HOLD / 待核对）",
+      "note_en": "XY (-3.75, -4.9) mm (F.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on J_LCD.2 (net +3V3) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "endpoint": "J_LCD (F.Cu)",
+      "pin": "3",
+      "signal": "+3V3",
+      "note_zh": "XY (-3.25, -4.9) mm · seg=1/via=3 · 18P 逐脚对屏厂表，确认 P1 及触点面。3.3 V 轨，断电排短，获批后按器件范围核压降（状态：HOLD / 待核对）",
+      "note_en": "XY (-3.25, -4.9) mm (F.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on J_LCD.3 (net +3V3) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "endpoint": "J_LCD (F.Cu)",
+      "pin": "4",
+      "signal": "LCD_RST",
+      "note_zh": "XY (-2.75, -4.9) mm · 意图 GPIO14 · seg=1/via=1 · 18P 逐脚对屏厂表，确认 P1 及触点面。按屏厂脚表核 SPI 时序和方向（状态：HOLD / 待核对）",
+      "note_en": "XY (-2.75, -4.9) mm (F.Cu) · intent GPIO14 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_LCD.4 (net LCD_RST) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "endpoint": "J_LCD (F.Cu)",
+      "pin": "5",
+      "signal": "LCD_CS",
+      "note_zh": "XY (-2.25, -4.9) mm · 意图 GPIO10 · seg=1/via=1 · 18P 逐脚对屏厂表，确认 P1 及触点面。按屏厂脚表核 SPI 时序和方向（状态：HOLD / 待核对）",
+      "note_en": "XY (-2.25, -4.9) mm (F.Cu) · intent GPIO10 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_LCD.5 (net LCD_CS) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "endpoint": "J_LCD (F.Cu)",
+      "pin": "6",
+      "signal": "LCD_DC",
+      "note_zh": "XY (-1.75, -4.9) mm · 意图 GPIO13 · seg=1/via=1 · 18P 逐脚对屏厂表，确认 P1 及触点面。按屏厂脚表核 SPI 时序和方向（状态：HOLD / 待核对）",
+      "note_en": "XY (-1.75, -4.9) mm (F.Cu) · intent GPIO13 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_LCD.6 (net LCD_DC) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "endpoint": "J_LCD (F.Cu)",
+      "pin": "7",
+      "signal": "LCD_SCLK",
+      "note_zh": "XY (-1.25, -4.9) mm · 意图 GPIO12 · seg=1/via=1 · 18P 逐脚对屏厂表，确认 P1 及触点面。按屏厂脚表核 SPI 时序和方向（状态：HOLD / 待核对）",
+      "note_en": "XY (-1.25, -4.9) mm (F.Cu) · intent GPIO12 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_LCD.7 (net LCD_SCLK) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "endpoint": "J_LCD (F.Cu)",
+      "pin": "8",
+      "signal": "LCD_MOSI",
+      "note_zh": "XY (-0.75, -4.9) mm · 意图 GPIO11 · seg=1/via=1 · 18P 逐脚对屏厂表，确认 P1 及触点面。按屏厂脚表核 SPI 时序和方向（状态：HOLD / 待核对）",
+      "note_en": "XY (-0.75, -4.9) mm (F.Cu) · intent GPIO11 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_LCD.8 (net LCD_MOSI) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "endpoint": "J_LCD (F.Cu)",
+      "pin": "9",
+      "signal": "GND",
+      "note_zh": "XY (-0.25, -4.9) mm · seg=0/via=8 · 18P 逐脚对屏厂表，确认 P1 及触点面。断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (-0.25, -4.9) mm (F.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_LCD.9 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "endpoint": "J_LCD (F.Cu)",
+      "pin": "10",
+      "signal": "+3V3",
+      "note_zh": "XY (0.25, -4.9) mm · seg=1/via=3 · 18P 逐脚对屏厂表，确认 P1 及触点面。3.3 V 轨，断电排短，获批后按器件范围核压降（状态：HOLD / 待核对）",
+      "note_en": "XY (0.25, -4.9) mm (F.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on J_LCD.10 (net +3V3) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "endpoint": "J_LCD (F.Cu)",
+      "pin": "11",
+      "signal": "LCD_BL_K",
+      "note_zh": "XY (0.75, -4.9) mm · seg=0/via=0 · 18P 逐脚对屏厂表，确认 P1 及触点面。背光阴极，经 R_BL 到 Q2 支路，核额定电流（状态：HOLD / 待核对）",
+      "note_en": "XY (0.75, -4.9) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_LCD.11 (net LCD_BL_K) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_LCD (18P 0.5mm ZIF IPS Display)",
+      "endpoint": "J_LCD (F.Cu)",
+      "pin": "12",
+      "signal": "GND",
+      "note_zh": "XY (1.25, -4.9) mm · seg=0/via=8 · 18P 逐脚对屏厂表，确认 P1 及触点面。断电核地回路与相邻脚隔离，不可连到 SPK_N（注：12–18 脚均为 GND；M1 屏底与座投影交叠约 0.65 mm 须复核）（状态：HOLD / 待核对）",
+      "note_en": "XY (1.25, -4.9) mm (F.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_LCD.12 (net GND) before power-on (Note: pins 12–18 all GND; M1 check ~0.65 mm projection overlap with IPS bottom). Status: HOLD/Pending."
+    },
+    {
+      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "endpoint": "J_USB (B.Cu)",
+      "pin": "A1",
+      "signal": "GND",
+      "note_zh": "XY (-3.2, -48.0) mm · seg=0/via=8 · 断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (-3.2, -48.0) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_USB.A1 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "endpoint": "J_USB (B.Cu)",
+      "pin": "A4",
+      "signal": "VBUS_RAW",
+      "note_zh": "XY (-2.2, -48.0) mm · seg=2/via=0 · USB 5 V 输入，断电查 F1 前端与地绝缘（状态：HOLD / 待核对）",
+      "note_en": "XY (-2.2, -48.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on J_USB.A4 (net VBUS_RAW) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "endpoint": "J_USB (B.Cu)",
+      "pin": "A5",
+      "signal": "USB_CC1",
+      "note_zh": "XY (-1.2, -48.0) mm · seg=0/via=0 · 查 R1 5.1 kΩ 下拉与正插识别（状态：HOLD / 待核对）",
+      "note_en": "XY (-1.2, -48.0) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_USB.A5 (net USB_CC1) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "endpoint": "J_USB (B.Cu)",
+      "pin": "A6",
+      "signal": "USB_DP_RAW",
+      "note_zh": "XY (-0.4, -48.0) mm · seg=2/via=0 · D+ 经 U6 至 USB_DP，核正反插及 ESD（状态：HOLD / 待核对）",
+      "note_en": "XY (-0.4, -48.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on J_USB.A6 (net USB_DP_RAW) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "endpoint": "J_USB (B.Cu)",
+      "pin": "A7",
+      "signal": "USB_DN_RAW",
+      "note_zh": "XY (0.4, -48.0) mm · seg=2/via=0 · D− 经 U6 至 USB_DN，核正反插及 ESD（状态：HOLD / 待核对）",
+      "note_en": "XY (0.4, -48.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on J_USB.A7 (net USB_DN_RAW) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "endpoint": "J_USB (B.Cu)",
+      "pin": "B5",
+      "signal": "USB_CC2",
+      "note_zh": "XY (1.2, -48.0) mm · seg=0/via=0 · 查 R2 5.1 kΩ 下拉与反插识别（状态：HOLD / 待核对）",
+      "note_en": "XY (1.2, -48.0) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_USB.B5 (net USB_CC2) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "endpoint": "J_USB (B.Cu)",
+      "pin": "B4",
+      "signal": "VBUS_RAW",
+      "note_zh": "XY (2.2, -48.0) mm · seg=2/via=0 · USB 5 V 输入，断电查 F1 前端与地绝缘（状态：HOLD / 待核对）",
+      "note_en": "XY (2.2, -48.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on J_USB.B4 (net VBUS_RAW) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "endpoint": "J_USB (B.Cu)",
+      "pin": "B1",
+      "signal": "GND",
+      "note_zh": "XY (3.2, -48.0) mm · seg=0/via=8 · 断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (3.2, -48.0) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_USB.B1 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "endpoint": "F1 (B.Cu)",
+      "pin": "1",
+      "signal": "VBUS_RAW",
+      "note_zh": "XY (5.4, -41.0) mm · seg=2/via=0 · USB 5 V 输入，断电查 F1 前端与地绝缘（状态：HOLD / 待核对）",
+      "note_en": "XY (5.4, -41.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on F1.1 (net VBUS_RAW) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_USB & F1 (USB-C Power / Data / CC)",
+      "endpoint": "F1 (B.Cu)",
+      "pin": "2",
+      "signal": "+5V_VBUS",
+      "note_zh": "XY (7.6, -41.0) mm · seg=2/via=0 · PTC 后 5 V 输入，查保险与 U2 方向（状态：HOLD / 待核对）",
+      "note_en": "XY (7.6, -41.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on F1.2 (net +5V_VBUS) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "J_BAT (B.Cu)",
+      "pin": "1",
+      "signal": "VBAT",
+      "note_zh": "XY (11.0, 10.0) mm · seg=2/via=0 · 红正 P1，X +11，先测后接。1S 保护包正极，独立测极性，未放行保持断开；E3 提示：2P 座无独立 NTC 温感针，保护与温控方案未核准前保持断开（状态：HOLD / 待核对）",
+      "note_en": "XY (11.0, 10.0) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on J_BAT.1 (net VBAT) before power-on; E3 notice: 2P header lacks dedicated NTC pin — keep disconnected until protection approved. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "J_BAT (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "XY (13.0, 10.0) mm · seg=0/via=8 · 黑负 P2，X +13，插头视角防镜像。断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (13.0, 10.0) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_BAT.2 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "U2 (B.Cu)",
+      "pin": "1",
+      "signal": "+5V_VBUS",
+      "note_zh": "XY (-4.7, 11.905) mm · seg=2/via=0 · PTC 后 5 V 输入，查保险与 U2 方向（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.7, 11.905) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on U2.1 (net +5V_VBUS) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "U2 (B.Cu)",
+      "pin": "2",
+      "signal": "CHG_LED1",
+      "note_zh": "XY (-4.7, 10.635) mm · seg=0/via=0 · 核充电指示极性与限流（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.7, 10.635) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U2.2 (net CHG_LED1) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "U2 (B.Cu)",
+      "pin": "3",
+      "signal": "GND",
+      "note_zh": "XY (-4.7, 9.365) mm · seg=0/via=8 · 断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.7, 9.365) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on U2.3 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "U2 (B.Cu)",
+      "pin": "5",
+      "signal": "IP_KEY",
+      "note_zh": "XY (0.7, 8.095) mm · seg=0/via=0 · 核 U2 按键输入与按压时序（状态：HOLD / 待核对）",
+      "note_en": "XY (0.7, 8.095) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U2.5 (net IP_KEY) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "U2 (B.Cu)",
+      "pin": "6",
+      "signal": "VBAT",
+      "note_zh": "XY (0.7, 9.365) mm · seg=2/via=0 · 1S 保护包正极，独立测极性，未放行保持断开（状态：HOLD / 待核对）",
+      "note_en": "XY (0.7, 9.365) mm (B.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on U2.6 (net VBAT) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "U2 (B.Cu)",
+      "pin": "7",
+      "signal": "IP_SW",
+      "note_zh": "XY (0.7, 10.635) mm · seg=1/via=0 · 核 L1 与开关回路，勿短接（状态：HOLD / 待核对）",
+      "note_en": "XY (0.7, 10.635) mm (B.Cu) · seg=1/via=0. Verify datasheet pinout, continuity & isolation on U2.7 (net IP_SW) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "U2 (B.Cu)",
+      "pin": "8",
+      "signal": "+5V_SYS",
+      "note_zh": "XY (0.7, 11.905) mm · seg=0/via=2 · 升压系统轨，核反灌与负载能力，不与 VBUS 短接（状态：HOLD / 待核对）",
+      "note_en": "XY (0.7, 11.905) mm (B.Cu) · seg=0/via=2. Verify datasheet pinout, continuity & isolation on U2.8 (net +5V_SYS) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "1",
+      "signal": "+5V_SYS",
+      "note_zh": "XY (-19.2, 10.95) mm · seg=0/via=2 · 升压系统轨，核反灌与负载能力，不与 VBUS 短接（状态：HOLD / 待核对）",
+      "note_en": "XY (-19.2, 10.95) mm (B.Cu) · seg=0/via=2. Verify datasheet pinout, continuity & isolation on U3.1 (net +5V_SYS) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "XY (-19.2, 10.0) mm · seg=0/via=8 · 断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (-19.2, 10.0) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on U3.2 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "3",
+      "signal": "BUCK_SW",
+      "note_zh": "XY (-19.2, 9.05) mm · seg=1/via=0 · 核 L2 与开关回路，勿短接（状态：HOLD / 待核对）",
+      "note_en": "XY (-19.2, 9.05) mm (B.Cu) · seg=1/via=0. Verify datasheet pinout, continuity & isolation on U3.3 (net BUCK_SW) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "4",
+      "signal": "+5V_SYS",
+      "note_zh": "XY (-16.8, 9.05) mm · seg=0/via=2 · 升压系统轨，核反灌与负载能力，不与 VBUS 短接（状态：HOLD / 待核对）",
+      "note_en": "XY (-16.8, 9.05) mm (B.Cu) · seg=0/via=2. Verify datasheet pinout, continuity & isolation on U3.4 (net +5V_SYS) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Power Path (J_BAT / U2 IP5306 / U3 SY8089)",
+      "endpoint": "U3 (B.Cu)",
+      "pin": "5",
+      "signal": "BUCK_FB",
+      "note_zh": "XY (-16.8, 10.95) mm · seg=0/via=0 · 按 U3 原厂基准复核 R3/R4 分压（状态：HOLD / 待核对）",
+      "note_en": "XY (-16.8, 10.95) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U3.5 (net BUCK_FB) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "endpoint": "J_SD (B.Cu)",
+      "pin": "2",
+      "signal": "SD_CS",
+      "note_zh": "XY (12.95, -47.8) mm · 意图 GPIO41 · seg=0/via=0 · 查 SPI 信号与卡座脚序，验证读写（状态：HOLD / 待核对）",
+      "note_en": "XY (12.95, -47.8) mm (B.Cu) · intent GPIO41 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_SD.2 (net SD_CS) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "endpoint": "J_SD (B.Cu)",
+      "pin": "3",
+      "signal": "SD_MOSI",
+      "note_zh": "XY (14.05, -47.8) mm · 意图 GPIO39 · seg=0/via=0 · 查 SPI 信号与卡座脚序，验证读写（状态：HOLD / 待核对）",
+      "note_en": "XY (14.05, -47.8) mm (B.Cu) · intent GPIO39 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_SD.3 (net SD_MOSI) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "endpoint": "J_SD (B.Cu)",
+      "pin": "4",
+      "signal": "+3V3",
+      "note_zh": "XY (15.15, -47.8) mm · seg=1/via=3 · 3.3 V 轨，断电排短，获批后按器件范围核压降（状态：HOLD / 待核对）",
+      "note_en": "XY (15.15, -47.8) mm (B.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on J_SD.4 (net +3V3) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "endpoint": "J_SD (B.Cu)",
+      "pin": "5",
+      "signal": "SD_CLK",
+      "note_zh": "XY (16.25, -47.8) mm · 意图 GPIO38 · seg=0/via=0 · 查 SPI 信号与卡座脚序，验证读写（状态：HOLD / 待核对）",
+      "note_en": "XY (16.25, -47.8) mm (B.Cu) · intent GPIO38 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_SD.5 (net SD_CLK) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "endpoint": "J_SD (B.Cu)",
+      "pin": "6",
+      "signal": "GND",
+      "note_zh": "XY (17.35, -47.8) mm · seg=0/via=8 · 断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (17.35, -47.8) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_SD.6 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "endpoint": "J_SD (B.Cu)",
+      "pin": "7",
+      "signal": "SD_MISO",
+      "note_zh": "XY (18.45, -47.8) mm · 意图 GPIO40 · seg=0/via=0 · 查 SPI 信号与卡座脚序，验证读写（状态：HOLD / 待核对）",
+      "note_en": "XY (18.45, -47.8) mm (B.Cu) · intent GPIO40 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_SD.7 (net SD_MISO) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "J_SD (MicroSD TF-01A SPI Slot)",
+      "endpoint": "J_SD (B.Cu)",
+      "pin": "CD",
+      "signal": "SD_CD",
+      "note_zh": "XY (20.65, -47.8) mm · seg=0/via=0 · 插拔对照 U7 输入状态（状态：HOLD / 待核对）",
+      "note_en": "XY (20.65, -47.8) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_SD.CD (net SD_CD) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "J_AUDIO (B.Cu)",
+      "pin": "1",
+      "signal": "GND",
+      "note_zh": "XY (-20.4, -40.1) mm · seg=0/via=8 · 断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (-20.4, -40.1) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on J_AUDIO.1 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "J_AUDIO (B.Cu)",
+      "pin": "2",
+      "signal": "HP_L",
+      "note_zh": "XY (-15.6, -42.1) mm · seg=1/via=0 · 核耳机左右声道与串阻（状态：HOLD / 待核对）",
+      "note_en": "XY (-15.6, -42.1) mm (B.Cu) · seg=1/via=0. Verify datasheet pinout, continuity & isolation on J_AUDIO.2 (net HP_L) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "J_AUDIO (B.Cu)",
+      "pin": "3",
+      "signal": "HP_R",
+      "note_zh": "XY (-15.6, -45.1) mm · seg=1/via=0 · 核耳机左右声道与串阻（状态：HOLD / 待核对）",
+      "note_en": "XY (-15.6, -45.1) mm (B.Cu) · seg=1/via=0. Verify datasheet pinout, continuity & isolation on J_AUDIO.3 (net HP_R) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "J_AUDIO (B.Cu)",
+      "pin": "4",
+      "signal": "HP_DET",
+      "note_zh": "XY (-20.4, -45.1) mm · 意图 GPIO7 · seg=0/via=0 · 核插入检测极性与 Q1 静音（状态：HOLD / 待核对）",
+      "note_en": "XY (-20.4, -45.1) mm (B.Cu) · intent GPIO7 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on J_AUDIO.4 (net HP_DET) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "J_SPK (F.Cu)",
+      "pin": "1",
+      "signal": "SPK_P",
+      "note_zh": "XY (20.975, -43.1) mm · seg=1/via=1 · 桥接正端，接扬声器正端，勿接地；【M2 净空 HOLD】与喇叭密封区同心 (21.6, −43.1)，距 PCB 顶面名义仅 1.50 mm，须核实插合高后方可装配（状态：HOLD / 待核对）",
+      "note_en": "XY (20.975, -43.1) mm (F.Cu) · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_SPK.1 (net SPK_P) before power-on; [M2 CLEARANCE HOLD] Concentric with speaker seal (21.6, -43.1), only 1.50 mm nominal clearance above PCB. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "J_SPK (F.Cu)",
+      "pin": "2",
+      "signal": "SPK_N",
+      "note_zh": "XY (22.225, -43.1) mm · seg=1/via=1 · 桥接负端，非地线，禁止单端接地；【M2 净空 HOLD】与喇叭密封区同心 (21.6, −43.1)，距 PCB 顶面名义仅 1.50 mm，须核实插合高后方可装配（状态：HOLD / 待核对）",
+      "note_en": "XY (22.225, -43.1) mm (F.Cu) · seg=1/via=1. Verify datasheet pinout, continuity & isolation on J_SPK.2 (net SPK_N) before power-on; [M2 CLEARANCE HOLD] Concentric with speaker seal (21.6, -43.1), only 1.50 mm nominal clearance above PCB. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U4 (B.Cu)",
+      "pin": "1",
+      "signal": "I2S_DOUT",
+      "note_zh": "XY (25.0, -40.6) mm · 意图 GPIO6 · seg=0/via=0 · 核时钟、帧同步及 U4/U5 共用数据（状态：HOLD / 待核对）",
+      "note_en": "XY (25.0, -40.6) mm (B.Cu) · intent GPIO6 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U4.1 (net I2S_DOUT) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U4 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "XY (25.0, -41.0) mm · seg=0/via=8 · 断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (25.0, -41.0) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on U4.2 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U4 (B.Cu)",
+      "pin": "4",
+      "signal": "AMP_SD",
+      "note_zh": "XY (25.0, -41.8) mm · seg=0/via=0 · 核耳机插入时功放停用、拔出恢复（状态：HOLD / 待核对）",
+      "note_en": "XY (25.0, -41.8) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U4.4 (net AMP_SD) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U4 (B.Cu)",
+      "pin": "7",
+      "signal": "+5V_SYS",
+      "note_zh": "XY (25.0, -43.0) mm · seg=0/via=2 · 升压系统轨，核反灌与负载能力，不与 VBUS 短接（状态：HOLD / 待核对）",
+      "note_en": "XY (25.0, -43.0) mm (B.Cu) · seg=0/via=2. Verify datasheet pinout, continuity & isolation on U4.7 (net +5V_SYS) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U4 (B.Cu)",
+      "pin": "9",
+      "signal": "SPK_P",
+      "note_zh": "XY (28.0, -43.4) mm · seg=1/via=1 · 桥接正端，接扬声器正端，勿接地（状态：HOLD / 待核对）",
+      "note_en": "XY (28.0, -43.4) mm (B.Cu) · seg=1/via=1. Verify datasheet pinout, continuity & isolation on U4.9 (net SPK_P) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U4 (B.Cu)",
+      "pin": "10",
+      "signal": "SPK_N",
+      "note_zh": "XY (28.0, -43.0) mm · seg=1/via=1 · 桥接负端，非地线，禁止单端接地（状态：HOLD / 待核对）",
+      "note_en": "XY (28.0, -43.0) mm (B.Cu) · seg=1/via=1. Verify datasheet pinout, continuity & isolation on U4.10 (net SPK_N) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U4 (B.Cu)",
+      "pin": "14",
+      "signal": "I2S_LRCK",
+      "note_zh": "XY (28.0, -41.4) mm · 意图 GPIO5 · seg=0/via=0 · 核时钟、帧同步及 U4/U5 共用数据（状态：HOLD / 待核对）",
+      "note_en": "XY (28.0, -41.4) mm (B.Cu) · intent GPIO5 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U4.14 (net I2S_LRCK) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U4 (B.Cu)",
+      "pin": "16",
+      "signal": "I2S_BCLK",
+      "note_zh": "XY (28.0, -40.6) mm · 意图 GPIO4 · seg=0/via=0 · 核时钟、帧同步及 U4/U5 共用数据（状态：HOLD / 待核对）",
+      "note_en": "XY (28.0, -40.6) mm (B.Cu) · intent GPIO4 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U4.16 (net I2S_BCLK) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "XY (-12.5, -33.275) mm · seg=1/via=3 · 3.3 V 轨，断电排短，获批后按器件范围核压降（状态：HOLD / 待核对）",
+      "note_en": "XY (-12.5, -33.275) mm (B.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on U5.1 (net +3V3) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "2",
+      "signal": "DAC_CAPP",
+      "note_zh": "XY (-12.5, -33.925) mm · seg=0/via=0 · 按 U5 规格核模拟电路与外围（状态：HOLD / 待核对）",
+      "note_en": "XY (-12.5, -33.925) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.2 (net DAC_CAPP) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "3",
+      "signal": "GND",
+      "note_zh": "XY (-12.5, -34.575) mm · seg=0/via=8 · 断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (-12.5, -34.575) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on U5.3 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "4",
+      "signal": "DAC_CAPN",
+      "note_zh": "XY (-12.5, -35.225) mm · seg=0/via=0 · 按 U5 规格核模拟电路与外围（状态：HOLD / 待核对）",
+      "note_en": "XY (-12.5, -35.225) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.4 (net DAC_CAPN) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "5",
+      "signal": "DAC_VNEG",
+      "note_zh": "XY (-12.5, -35.875) mm · seg=0/via=0 · 按 U5 规格核模拟电路与外围（状态：HOLD / 待核对）",
+      "note_en": "XY (-12.5, -35.875) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.5 (net DAC_VNEG) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "6",
+      "signal": "DAC_OUTL",
+      "note_zh": "XY (-12.5, -36.525) mm · seg=0/via=0 · 按 U5 规格核模拟电路与外围（状态：HOLD / 待核对）",
+      "note_en": "XY (-12.5, -36.525) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.6 (net DAC_OUTL) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "7",
+      "signal": "DAC_OUTR",
+      "note_zh": "XY (-12.5, -37.175) mm · seg=0/via=0 · 按 U5 规格核模拟电路与外围（状态：HOLD / 待核对）",
+      "note_en": "XY (-12.5, -37.175) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.7 (net DAC_OUTR) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "13",
+      "signal": "I2S_BCLK",
+      "note_zh": "XY (-6.5, -37.825) mm · 意图 GPIO4 · seg=0/via=0 · 核时钟、帧同步及 U4/U5 共用数据（状态：HOLD / 待核对）",
+      "note_en": "XY (-6.5, -37.825) mm (B.Cu) · intent GPIO4 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.13 (net I2S_BCLK) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "14",
+      "signal": "I2S_DOUT",
+      "note_zh": "XY (-6.5, -37.175) mm · 意图 GPIO6 · seg=0/via=0 · 核时钟、帧同步及 U4/U5 共用数据（状态：HOLD / 待核对）",
+      "note_en": "XY (-6.5, -37.175) mm (B.Cu) · intent GPIO6 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.14 (net I2S_DOUT) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "U5 (B.Cu)",
+      "pin": "15",
+      "signal": "I2S_LRCK",
+      "note_zh": "XY (-6.5, -36.525) mm · 意图 GPIO5 · seg=0/via=0 · 核时钟、帧同步及 U4/U5 共用数据（状态：HOLD / 待核对）",
+      "note_en": "XY (-6.5, -36.525) mm (B.Cu) · intent GPIO5 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U5.15 (net I2S_LRCK) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "Q1 (B.Cu)",
+      "pin": "1",
+      "signal": "HP_DET",
+      "note_zh": "XY (25.55, -47.4) mm · 意图 GPIO7 · seg=0/via=0 · 核插入检测极性与 Q1 静音（状态：HOLD / 待核对）",
+      "note_en": "XY (25.55, -47.4) mm (B.Cu) · intent GPIO7 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on Q1.1 (net HP_DET) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "Q1 (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "XY (27.45, -47.4) mm · seg=0/via=8 · 断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (27.45, -47.4) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on Q1.2 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Audio (J_AUDIO / J_SPK / U4 / U5 / Q1)",
+      "endpoint": "Q1 (B.Cu)",
+      "pin": "3",
+      "signal": "AMP_SD",
+      "note_zh": "XY (26.5, -45.6) mm · seg=0/via=0 · 核耳机插入时功放停用、拔出恢复（状态：HOLD / 待核对）",
+      "note_en": "XY (26.5, -45.6) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on Q1.3 (net AMP_SD) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "1",
+      "signal": "BTN_INT",
+      "note_zh": "XY (-4.0, -15.925) mm · 意图 GPIO18 · seg=2/via=1 · 核 U7 中断输出与上拉、触发及清除（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.0, -15.925) mm (F.Cu) · intent GPIO18 · seg=2/via=1. Verify datasheet pinout, continuity & isolation on U7.1 (net BTN_INT) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "XY (-4.0, -16.575) mm · seg=0/via=8 · 断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.0, -16.575) mm (F.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on U7.2 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "4",
+      "signal": "BTN_UP",
+      "note_zh": "XY (-4.0, -17.875) mm · seg=3/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.0, -17.875) mm (F.Cu) · seg=3/via=0. Verify datasheet pinout, continuity & isolation on U7.4 (net BTN_UP) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "5",
+      "signal": "BTN_DOWN",
+      "note_zh": "XY (-4.0, -18.525) mm · seg=0/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.0, -18.525) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.5 (net BTN_DOWN) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "6",
+      "signal": "BTN_LEFT",
+      "note_zh": "XY (-4.0, -19.175) mm · seg=0/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.0, -19.175) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.6 (net BTN_LEFT) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "7",
+      "signal": "BTN_RIGHT",
+      "note_zh": "XY (-4.0, -19.825) mm · seg=1/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.0, -19.825) mm (F.Cu) · seg=1/via=0. Verify datasheet pinout, continuity & isolation on U7.7 (net BTN_RIGHT) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "8",
+      "signal": "BTN_A",
+      "note_zh": "XY (-4.0, -20.475) mm · seg=0/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.0, -20.475) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.8 (net BTN_A) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "9",
+      "signal": "BTN_B",
+      "note_zh": "XY (-4.0, -21.125) mm · seg=0/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.0, -21.125) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.9 (net BTN_B) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "10",
+      "signal": "BTN_X",
+      "note_zh": "XY (-4.0, -21.775) mm · seg=0/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.0, -21.775) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.10 (net BTN_X) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "11",
+      "signal": "BTN_Y",
+      "note_zh": "XY (-4.0, -22.425) mm · seg=1/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (-4.0, -22.425) mm (F.Cu) · seg=1/via=0. Verify datasheet pinout, continuity & isolation on U7.11 (net BTN_Y) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "13",
+      "signal": "BTN_SELECT",
+      "note_zh": "XY (2.0, -23.075) mm · seg=0/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (2.0, -23.075) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.13 (net BTN_SELECT) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "14",
+      "signal": "BTN_MENU",
+      "note_zh": "XY (2.0, -22.425) mm · seg=3/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (2.0, -22.425) mm (F.Cu) · seg=3/via=0. Verify datasheet pinout, continuity & isolation on U7.14 (net BTN_MENU) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "15",
+      "signal": "BTN_START",
+      "note_zh": "XY (2.0, -21.775) mm · seg=0/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (2.0, -21.775) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.15 (net BTN_START) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "16",
+      "signal": "BTN_L1",
+      "note_zh": "XY (2.0, -21.125) mm · seg=0/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (2.0, -21.125) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.16 (net BTN_L1) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "17",
+      "signal": "BTN_L2",
+      "note_zh": "XY (2.0, -20.475) mm · seg=0/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (2.0, -20.475) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.17 (net BTN_L2) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "18",
+      "signal": "BTN_R1",
+      "note_zh": "XY (2.0, -19.825) mm · seg=0/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (2.0, -19.825) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.18 (net BTN_R1) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "19",
+      "signal": "BTN_R2",
+      "note_zh": "XY (2.0, -19.175) mm · seg=0/via=0 · 查微动释放及按下对地状态，核 U7 位序（状态：HOLD / 待核对）",
+      "note_en": "XY (2.0, -19.175) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.19 (net BTN_R2) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "20",
+      "signal": "SD_CD",
+      "note_zh": "XY (2.0, -18.525) mm · seg=0/via=0 · 插拔对照 U7 输入状态（状态：HOLD / 待核对）",
+      "note_en": "XY (2.0, -18.525) mm (F.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on U7.20 (net SD_CD) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "22",
+      "signal": "I2C_SCL",
+      "note_zh": "XY (2.0, -17.225) mm · 意图 GPIO48 · seg=2/via=1 · 核 4.7 kΩ 上拉、时序和应答（状态：HOLD / 待核对）",
+      "note_en": "XY (2.0, -17.225) mm (F.Cu) · intent GPIO48 · seg=2/via=1. Verify datasheet pinout, continuity & isolation on U7.22 (net I2C_SCL) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "23",
+      "signal": "I2C_SDA",
+      "note_zh": "XY (2.0, -16.575) mm · 意图 GPIO47 · seg=2/via=1 · 核 4.7 kΩ 上拉、时序和应答（状态：HOLD / 待核对）",
+      "note_en": "XY (2.0, -16.575) mm (F.Cu) · intent GPIO47 · seg=2/via=1. Verify datasheet pinout, continuity & isolation on U7.23 (net I2C_SDA) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "U7 (F.Cu)",
+      "pin": "24",
+      "signal": "+3V3",
+      "note_zh": "XY (2.0, -15.925) mm · seg=1/via=3 · 3.3 V 轨，断电排短，获批后按器件范围核压降（状态：HOLD / 待核对）",
+      "note_en": "XY (2.0, -15.925) mm (F.Cu) · seg=1/via=3. Verify datasheet pinout, continuity & isolation on U7.24 (net +3V3) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "ENC_VOL (B.Cu)",
+      "pin": "A",
+      "signal": "VOL_A",
+      "note_zh": "XY (-18.2, 48.0) mm · 意图 GPIO1 · seg=0/via=0 · 对照拨轮两相正反转脉冲（状态：HOLD / 待核对）",
+      "note_en": "XY (-18.2, 48.0) mm (B.Cu) · intent GPIO1 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on ENC_VOL.A (net VOL_A) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "ENC_VOL (B.Cu)",
+      "pin": "C",
+      "signal": "GND",
+      "note_zh": "XY (-16.0, 48.0) mm · seg=0/via=8 · 断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (-16.0, 48.0) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on ENC_VOL.C (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "ENC_VOL (B.Cu)",
+      "pin": "B",
+      "signal": "VOL_B",
+      "note_zh": "XY (-13.8, 48.0) mm · 意图 GPIO2 · seg=0/via=0 · 对照拨轮两相正反转脉冲（状态：HOLD / 待核对）",
+      "note_en": "XY (-13.8, 48.0) mm (B.Cu) · intent GPIO2 · seg=0/via=0. Verify datasheet pinout, continuity & isolation on ENC_VOL.B (net VOL_B) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "SW_PWR (B.Cu)",
+      "pin": "1",
+      "signal": "PWR_KEY_SW",
+      "note_zh": "XY (14.3, 47.3) mm · seg=0/via=0 · 查按压接地与 R_KEY 支路（状态：HOLD / 待核对）",
+      "note_en": "XY (14.3, 47.3) mm (B.Cu) · seg=0/via=0. Verify datasheet pinout, continuity & isolation on SW_PWR.1 (net PWR_KEY_SW) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "SW_PWR (B.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "XY (17.7, 47.3) mm · seg=0/via=8 · 断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (17.7, 47.3) mm (B.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on SW_PWR.2 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "Q2 (F.Cu)",
+      "pin": "1",
+      "signal": "LCD_BL_PWM",
+      "note_zh": "XY (10.05, -4.4) mm · 意图 GPIO21 · seg=1/via=1 · 背光使能，核 Q2 栅极波形及极性（状态：HOLD / 待核对）",
+      "note_en": "XY (10.05, -4.4) mm (F.Cu) · intent GPIO21 · seg=1/via=1. Verify datasheet pinout, continuity & isolation on Q2.1 (net LCD_BL_PWM) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "Q2 (F.Cu)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "XY (11.95, -4.4) mm · seg=0/via=8 · 断电核地回路与相邻脚隔离，不可连到 SPK_N（状态：HOLD / 待核对）",
+      "note_en": "XY (11.95, -4.4) mm (F.Cu) · seg=0/via=8. Verify datasheet pinout, continuity & isolation on Q2.2 (net GND) before power-on. Status: HOLD/Pending."
+    },
+    {
+      "group": "Controls & Backlight (U7 TCA9555 / ENC_VOL / SW_PWR / Q2)",
+      "endpoint": "Q2 (F.Cu)",
+      "pin": "3",
+      "signal": "LCD_BL_D",
+      "note_zh": "XY (11.0, -2.6) mm · seg=2/via=0 · 核 Q2 漏极与背光限流（状态：HOLD / 待核对）",
+      "note_en": "XY (11.0, -2.6) mm (F.Cu) · seg=2/via=0. Verify datasheet pinout, continuity & isolation on Q2.3 (net LCD_BL_D) before power-on. Status: HOLD/Pending."
+    }
+  ],
+  "qc_gates": [
+    {
+      "gate": "H0",
+      "title_zh": "结构合缝与机械基准（外形/定扭/端口与仓体）",
+      "title_en": "Mechanical Fit, Boss Torque & Bay Clearance",
+      "criteria_zh": "【HOLD / 待测 · 3 项记录】卡尺/通止规及绝缘假板、假芯核对名义 74×108×20 mm（R8）外形与六柱孔位；同材试柱定扭获批后按 1–6 对角分轮紧固，六柱无裂无滑牙、壳缝均匀无夹线；端口居中可插拔弹出，电池仓保护与膨胀净空合规。",
+      "criteria_en": "[HOLD / BENCH PENDING · 3 records] Verify 74×108×20 mm (R8) envelope and 6 bosses with insulated dummy PCB & dummy cell; fasten M2×12 in 1–6 cross sequence only after sample-boss torque approval with zero cracks, stripping, or pinched wires; confirm port centering and battery-bay clearance.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H1",
+      "title_zh": "电气前置、限流首上电、充电保护与 USB 枚举",
+      "title_en": "Pre-Power Audit, Current-Limited Bring-Up, Charging & USB",
+      "criteria_zh": "【HOLD / 待测 · 4 项记录 · 须先解 E1–E3 阻断】完成修版后原生 DRC/ERC 与 PIN_CHECK 实物脚号/绝缘/极性核对；获批后先断真电芯、限流 5 V 首上电核轨压与温升；合格台架核保护包充电/截止/温控（禁用裸芯）；USB-C 正反插枚举、固件写入校验与冷启通过。",
+      "criteria_en": "[HOLD / BENCH PENDING · 4 records · Blocked by E1–E3] Requires revised PCB passing native ERC/DRC and unpowered PIN_CHECK continuity/polarity audit first; bring up via current-limited 5 V with live cell disconnected; verify protected-pack charging/cutoff/thermal protection (no bare cells) and reversible USB-C enumeration & firmware flash.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H2",
+      "title_zh": "2.8\" IPS 显色、方向与背光核验",
+      "title_en": "2.8\" IPS Color, Orientation & Backlight Check",
+      "criteria_zh": "【HOLD / 待测 · 1 项记录】黑白红绿蓝五色满屏并切换亮度与图形，确认 320×240 显示方向正确、58×44 mm 净窗无遮挡、无异常坏点、偏色或闪烁，并留存照片与异常点数记录。",
+      "criteria_en": "[HOLD / BENCH PENDING · 1 record] Display full-screen white/black/red/green/blue test patterns and brightness steps; confirm 320×240 orientation, unobstructed 58×44 mm active window, and zero dead pixels, color cast, or flicker.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H3",
+      "title_zh": "全键逐键（15 路）、组合输入、电源与音量拨轮",
+      "title_en": "Full 15-Key Scan, Chords, Power Key & Volume Wheel",
+      "criteria_zh": "【HOLD / 待测 · 17 项记录】逐一核验 UP/DOWN/LEFT/RIGHT/A/B/X/Y/SELECT/MENU/START/L1/L2/R1/R2 单击、连击、长按与释放（U7 TCA9555 映射一致、无卡滞/漏报/鬼键），测方向+动作+肩键组合互斥，独立核查电源侧按与 36 齿音量拨轮正反转无擦壳。",
+      "criteria_en": "[HOLD / BENCH PENDING · 17 records] Test all 15 game buttons individually (tap, repeat, hold, release) against U7 TCA9555 mapping with zero sticking, misses, or ghosting; verify multi-key chords and opposing-direction exclusion; test power key rebound and 36-tooth volume wheel rotation without shell rubbing.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H4",
+      "title_zh": "8 Ω 单声道扬声器与 3.5 mm 耳机自动切换",
+      "title_en": "8 Ω Mono Speaker & 3.5 mm Headphone Auto-Mute",
+      "criteria_zh": "【HOLD / 待测 · 2 项记录 · 须先解 M2 1.50 mm 净空】限幅低音量起测 8 Ω 1 W 腔体喇叭，检查七条声孔与共振、工作功率在额定值内；播放左右声道识别信号插拔 3.5 mm 耳机，确认左右正确、插入静音喇叭、拔出恢复且无异常爆音。",
+      "criteria_en": "[HOLD / BENCH PENDING · 2 records · Resolve M2 1.50 mm clearance first] Start 8 Ω 1 W speaker test at limited low volume verifying clear output within rated power and zero rattle; verify 3.5 mm stereo L/R channel mapping, automatic speaker mute on insert (Q1/U4 AMP_SD), and clean recovery on unplug.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H5",
+      "title_zh": "三款内置 MIT 原创游戏实机试玩",
+      "title_en": "3 Built-In MIT Games Live Hardware Playtest",
+      "criteria_zh": "【HOLD / 待测 · 3 项记录】实机冷启并逐款测试《星际弹幕 Starline Barrage》（射击/冲刺护盾/波次切换）、《像素地牢迷宫 Crypt of 8-Bit》（移动/取钥匙/开门换层）、《霓虹脉冲节奏 Neon Pulse》（四轨输入/判定/连击与音画同步），均可进入、交互、退出再进且无崩溃或异常复位。",
+      "criteria_en": "[HOLD / BENCH PENDING · 3 records] Cold-boot and playtest all three MIT games on real hardware — Starline Barrage (fire/dash shield/waves), Crypt of 8-Bit (movement/keys/floor transitions), and Neon Pulse (4-lane rhythm sync/combos) — confirming clean entry, exit, re-entry, and zero crashes or resets.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H6",
+      "title_zh": "高负载热稳定性与 H0–H6 终审放行",
+      "title_en": "High-Load Thermal Stability & Final Release Sign-Off",
+      "criteria_zh": "【HOLD / 待测 · 2 项记录】按批准工况与时长连续运行，记录环温与电芯、U2/U3、U1 主控及外壳峰温，无复位、鼓包或变形且全低于批准上限；逐条复核 H0–H6、异常单、复测证据及检验/复核双签字，未决项为零方可放行。",
+      "criteria_en": "[HOLD / BENCH PENDING · 2 records] Run approved sustained load recording ambient and peak temperatures across cell, U2/U3, U1 MCU, and shell with zero resets, swelling, or deformation; audit all H0–H6 records, anomaly closures, and inspector/reviewer sign-offs — zero open items required for release.",
+      "status": "bench_pending"
+    }
+  ],
+  "phase_files": [
+    {
+      "phase": "design",
+      "name": "Overview.jpg",
+      "url": "docs/assembly/Overview.jpg"
+    },
+    {
+      "phase": "prototype",
+      "name": "BOM_P2.csv",
+      "url": "docs/assembly/BOM_P2.csv"
+    },
+    {
+      "phase": "prototype",
+      "name": "PIN_CHECK.csv",
+      "url": "docs/assembly/PIN_CHECK.csv"
+    },
+    {
+      "phase": "manufacturing",
+      "name": "Assembly_Plates.pdf",
+      "url": "docs/assembly/Assembly_Plates.pdf"
+    },
+    {
+      "phase": "manufacturing",
+      "name": "QC_RECORD.csv",
+      "url": "docs/assembly/QC_RECORD.csv"
+    },
+    {
+      "phase": "product",
+      "name": "ASSEMBLY_GUIDE.md",
+      "url": "docs/assembly/ASSEMBLY_GUIDE.md"
+    }
+  ]
+}

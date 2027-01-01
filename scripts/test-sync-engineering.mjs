@@ -150,3 +150,83 @@ test('Regression: #66 and #81 --sync-engineering --dry-run remain green', () => 
     assert.match(out, new RegExp(`\\[DRY SYNC OK\\] ${slug}`));
   }
 });
+
+test('#84 PocketBit Retro archive & --sync-engineering --dry-run enforce HOLD gates and lossless schema', () => {
+  const proj84Dir = path.join(REPO_ROOT, 'projects', 'open-esp32-retro-handheld-console');
+  const asmDir = path.join(proj84Dir, 'docs', 'assembly');
+  const sceneDir = path.join(proj84Dir, 'docs', 'scenes');
+
+  const expectedAsm = [
+    'assembly_00_exploded_master.png',
+    'assembly_step_01_front_screen_keys.png',
+    'assembly_step_02_pcb_fpc_speaker.png',
+    'assembly_step_03_battery_harness.png',
+    'assembly_step_04_rear_shell_shoulders.png',
+    'assembly_step_05_qc_sheet.png',
+    'Assembly_Plates.pdf',
+    'ASSEMBLY_GUIDE.md',
+    'BOM_P2.csv',
+    'PIN_CHECK.csv',
+    'QC_RECORD.csv',
+    'LABEL_AUDIT.json',
+    'Overview.jpg',
+    'SHA256SUMS',
+  ];
+  const expectedScenes = [
+    'scene_01_desk_hero.png',
+    'scene_02_handheld_commute.png',
+    'scene_03_workbench_open_source.png',
+  ];
+  for (const f of expectedAsm) assert.ok(fs.existsSync(path.join(asmDir, f)), `Missing assembly file: ${f}`);
+  for (const f of expectedScenes) assert.ok(fs.existsSync(path.join(sceneDir, f)), `Missing scene file: ${f}`);
+
+  // Ensure existing 3D/PCB/BOM/firmware/software assets remain intact
+  assert.ok(fs.existsSync(path.join(proj84Dir, 'hardware', '3d-models', 'model.glb')));
+  assert.ok(fs.existsSync(path.join(proj84Dir, 'hardware', '3d-models', 'print', 'P1_Front.stl')));
+  assert.ok(fs.existsSync(path.join(proj84Dir, 'hardware', 'bom.csv')));
+  assert.ok(fs.existsSync(path.join(proj84Dir, 'firmware', 'CMakeLists.txt')));
+
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cg084-sync-test-'));
+  const reportPath = path.join(tmpDir, 'dry-report.json');
+  try {
+    execFileSync(
+      process.execPath,
+      [INGEST_SCRIPT, '--sync-engineering', 'open-esp32-retro-handheld-console', '--dry-run', '--report', reportPath],
+      { cwd: REPO_ROOT, stdio: 'pipe' },
+    );
+    const report = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
+    assert.equal(report.count, 1);
+    const r = report.results[0];
+    const spec = r.engineering_spec;
+
+    assert.equal(r.uploadedImages, 9);
+    assert.equal(r.uploadedFiles, 6);
+    assert.equal(r.bomCount, 0, 'Must leave existing online BOM untouched');
+
+    assert.equal(spec.assembly_gallery.length, 6);
+    assert.equal(spec.scene_previews.length, 3);
+    assert.equal(spec.qc_gates.length, 7);
+    assert.deepEqual(spec.qc_gates.map((g) => g.gate), ['H0', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6']);
+    for (const g of spec.qc_gates) {
+      assert.equal(g.status, 'bench_pending', `QC gate ${g.gate} must remain bench_pending/HOLD`);
+    }
+
+    // PCB honesty gate: fab_ready must be false, no lceda_url, RF keepout / routing / speaker clearance HOLDs preserved
+    assert.equal(spec.pcb.fab_ready, false);
+    assert.equal(spec.pcb.lceda_url, undefined);
+    assert.match(spec.pcb.summary_zh, /14–19/);
+    assert.match(spec.pcb.summary_zh, /26/);
+    assert.match(spec.pcb.summary_zh, /1\.50\s*mm/);
+
+    // All 6 RF keepout conflicts preserved in pin_check
+    const rfRows = spec.pin_check.filter((p) => /RF 禁区冲突/.test(p.note_zh || '') && /RF KEEPOUT HOLD/.test(p.note_en || ''));
+    assert.equal(rfRows.length, 6);
+
+    const phaseFileNames = new Set(r.phaseFiles.map((f) => f.name));
+    for (const reqFile of ['Assembly_Plates.pdf', 'ASSEMBLY_GUIDE.md', 'BOM_P2.csv', 'PIN_CHECK.csv', 'QC_RECORD.csv', 'Overview.jpg']) {
+      assert.ok(phaseFileNames.has(reqFile), `Missing phase_file: ${reqFile}`);
+    }
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});

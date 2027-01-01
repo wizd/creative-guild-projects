@@ -64,7 +64,7 @@ creative-guild-projects/
 | Check | Scope | Target |
 |---|---|---|
 | Repo completeness | 104/104 slugs, README, LICENSE, thumb.jpg (≤350KB), BOM, all files <50MB, all Batch 3 GLBs ≤15MB | 100% pass |
-| Engineering sync contract | `node --test scripts/test-sync-engineering.mjs` | 100% pass (17-file #65 Rev A archive, 18-part ¥69.84 BOM, `fab_ready: false`, lossless scenes/assembly/pins/qc) |
+| Engineering sync contract | `node --test scripts/test-sync-engineering.mjs` | 100% pass (#65 Rev A archive + #66/#81 Wave 1 regression + #84 PocketBit Retro 6-plate/3-scene/H0–H6 HOLD/6-RF-conflict lossless archive, `fab_ready: false`) |
 | Secret & hygiene scan | `gitleaks` on entire repo | 0 leaks |
 | GitHub push | `main` branch of `wizd/creative-guild-projects` (fast-forward, no force-push) | Synced |
 | MCP verification | `node scripts/mcp-ingest.mjs --verify` against `https://guild.vcorp.ai` | `104/104`, 6 categories only, 0 missing, 0 extra |
