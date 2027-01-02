@@ -11,14 +11,18 @@
 
 | | |
 |:---:|:---:|
-| <img src="docs/images/folded.png" alt="折叠收纳形态" width="420" /><br/><code>收纳态</code> <sub>折叠收纳形态</sub> | <img src="docs/images/cassette.png" alt="3D 模型与成品视图（Cassette）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Cassette）</sub> |
+| <img src="docs/scenes/scene_01_creator_desk_setup.png" alt="创作者桌面 25° 展开实景（双风扇散热架 + 55° 磁吸手机侧翼）" width="420" /><br/><code>场景预览</code> <sub>创作者桌面 25° 展开实景（双风扇散热架 + 55° 磁吸手机侧翼）</sub> | <img src="docs/scenes/scene_02_macro_hinge_airflow.png" alt="进风侧微距特写（双 8015 风扇、外置锯齿座与橙色挡爪）" width="420" /><br/><code>场景预览</code> <sub>进风侧微距特写（双 8015 风扇、外置锯齿座与橙色挡爪）</sub> |
+| <img src="docs/scenes/scene_03_maker_bench_flatlay.png" alt="创客工作台 17 打印件散件与 0° 折叠收纳对照俯拍" width="420" /><br/><code>场景预览</code> <sub>创客工作台 17 打印件散件与 0° 折叠收纳对照俯拍</sub> | <img src="docs/images/folded.png" alt="折叠收纳形态" width="420" /><br/><code>收纳态</code> <sub>折叠收纳形态</sub> |
+| <img src="docs/images/cassette.png" alt="3D 模型与成品视图（Cassette）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Cassette）</sub> |   |
 
 
 ### 组装与结构图解
 
 | | |
 |:---:|:---:|
-| <img src="docs/images/sheet-folded.png" alt="多视角与结构工程表（Sheet Folded）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet Folded）</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+| <img src="docs/assembly/assembly_00_exploded_master.png" alt="00 总成分解与物料索引（17 打印件 + 23 采购件 ¥148.40 · HOLD）" width="420" /><br/><code>爆炸图</code> <sub>00 总成分解与物料索引（17 打印件 + 23 采购件 ¥148.40 · HOLD）</sub> | <img src="docs/assembly/assembly_step_01_frame_hinges.png" alt="01 主框铝条补强、前后 M5 转轴、双孔挡爪与 Ø3×20 落销" width="420" /><br/><code>Step 01</code> <sub>01 主框铝条补强、前后 M5 转轴、双孔挡爪与 Ø3×20 落销</sub> |
+| <img src="docs/assembly/assembly_step_02_dual_fans_filters.png" alt="02 双 8015 风扇减振安装、四角磁座与前后抽洗滤轨" width="420" /><br/><code>Step 02</code> <sub>02 双 8015 风扇减振安装、四角磁座与前后抽洗滤轨</sub> | <img src="docs/assembly/assembly_step_03_cable_routing_power.png" alt="03 底部走线、硅胶脚垫与 5V/1A 隔离限流供电拓扑" width="420" /><br/><code>Step 03</code> <sub>03 底部走线、硅胶脚垫与 5V/1A 隔离限流供电拓扑</sub> |
+| <img src="docs/assembly/assembly_step_04_folding_ergonomics.png" alt="04 0° 折叠收纳、15°–35° 六档展开与 55° 磁吸手机侧翼" width="420" /><br/><code>Step 04</code> <sub>04 0° 折叠收纳、15°–35° 六档展开与 55° 磁吸手机侧翼</sub> | <img src="docs/assembly/assembly_step_05_dimensions_qc_sheet.png" alt="05 外包络三视图与 H0–H5 试制停检门禁（5 kg 待验证目标）" width="420" /><br/><code>Step 05</code> <sub>05 外包络三视图与 H0–H5 试制停检门禁（5 kg 待验证目标）</sub> |
 <!-- VISUAL_GALLERY_END -->
 
 ## 项目简介 / Overview
@@ -30,9 +34,10 @@
 |---|---|
 | 类别 / Category | 3D 打印 / 3D Print (`3d-print`) |
 | 难度 / Difficulty | ★★★☆☆ (3/5) |
-| 估算成本 / Est. Cost | ¥122 |
+| 估算成本 / Est. Cost | ¥148.40（含 5V/1A 隔离电源，详见 `docs/assembly/BOM_P2.csv`） |
 | 组装指南 / Assembly Guide | [docs/assembly-guide.md](docs/assembly-guide.md) |
-| 物料清单 / BOM CSV | [hardware/bom.csv](hardware/bom.csv) |
+| 物料清单 / BOM CSV | [hardware/bom.csv](hardware/bom.csv) · [docs/assembly/BOM_P2.csv](docs/assembly/BOM_P2.csv)（17 打印件 + 23 采购件） |
+| 6 页装配图册 / Assembly PDF | [docs/assembly/Assembly_Plates.pdf](docs/assembly/Assembly_Plates.pdf) · [九图总览](docs/assembly/Overview.jpg) · [试制记录 QC_RECORD.csv](docs/assembly/QC_RECORD.csv) |
 | 开源协议 / License | [MIT License](LICENSE) |
 
 ## 物料清单 / Bill of Materials (BOM)
@@ -82,12 +87,10 @@
 
 ## 预览图集 / Gallery
 
-![sheet-folded.png](docs/images/sheet-folded.png)
-![sheet-folded.png](docs/images/sheet-folded.png)
-![sheet.png](docs/images/sheet.png)
-![sheet.png](docs/images/sheet.png)
-![cassette.png](docs/images/cassette.png)
-![folded.png](docs/images/folded.png)
+![九图总览 Overview](docs/assembly/Overview.jpg)
+
+![多视角工程图 sheet](docs/images/sheet.png)
+![折叠形态工程图 sheet-folded](docs/images/sheet-folded.png)
 
 ## 协议 / License
 

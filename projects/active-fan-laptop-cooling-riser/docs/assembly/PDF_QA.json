@@ -1,0 +1,41 @@
+{
+ "pass": true,
+ "method": "xref readback, MediaBox, draw matrix and lossless image stream comparison with decoded PNG RGB",
+ "pages": [
+  {
+   "file": "assembly_00_exploded_master.png",
+   "pixel_differences": 0,
+   "sha256_rgb": "a991ceff8a484b217cb258e9445ba2de24e208eb03ed3941a15b39ea9b87760f"
+  },
+  {
+   "file": "assembly_step_01_frame_hinges.png",
+   "pixel_differences": 0,
+   "sha256_rgb": "a387a244d95e61beac4da3e4674df48e0b3a20f2aa6e4b20f7d097f2737318ca"
+  },
+  {
+   "file": "assembly_step_02_dual_fans_filters.png",
+   "pixel_differences": 0,
+   "sha256_rgb": "210643105a87965b31a9522de3d90580b5ffa4d2f2f87df8d958d45815797de0"
+  },
+  {
+   "file": "assembly_step_03_cable_routing_power.png",
+   "pixel_differences": 0,
+   "sha256_rgb": "a36c07e8403ca30eb449ef88f19da096e3f5c677103fa364d1ec2c20082ee575"
+  },
+  {
+   "file": "assembly_step_04_folding_ergonomics.png",
+   "pixel_differences": 0,
+   "sha256_rgb": "6084ef8165b31af34afc6688922d6f0c40d9d5694e4efffda612eb171f1bdd2a"
+  },
+  {
+   "file": "assembly_step_05_dimensions_qc_sheet.png",
+   "pixel_differences": 0,
+   "sha256_rgb": "0f8224032aa0ba29b7bef9ca0f4c278e103c035e0b9ba806a54c434b4449b84e"
+  }
+ ],
+ "ppi": 300,
+ "page_pt": [
+  576,
+  324
+ ]
+}

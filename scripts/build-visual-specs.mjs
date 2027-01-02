@@ -453,6 +453,228 @@ function buildHalo91Spec(p91Dir, wave1BoardsFor91) {
   };
 }
 
+function buildAeroCool95Spec(p95Dir) {
+  const bomCsvPath = path.join(p95Dir, 'docs', 'assembly', 'BOM_P2.csv');
+  const bomRows = parseCsvRecords(bomCsvPath);
+  const EN_NAMES = {
+    P01: 'Main Frame Yoke',
+    P02: 'Left Ratchet Rack',
+    P03: 'Right Ratchet Rack',
+    P04: 'Left Support Stay',
+    P05: 'Right Support Stay',
+    P06: 'Left Front Stop Lip',
+    P07: 'Right Front Stop Lip',
+    P08: 'Front-Left Magnet Key',
+    P09: 'Front-Right Magnet Key',
+    P10: 'Rear-Left Magnet Key',
+    P11: 'Rear-Right Magnet Key',
+    P12: 'Fan Plenum Grille',
+    P13: 'Front Filter Guide Rail',
+    P14: 'Rear Filter Guide Rail',
+    P15: 'Swing Phone Wing',
+    P16: 'Magnetic Phone Leaf',
+    P17: 'Phone Leaf Prop',
+    B01: 'Dry PETG Filament 1.75mm',
+    B02: '6061-T6 Aluminum Flat Bar 3x12x135mm',
+    B03: 'M5x45 Socket Button Pivot Bolts',
+    B04: 'M5 Nylon Lock Nuts',
+    B05: 'Front Pivot Friction Washers 5.2x10x0.5mm',
+    B06: 'Rear Pivot Spacers 5.3x8x13mm',
+    B07: 'Hardened Steel Dowel Pins 3x20mm',
+    B08: 'M4x18 Countersunk Wing Pivot Screw',
+    B09: 'M4 Nylon Lock Nut',
+    B10: 'Nylon Wing Pivot Washer 4.4x10x0.6mm',
+    B11: '8015 5V DC Quiet Brushless Fans <=0.18A',
+    B12: 'Low-Profile Self-Tapping Fan Screws 4.5x10',
+    B13: 'Silicone Fan Vibration Washers 8x4.4x0.7mm',
+    B14: 'N42+ Neodymium Magnets 8x2mm Axial',
+    B15: 'Washable Nylon Dust Filter Mesh 177x87.4x1mm',
+    B16: 'Silicone Anti-Slip Pad Kit (2.5/1.5/1.0mm)',
+    B17: 'Thin Magnetic Phone Ring Kit OD50 ID40',
+    B18: 'Flexible Polyester Fabric Hinge Tape 0.2mm',
+    B19: 'Two-Part Structural Adhesive (PETG/Metal)',
+    B20: 'USB-A 5V Switched Parallel Splitter Cable',
+    B21: '5V USB 0.75A Electronic Current Limiter',
+    B22: 'Heat-Shrink, Cable Clips, Cloth Tape & Strap',
+    B23: 'Isolated Regulated 5V 1A USB-A Power Adapter',
+  };
+  const unitMap = { '件': 'pcs', '根': 'pcs', '枚': 'pcs', '片': 'pcs', '个': 'pcs', '只': 'pcs', '组': 'set', '套': 'set', '份': 'pack', 'kg': 'kg' };
+  const bom = [];
+  for (const r of bomRows) {
+    const id = (r.id || '').trim();
+    if (!/^[PB]\d+$/i.test(id)) continue;
+    const isPrinted = /^P/i.test(id);
+    const qty = Number(r.qty) || 1;
+    const unitPrice = isPrinted ? 0 : (Number(r.unit_price_cny) || 0);
+    const itemZh = (r.item || '').trim();
+    const specText = (r.spec || '').trim();
+    const cadNode = (r.cad_node || '').trim();
+    const plate = (r.plate || '').trim();
+    const solidG = (r.solid_g_ref || '').trim();
+    const enBase = EN_NAMES[id] || itemZh;
+    const nameZh = isPrinted
+      ? `${id} ${itemZh} [打印·盘${plate}·约${solidG}g实心参考，耗材计入B01]`.slice(0, 118)
+      : `${id} ${itemZh}${specText ? ` (${specText.slice(0, 56)})` : ''}`.slice(0, 118);
+    const nameEn = isPrinted
+      ? `${id} ${enBase} [${cadNode}, Plate ${plate}, PETG ~${solidG}g solid ref, filament in B01]`.slice(0, 118)
+      : `${id} ${enBase}`.slice(0, 118);
+    bom.push({
+      name_zh: nameZh,
+      name_en: nameEn,
+      qty,
+      unit: (unitMap[(r.unit || '').trim()] || (r.unit || 'pcs')).slice(0, 20),
+      unit_price: Number(unitPrice.toFixed(2)),
+    });
+  }
+
+  const qcGates = [
+    {
+      gate: 'H0',
+      title_zh: '打印与试配（HOLD · 待实物试制）',
+      title_en: 'Print & Dry-Fit Verification (HOLD — Bench Pending)',
+      criteria_zh: '【HOLD / 待测】核对 17 个打印件、M5 孔 Ø5.6、M4 孔 Ø4.6、首层与翘曲；六档两销同步落槽到底、无跳齿或白化，记录尺寸偏差、干涉与左右落销位置。',
+      criteria_en: '[HOLD / BENCH PENDING] Verify all 17 printed parts, M5 Ø5.6 / M4 Ø4.6 bores, first-layer adhesion, and warpage; confirm both steel pins seat simultaneously across all 6 ratchet stops with zero skipping.',
+      status: 'bench_pending',
+    },
+    {
+      gate: 'H1',
+      title_zh: '收纳与锁止（折厚 ≤26 mm · HOLD）',
+      title_en: 'Stowed Thickness <=26 mm & Latch Retention (HOLD)',
+      criteria_zh: '【HOLD / 待测】断电去线，含指定贴垫和五金实测折叠厚度 ≤26 mm（名义 25.5 mm，距上限仅余 0.5 mm）；空载开合循环检验挡爪和手机侧翼不自行转动、无松动翘脚或夹线。',
+      criteria_en: '[HOLD / BENCH PENDING] Unpowered with specified pads and hardware, verify stowed thickness <=26 mm (nominal 25.5 mm, 0.5 mm margin); confirm stops and phone wing stay locked with zero cable pinching.',
+      status: 'bench_pending',
+    },
+    {
+      gate: 'H2',
+      title_zh: '分级静载（5 kg 为待验证目标 · HOLD）',
+      title_en: 'Stepped Static Load (5 kg Pending Target — HOLD)',
+      criteria_zh: '【HOLD / 待测】5 kg 为待验证目标，严禁直接放真机试载！在限位台与替代载荷下优先测 15° 与 35°，逐档 1 / 3 / 5 kg 各 10 min，5 kg 续测 1 h 与 24 h；新增下沉建议 ≤0.5 mm 且无滑脱、爬齿或残余变形。',
+      criteria_en: '[HOLD / BENCH PENDING] 5 kg is an unverified test target — never test with real laptops. Test 15 deg and 35 deg on a guarded jig with dummy weights at 1 / 3 / 5 kg (10 min each) plus 1 h and 24 h at 5 kg; target creep <=0.5 mm with zero slip.',
+      status: 'bench_pending',
+    },
+    {
+      gate: 'H3',
+      title_zh: '磁吸与防脱（风盒 4 对磁座 + 55° 手机背板 · HOLD）',
+      title_en: 'Magnetic Retention & Drop-Safety (HOLD)',
+      criteria_zh: '【HOLD / 待测】胶固后核验 4 对 Ø8×2 磁铁极性与互吸，风盒断电倒置轻晃不脱落；手机背板带轻量替身检查磁吸保持、位移及笔记本合盖霍尔传感器是否误触。',
+      criteria_en: '[HOLD / BENCH PENDING] Verify polarity and retention of all 4 Ø8x2 magnet pairs (cassette stays seated inverted when shaken gently); verify phone leaf retention with dummy phone and check laptop lid Hall-sensor clearance.',
+      status: 'bench_pending',
+    },
+    {
+      gate: 'H4',
+      title_zh: '低压电气安全（5V/1A 隔离 + 0.75A 限流 · HOLD）',
+      title_en: 'Low-Voltage Electrical Safety (5V/1A + 0.75A Limit — HOLD)',
+      criteria_zh: '【HOLD / 待测】仅使用合规隔离 5V / 1A 电源，验证极性、启动峰值、0.75 A 电子限流与短路保护及风扇堵转自保护；每扇额定 ≤0.18 A（合计 ≤0.36 A / ~1.8 W），严禁接 12 V 或快充升压，异常立即断电。',
+      criteria_en: '[HOLD / BENCH PENDING] Use an isolated 5V/1A USB supply only; verify polarity, startup surge, 0.75 A electronic current limiting/short protection, and fan stall protection (<=0.18 A per fan). Never connect 12V or fast-charge boost.',
+      status: 'bench_pending',
+    },
+    {
+      gate: 'H5',
+      title_zh: '散热与噪声对照（25° 工况 · HOLD）',
+      title_en: 'Thermal Delta & Acoustic Test (25 deg — HOLD)',
+      criteria_zh: '【HOLD / 待测】在 25° 第三档固定同一负载、室温与测距，开关双扇各持续 20 min；排除机底排风逆流、共振与堵转，记录进风温、CPU 稳态温差、功率与背景/运行 dBA。',
+      criteria_en: '[HOLD / BENCH PENDING] At 25 deg (slot 3) under identical load, ambient temp, and mic distance, log 20 min fans-off vs 20 min fans-on; rule out reverse exhaust conflict, resonance, or stall and record CPU delta and dBA.',
+      status: 'bench_pending',
+    },
+  ];
+
+  return {
+    slug: 'active-fan-laptop-cooling-riser',
+    scene_previews: [
+      {
+        url: 'docs/scenes/scene_01_creator_desk_setup.png',
+        title_zh: '创作者桌面 25° 展开实景（双风扇散热架 + 55° 磁吸手机侧翼）',
+        title_en: 'Creator Desk 25-Deg Deployed Scene (Dual-Fan Stand + 55-Deg Phone Wing)',
+        caption_zh: 'AeroCool Stand 第三档 25° 展开配 14 英寸笔记本与横向 55° 磁吸手机侧翼的 Cycles 写实数字渲染；H0–H5 全线维持 HOLD（未实物打样/5 kg 为待验证目标）。',
+        caption_en: 'Cycles studio render of AeroCool Stand deployed at 25 deg (slot 3) with a 14-inch laptop and 55-deg magnetic phone wing. Digital render only; H0–H5 remain HOLD (5 kg pending target).',
+        resolution: '2400×1350',
+      },
+      {
+        url: 'docs/scenes/scene_02_macro_hinge_airflow.png',
+        title_zh: '进风侧微距特写（双 8015 风扇、外置锯齿座与橙色挡爪）',
+        title_en: 'Intake-Side Macro View (Dual 8015 Fans, Ratchet Rack & Front Stop)',
+        caption_zh: '微距呈现格栅风盒双 8015 向上进风通道、6061-T6 铝条补强槽、锯齿六档铰链与双孔前挡爪细节（所有使用画面均为数字渲染）。',
+        caption_en: 'Macro close-up detailing the dual 8015 upward-intake fan plenum, aluminum reinforcement rails, 6-step ratchet hinge, and dual-height front lip stop.',
+        resolution: '2400×1350',
+      },
+      {
+        url: 'docs/scenes/scene_03_maker_bench_flatlay.png',
+        title_zh: '创客工作台 17 打印件散件与 0° 折叠收纳对照俯拍',
+        title_en: 'Maker Workbench Flat-Lay (17 Printed Parts vs 0-Deg Stowed Form)',
+        caption_zh: '工作台并列展示 P01–P17 全部 17 个 PETG 打印件、双 8015 风扇、6061-T6 铝扁条、五金件、0° 收纳整机与卡尺对照（采购量以单台 BOM_P2.csv 为准）。',
+        caption_en: 'Overhead bench flat-lay comparing all 17 PETG printed parts (P01–P17), dual 8015 fans, aluminum bars, fasteners, and the 0-deg folded unit (single-unit quantities per BOM_P2.csv).',
+        resolution: '2400×1350',
+      },
+    ],
+    assembly_gallery: [
+      {
+        step: 0,
+        url: 'docs/assembly/assembly_00_exploded_master.png',
+        title_zh: '00 总成分解与物料索引（17 打印件 + 23 采购件 ¥148.40 · HOLD）',
+        title_en: '00 Master Exploded View & BOM Index (17 Printed + 23 Hardware, ¥148.40)',
+        caption_zh: '呈现 P01–P17 全部 17 个 PETG 打印件（四盘 3MF）与 B01–B23 共 23 项外购件估算 ¥148.40（含双 8015 风扇、PETG 耗材与 5V/1A 隔离电源），H0–H5 全线 HOLD。',
+        caption_en: 'Master exploded view indexing all 17 PETG printed parts (P01–P17, 4-plate 3MF) and 23 purchased items (B01–B23, est. ¥148.40 incl. dual 8015 fans, PETG, and 5V/1A isolated supply).',
+        resolution: '2400×1350',
+      },
+      {
+        step: 1,
+        url: 'docs/assembly/assembly_step_01_frame_hinges.png',
+        title_zh: '01 主框铝条补强、前后 M5 转轴、双孔挡爪与 Ø3×20 落销',
+        title_en: '01 Frame Aluminum Reinforcement, M5 Pivots, Dual-Height Stops & Pins',
+        caption_zh: '详解两根 6061-T6 3×12×135 mm 铝条立放胶固、前轴（M5×45 + 挡爪 + 双 0.5 mm 摩擦垫 + 主臂 + 齿座 + 锁母）与后轴 Ø3×20 钢销 9.5 mm 咬入齿槽次序。',
+        caption_en: 'Details vertical bonding of two 6061-T6 3x12x135 mm aluminum bars, front M5 pivot stack with dual-height stops and friction washers, and rear Ø3x20 steel pin 9.5 mm tooth engagement.',
+        resolution: '2400×1350',
+      },
+      {
+        step: 2,
+        url: 'docs/assembly/assembly_step_02_dual_fans_filters.png',
+        title_zh: '02 双 8015 风扇减振安装、四角磁座与前后抽洗滤轨',
+        title_en: '02 Dual 8015 Fan Mounting, Quad Magnet Keys & Washable Slide Filter',
+        caption_zh: '说明 P08–P11 四角磁座与 8 枚 Ø8×2 N42+ 磁铁对吸装配、双 8015 风扇加 0.7 mm 硅胶垫圈向上送风及 177×87.4×1 mm 可洗滤片侧向抽装（螺钉头至托面余 0.65 mm）。',
+        caption_en: 'Covers P08–P11 magnet keys with 8x Ø8x2 N42+ magnets, upward-blowing dual 8015 fans on 0.7 mm silicone washers, and lateral slide-out 177x87.4x1 mm dust filter.',
+        resolution: '2400×1350',
+      },
+      {
+        step: 3,
+        url: 'docs/assembly/assembly_step_03_cable_routing_power.png',
+        title_zh: '03 底部走线、硅胶脚垫与 5V/1A 隔离限流供电拓扑',
+        title_en: '03 Underside Cable Routing, Silicone Pads & 5V/1A Protected Power',
+        caption_zh: '展示双扇出线经 4.2 mm 中央槽与 7.0 mm 前滤轨缺口走线、前后脚垫及侧翼 Ø52 贴垫位置，以及 5V/1A 隔离电源 → 开关 → 0.75 A 电子限流 → 双扇并联（禁接 12V/快充）。',
+        caption_en: 'Maps dual fan lead routing through the 4.2 mm channel and 7.0 mm front notch, anti-slip pad placement, and isolated 5V/1A -> switch -> 0.75 A current-limited parallel power topology.',
+        resolution: '2400×1350',
+      },
+      {
+        step: 4,
+        url: 'docs/assembly/assembly_step_04_folding_ergonomics.png',
+        title_zh: '04 0° 折叠收纳、15°–35° 六档展开与 55° 磁吸手机侧翼',
+        title_en: '04 0-Deg Folding Sequence, 15–35 Deg 6-Angle Ergonomics & Phone Wing',
+        caption_zh: '对照 0° 收纳（274×231×25.5 mm，断电禁开扇）与第三档 25° 展开（448.49×218.12×103.07 mm），给出六档落销 Y 坐标、空载调档顺序与 55° 手机侧翼布铰装配。',
+        caption_en: 'Compares 0-deg stowed form (274x231x25.5 mm, power off) and 25-deg slot-3 deployed form (448.49x218.12x103.07 mm) with 6-angle pin Y positions and 55-deg cloth-hinged phone wing.',
+        resolution: '2400×1350',
+      },
+      {
+        step: 5,
+        url: 'docs/assembly/assembly_step_05_dimensions_qc_sheet.png',
+        title_zh: '05 外包络三视图与 H0–H5 试制停检门禁（5 kg 待验证目标）',
+        title_en: '05 Orthographic Envelope & H0–H5 Trial QC Gates (5 kg Pending Target)',
+        caption_zh: '汇总 25° 展翼（448.49×218.12×103.07 mm）与 0° 收纳（274×231×25.5 mm，距 26 mm 上限余 0.5 mm）三视图及 H0–H5 六项试制记录门禁（全部 HOLD，5 kg 为待验证目标）。',
+        caption_en: 'Summarizes 25-deg deployed (448.49x218.12x103.07 mm) and 0-deg stowed (274x231x25.5 mm, 0.5 mm margin) orthographic views plus all 6 H0–H5 QC hold points (all HOLD; 5 kg target).',
+        resolution: '2400×1350',
+      },
+    ],
+    qc_gates: qcGates,
+    bom,
+    phase_files: [
+      { phase: 'design', name: 'AeroCool_95_Overview.jpg (九图总览 3000×1884)', url: 'docs/assembly/Overview.jpg' },
+      { phase: 'prototype', name: 'AeroCool_95_BOM_P2.csv (17打印件+23采购件 · ¥148.40)', url: 'docs/assembly/BOM_P2.csv' },
+      { phase: 'manufacturing', name: 'AeroCool_95_Assembly_Plates.pdf (6页300ppi无损装配图册)', url: 'docs/assembly/Assembly_Plates.pdf' },
+      { phase: 'manufacturing', name: 'AeroCool_95_QC_RECORD.csv (H0-H5六项停检记录表)', url: 'docs/assembly/QC_RECORD.csv' },
+      { phase: 'product', name: 'AeroCool_95_ASSEMBLY_GUIDE.md (中文试制与装配指南)', url: 'docs/assembly/ASSEMBLY_GUIDE.md' },
+      { phase: 'product', name: 'FONT_LICENSES.txt (Noto Sans CJK / Liberation 字体许可 · GitHub)', url: 'https://github.com/wizd/creative-guild-projects/blob/main/projects/active-fan-laptop-cooling-riser/docs/assembly/FONT_LICENSES.txt' },
+    ],
+  };
+}
+
 function buildFollowFocus107Spec(p107Dir) {
   const bomCsvPath = path.join(p107Dir, 'docs', 'assembly', 'BOM_P2.csv');
   const bomRows = parseCsvRecords(bomCsvPath);
@@ -694,7 +916,10 @@ function main() {
     const boards3d = pcb3dBySlug.get(slug) || [];
 
     // 1. Flagship #91 HaloThermostat & #107 FollowFocus Gear + Wave 1/2 3D PCB merge
-    if (slug === 'cinema-camera-lens-geared-follow-focus') {
+    if (slug === 'active-fan-laptop-cooling-riser') {
+      const base95 = buildAeroCool95Spec(pdir);
+      spec = { ...spec, ...base95 };
+    } else if (slug === 'cinema-camera-lens-geared-follow-focus') {
       const base107 = buildFollowFocus107Spec(pdir);
       spec = { ...spec, ...base107 };
     } else if (slug === 'open-smart-dial-thermostat-hub') {

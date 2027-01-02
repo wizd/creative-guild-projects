@@ -1,0 +1,1035 @@
+{
+  "Blender": "5.3.0",
+  "scope": "Both CAD states incl. separate visual stator bridges checked via qa_check.py render profile. All Blender scenes checked for cameras, finite evaluated mesh coordinates, base normals/solids (single UV image quads allowed), material resources, transforms and packed paths. Exploded offsets and styling objects are not manufacturing interference tests.",
+  "errors": [],
+  "error_count": 0,
+  "pass": true,
+  "external_unpacked_paths": [],
+  "packed_fonts": [
+    "Liberation Mono Bold",
+    "Liberation Sans Bold",
+    "Liberation Sans Narrow Bold",
+    "Noto Sans CJK JP Bold",
+    "Noto Sans CJK JP Regular"
+  ],
+  "packed_images": [
+    "assembly_00_exploded_master.png",
+    "assembly_step_01_frame_hinges.png",
+    "assembly_step_02_dual_fans_filters.png",
+    "assembly_step_03_cable_routing_power.png",
+    "assembly_step_04_folding_ergonomics.png",
+    "assembly_step_05_dimensions_qc_sheet.png",
+    "grid.png",
+    "P0.png",
+    "P1.png",
+    "P2.png",
+    "P3.png",
+    "P4.png",
+    "P5.png",
+    "P6.png",
+    "P7.png",
+    "P8.png",
+    "P9.png",
+    "PA.png",
+    "PB.png",
+    "range.png",
+    "rule.png"
+  ],
+  "materials": [
+    "ABS",
+    "Air",
+    "Alloy",
+    "Bright",
+    "Ceramic",
+    "Coffee",
+    "Desktop",
+    "Grip",
+    "Ink",
+    "LCD",
+    "Leather",
+    "Link",
+    "Mat",
+    "Oak",
+    "Orange",
+    "Paper",
+    "Pearl",
+    "Petrol",
+    "Plaster",
+    "Port",
+    "Rotor",
+    "Scale",
+    "Signal",
+    "Slate",
+    "Steel",
+    "Teal",
+    "Weave"
+  ],
+  "transforms": {
+    "ok": true,
+    "checked": 1723,
+    "issues": []
+  },
+  "scene_summary": {
+    "01 Desk": {
+      "mesh_objects": 301,
+      "objects": 387,
+      "base_faces": 255271,
+      "evaluated_triangles": 476558,
+      "camera": "01 Desk / lens",
+      "samples": 128
+    },
+    "02 Intake": {
+      "mesh_objects": 117,
+      "objects": 125,
+      "base_faces": 251462,
+      "evaluated_triangles": 429464,
+      "camera": "02 Intake / lens",
+      "samples": 128
+    },
+    "03 Bench": {
+      "mesh_objects": 247,
+      "objects": 251,
+      "base_faces": 439404,
+      "evaluated_triangles": 826770,
+      "camera": "03 Bench / lens",
+      "samples": 128
+    },
+    "CAD 00": {
+      "mesh_objects": 88,
+      "objects": 93,
+      "base_faces": 247956,
+      "evaluated_triangles": 248164,
+      "camera": "CAD 00 / lens",
+      "samples": 24
+    },
+    "CAD 25": {
+      "mesh_objects": 88,
+      "objects": 93,
+      "base_faces": 247956,
+      "evaluated_triangles": 248164,
+      "camera": "CAD 25 / lens",
+      "samples": 24
+    },
+    "P0 Breakdown": {
+      "mesh_objects": 108,
+      "objects": 113,
+      "base_faces": 251408,
+      "evaluated_triangles": 271952,
+      "camera": "P0 Breakdown / lens",
+      "samples": 16
+    },
+    "P1 Axles": {
+      "mesh_objects": 39,
+      "objects": 44,
+      "base_faces": 101280,
+      "evaluated_triangles": 101280,
+      "camera": "P1 Axles / lens",
+      "samples": 16
+    },
+    "P2 Cassette": {
+      "mesh_objects": 60,
+      "objects": 65,
+      "base_faces": 125460,
+      "evaluated_triangles": 146004,
+      "camera": "P2 Cassette / lens",
+      "samples": 16
+    },
+    "P3 Wiring": {
+      "mesh_objects": 108,
+      "objects": 117,
+      "base_faces": 223904,
+      "evaluated_triangles": 241572,
+      "camera": "P3 Wiring / lens",
+      "samples": 16
+    },
+    "P4 Folded": {
+      "mesh_objects": 108,
+      "objects": 113,
+      "base_faces": 251408,
+      "evaluated_triangles": 427948,
+      "camera": "P4 Folded / lens",
+      "samples": 16
+    },
+    "P5 Use": {
+      "mesh_objects": 108,
+      "objects": 113,
+      "base_faces": 251408,
+      "evaluated_triangles": 427948,
+      "camera": "P5 Use / lens",
+      "samples": 16
+    },
+    "P6 Plan": {
+      "mesh_objects": 108,
+      "objects": 113,
+      "base_faces": 251408,
+      "evaluated_triangles": 427948,
+      "camera": "P6 Plan / lens",
+      "samples": 16
+    },
+    "P7 Elevation": {
+      "mesh_objects": 108,
+      "objects": 113,
+      "base_faces": 251408,
+      "evaluated_triangles": 427948,
+      "camera": "P7 Elevation / lens",
+      "samples": 16
+    },
+    "P8 Profile": {
+      "mesh_objects": 108,
+      "objects": 113,
+      "base_faces": 251408,
+      "evaluated_triangles": 427948,
+      "camera": "P8 Profile / lens",
+      "samples": 16
+    },
+    "P9 Link": {
+      "mesh_objects": 10,
+      "objects": 15,
+      "base_faces": 16716,
+      "evaluated_triangles": 16716,
+      "camera": "P9 Link / lens",
+      "samples": 16
+    },
+    "PA Mount": {
+      "mesh_objects": 2,
+      "objects": 7,
+      "base_faces": 10100,
+      "evaluated_triangles": 10100,
+      "camera": "PA Mount / lens",
+      "samples": 16
+    },
+    "PB Clip": {
+      "mesh_objects": 15,
+      "objects": 22,
+      "base_faces": 31912,
+      "evaluated_triangles": 33368,
+      "camera": "PB Clip / lens",
+      "samples": 16
+    }
+  },
+  "readback_mm": {
+    "folded": [
+      274.0,
+      230.998046875,
+      25.5
+    ],
+    "assembly": [
+      448.4903869628906,
+      218.12376403808594,
+      103.07438659667969
+    ]
+  },
+  "qa_check": {
+    "25": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "CAD 25 / rack_L: degenerate faces=82 zero-len edges=0",
+        "CAD 25 / rack_R: degenerate faces=82 zero-len edges=0",
+        "CAD 25 / key_FL: degenerate faces=33 zero-len edges=0",
+        "CAD 25 / key_FR: degenerate faces=33 zero-len edges=0",
+        "CAD 25 / key_BL: degenerate faces=37 zero-len edges=0",
+        "CAD 25 / key_BR: degenerate faces=36 zero-len edges=0",
+        "CAD 25 / yoke: degenerate faces=241 zero-len edges=0",
+        "CAD 25 / screen: degenerate faces=64 zero-len edges=0",
+        "hidden back-to-back faces: CAD 25 / stop_L<->CAD 25 / shim_L0 (954 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / stop_R<->CAD 25 / shim_R0 (882 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / key_BL<->CAD 25 / plenum (850 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / key_FR<->CAD 25 / plenum (826 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / key_BR<->CAD 25 / plenum (823 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / key_FL<->CAD 25 / plenum (803 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / rack_L<->CAD 25 / shim_L1 (798 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / rack_R<->CAD 25 / shim_R1 (784 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / isolator_R1_-1<->CAD 25 / fan_R (726 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / isolator_L1_-1<->CAD 25 / fan_L (725 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / isolator_L-1_1<->CAD 25 / fan_L (723 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / isolator_R-1_1<->CAD 25 / fan_R (721 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / isolator_R1_1<->CAD 25 / fan_R (712 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / isolator_L1_1<->CAD 25 / fan_L (708 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / stay_L<->CAD 25 / sleeve_L (707 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / stay_R<->CAD 25 / sleeve_R (707 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / isolator_L-1_-1<->CAD 25 / fan_L (704 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / isolator_R-1_-1<->CAD 25 / fan_R (693 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / stop_R<->CAD 25 / toe_R_head (692 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 25 / wing<->CAD 25 / pivot_shim (673 pairs) - delete to save tris"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [
+        {
+          "where": "CAD 25 / stop_L<->CAD 25 / shim_L0",
+          "tri_pairs": 954
+        },
+        {
+          "where": "CAD 25 / stop_R<->CAD 25 / shim_R0",
+          "tri_pairs": 882
+        },
+        {
+          "where": "CAD 25 / key_BL<->CAD 25 / plenum",
+          "tri_pairs": 850
+        },
+        {
+          "where": "CAD 25 / key_FR<->CAD 25 / plenum",
+          "tri_pairs": 826
+        },
+        {
+          "where": "CAD 25 / key_BR<->CAD 25 / plenum",
+          "tri_pairs": 823
+        },
+        {
+          "where": "CAD 25 / key_FL<->CAD 25 / plenum",
+          "tri_pairs": 803
+        },
+        {
+          "where": "CAD 25 / rack_L<->CAD 25 / shim_L1",
+          "tri_pairs": 798
+        },
+        {
+          "where": "CAD 25 / rack_R<->CAD 25 / shim_R1",
+          "tri_pairs": 784
+        },
+        {
+          "where": "CAD 25 / isolator_R1_-1<->CAD 25 / fan_R",
+          "tri_pairs": 726
+        },
+        {
+          "where": "CAD 25 / isolator_L1_-1<->CAD 25 / fan_L",
+          "tri_pairs": 725
+        },
+        {
+          "where": "CAD 25 / isolator_L-1_1<->CAD 25 / fan_L",
+          "tri_pairs": 723
+        },
+        {
+          "where": "CAD 25 / isolator_R-1_1<->CAD 25 / fan_R",
+          "tri_pairs": 721
+        },
+        {
+          "where": "CAD 25 / isolator_R1_1<->CAD 25 / fan_R",
+          "tri_pairs": 712
+        },
+        {
+          "where": "CAD 25 / isolator_L1_1<->CAD 25 / fan_L",
+          "tri_pairs": 708
+        },
+        {
+          "where": "CAD 25 / stay_L<->CAD 25 / sleeve_L",
+          "tri_pairs": 707
+        },
+        {
+          "where": "CAD 25 / stay_R<->CAD 25 / sleeve_R",
+          "tri_pairs": 707
+        },
+        {
+          "where": "CAD 25 / isolator_L-1_-1<->CAD 25 / fan_L",
+          "tri_pairs": 704
+        },
+        {
+          "where": "CAD 25 / isolator_R-1_-1<->CAD 25 / fan_R",
+          "tri_pairs": 693
+        },
+        {
+          "where": "CAD 25 / stop_R<->CAD 25 / toe_R_head",
+          "tri_pairs": 692
+        },
+        {
+          "where": "CAD 25 / wing<->CAD 25 / pivot_shim",
+          "tri_pairs": 673
+        }
+      ],
+      "enclosed": []
+    },
+    "00": {
+      "ok": true,
+      "pass": true,
+      "errors": [],
+      "warnings": [
+        "CAD 00 / rack_L: degenerate faces=82 zero-len edges=0",
+        "CAD 00 / rack_R: degenerate faces=82 zero-len edges=0",
+        "CAD 00 / key_FL: degenerate faces=32 zero-len edges=0",
+        "CAD 00 / key_FR: degenerate faces=32 zero-len edges=0",
+        "CAD 00 / key_BL: degenerate faces=28 zero-len edges=0",
+        "CAD 00 / key_BR: degenerate faces=28 zero-len edges=0",
+        "CAD 00 / yoke: degenerate faces=236 zero-len edges=0",
+        "CAD 00 / screen: degenerate faces=74 zero-len edges=0",
+        "hidden back-to-back faces: CAD 00 / stop_L<->CAD 00 / shim_L0 (839 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / key_BL<->CAD 00 / plenum (826 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / key_FL<->CAD 00 / plenum (823 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / key_FR<->CAD 00 / plenum (822 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / key_BR<->CAD 00 / plenum (819 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / stop_R<->CAD 00 / shim_R0 (801 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / rack_L<->CAD 00 / shim_L1 (798 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / rack_R<->CAD 00 / shim_R1 (784 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / stop_R<->CAD 00 / toe_R_head (743 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / isolator_L1_-1<->CAD 00 / fan_L (725 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / isolator_R1_-1<->CAD 00 / fan_R (722 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / isolator_L1_1<->CAD 00 / fan_L (716 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / isolator_R-1_1<->CAD 00 / fan_R (716 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / stay_L<->CAD 00 / sleeve_L (716 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / stop_L<->CAD 00 / toe_L_head (713 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / isolator_L-1_-1<->CAD 00 / fan_L (713 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / isolator_L-1_1<->CAD 00 / fan_L (710 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / isolator_R1_1<->CAD 00 / fan_R (707 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / isolator_R-1_-1<->CAD 00 / fan_R (701 pairs) - delete to save tris",
+        "hidden back-to-back faces: CAD 00 / wing<->CAD 00 / pivot_shim (651 pairs) - delete to save tris"
+      ],
+      "ground_z": -0.0,
+      "zfighting": [],
+      "floating": [],
+      "back_to_back": [
+        {
+          "where": "CAD 00 / stop_L<->CAD 00 / shim_L0",
+          "tri_pairs": 839
+        },
+        {
+          "where": "CAD 00 / key_BL<->CAD 00 / plenum",
+          "tri_pairs": 826
+        },
+        {
+          "where": "CAD 00 / key_FL<->CAD 00 / plenum",
+          "tri_pairs": 823
+        },
+        {
+          "where": "CAD 00 / key_FR<->CAD 00 / plenum",
+          "tri_pairs": 822
+        },
+        {
+          "where": "CAD 00 / key_BR<->CAD 00 / plenum",
+          "tri_pairs": 819
+        },
+        {
+          "where": "CAD 00 / stop_R<->CAD 00 / shim_R0",
+          "tri_pairs": 801
+        },
+        {
+          "where": "CAD 00 / rack_L<->CAD 00 / shim_L1",
+          "tri_pairs": 798
+        },
+        {
+          "where": "CAD 00 / rack_R<->CAD 00 / shim_R1",
+          "tri_pairs": 784
+        },
+        {
+          "where": "CAD 00 / stop_R<->CAD 00 / toe_R_head",
+          "tri_pairs": 743
+        },
+        {
+          "where": "CAD 00 / isolator_L1_-1<->CAD 00 / fan_L",
+          "tri_pairs": 725
+        },
+        {
+          "where": "CAD 00 / isolator_R1_-1<->CAD 00 / fan_R",
+          "tri_pairs": 722
+        },
+        {
+          "where": "CAD 00 / isolator_L1_1<->CAD 00 / fan_L",
+          "tri_pairs": 716
+        },
+        {
+          "where": "CAD 00 / isolator_R-1_1<->CAD 00 / fan_R",
+          "tri_pairs": 716
+        },
+        {
+          "where": "CAD 00 / stay_L<->CAD 00 / sleeve_L",
+          "tri_pairs": 716
+        },
+        {
+          "where": "CAD 00 / stop_L<->CAD 00 / toe_L_head",
+          "tri_pairs": 713
+        },
+        {
+          "where": "CAD 00 / isolator_L-1_-1<->CAD 00 / fan_L",
+          "tri_pairs": 713
+        },
+        {
+          "where": "CAD 00 / isolator_L-1_1<->CAD 00 / fan_L",
+          "tri_pairs": 710
+        },
+        {
+          "where": "CAD 00 / isolator_R1_1<->CAD 00 / fan_R",
+          "tri_pairs": 707
+        },
+        {
+          "where": "CAD 00 / isolator_R-1_-1<->CAD 00 / fan_R",
+          "tri_pairs": 701
+        },
+        {
+          "where": "CAD 00 / wing<->CAD 00 / pivot_shim",
+          "tri_pairs": 651
+        }
+      ],
+      "enclosed": []
+    }
+  },
+  "qa_settings": {
+    "profile": "render",
+    "eps_m": 2.5e-07,
+    "tol_m": 0.00085,
+    "uv": false,
+    "max_tris": 400000
+  },
+  "projection_checks": [
+    {
+      "ok": true,
+      "overlap": 0.012,
+      "min_overlap": 0.0119,
+      "axis": "x",
+      "a": "CAD 25 / rack_L",
+      "b": "CAD 25 / toe_L_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0099,
+      "axis": "x",
+      "a": "CAD 25 / stay_L",
+      "b": "CAD 25 / back_L_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0095,
+      "min_overlap": 0.00949,
+      "axis": "x",
+      "a": "CAD 25 / rack_L",
+      "b": "CAD 25 / seat_pin_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0099,
+      "axis": "x",
+      "a": "CAD 25 / stay_L",
+      "b": "CAD 25 / seat_pin_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.013,
+      "min_overlap": 0.0129,
+      "axis": "x",
+      "a": "CAD 25 / sleeve_L",
+      "b": "CAD 25 / back_L_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0099,
+      "axis": "x",
+      "a": "CAD 25 / stop_L",
+      "b": "CAD 25 / toe_L_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.12742,
+      "min_overlap": 0.11,
+      "axis": "y",
+      "a": "CAD 25 / yoke",
+      "b": "CAD 25 / bar_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.022,
+      "min_overlap": 0.02,
+      "axis": "y",
+      "a": "CAD 25 / rack_L",
+      "b": "CAD 25 / foot_L0"
+    },
+    {
+      "ok": true,
+      "overlap": 0.022,
+      "min_overlap": 0.02,
+      "axis": "y",
+      "a": "CAD 25 / rack_L",
+      "b": "CAD 25 / foot_L1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.06157,
+      "min_overlap": 0.055,
+      "axis": "y",
+      "a": "CAD 25 / yoke",
+      "b": "CAD 25 / grip_L1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.08,
+      "min_overlap": 0.079,
+      "axis": "x",
+      "a": "CAD 25 / plenum",
+      "b": "CAD 25 / fan_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.017,
+      "min_overlap": 0.016,
+      "axis": "x",
+      "a": "CAD 25 / key_FL",
+      "b": "CAD 25 / yoke"
+    },
+    {
+      "ok": true,
+      "overlap": 0.017,
+      "min_overlap": 0.016,
+      "axis": "x",
+      "a": "CAD 25 / key_BL",
+      "b": "CAD 25 / yoke"
+    },
+    {
+      "ok": true,
+      "overlap": 0.012,
+      "min_overlap": 0.0119,
+      "axis": "x",
+      "a": "CAD 25 / rack_R",
+      "b": "CAD 25 / toe_R_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0099,
+      "axis": "x",
+      "a": "CAD 25 / stay_R",
+      "b": "CAD 25 / back_R_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0095,
+      "min_overlap": 0.00949,
+      "axis": "x",
+      "a": "CAD 25 / rack_R",
+      "b": "CAD 25 / seat_pin_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0099,
+      "axis": "x",
+      "a": "CAD 25 / stay_R",
+      "b": "CAD 25 / seat_pin_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.013,
+      "min_overlap": 0.0129,
+      "axis": "x",
+      "a": "CAD 25 / sleeve_R",
+      "b": "CAD 25 / back_R_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0099,
+      "axis": "x",
+      "a": "CAD 25 / stop_R",
+      "b": "CAD 25 / toe_R_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.12742,
+      "min_overlap": 0.11,
+      "axis": "y",
+      "a": "CAD 25 / yoke",
+      "b": "CAD 25 / bar_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.022,
+      "min_overlap": 0.02,
+      "axis": "y",
+      "a": "CAD 25 / rack_R",
+      "b": "CAD 25 / foot_R0"
+    },
+    {
+      "ok": true,
+      "overlap": 0.022,
+      "min_overlap": 0.02,
+      "axis": "y",
+      "a": "CAD 25 / rack_R",
+      "b": "CAD 25 / foot_R1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.06157,
+      "min_overlap": 0.055,
+      "axis": "y",
+      "a": "CAD 25 / yoke",
+      "b": "CAD 25 / grip_R1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.08,
+      "min_overlap": 0.079,
+      "axis": "x",
+      "a": "CAD 25 / plenum",
+      "b": "CAD 25 / fan_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.017,
+      "min_overlap": 0.016,
+      "axis": "x",
+      "a": "CAD 25 / key_FR",
+      "b": "CAD 25 / yoke"
+    },
+    {
+      "ok": true,
+      "overlap": 0.017,
+      "min_overlap": 0.016,
+      "axis": "x",
+      "a": "CAD 25 / key_BR",
+      "b": "CAD 25 / yoke"
+    },
+    {
+      "ok": true,
+      "overlap": 0.052,
+      "min_overlap": 0.051000000000000004,
+      "axis": "x",
+      "a": "CAD 25 / wing",
+      "b": "CAD 25 / dock_pad"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0048,
+      "min_overlap": 0.0047,
+      "axis": "z",
+      "a": "CAD 25 / pivot_screw",
+      "b": "CAD 25 / wing"
+    },
+    {
+      "ok": true,
+      "overlap": 0.178,
+      "min_overlap": 0.177,
+      "axis": "x",
+      "a": "CAD 25 / plenum",
+      "b": "CAD 25 / filter_front"
+    },
+    {
+      "ok": true,
+      "overlap": 0.178,
+      "min_overlap": 0.177,
+      "axis": "x",
+      "a": "CAD 25 / plenum",
+      "b": "CAD 25 / filter_rear"
+    },
+    {
+      "ok": true,
+      "overlap": 0.177,
+      "min_overlap": 0.176,
+      "axis": "x",
+      "a": "CAD 25 / filter_front",
+      "b": "CAD 25 / screen"
+    },
+    {
+      "ok": true,
+      "overlap": 0.177,
+      "min_overlap": 0.176,
+      "axis": "x",
+      "a": "CAD 25 / filter_rear",
+      "b": "CAD 25 / screen"
+    },
+    {
+      "ok": true,
+      "overlap": 0.012,
+      "min_overlap": 0.0119,
+      "axis": "x",
+      "a": "CAD 00 / rack_L",
+      "b": "CAD 00 / toe_L_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0099,
+      "axis": "x",
+      "a": "CAD 00 / stay_L",
+      "b": "CAD 00 / back_L_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0095,
+      "min_overlap": 0.00949,
+      "axis": "x",
+      "a": "CAD 00 / rack_L",
+      "b": "CAD 00 / seat_pin_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0099,
+      "axis": "x",
+      "a": "CAD 00 / stay_L",
+      "b": "CAD 00 / seat_pin_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.013,
+      "min_overlap": 0.0129,
+      "axis": "x",
+      "a": "CAD 00 / sleeve_L",
+      "b": "CAD 00 / back_L_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0099,
+      "axis": "x",
+      "a": "CAD 00 / stop_L",
+      "b": "CAD 00 / toe_L_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.135,
+      "min_overlap": 0.11,
+      "axis": "y",
+      "a": "CAD 00 / yoke",
+      "b": "CAD 00 / bar_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.022,
+      "min_overlap": 0.02,
+      "axis": "y",
+      "a": "CAD 00 / rack_L",
+      "b": "CAD 00 / foot_L0"
+    },
+    {
+      "ok": true,
+      "overlap": 0.022,
+      "min_overlap": 0.02,
+      "axis": "y",
+      "a": "CAD 00 / rack_L",
+      "b": "CAD 00 / foot_L1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.067,
+      "min_overlap": 0.055,
+      "axis": "y",
+      "a": "CAD 00 / yoke",
+      "b": "CAD 00 / grip_L1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.08,
+      "min_overlap": 0.079,
+      "axis": "x",
+      "a": "CAD 00 / plenum",
+      "b": "CAD 00 / fan_L"
+    },
+    {
+      "ok": true,
+      "overlap": 0.017,
+      "min_overlap": 0.016,
+      "axis": "x",
+      "a": "CAD 00 / key_FL",
+      "b": "CAD 00 / yoke"
+    },
+    {
+      "ok": true,
+      "overlap": 0.017,
+      "min_overlap": 0.016,
+      "axis": "x",
+      "a": "CAD 00 / key_BL",
+      "b": "CAD 00 / yoke"
+    },
+    {
+      "ok": true,
+      "overlap": 0.012,
+      "min_overlap": 0.0119,
+      "axis": "x",
+      "a": "CAD 00 / rack_R",
+      "b": "CAD 00 / toe_R_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0099,
+      "axis": "x",
+      "a": "CAD 00 / stay_R",
+      "b": "CAD 00 / back_R_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0095,
+      "min_overlap": 0.00949,
+      "axis": "x",
+      "a": "CAD 00 / rack_R",
+      "b": "CAD 00 / seat_pin_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0099,
+      "axis": "x",
+      "a": "CAD 00 / stay_R",
+      "b": "CAD 00 / seat_pin_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.013,
+      "min_overlap": 0.0129,
+      "axis": "x",
+      "a": "CAD 00 / sleeve_R",
+      "b": "CAD 00 / back_R_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.01,
+      "min_overlap": 0.0099,
+      "axis": "x",
+      "a": "CAD 00 / stop_R",
+      "b": "CAD 00 / toe_R_bolt"
+    },
+    {
+      "ok": true,
+      "overlap": 0.135,
+      "min_overlap": 0.11,
+      "axis": "y",
+      "a": "CAD 00 / yoke",
+      "b": "CAD 00 / bar_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.022,
+      "min_overlap": 0.02,
+      "axis": "y",
+      "a": "CAD 00 / rack_R",
+      "b": "CAD 00 / foot_R0"
+    },
+    {
+      "ok": true,
+      "overlap": 0.022,
+      "min_overlap": 0.02,
+      "axis": "y",
+      "a": "CAD 00 / rack_R",
+      "b": "CAD 00 / foot_R1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.067,
+      "min_overlap": 0.055,
+      "axis": "y",
+      "a": "CAD 00 / yoke",
+      "b": "CAD 00 / grip_R1"
+    },
+    {
+      "ok": true,
+      "overlap": 0.08,
+      "min_overlap": 0.079,
+      "axis": "x",
+      "a": "CAD 00 / plenum",
+      "b": "CAD 00 / fan_R"
+    },
+    {
+      "ok": true,
+      "overlap": 0.017,
+      "min_overlap": 0.016,
+      "axis": "x",
+      "a": "CAD 00 / key_FR",
+      "b": "CAD 00 / yoke"
+    },
+    {
+      "ok": true,
+      "overlap": 0.017,
+      "min_overlap": 0.016,
+      "axis": "x",
+      "a": "CAD 00 / key_BR",
+      "b": "CAD 00 / yoke"
+    },
+    {
+      "ok": true,
+      "overlap": 0.052,
+      "min_overlap": 0.051000000000000004,
+      "axis": "x",
+      "a": "CAD 00 / wing",
+      "b": "CAD 00 / dock_pad"
+    },
+    {
+      "ok": true,
+      "overlap": 0.0048,
+      "min_overlap": 0.0047,
+      "axis": "z",
+      "a": "CAD 00 / pivot_screw",
+      "b": "CAD 00 / wing"
+    },
+    {
+      "ok": true,
+      "overlap": 0.178,
+      "min_overlap": 0.177,
+      "axis": "x",
+      "a": "CAD 00 / plenum",
+      "b": "CAD 00 / filter_front"
+    },
+    {
+      "ok": true,
+      "overlap": 0.178,
+      "min_overlap": 0.177,
+      "axis": "x",
+      "a": "CAD 00 / plenum",
+      "b": "CAD 00 / filter_rear"
+    },
+    {
+      "ok": true,
+      "overlap": 0.177,
+      "min_overlap": 0.176,
+      "axis": "x",
+      "a": "CAD 00 / filter_front",
+      "b": "CAD 00 / screen"
+    },
+    {
+      "ok": true,
+      "overlap": 0.177,
+      "min_overlap": 0.176,
+      "axis": "x",
+      "a": "CAD 00 / filter_rear",
+      "b": "CAD 00 / screen"
+    }
+  ],
+  "knolling_separation_checked_groups": 56,
+  "renders": [
+    {
+      "scene": "01 Desk",
+      "seconds": 222.14,
+      "samples": 128,
+      "adaptive_threshold": 0.04899999871850014,
+      "denoiser": "OPENIMAGEDENOISE",
+      "view": "AgX",
+      "device": "CPU",
+      "resolution": [
+        2400,
+        1350,
+        100
+      ],
+      "output": "scene_01_creator_desk_setup.png"
+    },
+    {
+      "scene": "02 Intake",
+      "seconds": 244.52,
+      "samples": 128,
+      "adaptive_threshold": 0.04800000041723251,
+      "denoiser": "OPENIMAGEDENOISE",
+      "view": "AgX",
+      "device": "CPU",
+      "resolution": [
+        2400,
+        1350,
+        100
+      ],
+      "output": "scene_02_macro_hinge_airflow.png"
+    },
+    {
+      "scene": "03 Bench",
+      "seconds": 92.56,
+      "samples": 128,
+      "adaptive_threshold": 0.03799999877810478,
+      "denoiser": "OPENIMAGEDENOISE",
+      "view": "AgX",
+      "device": "CPU",
+      "resolution": [
+        2400,
+        1350,
+        100
+      ],
+      "output": "scene_03_maker_bench_flatlay.png"
+    }
+  ]
+}

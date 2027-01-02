@@ -1,0 +1,2016 @@
+{
+  "source": "20261231-b95f2b51",
+  "units": "mm",
+  "local": {
+    "assembly": {
+      "sha256": "a5c8ba0093cabe45c327c924af30ad40fd8a7e90f8e4a44f024c30f27d5d1f06",
+      "nodes": 86,
+      "tris": 247748,
+      "size_mm": [
+        448.49041,
+        218.12376,
+        103.07439
+      ],
+      "parts": {
+        "rack_L": {
+          "tris": 1204,
+          "size_mm": [
+            12.0,
+            189.0,
+            20.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 21899.70746
+        },
+        "stay_L": {
+          "tris": 2420,
+          "size_mm": [
+            10.0,
+            87.0637,
+            95.7066
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 10752.64345
+        },
+        "stop_L": {
+          "tris": 1904,
+          "size_mm": [
+            10.0,
+            20.8235,
+            31.6098
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 3058.07294
+        },
+        "rack_R": {
+          "tris": 1596,
+          "size_mm": [
+            12.0,
+            189.0,
+            20.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 21782.56301
+        },
+        "stay_R": {
+          "tris": 2420,
+          "size_mm": [
+            10.0,
+            87.0637,
+            95.7066
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 10752.64283
+        },
+        "stop_R": {
+          "tris": 1904,
+          "size_mm": [
+            10.0,
+            20.8235,
+            31.6098
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 3058.07294
+        },
+        "key_FL": {
+          "tris": 1556,
+          "size_mm": [
+            17.0,
+            19.2108,
+            15.3413
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1724.00641
+        },
+        "key_FR": {
+          "tris": 1556,
+          "size_mm": [
+            17.0,
+            19.2108,
+            15.3413
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1724.00641
+        },
+        "key_BL": {
+          "tris": 1556,
+          "size_mm": [
+            17.0,
+            19.2108,
+            15.3413
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1724.00746
+        },
+        "key_BR": {
+          "tris": 1556,
+          "size_mm": [
+            17.0,
+            19.2108,
+            15.3413
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1724.00746
+        },
+        "yoke": {
+          "tris": 6288,
+          "size_mm": [
+            212.0,
+            190.7625,
+            101.1529
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 157183.42846
+        },
+        "filter_front": {
+          "tris": 44,
+          "size_mm": [
+            178.0,
+            12.3077,
+            18.7892
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 15128.29758
+        },
+        "filter_rear": {
+          "tris": 28,
+          "size_mm": [
+            178.0,
+            12.3077,
+            18.7892
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 15548.31074
+        },
+        "plenum": {
+          "tris": 19308,
+          "size_mm": [
+            178.0,
+            121.1541,
+            61.6849
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 57856.31534
+        },
+        "wing": {
+          "tris": 2802,
+          "size_mm": [
+            210.7904,
+            61.9996,
+            4.8
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 23208.23154
+        },
+        "phone_leaf": {
+          "tris": 544,
+          "size_mm": [
+            54.0,
+            33.9224,
+            47.1344
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 5849.66582
+        },
+        "phone_prop": {
+          "tris": 12,
+          "size_mm": [
+            14.0,
+            28.5903,
+            37.0454
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1256.34418
+        },
+        "grip_L0": {
+          "tris": 8972,
+          "size_mm": [
+            11.0,
+            61.5654,
+            30.3674
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1794.65643
+        },
+        "grip_L1": {
+          "tris": 8972,
+          "size_mm": [
+            11.0,
+            61.5654,
+            30.3674
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1794.65748
+        },
+        "bar_L": {
+          "tris": 12,
+          "size_mm": [
+            3.0,
+            127.423,
+            67.9292
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 4860.0096
+        },
+        "lip_L": {
+          "tris": 12,
+          "size_mm": [
+            9.0,
+            6.4309,
+            11.5096
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 161.99986
+        },
+        "foot_L0": {
+          "tris": 524,
+          "size_mm": [
+            11.0,
+            22.0,
+            1.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 234.263
+        },
+        "foot_L1": {
+          "tris": 524,
+          "size_mm": [
+            11.0,
+            22.0,
+            1.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 234.263
+        },
+        "toe_L_bolt": {
+          "tris": 500,
+          "size_mm": [
+            45.0,
+            4.9984,
+            5.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 883.20669
+        },
+        "toe_L_head": {
+          "tris": 8588,
+          "size_mm": [
+            3.0,
+            9.497,
+            9.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 199.30189
+        },
+        "toe_L_nut": {
+          "tris": 528,
+          "size_mm": [
+            5.0,
+            8.0,
+            9.2376
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 170.98613
+        },
+        "back_L_bolt": {
+          "tris": 500,
+          "size_mm": [
+            45.0,
+            4.9984,
+            5.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 883.20672
+        },
+        "back_L_head": {
+          "tris": 8588,
+          "size_mm": [
+            3.0,
+            9.497,
+            9.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 199.30192
+        },
+        "back_L_nut": {
+          "tris": 528,
+          "size_mm": [
+            5.0,
+            8.0,
+            9.2376
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 170.9868
+        },
+        "shim_L0": {
+          "tris": 1008,
+          "size_mm": [
+            0.5,
+            9.9969,
+            10.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 28.63951
+        },
+        "shim_L1": {
+          "tris": 1008,
+          "size_mm": [
+            0.5,
+            9.9969,
+            10.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 28.63951
+        },
+        "sleeve_L": {
+          "tris": 1008,
+          "size_mm": [
+            13.0,
+            7.9975,
+            8.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 366.49562
+        },
+        "seat_pin_L": {
+          "tris": 500,
+          "size_mm": [
+            20.0,
+            2.9991,
+            3.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 141.3131
+        },
+        "mag_L-1_-1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            8.0934,
+            5.1925
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.4893
+        },
+        "mag_L-1_1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            8.0934,
+            5.1925
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.48931
+        },
+        "mag_L1_-1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            8.0934,
+            5.1925
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.48936
+        },
+        "mag_L1_1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            8.0934,
+            5.1925
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.4893
+        },
+        "isolator_L-1_-1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.544,
+            4.0143
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53194
+        },
+        "fastener_L-1_-1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            10.1317,
+            13.3249
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17066
+        },
+        "isolator_L-1_1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.544,
+            4.0143
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53193
+        },
+        "fastener_L-1_1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            10.1317,
+            13.3249
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17065
+        },
+        "isolator_L1_-1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.544,
+            4.0143
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53195
+        },
+        "fastener_L1_-1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            10.1317,
+            13.3249
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17066
+        },
+        "isolator_L1_1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.544,
+            4.0143
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53194
+        },
+        "fastener_L1_1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            10.1317,
+            13.3249
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17063
+        },
+        "fan_L": {
+          "tris": 3064,
+          "size_mm": [
+            80.0,
+            78.8439,
+            47.4041
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 25833.88181
+        },
+        "motor_L": {
+          "tris": 500,
+          "size_mm": [
+            28.0,
+            30.6515,
+            23.1585
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 7693.71276
+        },
+        "impeller_L": {
+          "tris": 1872,
+          "size_mm": [
+            71.4124,
+            67.2221,
+            35.6016
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 12970.54574
+        },
+        "grip_R0": {
+          "tris": 8972,
+          "size_mm": [
+            11.0,
+            61.5654,
+            30.3674
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1794.65643
+        },
+        "grip_R1": {
+          "tris": 8972,
+          "size_mm": [
+            11.0,
+            61.5654,
+            30.3674
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1794.65748
+        },
+        "bar_R": {
+          "tris": 12,
+          "size_mm": [
+            3.0,
+            127.423,
+            67.9292
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 4860.0096
+        },
+        "lip_R": {
+          "tris": 12,
+          "size_mm": [
+            9.0,
+            6.4309,
+            11.5096
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 161.99986
+        },
+        "foot_R0": {
+          "tris": 524,
+          "size_mm": [
+            11.0,
+            22.0,
+            1.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 234.263
+        },
+        "foot_R1": {
+          "tris": 524,
+          "size_mm": [
+            11.0,
+            22.0,
+            1.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 234.263
+        },
+        "toe_R_bolt": {
+          "tris": 500,
+          "size_mm": [
+            45.0,
+            4.9984,
+            5.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 883.20669
+        },
+        "toe_R_head": {
+          "tris": 8588,
+          "size_mm": [
+            3.0,
+            9.497,
+            9.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 199.30189
+        },
+        "toe_R_nut": {
+          "tris": 528,
+          "size_mm": [
+            5.0,
+            8.0,
+            9.2376
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 170.98613
+        },
+        "back_R_bolt": {
+          "tris": 500,
+          "size_mm": [
+            45.0,
+            4.9984,
+            5.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 883.20672
+        },
+        "back_R_head": {
+          "tris": 8588,
+          "size_mm": [
+            3.0,
+            9.497,
+            9.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 199.30192
+        },
+        "back_R_nut": {
+          "tris": 528,
+          "size_mm": [
+            5.0,
+            8.0,
+            9.2376
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 170.9868
+        },
+        "shim_R0": {
+          "tris": 1008,
+          "size_mm": [
+            0.5,
+            9.9969,
+            10.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 28.63951
+        },
+        "shim_R1": {
+          "tris": 1008,
+          "size_mm": [
+            0.5,
+            9.9969,
+            10.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 28.63951
+        },
+        "sleeve_R": {
+          "tris": 1008,
+          "size_mm": [
+            13.0,
+            7.9975,
+            8.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 366.49562
+        },
+        "seat_pin_R": {
+          "tris": 500,
+          "size_mm": [
+            20.0,
+            2.9991,
+            3.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 141.3131
+        },
+        "mag_R-1_-1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            8.0934,
+            5.1925
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.4893
+        },
+        "mag_R-1_1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            8.0934,
+            5.1925
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.48931
+        },
+        "mag_R1_-1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            8.0934,
+            5.1925
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.48936
+        },
+        "mag_R1_1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            8.0934,
+            5.1925
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.4893
+        },
+        "isolator_R-1_-1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.544,
+            4.0143
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53195
+        },
+        "fastener_R-1_-1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            10.1317,
+            13.3249
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17065
+        },
+        "isolator_R-1_1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.544,
+            4.0143
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53194
+        },
+        "fastener_R-1_1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            10.1317,
+            13.3249
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17064
+        },
+        "isolator_R1_-1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.544,
+            4.0143
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53194
+        },
+        "fastener_R1_-1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            10.1317,
+            13.3249
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17066
+        },
+        "isolator_R1_1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.544,
+            4.0143
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53193
+        },
+        "fastener_R1_1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            10.1317,
+            13.3249
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17065
+        },
+        "fan_R": {
+          "tris": 3064,
+          "size_mm": [
+            80.0,
+            78.8439,
+            47.4041
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 25833.88181
+        },
+        "motor_R": {
+          "tris": 500,
+          "size_mm": [
+            28.0,
+            30.6515,
+            23.1585
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 7693.71276
+        },
+        "impeller_R": {
+          "tris": 1872,
+          "size_mm": [
+            71.4124,
+            67.2221,
+            35.6016
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 12970.54569
+        },
+        "screen": {
+          "tris": 524,
+          "size_mm": [
+            177.0,
+            79.6339,
+            37.8431
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 15468.96409
+        },
+        "dock_pad": {
+          "tris": 500,
+          "size_mm": [
+            52.0,
+            51.9838,
+            1.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 2122.83678
+        },
+        "dock_magnet": {
+          "tris": 17136,
+          "size_mm": [
+            50.0,
+            29.517,
+            41.485
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 870.90635
+        },
+        "dock_face": {
+          "tris": 1008,
+          "size_mm": [
+            48.0,
+            27.8098,
+            39.5078
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 148.3788
+        },
+        "pivot_shim": {
+          "tris": 1008,
+          "size_mm": [
+            10.0,
+            9.9969,
+            0.6
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 37.98494
+        },
+        "pivot_nut": {
+          "tris": 528,
+          "size_mm": [
+            8.0829,
+            7.0,
+            4.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 128.63954
+        },
+        "pivot_screw": {
+          "tris": 1130,
+          "size_mm": [
+            8.0,
+            7.9975,
+            18.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 259.54982
+        }
+      }
+    },
+    "folded": {
+      "sha256": "043b21f0dccd77fc2a2dd85c7bf707fe75a42879289eef39223b9afe5f5a5661",
+      "nodes": 86,
+      "tris": 247748,
+      "size_mm": [
+        273.99999,
+        230.99804,
+        25.5
+      ],
+      "parts": {
+        "rack_L": {
+          "tris": 1204,
+          "size_mm": [
+            12.0,
+            189.0,
+            20.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 21899.70746
+        },
+        "stay_L": {
+          "tris": 2420,
+          "size_mm": [
+            10.0,
+            124.5964,
+            11.6
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 10752.6407
+        },
+        "stop_L": {
+          "tris": 1904,
+          "size_mm": [
+            10.0,
+            33.6965,
+            11.4
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 3058.07292
+        },
+        "rack_R": {
+          "tris": 1596,
+          "size_mm": [
+            12.0,
+            189.0,
+            20.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 21782.56301
+        },
+        "stay_R": {
+          "tris": 2420,
+          "size_mm": [
+            10.0,
+            124.5964,
+            11.6
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 10752.64006
+        },
+        "stop_R": {
+          "tris": 1904,
+          "size_mm": [
+            10.0,
+            33.6965,
+            11.4
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 3058.07292
+        },
+        "key_FL": {
+          "tris": 1556,
+          "size_mm": [
+            17.0,
+            20.0,
+            9.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1724.00634
+        },
+        "key_FR": {
+          "tris": 1556,
+          "size_mm": [
+            17.0,
+            20.0,
+            9.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1724.00634
+        },
+        "key_BL": {
+          "tris": 1556,
+          "size_mm": [
+            17.0,
+            20.0,
+            9.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1724.00619
+        },
+        "key_BR": {
+          "tris": 1556,
+          "size_mm": [
+            17.0,
+            20.0,
+            9.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1724.00619
+        },
+        "yoke": {
+          "tris": 6288,
+          "size_mm": [
+            212.0,
+            206.0,
+            20.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 157183.40559
+        },
+        "filter_front": {
+          "tris": 44,
+          "size_mm": [
+            178.0,
+            5.0,
+            18.4
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 15128.2963
+        },
+        "filter_rear": {
+          "tris": 28,
+          "size_mm": [
+            178.0,
+            5.0,
+            18.4
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 15548.33081
+        },
+        "plenum": {
+          "tris": 19308,
+          "size_mm": [
+            178.0,
+            132.0,
+            18.4
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 57856.32904
+        },
+        "wing": {
+          "tris": 2802,
+          "size_mm": [
+            210.7904,
+            61.9996,
+            4.8
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 23208.23234
+        },
+        "phone_leaf": {
+          "tris": 544,
+          "size_mm": [
+            54.0,
+            56.0,
+            2.2
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 5849.6675
+        },
+        "phone_prop": {
+          "tris": 12,
+          "size_mm": [
+            14.0,
+            44.8695,
+            2.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1256.34488
+        },
+        "grip_L0": {
+          "tris": 8972,
+          "size_mm": [
+            11.0,
+            67.0,
+            2.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1794.65505
+        },
+        "grip_L1": {
+          "tris": 8972,
+          "size_mm": [
+            11.0,
+            67.0,
+            2.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1794.65507
+        },
+        "bar_L": {
+          "tris": 12,
+          "size_mm": [
+            3.0,
+            135.0,
+            12.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 4860.00984
+        },
+        "lip_L": {
+          "tris": 12,
+          "size_mm": [
+            9.0,
+            12.0,
+            1.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 161.99985
+        },
+        "foot_L0": {
+          "tris": 524,
+          "size_mm": [
+            11.0,
+            22.0,
+            1.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 234.263
+        },
+        "foot_L1": {
+          "tris": 524,
+          "size_mm": [
+            11.0,
+            22.0,
+            1.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 234.263
+        },
+        "toe_L_bolt": {
+          "tris": 500,
+          "size_mm": [
+            45.0,
+            4.9984,
+            5.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 883.20669
+        },
+        "toe_L_head": {
+          "tris": 8588,
+          "size_mm": [
+            3.0,
+            9.497,
+            9.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 199.30189
+        },
+        "toe_L_nut": {
+          "tris": 528,
+          "size_mm": [
+            5.0,
+            8.0,
+            9.2376
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 170.98613
+        },
+        "back_L_bolt": {
+          "tris": 500,
+          "size_mm": [
+            45.0,
+            4.9984,
+            5.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 883.20655
+        },
+        "back_L_head": {
+          "tris": 8588,
+          "size_mm": [
+            3.0,
+            9.497,
+            9.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 199.30186
+        },
+        "back_L_nut": {
+          "tris": 528,
+          "size_mm": [
+            5.0,
+            8.0,
+            9.2376
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 170.98665
+        },
+        "shim_L0": {
+          "tris": 1008,
+          "size_mm": [
+            0.5,
+            9.9969,
+            10.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 28.63951
+        },
+        "shim_L1": {
+          "tris": 1008,
+          "size_mm": [
+            0.5,
+            9.9969,
+            10.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 28.63951
+        },
+        "sleeve_L": {
+          "tris": 1008,
+          "size_mm": [
+            13.0,
+            7.9975,
+            8.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 366.49561
+        },
+        "seat_pin_L": {
+          "tris": 500,
+          "size_mm": [
+            20.0,
+            2.9991,
+            3.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 141.31306
+        },
+        "mag_L-1_-1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            7.9975,
+            2.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.48933
+        },
+        "mag_L-1_1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            7.9975,
+            2.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.48933
+        },
+        "mag_L1_-1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            7.9975,
+            2.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.48933
+        },
+        "mag_L1_1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            7.9975,
+            2.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.48933
+        },
+        "isolator_L-1_-1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.9975,
+            0.7
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53197
+        },
+        "fastener_L-1_-1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            7.5976,
+            12.25
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17063
+        },
+        "isolator_L-1_1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.9975,
+            0.7
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53198
+        },
+        "fastener_L-1_1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            7.5976,
+            12.25
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.1706
+        },
+        "isolator_L1_-1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.9975,
+            0.7
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53197
+        },
+        "fastener_L1_-1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            7.5976,
+            12.25
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17062
+        },
+        "isolator_L1_1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.9975,
+            0.7
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53199
+        },
+        "fastener_L1_1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            7.5976,
+            12.25
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17059
+        },
+        "fan_L": {
+          "tris": 3064,
+          "size_mm": [
+            80.0,
+            80.0,
+            15.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 25833.87875
+        },
+        "motor_L": {
+          "tris": 500,
+          "size_mm": [
+            28.0,
+            27.9913,
+            12.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 7693.71346
+        },
+        "impeller_L": {
+          "tris": 1872,
+          "size_mm": [
+            71.4124,
+            71.3735,
+            6.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 12970.54586
+        },
+        "grip_R0": {
+          "tris": 8972,
+          "size_mm": [
+            11.0,
+            67.0,
+            2.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1794.65505
+        },
+        "grip_R1": {
+          "tris": 8972,
+          "size_mm": [
+            11.0,
+            67.0,
+            2.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 1794.65507
+        },
+        "bar_R": {
+          "tris": 12,
+          "size_mm": [
+            3.0,
+            135.0,
+            12.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 4860.00984
+        },
+        "lip_R": {
+          "tris": 12,
+          "size_mm": [
+            9.0,
+            12.0,
+            1.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 161.99985
+        },
+        "foot_R0": {
+          "tris": 524,
+          "size_mm": [
+            11.0,
+            22.0,
+            1.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 234.263
+        },
+        "foot_R1": {
+          "tris": 524,
+          "size_mm": [
+            11.0,
+            22.0,
+            1.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 234.263
+        },
+        "toe_R_bolt": {
+          "tris": 500,
+          "size_mm": [
+            45.0,
+            4.9984,
+            5.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 883.20669
+        },
+        "toe_R_head": {
+          "tris": 8588,
+          "size_mm": [
+            3.0,
+            9.497,
+            9.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 199.30189
+        },
+        "toe_R_nut": {
+          "tris": 528,
+          "size_mm": [
+            5.0,
+            8.0,
+            9.2376
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 170.98613
+        },
+        "back_R_bolt": {
+          "tris": 500,
+          "size_mm": [
+            45.0,
+            4.9984,
+            5.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 883.20655
+        },
+        "back_R_head": {
+          "tris": 8588,
+          "size_mm": [
+            3.0,
+            9.497,
+            9.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 199.30186
+        },
+        "back_R_nut": {
+          "tris": 528,
+          "size_mm": [
+            5.0,
+            8.0,
+            9.2376
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 170.98665
+        },
+        "shim_R0": {
+          "tris": 1008,
+          "size_mm": [
+            0.5,
+            9.9969,
+            10.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 28.63951
+        },
+        "shim_R1": {
+          "tris": 1008,
+          "size_mm": [
+            0.5,
+            9.9969,
+            10.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 28.63951
+        },
+        "sleeve_R": {
+          "tris": 1008,
+          "size_mm": [
+            13.0,
+            7.9975,
+            8.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 366.49561
+        },
+        "seat_pin_R": {
+          "tris": 500,
+          "size_mm": [
+            20.0,
+            2.9991,
+            3.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 141.31306
+        },
+        "mag_R-1_-1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            7.9975,
+            2.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.48933
+        },
+        "mag_R-1_1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            7.9975,
+            2.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.48933
+        },
+        "mag_R1_-1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            7.9975,
+            2.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.48933
+        },
+        "mag_R1_1": {
+          "tris": 500,
+          "size_mm": [
+            8.0,
+            7.9975,
+            2.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 100.48933
+        },
+        "isolator_R-1_-1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.9975,
+            0.7
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53197
+        },
+        "fastener_R-1_-1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            7.5976,
+            12.25
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17062
+        },
+        "isolator_R-1_1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.9975,
+            0.7
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53199
+        },
+        "fastener_R-1_1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            7.5976,
+            12.25
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17059
+        },
+        "isolator_R1_-1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.9975,
+            0.7
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53197
+        },
+        "fastener_R1_-1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            7.5976,
+            12.25
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.17063
+        },
+        "isolator_R1_1": {
+          "tris": 1008,
+          "size_mm": [
+            8.0,
+            7.9975,
+            0.7
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 24.53198
+        },
+        "fastener_R1_1": {
+          "tris": 9092,
+          "size_mm": [
+            7.6,
+            7.5976,
+            12.25
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 202.1706
+        },
+        "fan_R": {
+          "tris": 3064,
+          "size_mm": [
+            80.0,
+            80.0,
+            15.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 25833.87875
+        },
+        "motor_R": {
+          "tris": 500,
+          "size_mm": [
+            28.0,
+            27.9913,
+            12.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 7693.71346
+        },
+        "impeller_R": {
+          "tris": 1872,
+          "size_mm": [
+            71.4124,
+            71.3735,
+            6.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 12970.54581
+        },
+        "screen": {
+          "tris": 524,
+          "size_mm": [
+            177.0,
+            87.4,
+            1.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 15468.9388
+        },
+        "dock_pad": {
+          "tris": 500,
+          "size_mm": [
+            52.0,
+            51.9838,
+            1.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 2122.83678
+        },
+        "dock_magnet": {
+          "tris": 17136,
+          "size_mm": [
+            50.0,
+            49.9845,
+            1.25
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 870.9067
+        },
+        "dock_face": {
+          "tris": 1008,
+          "size_mm": [
+            48.0,
+            47.9851,
+            0.35
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 148.37886
+        },
+        "pivot_shim": {
+          "tris": 1008,
+          "size_mm": [
+            10.0,
+            9.9969,
+            0.6
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 37.98494
+        },
+        "pivot_nut": {
+          "tris": 528,
+          "size_mm": [
+            8.0829,
+            7.0,
+            4.5
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 128.63954
+        },
+        "pivot_screw": {
+          "tris": 1130,
+          "size_mm": [
+            8.0,
+            7.9975,
+            18.0
+          ],
+          "non2_edges": 0,
+          "volume_mm3": 259.54982
+        }
+      }
+    }
+  },
+  "upstream_only": {
+    "fit": {
+      "25": {
+        "nodes": 86,
+        "pairs": 3655,
+        "booleans": 248,
+        "size_mm": [
+          448.49,
+          218.124,
+          103.074
+        ],
+        "z_min": 0.0,
+        "max_common_mm3": 0.0004595,
+        "overlaps_over_0_01_mm3": [],
+        "link_coordinates": [
+          168.5732483888169,
+          91.60699668377009,
+          93.10793775647214,
+          7.5,
+          48.09984204858824
+        ]
+      },
+      "0": {
+        "nodes": 86,
+        "pairs": 3655,
+        "booleans": 209,
+        "size_mm": [
+          274.0,
+          230.998,
+          25.5
+        ],
+        "z_min": 0.0,
+        "max_common_mm3": 0,
+        "overlaps_over_0_01_mm3": [],
+        "link_coordinates": [
+          186.0,
+          13.0,
+          73.0,
+          13.0,
+          0
+        ]
+      },
+      "15": {
+        "nodes": 86,
+        "pairs": 3655,
+        "booleans": 244,
+        "size_mm": [
+          448.49,
+          214.471,
+          72.244
+        ],
+        "z_min": 0.0,
+        "max_common_mm3": 0.0004595,
+        "overlaps_over_0_01_mm3": [],
+        "link_coordinates": [
+          179.6622036897667,
+          61.140342389068856,
+          80.20510907915853,
+          7.5,
+          28.339382407781425
+        ]
+      },
+      "21": {
+        "nodes": 86,
+        "pairs": 3655,
+        "booleans": 248,
+        "size_mm": [
+          448.49,
+          216.691,
+          91.015
+        ],
+        "z_min": 0.0,
+        "max_common_mm3": 0.0010728,
+        "overlaps_over_0_01_mm3": [],
+        "link_coordinates": [
+          173.64595932847953,
+          79.65643861542586,
+          86.68362054703759,
+          7.5,
+          39.683971589135936
+        ]
+      },
+      "29": {
+        "nodes": 86,
+        "pairs": 3655,
+        "booleans": 254,
+        "size_mm": [
+          448.49,
+          219.511,
+          114.7
+        ],
+        "z_min": 0.0,
+        "max_common_mm3": 0.0012518,
+        "overlaps_over_0_01_mm3": [],
+        "link_coordinates": [
+          162.6792655279276,
+          103.17458936581869,
+          102.55129408632672,
+          7.5,
+          57.852144424004585
+        ]
+      },
+      "32": {
+        "nodes": 86,
+        "pairs": 3655,
+        "booleans": 254,
+        "size_mm": [
+          448.49,
+          220.517,
+          123.102
+        ],
+        "z_min": 0.0,
+        "max_common_mm3": 0.0015377,
+        "overlaps_over_0_01_mm3": [],
+        "link_coordinates": [
+          157.73694588509522,
+          111.56498314737611,
+          113.6974263312181,
+          7.5,
+          67.06228346966826
+        ]
+      },
+      "35": {
+        "nodes": 86,
+        "pairs": 3655,
+        "booleans": 254,
+        "size_mm": [
+          448.49,
+          221.49,
+          131.204
+        ],
+        "z_min": 0.0,
+        "max_common_mm3": 0.0017005,
+        "overlaps_over_0_01_mm3": [],
+        "link_coordinates": [
+          152.3622802377525,
+          119.68521716129456,
+          138.8169101625873,
+          7.5,
+          83.11536934583768
+        ]
+      }
+    },
+    "exact": {
+      "0": {
+        "test": "OCCT Common / volume of solids mm3",
+        "nodes": 86,
+        "boolean_pairs": 209,
+        "max_volume": 0,
+        "nonzero": []
+      },
+      "25": {
+        "test": "OCCT Common / volume of solids mm3",
+        "nodes": 86,
+        "boolean_pairs": 248,
+        "max_volume": 0,
+        "nonzero": []
+      }
+    },
+    "readback": {
+      "filter_front": {
+        "step_mm3": 15128.300000002338,
+        "stl_mm3": 15128.29966247081,
+        "error_percent": 2.2311266183428716e-06
+      },
+      "filter_rear": {
+        "step_mm3": 15548.300000005098,
+        "stl_mm3": 15548.299654126122,
+        "error_percent": 2.2245452948358392e-06
+      },
+      "key_BL": {
+        "step_mm3": 1723.9758468234265,
+        "stl_mm3": 1724.0062905425395,
+        "error_percent": 0.001765901718930941
+      },
+      "key_BR": {
+        "step_mm3": 1723.9758468234265,
+        "stl_mm3": 1724.0062905425395,
+        "error_percent": 0.001765901718930941
+      },
+      "key_FL": {
+        "step_mm3": 1723.9758468238044,
+        "stl_mm3": 1724.006290542542,
+        "error_percent": 0.0017659016971556588
+      },
+      "key_FR": {
+        "step_mm3": 1723.9758468238044,
+        "stl_mm3": 1724.006290542542,
+        "error_percent": 0.0017659016971556588
+      },
+      "phone_leaf": {
+        "step_mm3": 5850.668885484449,
+        "stl_mm3": 5849.667095152535,
+        "error_percent": 0.017122663263330958
+      },
+      "phone_prop": {
+        "step_mm3": 1256.3450693870868,
+        "stl_mm3": 1256.3450164794833,
+        "error_percent": 4.21123183373801e-06
+      },
+      "plenum": {
+        "step_mm3": 57848.38175611497,
+        "stl_mm3": 57856.31146108584,
+        "error_percent": 0.01370773862664037
+      },
+      "rack_L": {
+        "step_mm3": 21899.605533784423,
+        "stl_mm3": 21899.703895479866,
+        "error_percent": 0.000449148251971288
+      },
+      "rack_R": {
+        "step_mm3": 21782.427359354853,
+        "stl_mm3": 21782.559494905778,
+        "error_percent": 0.000606615363588867
+      },
+      "stay_L": {
+        "step_mm3": 10752.922229722044,
+        "stl_mm3": 10752.650535438814,
+        "error_percent": 0.0025267018344030247
+      },
+      "stay_R": {
+        "step_mm3": 10752.92222972205,
+        "stl_mm3": 10752.650535438841,
+        "error_percent": 0.0025267018342000286
+      },
+      "stop_L": {
+        "step_mm3": 3058.313311428424,
+        "stl_mm3": 3058.073592472822,
+        "error_percent": 0.007838273296148751
+      },
+      "stop_R": {
+        "step_mm3": 3058.313311428424,
+        "stl_mm3": 3058.07359247282,
+        "error_percent": 0.007838273296208228
+      },
+      "wing": {
+        "step_mm3": 23213.62573419684,
+        "stl_mm3": 23208.235791212748,
+        "error_percent": 0.023218876042069316
+      },
+      "yoke": {
+        "step_mm3": 157182.6025373539,
+        "stl_mm3": 157183.43168325795,
+        "error_percent": 0.0005275048832782256
+      },
+      "assembly": {
+        "step_solids": 102,
+        "glb_geometries": 86,
+        "exact_step_size_mm": [
+          448.5,
+          218.124387236818,
+          103.07446977502
+        ]
+      },
+      "folded": {
+        "step_solids": 102,
+        "glb_geometries": 86,
+        "exact_step_size_mm": [
+          274.0,
+          231.0,
+          25.5
+        ]
+      }
+    }
+  },
+  "pass": true
+}

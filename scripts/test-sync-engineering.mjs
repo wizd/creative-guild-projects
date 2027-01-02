@@ -371,7 +371,78 @@ test('Wave 2 3D PCB archive covers 25 projects / 26 boards / 52 PNGs with strict
   assert.ok(ftbSpec.pcb.images.some((i) => i.url === 'hardware/pcb/family_board_schematic.png' && i.side === 'schematic'));
 });
 
-test('--sync-engineering all --dry-run validates all 104 projects with strict lceda_pcb===1, pcb_3d===52, scene_previews===6', () => {
+
+test('#95 AeroCool Stand integrates 6 assembly plates, 3 Cycles scenes, H0-H5 HOLD (5 kg pending target), 40-row BOM (¥148.40), and preserves CAD/3MF/GLB', () => {
+  const proj95Dir = path.join(REPO_ROOT, 'projects', 'active-fan-laptop-cooling-riser');
+  const asmDir = path.join(proj95Dir, 'docs', 'assembly');
+  const sceneDir = path.join(proj95Dir, 'docs', 'scenes');
+
+  const expectedAsm = [
+    'assembly_00_exploded_master.png',
+    'assembly_step_01_frame_hinges.png',
+    'assembly_step_02_dual_fans_filters.png',
+    'assembly_step_03_cable_routing_power.png',
+    'assembly_step_04_folding_ergonomics.png',
+    'assembly_step_05_dimensions_qc_sheet.png',
+    'Overview.jpg',
+    'Assembly_Plates.pdf',
+    'ASSEMBLY_GUIDE.md',
+    'BOM_P2.csv',
+    'QC_RECORD.csv',
+    'GEOMETRY_QA.json',
+    'LABEL_AUDIT.json',
+    'SCENE_QA.json',
+    'PDF_QA.json',
+    'FONT_LICENSES.txt',
+    'SHA256SUMS',
+  ];
+  const expectedScenes = [
+    'scene_01_creator_desk_setup.png',
+    'scene_02_macro_hinge_airflow.png',
+    'scene_03_maker_bench_flatlay.png',
+  ];
+  for (const f of expectedAsm) assert.ok(fs.existsSync(path.join(asmDir, f)), `Missing #95 assembly file: ${f}`);
+  for (const f of expectedScenes) assert.ok(fs.existsSync(path.join(sceneDir, f)), `Missing #95 scene file: ${f}`);
+  assert.equal(fs.existsSync(path.join(asmDir, 'parts.3mf')), false, 'Must not store duplicate byte-identical parts.3mf');
+
+  // Existing CAD/STL/STEP/3MF/GLB preserved losslessly
+  assert.ok(fs.existsSync(path.join(proj95Dir, 'hardware', '3d-models', 'assembly.glb')));
+  assert.ok(fs.existsSync(path.join(proj95Dir, 'hardware', '3d-models', 'parts.3mf')));
+  assert.ok(fs.existsSync(path.join(proj95Dir, 'hardware', '3d-models', 'assembly.step')));
+  assert.ok(fs.existsSync(path.join(proj95Dir, 'hardware', '3d-models', 'parts', 'yoke.stl')));
+
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cg095-test-'));
+  const reportPath = path.join(tmpDir, 'dry.json');
+  try {
+    execFileSync(
+      process.execPath,
+      [INGEST_SCRIPT, '--sync-engineering', 'active-fan-laptop-cooling-riser', '--dry-run', '--report', reportPath],
+      { cwd: REPO_ROOT, stdio: 'pipe' },
+    );
+    const report = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
+    const r = report.results[0];
+    const spec = r.engineering_spec;
+    assert.equal(spec.assembly_gallery.length, 6);
+    assert.equal(spec.scene_previews.length, 3);
+    assert.ok(spec.model_gallery.length >= 2);
+    assert.equal(spec.qc_gates.length, 6);
+    assert.deepEqual(spec.qc_gates.map((g) => g.gate), ['H0', 'H1', 'H2', 'H3', 'H4', 'H5']);
+    for (const g of spec.qc_gates) {
+      assert.equal(g.status, 'bench_pending', `#95 QC gate ${g.gate} must stay HOLD/bench_pending`);
+    }
+    assert.match(spec.qc_gates[2].criteria_zh, /5 kg.*待验证目标/);
+    assert.equal(r.bomCount, 40);
+    const totalCost = Math.round(r.bom.reduce((s, x) => s + x.qty * x.unit_price, 0) * 100) / 100;
+    assert.equal(totalCost, 148.4);
+    assert.equal(r.phaseFiles.length, 6);
+    assert.ok(r.phaseFiles.some((f) => /Assembly_Plates\.pdf/.test(f.name)));
+    assert.ok(r.phaseFiles.some((f) => /FONT_LICENSES\.txt/.test(f.name)));
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('--sync-engineering all --dry-run validates all 104 projects with strict lceda_pcb===1, pcb_3d===52, scene_previews===7', () => {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cg-all-test-'));
   const reportPath = path.join(tmpDir, 'dry-all.json');
   try {
@@ -395,7 +466,7 @@ test('--sync-engineering all --dry-run validates all 104 projects with strict lc
     const withAsm = report.results.filter((x) => (x.engineering_spec?.assembly_gallery || []).length > 0);
     assert.ok(withAsm.length >= 75, `Expected >=75 assembly_gallery projects, got ${withAsm.length}`);
     const withScenes = report.results.filter((x) => (x.engineering_spec?.scene_previews || []).length > 0);
-    assert.equal(withScenes.length, 6);
+    assert.equal(withScenes.length, 7);
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }
