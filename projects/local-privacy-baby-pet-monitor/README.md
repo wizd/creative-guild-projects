@@ -18,9 +18,10 @@
 
 > ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
 
-![PCB 2D 正面 / 布局图（Pcb Preview）](hardware/pcb/renders/pcb-preview.svg)
-
-*PCB 2D 正面 / 布局图（Pcb Preview）*
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/nurseryguard-main__3d_top.png" alt="PCB 3D PCBA 正面渲染（62×62mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（62×62mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/nurseryguard-main__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（62×62mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（62×62mm · 2层）</sub> |
+| <img src="hardware/pcb/renders/pcb-preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Preview）</sub> |   |
 
 
 ### 软件与控制台界面

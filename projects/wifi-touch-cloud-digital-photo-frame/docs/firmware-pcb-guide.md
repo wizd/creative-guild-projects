@@ -15,8 +15,16 @@ Slug: `wifi-touch-cloud-digital-photo-frame` · Category: `online-service` · �
 
 | | |
 |:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/memoframe-carrier__3d_top.png" alt="PCB 3D PCBA 正面渲染（90×60mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（90×60mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/memoframe-carrier__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（90×60mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（90×60mm · 2层）</sub> |
 | <img src="images/07-pcb-top.png" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> | <img src="images/08-pcb-bottom.png" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> |
 | <img src="../hardware/pcb/renders/pcb-bottom.svg" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> | <img src="../hardware/pcb/renders/pcb-top.svg" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/ui-desktop.png" alt="软件与控制台界面（Ui Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Ui Desktop）</sub> | <img src="images/ui-mobile.png" alt="移动端界面预览（Ui Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Ui Mobile）</sub> |
 <!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明

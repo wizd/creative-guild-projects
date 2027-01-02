@@ -14,6 +14,15 @@
 *3D 成品外观主预览图*
 
 
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/smartplug_meter__3d_top.png" alt="PCB 3D PCBA 正面渲染（144×46mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（144×46mm · 4层）</sub> | <img src="hardware/pcb/renders_3d/smartplug_meter__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（144×46mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（144×46mm · 4层）</sub> |
+
+
 ### 组装与结构图解
 
 ![多视角与结构工程表（Sheet）](docs/images/sheet.png)

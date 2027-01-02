@@ -27,5 +27,32 @@
       "title_en": "3D Model & Product View (Enclosure 3d Render)",
       "tag": "3D 渲染"
     }
-  ]
+  ],
+  "pcb": {
+    "eda_tool": "KiCad 8（开源原型板 · 3D PCBA 视觉预览）",
+    "fab_ready": false,
+    "board_size_mm": "52×108 mm (2L)",
+    "layers": 2,
+    "thickness_mm": "1.6 mm",
+    "summary_zh": "开源 KiCad 原型板 3D PCBA 立体渲染预览（共 1 块板：52×108 mm (2L)）。当前标注为原型预览态（fab_ready: false），尚未完成嘉立创 EDA Pro 原生 0-ERC / 0-DRC 量产打板签核；投板前请在 KiCad 中复核封装、电气规则、间距与真实物料库存。",
+    "summary_en": "Open-source KiCad prototype 3D PCBA visualization (1 board(s): 52×108 mm (2L)). Marked as prototype preview (fab_ready: false) pending full native ERC/DRC and fabrication sign-off. Verify footprints, rules, clearances, and BOM availability before ordering PCBs.",
+    "images": [
+      {
+        "url": "hardware/pcb/renders_3d/pocketmeter-dmm__3d_top.png",
+        "side": "3d_top",
+        "title_zh": "PCB 3D PCBA 正面渲染（52×108mm · 2层）",
+        "title_en": "PCB 3D PCBA Top Render (52×108mm · 2L)",
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1.6 mm，正面 11 件 / 背面 56 件，共 67 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），未原生嘉立创 DRC 签核，投板前请完成原生 KiCad ERC/DRC 与打板签核。",
+        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1.6 mm thick, 11 top / 56 bottom, 67 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false, no native JLCPCB DRC sign-off); run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/pocketmeter-dmm__3d_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "PCB 3D PCBA 背面渲染（52×108mm · 2层）",
+        "title_en": "PCB 3D PCBA Bottom Render (52×108mm · 2L)",
+        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（pocketmeter-dmm，52×108×1.6 mm，2 层，背面 56 件），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
+        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (pocketmeter-dmm, 52×108×1.6 mm, 2L, 56 bottom parts) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
+      }
+    ]
+  }
 }

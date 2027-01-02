@@ -20,6 +20,7 @@
 
 | | |
 |:---:|:---:|
+| <img src="hardware/pcb/renders_3d/labelsnp_bt__3d_top.png" alt="PCB 3D PCBA 正面渲染（92×68mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（92×68mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/labelsnp_bt__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（92×68mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（92×68mm · 2层）</sub> |
 | <img src="docs/images/pcb_layout_preview.png" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> | <img src="hardware/pcb/manufacturing/pcb_layout_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> |
 
 
@@ -28,6 +29,13 @@
 ![工程质检与多视图总览（Qa Sheet）](docs/images/qa_sheet.jpg)
 
 *工程质检与多视图总览（Qa Sheet）*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/ui-desktop.png" alt="软件与控制台界面（Ui Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Ui Desktop）</sub> | <img src="docs/images/ui-mobile.png" alt="移动端界面预览（Ui Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Ui Mobile）</sub> |
 <!-- VISUAL_GALLERY_END -->
 
 ## 项目简介 / Overview

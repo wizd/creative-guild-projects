@@ -8,6 +8,13 @@
 ![电路原理图（Guild Feeder Schematic）](../hardware/pcb/kicad/guild_feeder_schematic.svg)
 
 *电路原理图（Guild Feeder Schematic）*
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/ui-desktop.png" alt="软件与控制台界面（Ui Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Ui Desktop）</sub> | <img src="images/ui-mobile.png" alt="移动端界面预览（Ui Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Ui Mobile）</sub> |
 <!-- PCB_UI_VISUALS_END -->
 
 ## 1. 结论与交付物清单

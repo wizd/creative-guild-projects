@@ -14,32 +14,32 @@
         "side": "3d_top",
         "title_zh": "PCB 3D PCBA 正面渲染（mailguard-field · 60×38mm · 2层）",
         "title_en": "PCB 3D PCBA Top Render (mailguard-field · 60×38mm · 2L)",
-        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1 mm，正面 0 件 / 背面 34 件，共 34 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），投板前请完成原生 KiCad ERC/DRC 与打板签核。",
-        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1 mm thick, 0 top / 34 bottom, 34 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false); run native ERC/DRC before fabrication."
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1 mm，正面 0 件 / 背面 34 件，共 34 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），未原生嘉立创 DRC 签核，投板前请完成原生 KiCad ERC/DRC 与打板签核。",
+        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1 mm thick, 0 top / 34 bottom, 34 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false, no native JLCPCB DRC sign-off); run native ERC/DRC before fabrication."
       },
       {
         "url": "hardware/pcb/renders_3d/mailguard-field__3d_bottom.png",
         "side": "3d_bottom",
         "title_zh": "PCB 3D PCBA 背面渲染（mailguard-field · 60×38mm · 2层）",
         "title_en": "PCB 3D PCBA Bottom Render (mailguard-field · 60×38mm · 2L)",
-        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（mailguard-field），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
-        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (mailguard-field) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
+        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（mailguard-field，60×38×1 mm，2 层，背面 34 件），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
+        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (mailguard-field, 60×38×1 mm, 2L, 34 bottom parts) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
       },
       {
         "url": "hardware/pcb/renders_3d/mailguard-dock__3d_top.png",
         "side": "3d_top",
         "title_zh": "PCB 3D PCBA 正面渲染（mailguard-dock · 48×48mm · 2层）",
         "title_en": "PCB 3D PCBA Top Render (mailguard-dock · 48×48mm · 2L)",
-        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1.6 mm，正面 32 件 / 背面 0 件，共 32 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），投板前请完成原生 KiCad ERC/DRC 与打板签核。",
-        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1.6 mm thick, 32 top / 0 bottom, 32 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false); run native ERC/DRC before fabrication."
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1.6 mm，正面 32 件 / 背面 0 件，共 32 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），未原生嘉立创 DRC 签核，投板前请完成原生 KiCad ERC/DRC 与打板签核。",
+        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1.6 mm thick, 32 top / 0 bottom, 32 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false, no native JLCPCB DRC sign-off); run native ERC/DRC before fabrication."
       },
       {
         "url": "hardware/pcb/renders_3d/mailguard-dock__3d_bottom.png",
         "side": "3d_bottom",
         "title_zh": "PCB 3D PCBA 背面渲染（mailguard-dock · 48×48mm · 2层）",
         "title_en": "PCB 3D PCBA Bottom Render (mailguard-dock · 48×48mm · 2L)",
-        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（mailguard-dock），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
-        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (mailguard-dock) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
+        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（mailguard-dock，48×48×1.6 mm，2 层，背面 0 件），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
+        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (mailguard-dock, 48×48×1.6 mm, 2L, 0 bottom parts) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
       },
       {
         "url": "hardware/pcb/field-sensor-pcb/preview-field.svg",
@@ -85,6 +85,20 @@
       "title_zh": "3D 模型与成品视图（Covers）",
       "title_en": "3D Model & Product View (Covers)",
       "tag": "3D 渲染"
+    }
+  ],
+  "software_ui": [
+    {
+      "url": "docs/images/ui-desktop.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Ui Desktop）",
+      "title_en": "Software & Console UI (Ui Desktop)"
+    },
+    {
+      "url": "docs/images/ui-mobile.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Ui Mobile）",
+      "title_en": "Mobile Web UI (Ui Mobile)"
     }
   ]
 }

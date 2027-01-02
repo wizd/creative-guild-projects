@@ -7,6 +7,23 @@ Creative Guild · Batch 3 · Project #82 · `ambient-rgbic-tv-monitor-backlight`
 
 ---
 
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/biassync_tv__3d_top.png" alt="PCB 3D PCBA 正面渲染（74×44mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（74×44mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/biassync_tv__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（74×44mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（74×44mm · 2层）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/ui-desktop.png" alt="软件与控制台界面（Ui Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Ui Desktop）</sub> | <img src="images/ui-mobile.png" alt="移动端界面预览（Ui Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Ui Mobile）</sub> |
+<!-- PCB_UI_VISUALS_END -->
+
 ## 中文说明
 
 ### 1. 设计灵感与核心痛点

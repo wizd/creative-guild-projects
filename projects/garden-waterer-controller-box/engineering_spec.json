@@ -43,8 +43,8 @@
   "pcb": {
     "eda_tool": "KiCad 8（电路原理图 / 2D 布局预览）",
     "fab_ready": false,
-    "summary_zh": "已归档开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false）；3D PCBA 立体渲染将于 Wave 2 补齐，打板前请在 KiCad 中执行原生 ERC/DRC 核验。",
-    "summary_en": "Archived open-source schematic and 2D PCB layout preview (prototype stage, fab_ready: false). 3D PCBA renders are queued for Wave 2; run native KiCad ERC/DRC before fabrication.",
+    "summary_zh": "已归档开源电路原理图 / 2D 接线预览（原型阶段，fab_ready: false）；本项目为开发板/模组接线原理图方案（无独立 .kicad_pcb 物理板框），如需自制 PCB 请在 KiCad 中完成封装布局与原生 ERC/DRC 核验。",
+    "summary_en": "Archived open-source circuit schematic / 2D wiring preview (prototype stage, fab_ready: false). Schematic-only dev-board wiring architecture (no standalone .kicad_pcb layout); complete PCB layout and native ERC/DRC before fabricating a custom board.",
     "images": [
       {
         "url": "hardware/pcb/kicad/preview_grow02_controller.svg",
@@ -71,5 +71,19 @@
         "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
       }
     ]
-  }
+  },
+  "software_ui": [
+    {
+      "url": "docs/images/ui-desktop.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Ui Desktop）",
+      "title_en": "Software & Console UI (Ui Desktop)"
+    },
+    {
+      "url": "docs/images/ui-mobile.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Ui Mobile）",
+      "title_en": "Mobile Web UI (Ui Mobile)"
+    }
+  ]
 }

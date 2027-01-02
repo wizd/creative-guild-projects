@@ -283,7 +283,95 @@ test('#91 HaloThermostat integrates 6 assembly plates, 3 Cycles scenes, dual-boa
   }
 });
 
-test('--sync-engineering all --dry-run validates all 104 projects with strict lceda_pcb===1 and pcb_3d===27', () => {
+test('#107 FollowFocus Gear integrates 6 assembly plates, 3 Cycles scenes, H0-H5 HOLD, 19-row BOM, and SimReady CC BY 4.0', () => {
+  const proj107Dir = path.join(REPO_ROOT, 'projects', 'cinema-camera-lens-geared-follow-focus');
+  const asmDir = path.join(proj107Dir, 'docs', 'assembly');
+  const sceneDir = path.join(proj107Dir, 'docs', 'scenes');
+
+  const expectedAsm = [
+    'assembly_00_exploded_master.png',
+    'assembly_step_01_planetary_gearbox.png',
+    'assembly_step_02_handwheel_dshaft_stops.png',
+    'assembly_step_03_rod_clamp_swing_arm.png',
+    'assembly_step_04_lens_ring_engagement.png',
+    'assembly_step_05_dimensions_qc_sheet.png',
+    'Overview.jpg',
+    'Assembly_Plates.pdf',
+    'BOM_P2.csv',
+    'QC_RECORD.csv',
+    'ASSEMBLY_GUIDE.md',
+    'FONT_LICENSE.txt',
+    'LABEL_AUDIT.json',
+    'SHA256SUMS',
+  ];
+  const expectedScenes = [
+    'scene_01_cinema_rig_studio.png',
+    'scene_02_macro_planetary_gears.png',
+    'scene_03_maker_bench_kit.png',
+  ];
+  for (const f of expectedAsm) assert.ok(fs.existsSync(path.join(asmDir, f)), `Missing #107 assembly file: ${f}`);
+  for (const f of expectedScenes) assert.ok(fs.existsSync(path.join(sceneDir, f)), `Missing #107 scene file: ${f}`);
+
+  // Existing CAD/STL/STEP/3MF/GLB preserved losslessly
+  assert.ok(fs.existsSync(path.join(proj107Dir, 'hardware', '3d-models', 'assembly.glb')));
+  assert.ok(fs.existsSync(path.join(proj107Dir, 'hardware', '3d-models', 'parts.3mf')));
+  assert.ok(fs.existsSync(path.join(proj107Dir, 'hardware', '3d-models', 'machining', 'input_shaft.step')));
+
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cg107-test-'));
+  const reportPath = path.join(tmpDir, 'dry.json');
+  try {
+    execFileSync(
+      process.execPath,
+      [INGEST_SCRIPT, '--sync-engineering', 'cinema-camera-lens-geared-follow-focus', '--dry-run', '--report', reportPath],
+      { cwd: REPO_ROOT, stdio: 'pipe' },
+    );
+    const report = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
+    const r = report.results[0];
+    const spec = r.engineering_spec;
+    assert.equal(spec.assembly_gallery.length, 6);
+    assert.equal(spec.scene_previews.length, 3);
+    assert.match(spec.scene_previews[2].caption_zh, /NVIDIA SimReady/);
+    assert.match(spec.scene_previews[2].caption_en, /CC BY 4\.0/);
+    assert.equal(spec.qc_gates.length, 9);
+    for (const g of spec.qc_gates) {
+      assert.equal(g.status, 'bench_pending', `#107 QC gate ${g.gate} must stay HOLD/bench_pending`);
+    }
+    assert.equal(r.bomCount, 19);
+    const totalCost = Math.round(r.bom.reduce((s, x) => s + x.qty * x.unit_price, 0) * 100) / 100;
+    assert.equal(totalCost, 116.65);
+    assert.equal(r.phaseFiles.length, 6);
+    assert.ok(r.phaseFiles.some((f) => /Assembly_Plates\.pdf/.test(f.name)));
+    assert.ok(r.phaseFiles.some((f) => /FONT_LICENSE\.txt/.test(f.name)));
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('Wave 2 3D PCB archive covers 25 projects / 26 boards / 52 PNGs with strict fab_ready=false, and family-task-board has PNG schematic', () => {
+  const w2 = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'scripts', 'data', 'wave2_pcb3d_index.json'), 'utf8'));
+  assert.equal(w2.boards.length, 26);
+  const w2Slugs = [...new Set(w2.boards.map((b) => b.slug))];
+  assert.equal(w2Slugs.length, 25);
+  for (const b of w2.boards) {
+    const pdir = path.join(REPO_ROOT, 'projects', b.slug);
+    assert.ok(fs.existsSync(path.join(pdir, b.renders.top)), `Missing top render: ${b.slug}/${b.renders.top}`);
+    assert.ok(fs.existsSync(path.join(pdir, b.renders.bottom)), `Missing bottom render: ${b.slug}/${b.renders.bottom}`);
+    const spec = JSON.parse(fs.readFileSync(path.join(pdir, 'engineering_spec.json'), 'utf8'));
+    assert.equal(spec.pcb.fab_ready, false, `Wave 2 ${b.slug} must keep fab_ready=false`);
+    assert.ok(spec.pcb.images.some((i) => i.url === b.renders.top && i.side === '3d_top'));
+    assert.ok(spec.pcb.images.some((i) => i.url === b.renders.bottom && i.side === '3d_bottom'));
+  }
+  // Dual-board Wave 2 project check
+  const dockSpec = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'projects', 'smart-desktop-gan-charging-hub-monitor', 'engineering_spec.json'), 'utf8'));
+  assert.equal(dockSpec.pcb.images.filter((i) => i.side === '3d_top' || i.side === '3d_bottom').length, 4);
+
+  // family-task-board rendered PNG schematic check
+  const ftbSpec = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'projects', 'family-task-board', 'engineering_spec.json'), 'utf8'));
+  assert.equal(ftbSpec.pcb.fab_ready, false);
+  assert.ok(ftbSpec.pcb.images.some((i) => i.url === 'hardware/pcb/family_board_schematic.png' && i.side === 'schematic'));
+});
+
+test('--sync-engineering all --dry-run validates all 104 projects with strict lceda_pcb===1, pcb_3d===52, scene_previews===6', () => {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cg-all-test-'));
   const reportPath = path.join(tmpDir, 'dry-all.json');
   try {
@@ -299,15 +387,15 @@ test('--sync-engineering all --dry-run validates all 104 projects with strict lc
     const pcb3d = report.results.filter((x) =>
       (x.engineering_spec?.pcb?.images || []).some((i) => i.side === '3d_top' || i.side === '3d_bottom'),
     );
-    assert.equal(pcb3d.length, 27);
+    assert.equal(pcb3d.length, 52);
     const withUi = report.results.filter((x) => (x.engineering_spec?.software_ui || []).length > 0);
-    assert.ok(withUi.length >= 35, `Expected >=35 software_ui projects, got ${withUi.length}`);
+    assert.ok(withUi.length >= 55, `Expected >=55 software_ui projects, got ${withUi.length}`);
     const withModel = report.results.filter((x) => (x.engineering_spec?.model_gallery || []).length > 0);
     assert.equal(withModel.length, 104);
     const withAsm = report.results.filter((x) => (x.engineering_spec?.assembly_gallery || []).length > 0);
-    assert.ok(withAsm.length >= 70, `Expected >=70 assembly_gallery projects, got ${withAsm.length}`);
+    assert.ok(withAsm.length >= 75, `Expected >=75 assembly_gallery projects, got ${withAsm.length}`);
     const withScenes = report.results.filter((x) => (x.engineering_spec?.scene_previews || []).length > 0);
-    assert.ok(withScenes.length >= 5, `Expected >=5 scene_previews projects, got ${withScenes.length}`);
+    assert.equal(withScenes.length, 6);
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }

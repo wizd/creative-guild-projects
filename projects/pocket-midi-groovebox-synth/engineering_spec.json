@@ -14,16 +14,16 @@
         "side": "3d_top",
         "title_zh": "PCB 3D PCBA 正面渲染（125×72mm · 2层）",
         "title_en": "PCB 3D PCBA Top Render (125×72mm · 2L)",
-        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1.6 mm，正面 44 件 / 背面 79 件，共 123 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），投板前请完成原生 KiCad ERC/DRC 与打板签核。",
-        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1.6 mm thick, 44 top / 79 bottom, 123 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false); run native ERC/DRC before fabrication."
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1.6 mm，正面 44 件 / 背面 79 件，共 123 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），未原生嘉立创 DRC 签核，投板前请完成原生 KiCad ERC/DRC 与打板签核。",
+        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1.6 mm thick, 44 top / 79 bottom, 123 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false, no native JLCPCB DRC sign-off); run native ERC/DRC before fabrication."
       },
       {
         "url": "hardware/pcb/renders_3d/pocketsynth__3d_bottom.png",
         "side": "3d_bottom",
         "title_zh": "PCB 3D PCBA 背面渲染（125×72mm · 2层）",
         "title_en": "PCB 3D PCBA Bottom Render (125×72mm · 2L)",
-        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（pocketsynth），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
-        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (pocketsynth) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
+        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（pocketsynth，125×72×1.6 mm，2 层，背面 79 件），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
+        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (pocketsynth, 125×72×1.6 mm, 2L, 79 bottom parts) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
       }
     ]
   },
@@ -33,6 +33,20 @@
       "title_zh": "整机外观主视觉渲染",
       "title_en": "Hero 3D Product Render",
       "tag": "主视图"
+    }
+  ],
+  "software_ui": [
+    {
+      "url": "docs/images/ui-desktop.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Ui Desktop）",
+      "title_en": "Software & Console UI (Ui Desktop)"
+    },
+    {
+      "url": "docs/images/ui-mobile.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Ui Mobile）",
+      "title_en": "Mobile Web UI (Ui Mobile)"
     }
   ]
 }

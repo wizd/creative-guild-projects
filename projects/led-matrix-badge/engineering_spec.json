@@ -14,16 +14,16 @@
         "side": "3d_top",
         "title_zh": "PCB 3D PCBA 正面渲染（50×50mm · 2层）",
         "title_en": "PCB 3D PCBA Top Render (50×50mm · 2L)",
-        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1.6 mm，正面 85 件 / 背面 42 件，共 127 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），投板前请完成原生 KiCad ERC/DRC 与打板签核。",
-        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1.6 mm thick, 85 top / 42 bottom, 127 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false); run native ERC/DRC before fabrication."
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1.6 mm，正面 85 件 / 背面 42 件，共 127 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），未原生嘉立创 DRC 签核，投板前请完成原生 KiCad ERC/DRC 与打板签核。",
+        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1.6 mm thick, 85 top / 42 bottom, 127 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false, no native JLCPCB DRC sign-off); run native ERC/DRC before fabrication."
       },
       {
         "url": "hardware/pcb/renders_3d/led-badge__3d_bottom.png",
         "side": "3d_bottom",
         "title_zh": "PCB 3D PCBA 背面渲染（50×50mm · 2层）",
         "title_en": "PCB 3D PCBA Bottom Render (50×50mm · 2L)",
-        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（led-badge），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
-        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (led-badge) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
+        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（led-badge，50×50×1.6 mm，2 层，背面 42 件），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
+        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (led-badge, 50×50×1.6 mm, 2L, 42 bottom parts) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
       },
       {
         "url": "docs/images/pcb-bottom.png",

@@ -15,6 +15,8 @@
 
 | | |
 |:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/dockpower140_io__3d_top.png" alt="PCB 3D PCBA 正面渲染（dockpower140_io · 33.6×31.6mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（dockpower140_io · 33.6×31.6mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/dockpower140_io__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（dockpower140_io · 33.6×31.6mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（dockpower140_io · 33.6×31.6mm · 2层）</sub> |
+| <img src="../hardware/pcb/renders_3d/dockpower140_main__3d_top.png" alt="PCB 3D PCBA 正面渲染（dockpower140_main · 110×68mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（dockpower140_main · 110×68mm · 4层）</sub> | <img src="../hardware/pcb/renders_3d/dockpower140_main__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（dockpower140_main · 110×68mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（dockpower140_main · 110×68mm · 4层）</sub> |
 | <img src="images/pcb-alignment-preview.png" alt="PCB 2D 正面 / 布局图（Pcb Alignment Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Alignment Preview）</sub> | <img src="../hardware/pcb/kicad/fab/pcb_alignment_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Alignment Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Alignment Preview）</sub> |
 
 

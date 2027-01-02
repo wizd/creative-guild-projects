@@ -32,6 +32,13 @@
 | <img src="docs/assembly/assembly_00_exploded_master.png" alt="00 总装爆炸图与 12 组光学/机身索引（方案 A 整屏电容）" width="420" /><br/><code>爆炸图</code> <sub>00 总装爆炸图与 12 组光学/机身索引（方案 A 整屏电容）</sub> | <img src="docs/assembly/assembly_step_01_inserts_frame.png" alt="01 空壳清理与 8 枚 M2.5×3 铜嵌件热熔（严禁代换 M3）" width="420" /><br/><code>Step 01</code> <sub>01 空壳清理与 8 枚 M2.5×3 铜嵌件热熔（严禁代换 M3）</sub> |
 | <img src="docs/assembly/assembly_step_02_keys_lcd.png" alt="02 3.5&quot; 整屏 IPS、0.30 OCA 贴合与 K1–K6 固定 PMMA 盖" width="420" /><br/><code>Step 02</code> <sub>02 3.5&quot; 整屏 IPS、0.30 OCA 贴合与 K1–K6 固定 PMMA 盖</sub> | <img src="docs/assembly/assembly_step_03_pcb_fpc.png" alt="03 钢配重绝缘、主板锁附与 J1–J7 排线插接" width="420" /><br/><code>Step 03</code> <sub>03 钢配重绝缘、主板锁附与 J1–J7 排线插接</sub> |
 | <img src="docs/assembly/assembly_step_04_rear_stand.png" alt="04 竖直合壳、底钉对角锁紧与 Ø12 硅胶脚垫" width="420" /><br/><code>Step 04</code> <sub>04 竖直合壳、底钉对角锁紧与 Ø12 硅胶脚垫</sub> | <img src="docs/assembly/assembly_step_05_qc_sheet.png" alt="05 三向正交尺寸（132×92×48 mm · 40°）与 H0–H6 产测门禁" width="420" /><br/><code>Step 05</code> <sub>05 三向正交尺寸（132×92×48 mm · 40°）与 H0–H6 产测门禁</sub> |
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/ui-desktop.png" alt="软件与控制台界面（Ui Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Ui Desktop）</sub> | <img src="docs/images/ui-mobile.png" alt="移动端界面预览（Ui Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Ui Mobile）</sub> |
 <!-- VISUAL_GALLERY_END -->
 
 ## 项目简介 / Overview

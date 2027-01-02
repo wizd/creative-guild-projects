@@ -29,6 +29,13 @@
 ![多视角与结构工程表（Sheet）](docs/images/sheet.png)
 
 *多视角与结构工程表（Sheet）*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/ui-desktop.png" alt="软件与控制台界面（Ui Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Ui Desktop）</sub> | <img src="docs/images/ui-mobile.png" alt="移动端界面预览（Ui Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Ui Mobile）</sub> |
 <!-- VISUAL_GALLERY_END -->
 
 ## 项目简介 / Overview

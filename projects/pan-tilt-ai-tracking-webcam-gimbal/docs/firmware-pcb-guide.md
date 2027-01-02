@@ -14,8 +14,16 @@ Creative Guild · Batch 3 · #83 · `hybrid` · `pan-tilt-ai-tracking-webcam-gim
 
 | | |
 |:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/trackcam_ai__3d_top.png" alt="PCB 3D PCBA 正面渲染（54×54mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（54×54mm · 4层）</sub> | <img src="../hardware/pcb/renders_3d/trackcam_ai__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（54×54mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（54×54mm · 4层）</sub> |
 | <img src="images/pcb_bottom.png" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> | <img src="images/pcb_top.png" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> |
 | <img src="../hardware/pcb/kicad/fab/pcb_bottom.svg" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> | <img src="../hardware/pcb/kicad/fab/pcb_top.svg" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/ui-desktop.png" alt="软件与控制台界面（Ui Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Ui Desktop）</sub> | <img src="images/ui-mobile.png" alt="移动端界面预览（Ui Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Ui Mobile）</sub> |
 <!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明

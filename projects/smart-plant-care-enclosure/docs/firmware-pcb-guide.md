@@ -9,6 +9,13 @@
 |:---:|:---:|
 | <img src="../hardware/pcb/renders_3d/sprout80_esp32c3__3d_top.png" alt="PCB 3D PCBA 正面渲染（76.2×55.88mm · 1层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（76.2×55.88mm · 1层）</sub> | <img src="../hardware/pcb/renders_3d/sprout80_esp32c3__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（76.2×55.88mm · 1层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（76.2×55.88mm · 1层）</sub> |
 | <img src="../hardware/pcb/schematic/preview/pcb_single_layer.svg" alt="电路原理图（Pcb Single Layer）" width="420" /><br/><code>原理图</code> <sub>电路原理图（Pcb Single Layer）</sub> | <img src="../hardware/pcb/schematic/preview/schematic.svg" alt="电路原理图（Schematic）" width="420" /><br/><code>原理图</code> <sub>电路原理图（Schematic）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/ui-desktop.png" alt="软件与控制台界面（Ui Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Ui Desktop）</sub> | <img src="images/ui-mobile.png" alt="移动端界面预览（Ui Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Ui Mobile）</sub> |
 <!-- PCB_UI_VISUALS_END -->
 
 ## 1. 结论与交付总览

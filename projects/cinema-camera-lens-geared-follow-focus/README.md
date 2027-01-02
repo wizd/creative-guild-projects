@@ -9,17 +9,19 @@
 
 ### 3D 模型与成品预览
 
-![局部细节与结构特写（Controls）](docs/images/controls.jpg)
-
-*局部细节与结构特写（Controls）*
+| | |
+|:---:|:---:|
+| <img src="docs/scenes/scene_01_cinema_rig_studio.png" alt="影棚双导轨电影机套件实装场景（Cycles 写实渲染）" width="420" /><br/><code>场景预览</code> <sub>影棚双导轨电影机套件实装场景（Cycles 写实渲染）</sub> | <img src="docs/scenes/scene_02_macro_planetary_gears.png" alt="4:1 四行星齿轮箱与手轮 D 孔微距拆展场景" width="420" /><br/><code>场景预览</code> <sub>4:1 四行星齿轮箱与手轮 D 孔微距拆展场景</sub> |
+| <img src="docs/scenes/scene_03_maker_bench_kit.png" alt="创客工作台全套试制套件（含三只镜圈与量具）" width="420" /><br/><code>场景预览</code> <sub>创客工作台全套试制套件（含三只镜圈与量具）</sub> | <img src="docs/images/controls.jpg" alt="局部细节与结构特写（Controls）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Controls）</sub> |
 
 
 ### 组装与结构图解
 
 | | |
 |:---:|:---:|
-| <img src="docs/images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/assembly.jpg" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> |
-| <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |   |
+| <img src="docs/assembly/assembly_00_exploded_master.png" alt="00 轴向爆炸总图与 12 组机构索引（H0–H5 HOLD）" width="420" /><br/><code>爆炸图</code> <sub>00 轴向爆炸总图与 12 组机构索引（H0–H5 HOLD）</sub> | <img src="docs/assembly/assembly_step_01_planetary_gearbox.png" alt="01 四行星 4:1 齿轮箱、双 608 轴承与 100T 输出盘" width="420" /><br/><code>Step 01</code> <sub>01 四行星 4:1 齿轮箱、双 608 轴承与 100T 输出盘</sub> |
+| <img src="docs/assembly/assembly_step_02_handwheel_dshaft_stops.png" alt="02 Ø70 波纹手轮、不锈钢 D 轴、薄毡阻尼与 A/B 双限位" width="420" /><br/><code>Step 02</code> <sub>02 Ø70 波纹手轮、不锈钢 D 轴、薄毡阻尼与 A/B 双限位</sub> | <img src="docs/assembly/assembly_step_03_rod_clamp_swing_arm.png" alt="03 单 Ø15 导管开缝管夹、摆臂与微调锁紧机构" width="420" /><br/><code>Step 03</code> <sub>03 单 Ø15 导管开缝管夹、摆臂与微调锁紧机构</sub> |
+| <img src="docs/assembly/assembly_step_04_lens_ring_engagement.png" alt="04 模数 0.8 镜圈啮合、三尺寸选型与行程换算" width="420" /><br/><code>Step 04</code> <sub>04 模数 0.8 镜圈啮合、三尺寸选型与行程换算</sub> | <img src="docs/assembly/assembly_step_05_dimensions_qc_sheet.png" alt="05 三视图包络尺寸（160.1×155.9×54.5 mm）与 H0–H5 停检表" width="420" /><br/><code>Step 05</code> <sub>05 三视图包络尺寸（160.1×155.9×54.5 mm）与 H0–H5 停检表</sub> |
 <!-- VISUAL_GALLERY_END -->
 
 ## 项目简介 / Overview
@@ -67,6 +69,11 @@
 
 ### 核心文件快速入口 / Quick File Links
 
+- [`docs/assembly/Assembly_Plates.pdf`](docs/assembly/Assembly_Plates.pdf) — 6 页 300 ppi 无损分步装配图册（H0–H5 全线维持 HOLD / 待实物试制）
+- [`docs/assembly/ASSEMBLY_GUIDE.md`](docs/assembly/ASSEMBLY_GUIDE.md) — 中文试制与分步装配指南
+- [`docs/assembly/Overview.jpg`](docs/assembly/Overview.jpg) — 6+3 九图总览（3024×1896）
+- [`docs/assembly/BOM_P2.csv`](docs/assembly/BOM_P2.csv) — 19 项复核散买 BOM（估算 ¥116.65，含三只镜圈选项说明）
+- [`docs/assembly/QC_RECORD.csv`](docs/assembly/QC_RECORD.csv) — H0–H5 九项停检记录表（全部保留 HOLD，未实物打样/未上镜头实测）
 - [`hardware/3d-models/assembly.glb`](hardware/3d-models/assembly.glb)
 - [`hardware/3d-models/parts.3mf`](hardware/3d-models/parts.3mf)
 - [`hardware/3d-models/plates/01_body.3mf`](hardware/3d-models/plates/01_body.3mf)
@@ -75,15 +82,10 @@
 - [`hardware/3d-models/parts/arm.step`](hardware/3d-models/parts/arm.step)
 - [`hardware/3d-models/parts/bezel.step`](hardware/3d-models/parts/bezel.step)
 
-## 预览图集 / Gallery
-
-![exploded.jpg](docs/images/exploded.jpg)
-![exploded.jpg](docs/images/exploded.jpg)
-![sheet.png](docs/images/sheet.png)
-![sheet.png](docs/images/sheet.png)
-![assembly.jpg](docs/images/assembly.jpg)
-![controls.jpg](docs/images/controls.jpg)
-
-## 协议 / License
+## 协议与第三方署名 / License & Attribution
 
 本项目采用 [MIT License](LICENSE) 开源，欢迎在 [创客公会 Creative Guild](https://guild.vcorp.ai) 上浏览或基于任意阶段 Fork 衍生版本。
+
+- **第三方 3D 配景署名**：`docs/scenes/scene_03_maker_bench_kit.png` 工作台场景中的卡尺模型 `instrument_caliper_a01` 源自 [NVIDIA SimReady Assets](https://huggingface.co/datasets/nvidia/simready-assets)（经 [codepawl/simready-glb](https://huggingface.co/datasets/codepawl/simready-glb) 提供），遵循 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可使用并保留署名。
+- **字体许可**：工程图册使用的 Liberation Sans Bold 字体许可见 [`docs/assembly/FONT_LICENSE.txt`](docs/assembly/FONT_LICENSE.txt)。
+- **诚实停检门禁（H0–H5 HOLD）**：当前全部几何与图册已通过数字校验，但 H0–H5 均处于 HOLD / 待实物台架验证状态（未实物打样、未切片打印、未上镜头实测负载与耐久）。

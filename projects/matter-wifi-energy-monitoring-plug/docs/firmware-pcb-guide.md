@@ -10,6 +10,15 @@ Creative Guild · Batch 3 · #89 · `matter-wifi-energy-monitoring-plug` · `onl
 ---
 
 <!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/smartplug_meter__3d_top.png" alt="PCB 3D PCBA 正面渲染（144×46mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（144×46mm · 4层）</sub> | <img src="../hardware/pcb/renders_3d/smartplug_meter__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（144×46mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（144×46mm · 4层）</sub> |
+
+
 ## 软件与界面截图 / Software & UI Screenshots
 
 | | |

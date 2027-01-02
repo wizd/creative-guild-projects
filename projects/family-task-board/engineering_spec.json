@@ -15,5 +15,21 @@
       "title_en": "3D Product Hero Preview",
       "tag": "外观主图"
     }
-  ]
+  ],
+  "pcb": {
+    "eda_tool": "KiCad（纯原理图 / 接线图预览）",
+    "fab_ready": false,
+    "summary_zh": "已归档开源电路原理图 / 2D 接线预览（原型阶段，fab_ready: false）；本项目为开发板/模组接线原理图方案（无独立 .kicad_pcb 物理板框），如需自制 PCB 请在 KiCad 中完成封装布局与原生 ERC/DRC 核验。",
+    "summary_en": "Archived open-source circuit schematic / 2D wiring preview (prototype stage, fab_ready: false). Schematic-only dev-board wiring architecture (no standalone .kicad_pcb layout); complete PCB layout and native ERC/DRC before fabricating a custom board.",
+    "images": [
+      {
+        "url": "hardware/pcb/family_board_schematic.png",
+        "side": "schematic",
+        "title_zh": "电路原理图（Family Board Schematic）",
+        "title_en": "Circuit Schematic (Family Board Schematic)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      }
+    ]
+  }
 }

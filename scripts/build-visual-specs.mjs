@@ -21,6 +21,7 @@ const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, '..');
 const PROJECTS_DIR = path.join(REPO_ROOT, 'projects');
 const WAVE1_INDEX_PATH = path.join(REPO_ROOT, 'scripts', 'data', 'wave1_pcb3d_index.json');
+const WAVE2_INDEX_PATH = path.join(REPO_ROOT, 'scripts', 'data', 'wave2_pcb3d_index.json');
 
 const sha256File = (p) => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 
@@ -452,13 +453,213 @@ function buildHalo91Spec(p91Dir, wave1BoardsFor91) {
   };
 }
 
+function buildFollowFocus107Spec(p107Dir) {
+  const bomCsvPath = path.join(p107Dir, 'docs', 'assembly', 'BOM_P2.csv');
+  const bomRows = parseCsvRecords(bomCsvPath);
+  const bom = [];
+  for (const r of bomRows) {
+    const lineId = (r.line_id || '').trim();
+    if (!/^B\d+$/i.test(lineId)) continue;
+    const qty = Number(r.qty) || 1;
+    const unitPrice = Number(r.unit_price_cny) || 0;
+    const itemName = (r.item || '').trim();
+    const specText = (r.spec || '').trim();
+    const partTarget = (r['对应部位或文件'] || '').trim();
+    const nameZh = `${lineId} ${itemName}${specText ? ` (${specText.slice(0, 52)})` : ''}`.slice(0, 118);
+    const nameEn = `${lineId} ${itemName}${partTarget ? ` [${partTarget}]` : ''}${specText ? ` (${specText.slice(0, 42)})` : ''}`.slice(0, 118);
+    bom.push({
+      name_zh: nameZh,
+      name_en: nameEn,
+      qty,
+      unit: (r.unit || 'pcs').slice(0, 20),
+      unit_price: Number(unitPrice.toFixed(2)),
+    });
+  }
+
+  const qcGates = [
+    {
+      gate: 'H0',
+      title_zh: '几何与切片复核（HOLD · 待实物试制）',
+      title_en: 'Geometry & Slicer Pre-Check (HOLD — Bench Pending)',
+      criteria_zh: '【HOLD / 待测】核对 22 个打印件、6 盘 3MF 布局和金属 D 轴加工图，逐层检查齿尖、孔壁、沉孔及桥接；记录切片软件版本、喷嘴、层高、关键层截图及修正量。',
+      criteria_en: '[HOLD / BENCH PENDING] Verify all 22 printed parts, 6-plate 3MF layout, and machined metal D-shaft drawing; inspect gear tips, bores, counterbores, and bridges layer-by-layer.',
+      status: 'bench_pending',
+    },
+    {
+      gate: 'H1-A',
+      title_zh: '行星齿轮试配（0.068 mm 理想最小齿隙）',
+      title_en: 'Planetary Gearbox Dry-Fit (0.068 mm Ideal Backlash Floor)',
+      criteria_zh: '【HOLD / 待测】先试打并试装 20T 太阳轮、一颗 20T 行星轮与 60T 内齿圈，再组四行星（理想连续齿隙下界约 0.068 mm、行星销名义径向余量 0.065 mm）。记录全周卡点、销径/孔径、偏摆与输出盘端隙，严禁大力磨合。',
+      criteria_en: '[HOLD / BENCH PENDING] Test-print and fit 20T sun, single 20T planet, and 60T internal ring before assembling all 4 planets (0.068 mm ideal mesh floor, 0.065 mm pin radial margin). Record binding spots, bores, runout, and axial play.',
+      status: 'bench_pending',
+    },
+    {
+      gate: 'H1-B',
+      title_zh: '双 608 轴承与不锈钢 D 轴同心度',
+      title_en: 'Dual 608 Bearings & Stainless D-Shaft Concentricity',
+      criteria_zh: '【HOLD / 待测】核验两只 608-2RS（8×22×7 mm，座孔 Ø22.14，端面各内缩 1 mm）与定制 Ø8 h6×37 mm D 轴（输出轴承位须保留完整圆柱段）；记录轴径、扁平位置、座孔径、同心与轴向窜动。',
+      criteria_en: '[HOLD / BENCH PENDING] Inspect dual 608-2RS bearings (8×22×7 mm, Ø22.14 seats, 1 mm inset) and custom Ø8 h6×37 mm D-shaft (full cylinder at output bearing). Log shaft/seat diameters, concentricity, and endplay.',
+      status: 'bench_pending',
+    },
+    {
+      gate: 'H2',
+      title_zh: '手轮阻尼与 A/B 机械双限位',
+      title_en: 'Handwheel Felt Damping & A/B Hard Stops',
+      criteria_zh: '【HOLD / 待测】轻转 Ø70 波纹手轮并校验薄毡阻尼；分别松开、滑动、拧紧橙色 A 与青色 B 滚花限位螺钉（先攻滑靴 M3 螺纹），默认净行程 ±94°（共 188°，输出盘转 47°），替代筒上往返 20 次核查反向空程与挡块滑移。',
+      criteria_en: '[HOLD / BENCH PENDING] Check Ø70 fluted handwheel felt damping and independent orange A / cyan B thumbscrew stops (tap M3 threads in shoes first). Default 188° input sweep (47° carrier); run 20 reversal cycles on dummy barrel.',
+      status: 'bench_pending',
+    },
+    {
+      gate: 'H3',
+      title_zh: '单 Ø15 导管夹持与摆臂微调锁紧',
+      title_en: 'Single Ø15 Rod Clamp & Swing-Arm Lock',
+      criteria_zh: '【HOLD / 待测】开缝管夹从独立 Ø15 导管端部套入验证夹持力，核验青色调节轮齿面找正与橙色锁紧钮压紧弧槽的抗位移能力。',
+      criteria_en: '[HOLD / BENCH PENDING] Slide split clamp over end of standalone Ø15 rod; verify clamp grip, cyan trim-wheel backlash alignment, and orange lock-knob retention under load.',
+      status: 'bench_pending',
+    },
+    {
+      gate: 'H4-67',
+      title_zh: 'Ø67 对焦筒镜圈啮合与回差（92T）',
+      title_en: 'Ø67 Lens Ring Engagement & Backlash (92T)',
+      criteria_zh: '【HOLD / 待测】TPU 95A 92T 镜圈（自由内径 66.82 mm，名义中心距 76.90 mm，输入 188° 对应理论镜圈行程 51.09°）；在替代筒上检查全周齿宽重合、行程、回差与滑移。',
+      criteria_en: '[HOLD / BENCH PENDING] TPU 95A 92T ring (66.82 mm free ID, 76.90 mm nominal center distance, 51.09° theoretical sweep for 188° input). Inspect full-sweep tooth contact, backlash, and slip on dummy barrel.',
+      status: 'bench_pending',
+    },
+    {
+      gate: 'H4-72',
+      title_zh: 'Ø72 默认对焦筒镜圈啮合与回差（98T）',
+      title_en: 'Ø72 Default Lens Ring Engagement & Backlash (98T)',
+      criteria_zh: '【HOLD / 待测】默认 TPU 95A 98T 镜圈（自由内径 71.82 mm，名义中心距 79.30 mm，输入 188° 对应理论镜圈行程 47.96°）；在替代筒上检查全周齿宽重合、行程、回差与卡点。',
+      criteria_en: '[HOLD / BENCH PENDING] Default TPU 95A 98T ring (71.82 mm free ID, 79.30 mm nominal center distance, 47.96° theoretical sweep for 188° input). Verify mesh overlap, backlash, and binding on dummy barrel.',
+      status: 'bench_pending',
+    },
+    {
+      gate: 'H4-77',
+      title_zh: 'Ø77 对焦筒镜圈啮合与回差（104T）',
+      title_en: 'Ø77 Lens Ring Engagement & Backlash (104T)',
+      criteria_zh: '【HOLD / 待测】TPU 95A 104T 镜圈（自由内径 76.82 mm，名义中心距 81.70 mm，输入 188° 对应理论镜圈行程 45.19°）；在替代筒上检查全周齿宽重合、行程、回差与滑移。',
+      criteria_en: '[HOLD / BENCH PENDING] TPU 95A 104T ring (76.82 mm free ID, 81.70 mm nominal center distance, 45.19° theoretical sweep for 188° input). Verify mesh overlap, backlash, and slip on dummy barrel.',
+      status: 'bench_pending',
+    },
+    {
+      gate: 'H5',
+      title_zh: '实拍负载、限位早停与耐久验证',
+      title_en: 'Real-Lens Load, Hard-Stop Safety & Endurance',
+      criteria_zh: '【HOLD / 待测】前序 H0–H4 全部放行后，独立支承相机并按镜头真实对焦行程验证，确保机械 A/B 止挡严格早于镜头内止挡生效，记录载荷、循环次数、温升、焦点漂移与齿面磨损。',
+      criteria_en: '[HOLD / BENCH PENDING] Only after H0–H4 pass: test on independently supported camera/lens, ensuring mechanical A/B stops engage strictly before internal lens end-stops; log load, cycles, drift, and wear.',
+      status: 'bench_pending',
+    },
+  ];
+
+  return {
+    slug: 'cinema-camera-lens-geared-follow-focus',
+    scene_previews: [
+      {
+        url: 'docs/scenes/scene_01_cinema_rig_studio.png',
+        title_zh: '影棚双导轨电影机套件实装场景（Cycles 写实渲染）',
+        title_en: 'Cinema Dual-Rod Studio Rig Scene (Cycles Render)',
+        caption_zh: 'FollowFocus Gear 与默认 Ø72 mm（98T）TPU 镜圈安装于 15mm 影棚双导轨套件，镜轴至夹持导管横移 30 mm、高差 85 mm；数字几何复核通过，H0–H5 全线维持 HOLD（未实物打样/未上镜头实测）。',
+        caption_en: 'FollowFocus Gear with default Ø72 mm (98T) TPU lens ring mounted on a 15 mm dual-rod cinema rig (30 mm horizontal offset, 85 mm height). Digital geometry QA passed; H0–H5 remain on HOLD pending physical prototype.',
+        resolution: '2400×1350',
+      },
+      {
+        url: 'docs/scenes/scene_02_macro_planetary_gears.png',
+        title_zh: '4:1 四行星齿轮箱与手轮 D 孔微距拆展场景',
+        title_en: '4:1 Four-Planet Gearbox & Handwheel D-Bore Macro Scene',
+        caption_zh: '拆展展示 Ø70 波纹手轮 D 孔、20T 太阳轮、四颗 20T 行星轮、60T 固定内齿圈、100T 输出盘与 A/B 滚花限位螺钉原始啮合相位（理想连续齿隙下界 0.068 mm，建议先试打单组验证公差）。',
+        caption_en: 'Macro breakdown showing Ø70 fluted handwheel D-bore, 20T sun, four 20T planets, 60T fixed ring, 100T carrier, and A/B knurled thumbscrews in true mesh phase (0.068 mm ideal mesh floor).',
+        resolution: '2400×1350',
+      },
+      {
+        url: 'docs/scenes/scene_03_maker_bench_kit.png',
+        title_zh: '创客工作台全套试制套件（含三只镜圈与量具）',
+        title_en: 'Maker Workbench Kit Scene (3 Lens Rings & Metrology Tools)',
+        caption_zh: '工作台全景展示跟焦器本体、Ø67/Ø72/Ø77 三只 TPU 镜圈、608-2RS 轴承、紧固件与游标卡尺（配景卡尺 instrument_caliper_a01 源自 NVIDIA SimReady Assets / codepawl/simready-glb，按 CC BY 4.0 许可使用并保留署名；物料以 BOM_P2.csv 为准）。',
+        caption_en: 'Workbench overview with follow focus body, Ø67/Ø72/Ø77 TPU lens rings, 608-2RS bearings, hardware, and caliper (caliper prop instrument_caliper_a01 from NVIDIA SimReady Assets via codepawl/simready-glb, CC BY 4.0; quantities per BOM_P2.csv).',
+        resolution: '2400×1350',
+      },
+    ],
+    assembly_gallery: [
+      {
+        step: 0,
+        url: 'docs/assembly/assembly_00_exploded_master.png',
+        title_zh: '00 轴向爆炸总图与 12 组机构索引（H0–H5 HOLD）',
+        title_en: '00 Master Axial Exploded View & 12-Group Index (H0–H5 HOLD)',
+        caption_zh: '呈现 12 组核心子装配层次、22 件打印件（19 件 PETG + 3 件 TPU 95A，六盘 3MF）与 19 项散买 BOM 估算 ¥116.65（含定制不锈钢 D 轴估算 ¥45）。',
+        caption_en: 'Axial exploded overview indexing 12 sub-assembly groups, 22 printed parts (19 PETG + 3 TPU 95A across 6 plates), and 19-line reference BOM (¥116.65 incl. est. ¥45 machined D-shaft).',
+        resolution: '2400×1350',
+      },
+      {
+        step: 1,
+        url: 'docs/assembly/assembly_step_01_planetary_gearbox.png',
+        title_zh: '01 四行星 4:1 齿轮箱、双 608 轴承与 100T 输出盘',
+        title_en: '01 4:1 Four-Planet Gearbox, Dual 608 Bearings & 100T Carrier',
+        caption_zh: '详解四根 Ø4 h6×18 淬硬行星销、双 608-2RS 轴承、20T 太阳轮/四行星轮、60T 内齿圈与 100T 输出盘装配顺序，强调先打试配组验证 0.068 mm 齿隙下界。',
+        caption_en: 'Details four Ø4 h6×18 dowel pins, dual 608-2RS bearings, 20T sun/planets, 60T ring gear, and 100T carrier assembly, highlighting dry-fit verification of the 0.068 mm backlash floor.',
+        resolution: '2400×1350',
+      },
+      {
+        step: 2,
+        url: 'docs/assembly/assembly_step_02_handwheel_dshaft_stops.png',
+        title_zh: '02 Ø70 波纹手轮、不锈钢 D 轴、薄毡阻尼与 A/B 双限位',
+        title_en: '02 Ø70 Fluted Handwheel, D-Shaft, Felt Damping & A/B Hard Stops',
+        caption_zh: '展示不锈钢 D 轴截面、阻尼薄毡、白板干擦标尺环与橙色 A / 青色 B 滚花限位滑靴装入要点（滑靴 Ø2.56 底孔须先攻 M3 螺纹再装入）。',
+        caption_en: 'Illustrates machined stainless D-shaft profile, felt damping ring, dry-erase marking disc, and orange A / cyan B thumbscrew stop shoes (tap Ø2.56 pilot holes to M3 before assembly).',
+        resolution: '2400×1350',
+      },
+      {
+        step: 3,
+        url: 'docs/assembly/assembly_step_03_rod_clamp_swing_arm.png',
+        title_zh: '03 单 Ø15 导管开缝管夹、摆臂与微调锁紧机构',
+        title_en: '03 Single Ø15 Split Rod Clamp, Swing Arm & Trim/Lock Mechanism',
+        caption_zh: '说明单 Ø15 导管端部套入方式、摆臂轴颈阻尼垫、青色调节轮找正齿面与橙色弧槽锁紧旋钮的装配与预压调节。',
+        caption_en: 'Explains end-slide installation on a single Ø15 rod, arm journal damping washer, cyan gear-mesh trim wheel, and orange arc-slot lock knob.',
+        resolution: '2400×1350',
+      },
+      {
+        step: 4,
+        url: 'docs/assembly/assembly_step_04_lens_ring_engagement.png',
+        title_zh: '04 模数 0.8 镜圈啮合、三尺寸选型与行程换算',
+        title_en: '04 0.8-Mod Lens Ring Mesh, 3 Size Options & Sweep Calibration',
+        caption_zh: '对照 Ø67（92T / 51.09°）、默认 Ø72（98T / 47.96°）、Ø77（104T / 45.19°）三只闭合 TPU 镜圈中心距与齿面放大，手轮 ±94° 对应镜圈精确机械止挡。',
+        caption_en: 'Compares Ø67 (92T / 51.09°), default Ø72 (98T / 47.96°), and Ø77 (104T / 45.19°) closed TPU rings with tooth-mesh close-ups and ±94° hard-stop sweep conversion.',
+        resolution: '2400×1350',
+      },
+      {
+        step: 5,
+        url: 'docs/assembly/assembly_step_05_dimensions_qc_sheet.png',
+        title_zh: '05 三视图包络尺寸（160.1×155.9×54.5 mm）与 H0–H5 停检表',
+        title_en: '05 Orthographic Envelope (160.1×155.9×54.5 mm) & H0–H5 QC Sheet',
+        caption_zh: '汇总含默认 Ø72 镜圈的正/俯/右三视图包络尺寸与 H0–H5 全部 9 项停检记录门禁（当前均处于 HOLD / 待实物台架验证）。',
+        caption_en: 'Summarizes front/top/right orthographic dimensions with default Ø72 ring and all 9 H0–H5 QC hold-point checks (all currently HOLD / bench pending).',
+        resolution: '2400×1350',
+      },
+    ],
+    qc_gates: qcGates,
+    bom,
+    phase_files: [
+      { phase: 'design', name: 'FollowFocus_107_Overview.jpg (九图总览 3024×1896)', url: 'docs/assembly/Overview.jpg' },
+      { phase: 'prototype', name: 'FollowFocus_107_BOM_P2.csv (19项复核BOM · ¥116.65)', url: 'docs/assembly/BOM_P2.csv' },
+      { phase: 'manufacturing', name: 'FollowFocus_107_Assembly_Plates.pdf (6页300ppi无损装配图册)', url: 'docs/assembly/Assembly_Plates.pdf' },
+      { phase: 'manufacturing', name: 'FollowFocus_107_QC_RECORD.csv (H0-H5九项停检记录表)', url: 'docs/assembly/QC_RECORD.csv' },
+      { phase: 'product', name: 'FollowFocus_107_ASSEMBLY_GUIDE.md (中文试制与装配指南)', url: 'docs/assembly/ASSEMBLY_GUIDE.md' },
+      { phase: 'product', name: 'FONT_LICENSE.txt (Liberation Sans 字体与第三方许可 · GitHub)', url: 'https://github.com/wizd/creative-guild-projects/blob/main/projects/cinema-camera-lens-geared-follow-focus/docs/assembly/FONT_LICENSE.txt' },
+    ],
+  };
+}
+
 function main() {
   const wave1Data = JSON.parse(fs.readFileSync(WAVE1_INDEX_PATH, 'utf8'));
-  const wave1BySlug = new Map();
-  for (const b of wave1Data.boards) {
-    if (!wave1BySlug.has(b.slug)) wave1BySlug.set(b.slug, []);
-    wave1BySlug.get(b.slug).push(b);
+  const wave2Data = fs.existsSync(WAVE2_INDEX_PATH)
+    ? JSON.parse(fs.readFileSync(WAVE2_INDEX_PATH, 'utf8'))
+    : { wave: 2, boards: [] };
+
+  const pcb3dBySlug = new Map();
+  for (const b of [...wave1Data.boards, ...wave2Data.boards]) {
+    if (!pcb3dBySlug.has(b.slug)) pcb3dBySlug.set(b.slug, []);
+    pcb3dBySlug.get(b.slug).push(b);
   }
+  const wave2SlugSet = new Set(wave2Data.boards.map((b) => b.slug));
 
   const slugs = fs
     .readdirSync(PROJECTS_DIR)
@@ -476,7 +677,8 @@ function main() {
     withSoftwareUi: 0,
     totalImagesReferenced: 0,
     wave1ProjectsUpdated: 0,
-    nonWave1PcbAdded: [],
+    wave2ProjectsUpdated: 0,
+    nonWavePcbAdded: [],
     missingModelGallery: [],
     missingAssemblyGallery: [],
     softwareDirWithoutUi: [],
@@ -489,16 +691,19 @@ function main() {
     let spec = fs.existsSync(specPath) ? JSON.parse(fs.readFileSync(specPath, 'utf8')) : { slug };
     spec.slug = slug;
 
-    const w1Boards = wave1BySlug.get(slug) || [];
+    const boards3d = pcb3dBySlug.get(slug) || [];
 
-    // 1. #91 HaloThermostat flagship merge (preserve model_gallery/software_ui/pcb updates cleanly)
-    if (slug === 'open-smart-dial-thermostat-hub') {
-      const base91 = buildHalo91Spec(pdir, w1Boards);
+    // 1. Flagship #91 HaloThermostat & #107 FollowFocus Gear + Wave 1/2 3D PCB merge
+    if (slug === 'cinema-camera-lens-geared-follow-focus') {
+      const base107 = buildFollowFocus107Spec(pdir);
+      spec = { ...spec, ...base107 };
+    } else if (slug === 'open-smart-dial-thermostat-hub') {
+      const base91 = buildHalo91Spec(pdir, boards3d);
       spec = { ...spec, ...base91 };
       stats.wave1ProjectsUpdated++;
     } else if (slug === 'smart-companion-hardware') {
       // Preserve fab_ready: true, existing 10 images + 5 fab_files, prepend PCB1 3D top & bottom
-      const pcb1 = w1Boards[0];
+      const pcb1 = boards3d[0];
       if (!pcb1) throw new Error('Missing Wave 1 PCB1_RevD for smart-companion-hardware');
       spec.pcb = spec.pcb || {};
       spec.pcb.fab_ready = true;
@@ -539,7 +744,7 @@ function main() {
       stats.wave1ProjectsUpdated++;
     } else if (slug === 'open-ble-item-tracker-tag') {
       // #65: preserve everything, keep fab_ready: false, prepend findtag-ble 3D renders with honest note
-      const b = w1Boards[0];
+      const b = boards3d[0];
       if (!b) throw new Error('Missing Wave 1 board for open-ble-item-tracker-tag');
       spec.pcb = spec.pcb || {};
       spec.pcb.fab_ready = false;
@@ -564,18 +769,18 @@ function main() {
       );
       spec.pcb.images = [top3d, bot3d, ...existingImgs];
       stats.wave1ProjectsUpdated++;
-    } else if (w1Boards.length > 0) {
-      // Remaining 24 Wave 1 projects: strictly fab_ready: false, preserve existing pcb metadata if any
+    } else if (boards3d.length > 0) {
+      // Remaining Wave 1 (24) & Wave 2 (25) projects: strictly fab_ready: false, preserve existing pcb metadata if any
       const existingPcb = spec.pcb || {};
-      const multi = w1Boards.length > 1;
-      const primary = w1Boards[0];
-      const maxLayers = Math.max(...w1Boards.map((b) => b.layers || 2));
-      const sizeSummary = w1Boards
+      const multi = boards3d.length > 1;
+      const primary = boards3d[0];
+      const maxLayers = Math.max(...boards3d.map((b) => b.layers || 2));
+      const sizeSummary = boards3d
         .map((b) => `${multi ? `${b.board_id}: ` : ''}${b.width_mm}×${b.height_mm} mm (${b.layers}L)`)
         .join(' + ');
 
       const new3dImages = [];
-      for (const b of w1Boards) {
+      for (const b of boards3d) {
         const tag = multi ? `${b.board_id} · ` : '';
         new3dImages.push(
           {
@@ -583,39 +788,50 @@ function main() {
             side: '3d_top',
             title_zh: `PCB 3D PCBA 正面渲染（${tag}${b.width_mm}×${b.height_mm}mm · ${b.layers}层）`,
             title_en: `PCB 3D PCBA Top Render (${tag}${b.width_mm}×${b.height_mm}mm · ${b.layers}L)`,
-            caption_zh: `Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 ${b.thickness_mm} mm，正面 ${b.components_top} 件 / 背面 ${b.components_bottom} 件，共 ${b.component_count} 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），投板前请完成原生 KiCad ERC/DRC 与打板签核。`,
-            caption_en: `Blender Cycles 1920×1200 3D PCBA render (${b.thickness_mm} mm thick, ${b.components_top} top / ${b.components_bottom} bottom, ${b.component_count} parts total). Visual preview built from open-source KiCad prototype (fab_ready: false); run native ERC/DRC before fabrication.`,
+            caption_zh: `Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 ${b.thickness_mm} mm，正面 ${b.components_top} 件 / 背面 ${b.components_bottom} 件，共 ${b.component_count} 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），未原生嘉立创 DRC 签核，投板前请完成原生 KiCad ERC/DRC 与打板签核。`,
+            caption_en: `Blender Cycles 1920×1200 3D PCBA render (${b.thickness_mm} mm thick, ${b.components_top} top / ${b.components_bottom} bottom, ${b.component_count} parts total). Visual preview built from open-source KiCad prototype (fab_ready: false, no native JLCPCB DRC sign-off); run native ERC/DRC before fabrication.`,
           },
           {
             url: b.renders.bottom,
             side: '3d_bottom',
             title_zh: `PCB 3D PCBA 背面渲染（${tag}${b.width_mm}×${b.height_mm}mm · ${b.layers}层）`,
             title_en: `PCB 3D PCBA Bottom Render (${tag}${b.width_mm}×${b.height_mm}mm · ${b.layers}L)`,
-            caption_zh: `Cycles 1920×1200 背面 3D PCBA 视图（${b.board_id}），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。`,
-            caption_en: `Cycles 1920×1200 bottom 3D PCBA render (${b.board_id}) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false).`,
+            caption_zh: `Cycles 1920×1200 背面 3D PCBA 视图（${b.board_id}，${b.width_mm}×${b.height_mm}×${b.thickness_mm} mm，${b.layers} 层，背面 ${b.components_bottom} 件），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。`,
+            caption_en: `Cycles 1920×1200 bottom 3D PCBA render (${b.board_id}, ${b.width_mm}×${b.height_mm}×${b.thickness_mm} mm, ${b.layers}L, ${b.components_bottom} bottom parts) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false).`,
           },
         );
       }
 
       const addedUrls = new Set(new3dImages.map((i) => i.url));
       const keptOtherImgs = (existingPcb.images || []).filter((i) => !addedUrls.has(i.url));
+      const isPlaceholderSummaryZh =
+        typeof existingPcb.summary_zh === 'string' && existingPcb.summary_zh.includes('将于 Wave 2 补齐');
+      const isPlaceholderSummaryEn =
+        typeof existingPcb.summary_en === 'string' && existingPcb.summary_en.includes('queued for Wave 2');
 
       spec.pcb = {
-        eda_tool: existingPcb.eda_tool || 'KiCad 8（开源原型板 · 3D PCBA 视觉预览）',
+        eda_tool: 'KiCad 8（开源原型板 · 3D PCBA 视觉预览）',
         ...existingPcb,
+        eda_tool:
+          existingPcb.eda_tool && !existingPcb.eda_tool.includes('电路原理图 / 2D 布局预览')
+            ? existingPcb.eda_tool
+            : 'KiCad 8（开源原型板 · 3D PCBA 视觉预览）',
         fab_ready: false,
         board_size_mm: existingPcb.board_size_mm || sizeSummary,
         layers: existingPcb.layers ?? maxLayers,
         thickness_mm: existingPcb.thickness_mm || `${primary.thickness_mm} mm`,
         summary_zh:
-          existingPcb.summary_zh ||
-          `开源 KiCad 原型板 3D PCBA 立体渲染预览（共 ${w1Boards.length} 块板：${sizeSummary}）。当前标注为原型预览态（fab_ready: false），尚未完成嘉立创 EDA Pro 原生 0-ERC / 0-DRC 量产打板签核；投板前请在 KiCad 中复核封装、电气规则、间距与真实物料库存。`,
+          existingPcb.summary_zh && !isPlaceholderSummaryZh
+            ? existingPcb.summary_zh
+            : `开源 KiCad 原型板 3D PCBA 立体渲染预览（共 ${boards3d.length} 块板：${sizeSummary}）。当前标注为原型预览态（fab_ready: false），尚未完成嘉立创 EDA Pro 原生 0-ERC / 0-DRC 量产打板签核；投板前请在 KiCad 中复核封装、电气规则、间距与真实物料库存。`,
         summary_en:
-          existingPcb.summary_en ||
-          `Open-source KiCad prototype 3D PCBA visualization (${w1Boards.length} board(s): ${sizeSummary}). Marked as prototype preview (fab_ready: false) pending full native ERC/DRC and fabrication sign-off. Verify footprints, rules, clearances, and BOM availability before ordering PCBs.`,
+          existingPcb.summary_en && !isPlaceholderSummaryEn
+            ? existingPcb.summary_en
+            : `Open-source KiCad prototype 3D PCBA visualization (${boards3d.length} board(s): ${sizeSummary}). Marked as prototype preview (fab_ready: false) pending full native ERC/DRC and fabrication sign-off. Verify footprints, rules, clearances, and BOM availability before ordering PCBs.`,
         images: [...new3dImages, ...keptOtherImgs],
       };
-      stats.wave1ProjectsUpdated++;
+      if (wave2SlugSet.has(slug)) stats.wave2ProjectsUpdated++;
+      else stats.wave1ProjectsUpdated++;
     }
 
     // 2. Scan docs/images/ for all 104 projects (deduplicated by file content SHA-256)
@@ -841,13 +1057,13 @@ function main() {
       if (added2d.length > 0) {
         if (!spec.pcb) {
           spec.pcb = {
-            eda_tool: 'KiCad 8（电路原理图 / 2D 布局预览）',
+            eda_tool: 'KiCad（纯原理图 / 接线图预览）',
             fab_ready: false,
-            summary_zh: '已归档开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false）；3D PCBA 立体渲染将于 Wave 2 补齐，打板前请在 KiCad 中执行原生 ERC/DRC 核验。',
-            summary_en: 'Archived open-source schematic and 2D PCB layout preview (prototype stage, fab_ready: false). 3D PCBA renders are queued for Wave 2; run native KiCad ERC/DRC before fabrication.',
+            summary_zh: '已归档开源电路原理图 / 2D 接线预览（原型阶段，fab_ready: false）；本项目为开发板/模组接线原理图方案（无独立 .kicad_pcb 物理板框），如需自制 PCB 请在 KiCad 中完成封装布局与原生 ERC/DRC 核验。',
+            summary_en: 'Archived open-source circuit schematic / 2D wiring preview (prototype stage, fab_ready: false). Schematic-only dev-board wiring architecture (no standalone .kicad_pcb layout); complete PCB layout and native ERC/DRC before fabricating a custom board.',
             images: added2d.slice(0, 12),
           };
-          stats.nonWave1PcbAdded.push(slug);
+          stats.nonWavePcbAdded.push(slug);
         } else {
           // Append 2D/schematic previews behind any 3D PCB images, keeping max 24 images
           spec.pcb.images = [...(spec.pcb.images || []), ...added2d].slice(0, 24);
@@ -861,6 +1077,12 @@ function main() {
     // Enforce strict fab_ready gate across ALL 104 projects
     if (spec.pcb) {
       spec.pcb.fab_ready = slug === 'smart-companion-hardware' ? true : false;
+      if (typeof spec.pcb.summary_zh === 'string' && spec.pcb.summary_zh.includes('将于 Wave 2 补齐')) {
+        spec.pcb.summary_zh = '已归档开源电路原理图 / 2D 接线预览（原型阶段，fab_ready: false）；本项目为开发板/模组接线原理图方案（无独立 .kicad_pcb 物理板框），如需自制 PCB 请在 KiCad 中完成封装布局与原生 ERC/DRC 核验。';
+      }
+      if (typeof spec.pcb.summary_en === 'string' && spec.pcb.summary_en.includes('queued for Wave 2')) {
+        spec.pcb.summary_en = 'Archived open-source circuit schematic / 2D wiring preview (prototype stage, fab_ready: false). Schematic-only dev-board wiring architecture (no standalone .kicad_pcb layout); complete PCB layout and native ERC/DRC before fabricating a custom board.';
+      }
       // Clean empty images array if any
       if (Array.isArray(spec.pcb.images) && spec.pcb.images.length === 0) {
         delete spec.pcb.images;

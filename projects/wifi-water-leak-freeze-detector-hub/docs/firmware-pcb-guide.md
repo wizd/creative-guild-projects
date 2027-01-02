@@ -15,6 +15,7 @@ Creative Guild · Batch 3 · Project #90 · `wifi-water-leak-freeze-detector-hub
 
 | | |
 |:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/aquaguard-sensor-pcb__3d_top.png" alt="PCB 3D PCBA 正面渲染（56×56mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（56×56mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/aquaguard-sensor-pcb__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（56×56mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（56×56mm · 2层）</sub> |
 | <img src="images/pcb-assembly.png" alt="PCB 2D 正面 / 布局图（Pcb Assembly）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Assembly）</sub> | <img src="../hardware/pcb/aquaguard-sensor-pcb/preview/aquaguard-pcb-assembly.svg" alt="PCB 2D 正面 / 布局图（Aquaguard Pcb Assembly）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Aquaguard Pcb Assembly）</sub> |
 
 

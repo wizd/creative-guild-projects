@@ -16,6 +16,7 @@ Creative Guild · Batch 3 · Project #87 · Category: `hybrid` · Slug: `studio-
 
 | | |
 |:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/quadmic-usb__3d_top.png" alt="PCB 3D PCBA 正面渲染（36×100mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（36×100mm · 4层）</sub> | <img src="../hardware/pcb/renders_3d/quadmic-usb__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（36×100mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（36×100mm · 4层）</sub> |
 | <img src="../hardware/pcb/fabrication/pcb_bottom_preview.svg" alt="PCB 2D 背面图（Pcb Bottom Preview）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom Preview）</sub> | <img src="../hardware/pcb/fabrication/pcb_top_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Top Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top Preview）</sub> |
 
 

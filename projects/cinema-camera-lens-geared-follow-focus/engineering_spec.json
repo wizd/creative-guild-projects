@@ -3,21 +3,57 @@
   "assembly_gallery": [
     {
       "step": 0,
-      "url": "docs/images/exploded.jpg",
-      "title_zh": "总装爆炸结构图",
-      "title_en": "Exploded Assembly View"
+      "url": "docs/assembly/assembly_00_exploded_master.png",
+      "title_zh": "00 轴向爆炸总图与 12 组机构索引（H0–H5 HOLD）",
+      "title_en": "00 Master Axial Exploded View & 12-Group Index (H0–H5 HOLD)",
+      "caption_zh": "呈现 12 组核心子装配层次、22 件打印件（19 件 PETG + 3 件 TPU 95A，六盘 3MF）与 19 项散买 BOM 估算 ¥116.65（含定制不锈钢 D 轴估算 ¥45）。",
+      "caption_en": "Axial exploded overview indexing 12 sub-assembly groups, 22 printed parts (19 PETG + 3 TPU 95A across 6 plates), and 19-line reference BOM (¥116.65 incl. est. ¥45 machined D-shaft).",
+      "resolution": "2400×1350"
     },
     {
       "step": 1,
-      "url": "docs/images/assembly.jpg",
-      "title_zh": "装配指引图（Assembly）",
-      "title_en": "Assembly Guide (Assembly)"
+      "url": "docs/assembly/assembly_step_01_planetary_gearbox.png",
+      "title_zh": "01 四行星 4:1 齿轮箱、双 608 轴承与 100T 输出盘",
+      "title_en": "01 4:1 Four-Planet Gearbox, Dual 608 Bearings & 100T Carrier",
+      "caption_zh": "详解四根 Ø4 h6×18 淬硬行星销、双 608-2RS 轴承、20T 太阳轮/四行星轮、60T 内齿圈与 100T 输出盘装配顺序，强调先打试配组验证 0.068 mm 齿隙下界。",
+      "caption_en": "Details four Ø4 h6×18 dowel pins, dual 608-2RS bearings, 20T sun/planets, 60T ring gear, and 100T carrier assembly, highlighting dry-fit verification of the 0.068 mm backlash floor.",
+      "resolution": "2400×1350"
     },
     {
       "step": 2,
-      "url": "docs/images/sheet.png",
-      "title_zh": "多视角与结构工程表（Sheet）",
-      "title_en": "Multi-View Engineering Sheet (Sheet)"
+      "url": "docs/assembly/assembly_step_02_handwheel_dshaft_stops.png",
+      "title_zh": "02 Ø70 波纹手轮、不锈钢 D 轴、薄毡阻尼与 A/B 双限位",
+      "title_en": "02 Ø70 Fluted Handwheel, D-Shaft, Felt Damping & A/B Hard Stops",
+      "caption_zh": "展示不锈钢 D 轴截面、阻尼薄毡、白板干擦标尺环与橙色 A / 青色 B 滚花限位滑靴装入要点（滑靴 Ø2.56 底孔须先攻 M3 螺纹再装入）。",
+      "caption_en": "Illustrates machined stainless D-shaft profile, felt damping ring, dry-erase marking disc, and orange A / cyan B thumbscrew stop shoes (tap Ø2.56 pilot holes to M3 before assembly).",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 3,
+      "url": "docs/assembly/assembly_step_03_rod_clamp_swing_arm.png",
+      "title_zh": "03 单 Ø15 导管开缝管夹、摆臂与微调锁紧机构",
+      "title_en": "03 Single Ø15 Split Rod Clamp, Swing Arm & Trim/Lock Mechanism",
+      "caption_zh": "说明单 Ø15 导管端部套入方式、摆臂轴颈阻尼垫、青色调节轮找正齿面与橙色弧槽锁紧旋钮的装配与预压调节。",
+      "caption_en": "Explains end-slide installation on a single Ø15 rod, arm journal damping washer, cyan gear-mesh trim wheel, and orange arc-slot lock knob.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 4,
+      "url": "docs/assembly/assembly_step_04_lens_ring_engagement.png",
+      "title_zh": "04 模数 0.8 镜圈啮合、三尺寸选型与行程换算",
+      "title_en": "04 0.8-Mod Lens Ring Mesh, 3 Size Options & Sweep Calibration",
+      "caption_zh": "对照 Ø67（92T / 51.09°）、默认 Ø72（98T / 47.96°）、Ø77（104T / 45.19°）三只闭合 TPU 镜圈中心距与齿面放大，手轮 ±94° 对应镜圈精确机械止挡。",
+      "caption_en": "Compares Ø67 (92T / 51.09°), default Ø72 (98T / 47.96°), and Ø77 (104T / 45.19°) closed TPU rings with tooth-mesh close-ups and ±94° hard-stop sweep conversion.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 5,
+      "url": "docs/assembly/assembly_step_05_dimensions_qc_sheet.png",
+      "title_zh": "05 三视图包络尺寸（160.1×155.9×54.5 mm）与 H0–H5 停检表",
+      "title_en": "05 Orthographic Envelope (160.1×155.9×54.5 mm) & H0–H5 QC Sheet",
+      "caption_zh": "汇总含默认 Ø72 镜圈的正/俯/右三视图包络尺寸与 H0–H5 全部 9 项停检记录门禁（当前均处于 HOLD / 待实物台架验证）。",
+      "caption_en": "Summarizes front/top/right orthographic dimensions with default Ø72 ring and all 9 H0–H5 QC hold-point checks (all currently HOLD / bench pending).",
+      "resolution": "2400×1350"
     }
   ],
   "model_gallery": [
@@ -26,6 +62,273 @@
       "title_zh": "局部细节与结构特写（Controls）",
       "title_en": "Detail & Close-Up (Controls)",
       "tag": "细节特写"
+    }
+  ],
+  "scene_previews": [
+    {
+      "url": "docs/scenes/scene_01_cinema_rig_studio.png",
+      "title_zh": "影棚双导轨电影机套件实装场景（Cycles 写实渲染）",
+      "title_en": "Cinema Dual-Rod Studio Rig Scene (Cycles Render)",
+      "caption_zh": "FollowFocus Gear 与默认 Ø72 mm（98T）TPU 镜圈安装于 15mm 影棚双导轨套件，镜轴至夹持导管横移 30 mm、高差 85 mm；数字几何复核通过，H0–H5 全线维持 HOLD（未实物打样/未上镜头实测）。",
+      "caption_en": "FollowFocus Gear with default Ø72 mm (98T) TPU lens ring mounted on a 15 mm dual-rod cinema rig (30 mm horizontal offset, 85 mm height). Digital geometry QA passed; H0–H5 remain on HOLD pending physical prototype.",
+      "resolution": "2400×1350"
+    },
+    {
+      "url": "docs/scenes/scene_02_macro_planetary_gears.png",
+      "title_zh": "4:1 四行星齿轮箱与手轮 D 孔微距拆展场景",
+      "title_en": "4:1 Four-Planet Gearbox & Handwheel D-Bore Macro Scene",
+      "caption_zh": "拆展展示 Ø70 波纹手轮 D 孔、20T 太阳轮、四颗 20T 行星轮、60T 固定内齿圈、100T 输出盘与 A/B 滚花限位螺钉原始啮合相位（理想连续齿隙下界 0.068 mm，建议先试打单组验证公差）。",
+      "caption_en": "Macro breakdown showing Ø70 fluted handwheel D-bore, 20T sun, four 20T planets, 60T fixed ring, 100T carrier, and A/B knurled thumbscrews in true mesh phase (0.068 mm ideal mesh floor).",
+      "resolution": "2400×1350"
+    },
+    {
+      "url": "docs/scenes/scene_03_maker_bench_kit.png",
+      "title_zh": "创客工作台全套试制套件（含三只镜圈与量具）",
+      "title_en": "Maker Workbench Kit Scene (3 Lens Rings & Metrology Tools)",
+      "caption_zh": "工作台全景展示跟焦器本体、Ø67/Ø72/Ø77 三只 TPU 镜圈、608-2RS 轴承、紧固件与游标卡尺（配景卡尺 instrument_caliper_a01 源自 NVIDIA SimReady Assets / codepawl/simready-glb，按 CC BY 4.0 许可使用并保留署名；物料以 BOM_P2.csv 为准）。",
+      "caption_en": "Workbench overview with follow focus body, Ø67/Ø72/Ø77 TPU lens rings, 608-2RS bearings, hardware, and caliper (caliper prop instrument_caliper_a01 from NVIDIA SimReady Assets via codepawl/simready-glb, CC BY 4.0; quantities per BOM_P2.csv).",
+      "resolution": "2400×1350"
+    }
+  ],
+  "qc_gates": [
+    {
+      "gate": "H0",
+      "title_zh": "几何与切片复核（HOLD · 待实物试制）",
+      "title_en": "Geometry & Slicer Pre-Check (HOLD — Bench Pending)",
+      "criteria_zh": "【HOLD / 待测】核对 22 个打印件、6 盘 3MF 布局和金属 D 轴加工图，逐层检查齿尖、孔壁、沉孔及桥接；记录切片软件版本、喷嘴、层高、关键层截图及修正量。",
+      "criteria_en": "[HOLD / BENCH PENDING] Verify all 22 printed parts, 6-plate 3MF layout, and machined metal D-shaft drawing; inspect gear tips, bores, counterbores, and bridges layer-by-layer.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H1-A",
+      "title_zh": "行星齿轮试配（0.068 mm 理想最小齿隙）",
+      "title_en": "Planetary Gearbox Dry-Fit (0.068 mm Ideal Backlash Floor)",
+      "criteria_zh": "【HOLD / 待测】先试打并试装 20T 太阳轮、一颗 20T 行星轮与 60T 内齿圈，再组四行星（理想连续齿隙下界约 0.068 mm、行星销名义径向余量 0.065 mm）。记录全周卡点、销径/孔径、偏摆与输出盘端隙，严禁大力磨合。",
+      "criteria_en": "[HOLD / BENCH PENDING] Test-print and fit 20T sun, single 20T planet, and 60T internal ring before assembling all 4 planets (0.068 mm ideal mesh floor, 0.065 mm pin radial margin). Record binding spots, bores, runout, and axial play.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H1-B",
+      "title_zh": "双 608 轴承与不锈钢 D 轴同心度",
+      "title_en": "Dual 608 Bearings & Stainless D-Shaft Concentricity",
+      "criteria_zh": "【HOLD / 待测】核验两只 608-2RS（8×22×7 mm，座孔 Ø22.14，端面各内缩 1 mm）与定制 Ø8 h6×37 mm D 轴（输出轴承位须保留完整圆柱段）；记录轴径、扁平位置、座孔径、同心与轴向窜动。",
+      "criteria_en": "[HOLD / BENCH PENDING] Inspect dual 608-2RS bearings (8×22×7 mm, Ø22.14 seats, 1 mm inset) and custom Ø8 h6×37 mm D-shaft (full cylinder at output bearing). Log shaft/seat diameters, concentricity, and endplay.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H2",
+      "title_zh": "手轮阻尼与 A/B 机械双限位",
+      "title_en": "Handwheel Felt Damping & A/B Hard Stops",
+      "criteria_zh": "【HOLD / 待测】轻转 Ø70 波纹手轮并校验薄毡阻尼；分别松开、滑动、拧紧橙色 A 与青色 B 滚花限位螺钉（先攻滑靴 M3 螺纹），默认净行程 ±94°（共 188°，输出盘转 47°），替代筒上往返 20 次核查反向空程与挡块滑移。",
+      "criteria_en": "[HOLD / BENCH PENDING] Check Ø70 fluted handwheel felt damping and independent orange A / cyan B thumbscrew stops (tap M3 threads in shoes first). Default 188° input sweep (47° carrier); run 20 reversal cycles on dummy barrel.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H3",
+      "title_zh": "单 Ø15 导管夹持与摆臂微调锁紧",
+      "title_en": "Single Ø15 Rod Clamp & Swing-Arm Lock",
+      "criteria_zh": "【HOLD / 待测】开缝管夹从独立 Ø15 导管端部套入验证夹持力，核验青色调节轮齿面找正与橙色锁紧钮压紧弧槽的抗位移能力。",
+      "criteria_en": "[HOLD / BENCH PENDING] Slide split clamp over end of standalone Ø15 rod; verify clamp grip, cyan trim-wheel backlash alignment, and orange lock-knob retention under load.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H4-67",
+      "title_zh": "Ø67 对焦筒镜圈啮合与回差（92T）",
+      "title_en": "Ø67 Lens Ring Engagement & Backlash (92T)",
+      "criteria_zh": "【HOLD / 待测】TPU 95A 92T 镜圈（自由内径 66.82 mm，名义中心距 76.90 mm，输入 188° 对应理论镜圈行程 51.09°）；在替代筒上检查全周齿宽重合、行程、回差与滑移。",
+      "criteria_en": "[HOLD / BENCH PENDING] TPU 95A 92T ring (66.82 mm free ID, 76.90 mm nominal center distance, 51.09° theoretical sweep for 188° input). Inspect full-sweep tooth contact, backlash, and slip on dummy barrel.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H4-72",
+      "title_zh": "Ø72 默认对焦筒镜圈啮合与回差（98T）",
+      "title_en": "Ø72 Default Lens Ring Engagement & Backlash (98T)",
+      "criteria_zh": "【HOLD / 待测】默认 TPU 95A 98T 镜圈（自由内径 71.82 mm，名义中心距 79.30 mm，输入 188° 对应理论镜圈行程 47.96°）；在替代筒上检查全周齿宽重合、行程、回差与卡点。",
+      "criteria_en": "[HOLD / BENCH PENDING] Default TPU 95A 98T ring (71.82 mm free ID, 79.30 mm nominal center distance, 47.96° theoretical sweep for 188° input). Verify mesh overlap, backlash, and binding on dummy barrel.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H4-77",
+      "title_zh": "Ø77 对焦筒镜圈啮合与回差（104T）",
+      "title_en": "Ø77 Lens Ring Engagement & Backlash (104T)",
+      "criteria_zh": "【HOLD / 待测】TPU 95A 104T 镜圈（自由内径 76.82 mm，名义中心距 81.70 mm，输入 188° 对应理论镜圈行程 45.19°）；在替代筒上检查全周齿宽重合、行程、回差与滑移。",
+      "criteria_en": "[HOLD / BENCH PENDING] TPU 95A 104T ring (76.82 mm free ID, 81.70 mm nominal center distance, 45.19° theoretical sweep for 188° input). Verify mesh overlap, backlash, and slip on dummy barrel.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H5",
+      "title_zh": "实拍负载、限位早停与耐久验证",
+      "title_en": "Real-Lens Load, Hard-Stop Safety & Endurance",
+      "criteria_zh": "【HOLD / 待测】前序 H0–H4 全部放行后，独立支承相机并按镜头真实对焦行程验证，确保机械 A/B 止挡严格早于镜头内止挡生效，记录载荷、循环次数、温升、焦点漂移与齿面磨损。",
+      "criteria_en": "[HOLD / BENCH PENDING] Only after H0–H4 pass: test on independently supported camera/lens, ensuring mechanical A/B stops engage strictly before internal lens end-stops; log load, cycles, drift, and wear.",
+      "status": "bench_pending"
+    }
+  ],
+  "bom": [
+    {
+      "name_zh": "B01 PETG (1.75 mm 灰黑橙青白合计含余量)",
+      "name_en": "B01 PETG [01–05 盘] (1.75 mm 灰黑橙青白合计含余量)",
+      "qty": 240,
+      "unit": "g",
+      "unit_price": 0.08
+    },
+    {
+      "name_zh": "B02 TPU (95A 1.75 mm 三个镜圈含余量)",
+      "name_en": "B02 TPU [06 盘] (95A 1.75 mm 三个镜圈含余量)",
+      "qty": 30,
+      "unit": "g",
+      "unit_price": 0.15
+    },
+    {
+      "name_zh": "B03 深沟球轴承 (608-2RS 8×22×7 mm)",
+      "name_en": "B03 深沟球轴承 [arm / carrier100] (608-2RS 8×22×7 mm)",
+      "qty": 2,
+      "unit": "只",
+      "unit_price": 4.5
+    },
+    {
+      "name_zh": "B04 定制D轴 (不锈钢 Ø8 h6×37 两端M4深8 同侧铣平长28.4轴心至平面3.30)",
+      "name_en": "B04 定制D轴 [machining/input_shaft.step] (不锈钢 Ø8 h6×37 两端M4深8 同侧铣平长28.4轴心至平面3.30)",
+      "qty": 1,
+      "unit": "件",
+      "unit_price": 45
+    },
+    {
+      "name_zh": "B05 行星销 (淬硬圆柱销 Ø4 h6×18)",
+      "name_en": "B05 行星销 [carrier100] (淬硬圆柱销 Ø4 h6×18)",
+      "qty": 4,
+      "unit": "根",
+      "unit_price": 0.9
+    },
+    {
+      "name_zh": "B06 隔套 (内径8.1 外径11.2 厚2.0 mm)",
+      "name_en": "B06 隔套 [输入轴] (内径8.1 外径11.2 厚2.0 mm)",
+      "qty": 3,
+      "unit": "只",
+      "unit_price": 1.5
+    },
+    {
+      "name_zh": "B07 轴端压片 (前Ø11.7×1.0 后Ø11×1.5 内孔4.3 mm)",
+      "name_en": "B07 轴端压片 [轴端] (前Ø11.7×1.0 后Ø11×1.5 内孔4.3 mm)",
+      "qty": 1,
+      "unit": "组",
+      "unit_price": 2.5
+    },
+    {
+      "name_zh": "B08 轴端螺钉 (M4×8 内六角圆柱头)",
+      "name_en": "B08 轴端螺钉 [轴端] (M4×8 内六角圆柱头)",
+      "qty": 2,
+      "unit": "颗",
+      "unit_price": 0.35
+    },
+    {
+      "name_zh": "B09 箱体及挡指螺钉 (M3×12 圆柱头内六角 头径≤5.5 高≤3)",
+      "name_en": "B09 箱体及挡指螺钉 [stator60 / index] (M3×12 圆柱头内六角 头径≤5.5 高≤3)",
+      "qty": 6,
+      "unit": "颗",
+      "unit_price": 0.25
+    },
+    {
+      "name_zh": "B10 限位手拧螺钉 (M3×10 螺杆 头径≤9 高约5)",
+      "name_en": "B10 限位手拧螺钉 [stop_A / stop_B] (M3×10 螺杆 头径≤9 高约5)",
+      "qty": 2,
+      "unit": "颗",
+      "unit_price": 2.5
+    },
+    {
+      "name_zh": "B11 管夹快锁 (M4×30 手拧螺杆 头径≤10 配M4六角螺母)",
+      "name_en": "B11 管夹快锁 [rail_clamp] (M4×30 手拧螺杆 头径≤10 配M4六角螺母)",
+      "qty": 1,
+      "unit": "套",
+      "unit_price": 3.8
+    },
+    {
+      "name_zh": "B12 调节轴螺钉 (M4×25 圆柱头内六角)",
+      "name_en": "B12 调节轴螺钉 [trim] (M4×25 圆柱头内六角)",
+      "qty": 1,
+      "unit": "颗",
+      "unit_price": 0.45
+    },
+    {
+      "name_zh": "B13 摆臂锁螺钉 (M4×25 外六角对边7 mm)",
+      "name_en": "B13 摆臂锁螺钉 [lock] (M4×25 外六角对边7 mm)",
+      "qty": 1,
+      "unit": "颗",
+      "unit_price": 0.4
+    },
+    {
+      "name_zh": "B14 摩擦垫圈 (尼龙或纤维 内径4.3外径10 厚0.6两片及厚1一片)",
+      "name_en": "B14 摩擦垫圈 [trim / lock] (尼龙或纤维 内径4.3外径10 厚0.6两片及厚1一片)",
+      "qty": 1,
+      "unit": "组",
+      "unit_price": 1.5
+    },
+    {
+      "name_zh": "B15 摆臂阻尼垫 (POM或纤维 Ø27×20.5×1 mm)",
+      "name_en": "B15 摆臂阻尼垫 [arm / rail_clamp] (POM或纤维 Ø27×20.5×1 mm)",
+      "qty": 1,
+      "unit": "片",
+      "unit_price": 2
+    },
+    {
+      "name_zh": "B16 手轮阻尼毡 (带背胶毛毡 外径46内径30 总厚约1.1 mm)",
+      "name_en": "B16 手轮阻尼毡 [arm / wheel] (带背胶毛毡 外径46内径30 总厚约1.1 mm)",
+      "qty": 1,
+      "unit": "片",
+      "unit_price": 1.5
+    },
+    {
+      "name_zh": "B17 标记环面材 (白板干擦膜 Ø36内径14 厚≤0.15 mm 加细头可擦笔)",
+      "name_en": "B17 标记环面材 [dial] (白板干擦膜 Ø36内径14 厚≤0.15 mm 加细头可擦笔)",
+      "qty": 1,
+      "unit": "组",
+      "unit_price": 4.5
+    },
+    {
+      "name_zh": "B18 粘接与填色 (适用PETG的双组分结构胶和黑色填漆)",
+      "name_en": "B18 粘接与填色 [固定面与刻线] (适用PETG的双组分结构胶和黑色填漆)",
+      "qty": 1,
+      "unit": "份",
+      "unit_price": 4
+    },
+    {
+      "name_zh": "B19 调隙片 (0.02至0.10 mm 校轴承同心及轴向间隙)",
+      "name_en": "B19 调隙片 [轴承及轴向定位] (0.02至0.10 mm 校轴承同心及轴向间隙)",
+      "qty": 1,
+      "unit": "组",
+      "unit_price": 3
+    }
+  ],
+  "phase_files": [
+    {
+      "phase": "design",
+      "name": "FollowFocus_107_Overview.jpg (九图总览 3024×1896)",
+      "url": "docs/assembly/Overview.jpg"
+    },
+    {
+      "phase": "prototype",
+      "name": "FollowFocus_107_BOM_P2.csv (19项复核BOM · ¥116.65)",
+      "url": "docs/assembly/BOM_P2.csv"
+    },
+    {
+      "phase": "manufacturing",
+      "name": "FollowFocus_107_Assembly_Plates.pdf (6页300ppi无损装配图册)",
+      "url": "docs/assembly/Assembly_Plates.pdf"
+    },
+    {
+      "phase": "manufacturing",
+      "name": "FollowFocus_107_QC_RECORD.csv (H0-H5九项停检记录表)",
+      "url": "docs/assembly/QC_RECORD.csv"
+    },
+    {
+      "phase": "product",
+      "name": "FollowFocus_107_ASSEMBLY_GUIDE.md (中文试制与装配指南)",
+      "url": "docs/assembly/ASSEMBLY_GUIDE.md"
+    },
+    {
+      "phase": "product",
+      "name": "FONT_LICENSE.txt (Liberation Sans 字体与第三方许可 · GitHub)",
+      "url": "https://github.com/wizd/creative-guild-projects/blob/main/projects/cinema-camera-lens-geared-follow-focus/docs/assembly/FONT_LICENSE.txt"
     }
   ]
 }

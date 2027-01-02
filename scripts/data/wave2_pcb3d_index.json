@@ -1,0 +1,447 @@
+{
+  "wave": 2,
+  "boards": [
+    {
+      "scene_number": 1,
+      "slug": "ambient-rgbic-tv-monitor-backlight",
+      "board_id": "biassync_tv",
+      "source": "KiCad",
+      "width_mm": 74.0,
+      "height_mm": 44.0,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 40,
+      "components_top": 40,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/biassync_tv__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/biassync_tv__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 2,
+      "slug": "ble-wifi-obd2-car-scanner",
+      "board_id": "autoscan-obd2",
+      "source": "KiCad",
+      "width_mm": 48.0,
+      "height_mm": 38.0,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 43,
+      "components_top": 43,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/autoscan-obd2__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/autoscan-obd2__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 3,
+      "slug": "bluetooth-car-fm-aux-transmitter",
+      "board_id": "fm-link-car",
+      "source": "KiCad",
+      "width_mm": 72.0,
+      "height_mm": 48.0,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 55,
+      "components_top": 55,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/fm-link-car__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/fm-link-car__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 4,
+      "slug": "digital-portable-tire-pressure-inflator-gauge",
+      "board_id": "airgauge_tire",
+      "source": "KiCad",
+      "width_mm": 52.0,
+      "height_mm": 78.0,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 65,
+      "components_top": 25,
+      "components_bottom": 40,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/airgauge_tire__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/airgauge_tire__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 5,
+      "slug": "digital-white-noise-sleep-machine",
+      "board_id": "soundcalm_mini",
+      "source": "KiCad",
+      "width_mm": 88.0,
+      "height_mm": 88.0,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 38,
+      "components_top": 38,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/soundcalm_mini__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/soundcalm_mini__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 6,
+      "slug": "gravity-flip-productivity-cube-timer",
+      "board_id": "studyfocus-flip",
+      "source": "KiCad",
+      "width_mm": 44.0,
+      "height_mm": 44.0,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 43,
+      "components_top": 43,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/studyfocus-flip__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/studyfocus-flip__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 7,
+      "slug": "local-privacy-baby-pet-monitor",
+      "board_id": "nurseryguard-main",
+      "source": "KiCad",
+      "width_mm": 62.0,
+      "height_mm": 62.0,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 48,
+      "components_top": 48,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/nurseryguard-main__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/nurseryguard-main__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 8,
+      "slug": "matter-wifi-energy-monitoring-plug",
+      "board_id": "smartplug_meter",
+      "source": "KiCad",
+      "width_mm": 144.0,
+      "height_mm": 46.0,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 63,
+      "components_top": 63,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/smartplug_meter__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/smartplug_meter__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 9,
+      "slug": "noaa-fm-emergency-weather-radio",
+      "board_id": "solaralert-radio",
+      "source": "KiCad",
+      "width_mm": 112.0,
+      "height_mm": 64.0,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 66,
+      "components_top": 65,
+      "components_bottom": 1,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/solaralert-radio__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/solaralert-radio__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 10,
+      "slug": "pan-tilt-ai-tracking-webcam-gimbal",
+      "board_id": "trackcam_ai",
+      "source": "KiCad",
+      "width_mm": 54.0,
+      "height_mm": 54.0,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 56,
+      "components_top": 50,
+      "components_bottom": 6,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/trackcam_ai__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/trackcam_ai__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 11,
+      "slug": "pocket-bluetooth-thermal-label-printer",
+      "board_id": "labelsnp_bt",
+      "source": "KiCad",
+      "width_mm": 92.0,
+      "height_mm": 68.0,
+      "thickness_mm": 1.2,
+      "layers": 2,
+      "component_count": 52,
+      "components_top": 21,
+      "components_bottom": 31,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/labelsnp_bt__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/labelsnp_bt__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 12,
+      "slug": "smart-desktop-gan-charging-hub-monitor",
+      "board_id": "dockpower140_io",
+      "source": "KiCad",
+      "width_mm": 33.6,
+      "height_mm": 31.6,
+      "thickness_mm": 1.0,
+      "layers": 2,
+      "component_count": 15,
+      "components_top": 8,
+      "components_bottom": 7,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/dockpower140_io__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/dockpower140_io__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 13,
+      "slug": "smart-desktop-gan-charging-hub-monitor",
+      "board_id": "dockpower140_main",
+      "source": "KiCad",
+      "width_mm": 110.0,
+      "height_mm": 68.0,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 42,
+      "components_top": 42,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/dockpower140_main__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/dockpower140_main__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 14,
+      "slug": "smart-electric-precision-screwdriver-ctrl",
+      "board_id": "spindrive_mini",
+      "source": "KiCad",
+      "width_mm": 105.0,
+      "height_mm": 14.5,
+      "thickness_mm": 1.0,
+      "layers": 2,
+      "component_count": 70,
+      "components_top": 70,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/spindrive_mini__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/spindrive_mini__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 15,
+      "slug": "smart-pocket-digital-multimeter",
+      "board_id": "pocketmeter-dmm",
+      "source": "KiCad",
+      "width_mm": 52.0,
+      "height_mm": 108.0,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 67,
+      "components_top": 11,
+      "components_bottom": 56,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/pocketmeter-dmm__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/pocketmeter-dmm__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 16,
+      "slug": "smart-ultrasonic-cleaner-controller",
+      "board_id": "cleantimer-ultra",
+      "source": "KiCad",
+      "width_mm": 96.0,
+      "height_mm": 48.0,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 46,
+      "components_top": 46,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/cleantimer-ultra__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/cleantimer-ultra__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 17,
+      "slug": "studio-usb-condenser-mic-shockmount",
+      "board_id": "quadmic-usb",
+      "source": "KiCad",
+      "width_mm": 36.0,
+      "height_mm": 100.0,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 65,
+      "components_top": 60,
+      "components_bottom": 5,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/quadmic-usb__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/quadmic-usb__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 18,
+      "slug": "tof-digital-laser-distance-meter",
+      "board_id": "lasertape-mini",
+      "source": "KiCad",
+      "width_mm": 82.0,
+      "height_mm": 36.0,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 56,
+      "components_top": 56,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/lasertape-mini__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/lasertape-mini__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 19,
+      "slug": "universal-battery-capacity-tester",
+      "board_id": "cellcheck-pro",
+      "source": "KiCad",
+      "width_mm": 118.0,
+      "height_mm": 76.0,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 83,
+      "components_top": 83,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/cellcheck-pro__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/cellcheck-pro__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 20,
+      "slug": "universal-smart-ir-tv-remote-hub",
+      "board_id": "ir-blaster-hub",
+      "source": "KiCad",
+      "width_mm": 64.0,
+      "height_mm": 64.0,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 38,
+      "components_top": 38,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/ir-blaster-hub__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/ir-blaster-hub__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 21,
+      "slug": "usb-headphone-dac-amp",
+      "board_id": "hifidesk-dac",
+      "source": "KiCad",
+      "width_mm": 92.0,
+      "height_mm": 68.0,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 72,
+      "components_top": 72,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/hifidesk-dac__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/hifidesk-dac__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 22,
+      "slug": "usbc-dual-host-kvm-switch",
+      "board_id": "kvm_switch_2c",
+      "source": "KiCad",
+      "width_mm": 102.0,
+      "height_mm": 64.0,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 65,
+      "components_top": 65,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/kvm_switch_2c__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/kvm_switch_2c__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 23,
+      "slug": "wifi-camera-streaming-tally-light",
+      "board_id": "airtally-obs",
+      "source": "KiCad",
+      "width_mm": 46.0,
+      "height_mm": 36.0,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 50,
+      "components_top": 26,
+      "components_bottom": 24,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/airtally-obs__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/airtally-obs__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 24,
+      "slug": "wifi-touch-cloud-digital-photo-frame",
+      "board_id": "memoframe-carrier",
+      "source": "KiCad",
+      "width_mm": 90.0,
+      "height_mm": 60.0,
+      "thickness_mm": 1.2,
+      "layers": 2,
+      "component_count": 38,
+      "components_top": 38,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/memoframe-carrier__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/memoframe-carrier__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 25,
+      "slug": "wifi-water-leak-freeze-detector-hub",
+      "board_id": "aquaguard-sensor-pcb",
+      "source": "KiCad",
+      "width_mm": 56.0,
+      "height_mm": 56.0,
+      "thickness_mm": 1.0,
+      "layers": 2,
+      "component_count": 39,
+      "components_top": 38,
+      "components_bottom": 1,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/aquaguard-sensor-pcb__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/aquaguard-sensor-pcb__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 26,
+      "slug": "wireless-smart-meat-bbq-thermometer",
+      "board_id": "roastprobe-ble",
+      "source": "KiCad",
+      "width_mm": 103.4,
+      "height_mm": 51.4,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 49,
+      "components_top": 49,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/roastprobe-ble__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/roastprobe-ble__3d_bottom.png"
+      }
+    }
+  ]
+}

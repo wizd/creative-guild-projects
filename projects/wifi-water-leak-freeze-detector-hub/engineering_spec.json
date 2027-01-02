@@ -23,11 +23,27 @@
     }
   ],
   "pcb": {
-    "eda_tool": "KiCad 8（电路原理图 / 2D 布局预览）",
+    "eda_tool": "KiCad 8（开源原型板 · 3D PCBA 视觉预览）",
     "fab_ready": false,
-    "summary_zh": "已归档开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false）；3D PCBA 立体渲染将于 Wave 2 补齐，打板前请在 KiCad 中执行原生 ERC/DRC 核验。",
-    "summary_en": "Archived open-source schematic and 2D PCB layout preview (prototype stage, fab_ready: false). 3D PCBA renders are queued for Wave 2; run native KiCad ERC/DRC before fabrication.",
+    "summary_zh": "开源 KiCad 原型板 3D PCBA 立体渲染预览（共 1 块板：56×56 mm (2L)）。当前标注为原型预览态（fab_ready: false），尚未完成嘉立创 EDA Pro 原生 0-ERC / 0-DRC 量产打板签核；投板前请在 KiCad 中复核封装、电气规则、间距与真实物料库存。",
+    "summary_en": "Open-source KiCad prototype 3D PCBA visualization (1 board(s): 56×56 mm (2L)). Marked as prototype preview (fab_ready: false) pending full native ERC/DRC and fabrication sign-off. Verify footprints, rules, clearances, and BOM availability before ordering PCBs.",
     "images": [
+      {
+        "url": "hardware/pcb/renders_3d/aquaguard-sensor-pcb__3d_top.png",
+        "side": "3d_top",
+        "title_zh": "PCB 3D PCBA 正面渲染（56×56mm · 2层）",
+        "title_en": "PCB 3D PCBA Top Render (56×56mm · 2L)",
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1 mm，正面 38 件 / 背面 1 件，共 39 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），未原生嘉立创 DRC 签核，投板前请完成原生 KiCad ERC/DRC 与打板签核。",
+        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1 mm thick, 38 top / 1 bottom, 39 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false, no native JLCPCB DRC sign-off); run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/aquaguard-sensor-pcb__3d_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "PCB 3D PCBA 背面渲染（56×56mm · 2层）",
+        "title_en": "PCB 3D PCBA Bottom Render (56×56mm · 2L)",
+        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（aquaguard-sensor-pcb，56×56×1 mm，2 层，背面 1 件），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
+        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (aquaguard-sensor-pcb, 56×56×1 mm, 2L, 1 bottom parts) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
+      },
       {
         "url": "docs/images/pcb-assembly.png",
         "side": "top",
@@ -44,6 +60,9 @@
         "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
         "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
       }
-    ]
+    ],
+    "board_size_mm": "56×56 mm (2L)",
+    "layers": 2,
+    "thickness_mm": "1 mm"
   }
 }

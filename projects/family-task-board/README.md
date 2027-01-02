@@ -14,6 +14,15 @@
 *3D 成品外观主预览图*
 
 
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+![电路原理图（Family Board Schematic）](hardware/pcb/family_board_schematic.png)
+
+*电路原理图（Family Board Schematic）*
+
+
 ### 软件与控制台界面
 
 ![硬件屏显界面实测（Device Tasks）](docs/images/device-tasks.png)

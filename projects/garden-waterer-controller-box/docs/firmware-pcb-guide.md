@@ -13,6 +13,13 @@
 |:---:|:---:|
 | <img src="../hardware/pcb/kicad/preview_grow02_controller.svg" alt="PCB 2D 正面 / 布局图（Preview Grow02 Controller）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Preview Grow02 Controller）</sub> | <img src="../hardware/pcb/kicad/preview_sheet_mcu_power.svg" alt="PCB 2D 正面 / 布局图（Preview Sheet Mcu Power）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Preview Sheet Mcu Power）</sub> |
 | <img src="../hardware/pcb/kicad/preview_sheet_valve_driver.svg" alt="PCB 2D 正面 / 布局图（Preview Sheet Valve Driver）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Preview Sheet Valve Driver）</sub> |   |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/ui-desktop.png" alt="软件与控制台界面（Ui Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Ui Desktop）</sub> | <img src="images/ui-mobile.png" alt="移动端界面预览（Ui Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Ui Mobile）</sub> |
 <!-- PCB_UI_VISUALS_END -->
 
 ## 1. 交付摘要与产物清单

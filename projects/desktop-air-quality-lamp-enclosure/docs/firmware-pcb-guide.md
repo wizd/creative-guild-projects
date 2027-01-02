@@ -1,5 +1,13 @@
 # 菌光 Myco · 创客公会开源项目 #21（Phase 2：ESP32-C3 固件与内置 Web 仪表盘）
 
+<!-- PCB_UI_VISUALS_START -->
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/ui-desktop.png" alt="软件与控制台界面（Ui Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Ui Desktop）</sub> | <img src="images/ui-mobile.png" alt="移动端界面预览（Ui Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Ui Mobile）</sub> |
+<!-- PCB_UI_VISUALS_END -->
+
 ## 结论与交付总览
 
 已完成与 Phase 1 壳体（`refs/20261231-b3907a14/`，无排针 ESP32-C3 SuperMini + PMS5003 + Ø50 mm 12× WS2812B 灯环 + USB-C 5V）完全对齐的 **ESP32-C3 嵌入式固件（`firmware/`）**、**零依赖内置 Web 仪表盘（`web/`）** 及完整工程文档（`README.md`、`SPEC.md`、`LICENSE`），MIT 开源许可。

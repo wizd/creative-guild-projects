@@ -9,8 +9,9 @@ Creative Guild · Batch 3 · #107 · `mechanical` · `cinema-camera-lens-geared-
 
 | | |
 |:---:|:---:|
-| <img src="images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/assembly.jpg" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> |
-| <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |   |
+| <img src="assembly/assembly_00_exploded_master.png" alt="00 轴向爆炸总图与 12 组机构索引（H0–H5 HOLD）" width="420" /><br/><code>爆炸图</code> <sub>00 轴向爆炸总图与 12 组机构索引（H0–H5 HOLD）</sub> | <img src="assembly/assembly_step_01_planetary_gearbox.png" alt="01 四行星 4:1 齿轮箱、双 608 轴承与 100T 输出盘" width="420" /><br/><code>Step 01</code> <sub>01 四行星 4:1 齿轮箱、双 608 轴承与 100T 输出盘</sub> |
+| <img src="assembly/assembly_step_02_handwheel_dshaft_stops.png" alt="02 Ø70 波纹手轮、不锈钢 D 轴、薄毡阻尼与 A/B 双限位" width="420" /><br/><code>Step 02</code> <sub>02 Ø70 波纹手轮、不锈钢 D 轴、薄毡阻尼与 A/B 双限位</sub> | <img src="assembly/assembly_step_03_rod_clamp_swing_arm.png" alt="03 单 Ø15 导管开缝管夹、摆臂与微调锁紧机构" width="420" /><br/><code>Step 03</code> <sub>03 单 Ø15 导管开缝管夹、摆臂与微调锁紧机构</sub> |
+| <img src="assembly/assembly_step_04_lens_ring_engagement.png" alt="04 模数 0.8 镜圈啮合、三尺寸选型与行程换算" width="420" /><br/><code>Step 04</code> <sub>04 模数 0.8 镜圈啮合、三尺寸选型与行程换算</sub> | <img src="assembly/assembly_step_05_dimensions_qc_sheet.png" alt="05 三视图包络尺寸（160.1×155.9×54.5 mm）与 H0–H5 停检表" width="420" /><br/><code>Step 05</code> <sub>05 三视图包络尺寸（160.1×155.9×54.5 mm）与 H0–H5 停检表</sub> |
 <!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文

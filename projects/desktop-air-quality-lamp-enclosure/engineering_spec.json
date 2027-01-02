@@ -33,5 +33,19 @@
       "title_en": "3D Model & Product View (Deck)",
       "tag": "3D 渲染"
     }
+  ],
+  "software_ui": [
+    {
+      "url": "docs/images/ui-desktop.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Ui Desktop）",
+      "title_en": "Software & Console UI (Ui Desktop)"
+    },
+    {
+      "url": "docs/images/ui-mobile.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Ui Mobile）",
+      "title_en": "Mobile Web UI (Ui Mobile)"
+    }
   ]
 }

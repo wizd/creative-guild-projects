@@ -20,6 +20,7 @@
 
 | | |
 |:---:|:---:|
+| <img src="hardware/pcb/renders_3d/roastprobe-ble__3d_top.png" alt="PCB 3D PCBA 正面渲染（103.4×51.4mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（103.4×51.4mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/roastprobe-ble__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（103.4×51.4mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（103.4×51.4mm · 2层）</sub> |
 | <img src="docs/images/pcb_preview.png" alt="PCB 2D 正面 / 布局图（Pcb Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Preview）</sub> | <img src="hardware/pcb/roastprobe-pcb/manufacturing/pcb_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Preview）</sub> |
 
 

@@ -16,6 +16,13 @@ Creative Guild · Batch 2 · #61 · `ai-voice-canvas-epaper-frame` · `online-se
 |:---:|:---:|
 | <img src="../hardware/pcb/renders_3d/voicecanvas_main__3d_top.png" alt="PCB 3D PCBA 正面渲染（voicecanvas_main · 85×60mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（voicecanvas_main · 85×60mm · 4层）</sub> | <img src="../hardware/pcb/renders_3d/voicecanvas_main__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（voicecanvas_main · 85×60mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（voicecanvas_main · 85×60mm · 4层）</sub> |
 | <img src="../hardware/pcb/renders_3d/voicecanvas_mic_subboard__3d_top.png" alt="PCB 3D PCBA 正面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/voicecanvas_mic_subboard__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/ui-desktop.png" alt="软件与控制台界面（Ui Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Ui Desktop）</sub> | <img src="images/ui-mobile.png" alt="移动端界面预览（Ui Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Ui Mobile）</sub> |
 <!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
