@@ -3,9 +3,26 @@
 **RoastProbe BLE: Wireless Dual-Probe Smart Meat & BBQ Thermometer Hub**  
 Creative Guild（创客公会 · https://guild.vcorp.ai）· Batch 3 · Project #85 · `hybrid` · `wireless-smart-meat-bbq-thermometer` · **MIT License**
 
-![RoastProbe BLE 产品效果图 / Product Concept](thumbnail.png)
+![RoastProbe BLE 产品效果图 / Product Concept](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="images/pcb_preview.png" alt="PCB 2D 正面 / 布局图（Pcb Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Preview）</sub> | <img src="../hardware/pcb/roastprobe-pcb/manufacturing/pcb_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Preview）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/dashboard_desktop_dark_alert.png" alt="告警与异常状态界面（Dashboard Desktop Dark Alert）" width="420" /><br/><code>Desktop</code> <sub>告警与异常状态界面（Dashboard Desktop Dark Alert）</sub> | <img src="images/dashboard_desktop_light.png" alt="桌面端浅色界面（Dashboard Desktop Light）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Dashboard Desktop Light）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

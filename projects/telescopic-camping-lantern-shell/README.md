@@ -4,6 +4,23 @@
 
 ![CampMast: Telescopic Outdoor Camping Lantern & Tripod Kit](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/folded.png" alt="折叠收纳形态" width="420" /><br/><code>收纳态</code> <sub>折叠收纳形态</sub> | <img src="docs/images/head.png" alt="3D 模型与成品视图（Head）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Head）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：伸缩折叠户外露营灯与三脚架外壳套件：三条开槽支腿收折于手柄弧面槽内，配合三节交错旋锁灯杆与三瓣可调光灯头，收纳轮廓仅 Ø62 × 210 mm，兼顾应急手电与营地桌灯模式。

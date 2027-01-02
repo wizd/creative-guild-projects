@@ -4,6 +4,43 @@
 
 ![WattMeter PD: Inline USB-C PD 3.1 (28V/5A) Power Meter & E-Marker Tester](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/scenes/scene_01_laptop_gan_desk.png" alt="桌面 GaN 140W 快充串联场景（UI 演示）" width="420" /><br/><code>场景预览</code> <sub>桌面 GaN 140W 快充串联场景（UI 演示）</sub> | <img src="docs/scenes/scene_02_engineer_workbench.png" alt="硬件工程师防静电工作台场景" width="420" /><br/><code>场景预览</code> <sub>硬件工程师防静电工作台场景</sub> |
+| <img src="docs/scenes/scene_03_closeup_oled_hero.png" alt="45° 俯角屏窗与三向侧键特写" width="420" /><br/><code>场景预览</code> <sub>45° 俯角屏窗与三向侧键特写</sub> | <img src="docs/images/thumb.jpg" alt="3D 成品外观主预览图" width="420" /><br/><code>外观主图</code> <sub>3D 成品外观主预览图</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/wattmeter-pd__3d_top.png" alt="PCB 3D PCBA 正面渲染（58×28mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（58×28mm · 4层）</sub> | <img src="hardware/pcb/renders_3d/wattmeter-pd__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（58×28mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（58×28mm · 4层）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/assembly/assembly_00_exploded_master.png" alt="00 总装爆炸图、01–07 零件与 R1 放大（Gerber/结构 HOLD）" width="420" /><br/><code>爆炸图</code> <sub>00 总装爆炸图、01–07 零件与 R1 放大（Gerber/结构 HOLD）</sub> | <img src="docs/assembly/assembly_step_01_pcb_ports.png" alt="01 主板、J1/J2 槽口与 37.0×21.6 孔位干配（背面 J3 复核）" width="420" /><br/><code>Step 01</code> <sub>01 主板、J1/J2 槽口与 37.0×21.6 孔位干配（背面 J3 复核）</sub> |
+| <img src="docs/assembly/assembly_step_02_oled_buttons.png" alt="02 1.14&quot; IPS 屏 J4 8P FPC 与 SW1 侧向三向键" width="420" /><br/><code>Step 02</code> <sub>02 1.14&quot; IPS 屏 J4 8P FPC 与 SW1 侧向三向键</sub> | <img src="docs/assembly/assembly_step_03_cover_screws.png" alt="03 视窗干合与紧固结构停检（M2×6 叠层 HOLD）" width="420" /><br/><code>Step 03</code> <sub>03 视窗干合与紧固结构停检（M2×6 叠层 HOLD）</sub> |
+| <img src="docs/assembly/assembly_step_04_qc_sheet.png" alt="04 三向正交尺寸（62×32×12.6 / 总长 69 mm）与首件质检卡" width="420" /><br/><code>Step 04</code> <sub>04 三向正交尺寸（62×32×12.6 / 总长 69 mm）与首件质检卡</sub> |   |
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/desktop-dark-epr140w.png" alt="桌面端深色界面（Desktop Dark Epr140w）" width="420" /><br/><code>Desktop</code> <sub>桌面端深色界面（Desktop Dark Epr140w）</sub> | <img src="docs/images/desktop-light-ripple.png" alt="桌面端浅色界面（Desktop Light Ripple）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Desktop Light Ripple）</sub> |
+| <img src="docs/images/mobile-dark.png" alt="移动端界面预览（Mobile Dark）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Mobile Dark）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：本项目为 创客公会（Creative Guild · https://guild.vcorp.ai）Batch 3 #66 开源样例工程（slug: usbc-pd-power-meter-tester，分类：electronics）。品类方向受亚马逊热销 USB-C 快充功率测试仪与高功率多口 GaN 快充生态（如 Anker Prime 快充配件与在线 USB-C 功率/线缆检测仪用户痛点）启发，面向电子极客、硬件开发者与维修工程师，解决「虚标 100W/240W 线缆难以分辨、PD 3.1 EPR 28V 握手黑盒、充电头纹波与线损压降不可视」三大痛点。
@@ -60,11 +97,11 @@
 ## 预览图集 / Gallery
 
 ![desktop-dark-epr140w.png](docs/images/desktop-dark-epr140w.png)
-![desktop-dark-epr140w_2.png](docs/images/desktop-dark-epr140w_2.png)
+![desktop-dark-epr140w.png](docs/images/desktop-dark-epr140w.png)
 ![desktop-light-ripple.png](docs/images/desktop-light-ripple.png)
-![desktop-light-ripple_4.png](docs/images/desktop-light-ripple_4.png)
+![desktop-light-ripple.png](docs/images/desktop-light-ripple.png)
 ![mobile-dark.png](docs/images/mobile-dark.png)
-![mobile-dark_6.png](docs/images/mobile-dark_6.png)
+![mobile-dark.png](docs/images/mobile-dark.png)
 
 ## 协议 / License
 

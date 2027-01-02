@@ -4,6 +4,34 @@
 
 ![VoiceCanvas: Voice-to-Art 6-Color E-Paper Smart Wall Canvas](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/interior.jpg" alt="内部结构透视与开盖视图" width="420" /><br/><code>内部结构</code> <sub>内部结构透视与开盖视图</sub> | <img src="docs/images/easel.png" alt="3D 模型与成品视图（Easel）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Easel）</sub> |
+| <img src="docs/images/evening-ferry.jpg" alt="3D 模型与成品视图（Evening Ferry）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Evening Ferry）</sub> | <img src="docs/images/six-ink.png" alt="3D 模型与成品视图（Six Ink）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Six Ink）</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/voicecanvas_main__3d_top.png" alt="PCB 3D PCBA 正面渲染（voicecanvas_main · 85×60mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（voicecanvas_main · 85×60mm · 4层）</sub> | <img src="hardware/pcb/renders_3d/voicecanvas_main__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（voicecanvas_main · 85×60mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（voicecanvas_main · 85×60mm · 4层）</sub> |
+| <img src="hardware/pcb/renders_3d/voicecanvas_mic_subboard__3d_top.png" alt="PCB 3D PCBA 正面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/voicecanvas_mic_subboard__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）</sub> |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：VoiceCanvas 语音生成 6 色电子纸艺术画框：按下机身 PTT 语音键说出灵感，通过自托管服务端转写、生图并执行 Spectra 6 色误差扩散抖动，无线推送至超低功耗彩色电子纸画框长期零耗电展示，含画廊壳体、PCB、固件与完整后端。

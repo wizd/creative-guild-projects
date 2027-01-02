@@ -2,9 +2,18 @@
 
 Creative Guild · Batch 2 · #60 · `desktop-2axis-kinetic-sand-table` · `hybrid` · MIT
 
-![竹木饰面和暖白侧光下的沙盘](thumbnail.png)
+![竹木饰面和暖白侧光下的沙盘](images/thumb.jpg)
 
 [六秒演示 / Film](final.mp4) · [三维动画 / Animated GLB](model.glb) · [机芯 / Drive](renders/mechanism.png) · [微距 / Detail](renders/macro.png) · [自检 / Inspection](REPORT.md)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/contact.jpg" alt="工程质检与多视图总览（Contact）" width="420" /><br/><code>Step 01</code> <sub>工程质检与多视图总览（Contact）</sub> | <img src="images/mechanism.jpg" alt="内部机构与装配配合图（Mechanism）" width="420" /><br/><code>Step 02</code> <sub>内部机构与装配配合图（Mechanism）</sub> |
+| <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

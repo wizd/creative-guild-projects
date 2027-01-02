@@ -1,0 +1,31 @@
+{
+  "slug": "active-fan-laptop-cooling-riser",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet-folded.png",
+      "title_zh": "多视角与结构工程表（Sheet Folded）",
+      "title_en": "Multi-View Engineering Sheet (Sheet Folded)"
+    },
+    {
+      "step": 2,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/folded.png",
+      "title_zh": "折叠收纳形态",
+      "title_en": "Folded / Stowed Form",
+      "tag": "收纳态"
+    },
+    {
+      "url": "docs/images/cassette.png",
+      "title_zh": "3D 模型与成品视图（Cassette）",
+      "title_en": "3D Model & Product View (Cassette)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

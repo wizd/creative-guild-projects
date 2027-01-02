@@ -3,6 +3,14 @@
 > **Project**: IoT Aquarium Controller Waterproof Enclosure (IP65 Target) (`iot-aquarium-controller-ip65-case`)  
 > **Category**: 跨界组合 / Hybrid · **Difficulty**: ★★★☆☆ (3/5) · **Est. Cost**: ¥12 (PETG + PC 净料估算)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/phase2-enclosure_fit.png" alt="内部机构与装配配合图（Enclosure Fit）" width="420" /><br/><code>Step 01</code> <sub>内部机构与装配配合图（Enclosure Fit）</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # 创客公会 · 鱼缸控制器外壳

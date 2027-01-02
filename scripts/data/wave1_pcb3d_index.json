@@ -1,0 +1,532 @@
+{
+  "wave": 1,
+  "boards": [
+    {
+      "scene_number": 1,
+      "slug": "open-ble-item-tracker-tag",
+      "board_id": "findtag-ble",
+      "source": "KiCad",
+      "width_mm": 34,
+      "height_mm": 34,
+      "thickness_mm": 1,
+      "layers": 2,
+      "component_count": 31,
+      "components_top": 30,
+      "components_bottom": 1,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/findtag-ble__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/findtag-ble__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 2,
+      "slug": "usbc-pd-power-meter-tester",
+      "board_id": "wattmeter-pd",
+      "source": "KiCad",
+      "width_mm": 58,
+      "height_mm": 28,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 42,
+      "components_top": 15,
+      "components_bottom": 27,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/wattmeter-pd__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/wattmeter-pd__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 3,
+      "slug": "open-lcd-key-stream-deck",
+      "board_id": "streamkey_lcd",
+      "source": "KiCad",
+      "width_mm": 114,
+      "height_mm": 74,
+      "thickness_mm": 1.2,
+      "layers": 2,
+      "component_count": 42,
+      "components_top": 42,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/streamkey_lcd__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/streamkey_lcd__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 4,
+      "slug": "open-esp32-retro-handheld-console",
+      "board_id": "pocketbit_retro",
+      "source": "KiCad",
+      "width_mm": 66,
+      "height_mm": 98,
+      "thickness_mm": 1.2,
+      "layers": 4,
+      "component_count": 72,
+      "components_top": 24,
+      "components_bottom": 48,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/pocketbit_retro__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/pocketbit_retro__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 5,
+      "slug": "open-smart-dial-thermostat-hub",
+      "board_id": "halothermostat-backplate",
+      "source": "KiCad",
+      "width_mm": 70,
+      "height_mm": 70,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 27,
+      "components_top": 26,
+      "components_bottom": 1,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/halothermostat-backplate__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/halothermostat-backplate__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 6,
+      "slug": "open-smart-dial-thermostat-hub",
+      "board_id": "halothermostat-front",
+      "source": "KiCad",
+      "width_mm": 72,
+      "height_mm": 72,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 34,
+      "components_top": 33,
+      "components_bottom": 1,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/halothermostat-front__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/halothermostat-front__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 7,
+      "slug": "esp32-bluetooth-speaker",
+      "board_id": "bt-speaker",
+      "source": "KiCad",
+      "width_mm": 80,
+      "height_mm": 50,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 85,
+      "components_top": 85,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/bt-speaker__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/bt-speaker__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 8,
+      "slug": "led-matrix-badge",
+      "board_id": "led-badge",
+      "source": "KiCad",
+      "width_mm": 50,
+      "height_mm": 50,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 127,
+      "components_top": 85,
+      "components_bottom": 42,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/led-badge__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/led-badge__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 9,
+      "slug": "esp32-env-monitor",
+      "board_id": "envmon",
+      "source": "KiCad",
+      "width_mm": 60,
+      "height_mm": 45,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 44,
+      "components_top": 44,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/envmon__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/envmon__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 10,
+      "slug": "esp32-pomodoro-timer",
+      "board_id": "pomodoro",
+      "source": "KiCad",
+      "width_mm": 50,
+      "height_mm": 40,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 67,
+      "components_top": 67,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/pomodoro__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/pomodoro__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 11,
+      "slug": "modular-robot-chassis",
+      "board_id": "r150_motor_board",
+      "source": "KiCad",
+      "width_mm": 88,
+      "height_mm": 68,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 77,
+      "components_top": 77,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/r150_motor_board__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/r150_motor_board__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 12,
+      "slug": "iot-aquarium-controller-ip65-case",
+      "board_id": "aquarium_controller",
+      "source": "KiCad",
+      "width_mm": 80,
+      "height_mm": 60,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 72,
+      "components_top": 72,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/aquarium_controller__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/aquarium_controller__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 13,
+      "slug": "smart-plant-care-enclosure",
+      "board_id": "sprout80_esp32c3",
+      "source": "KiCad",
+      "width_mm": 76.2,
+      "height_mm": 55.88,
+      "thickness_mm": 1.6,
+      "layers": 1,
+      "component_count": 34,
+      "components_top": 34,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/sprout80_esp32c3__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/sprout80_esp32c3__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 14,
+      "slug": "rp2040-macro-pad-rotary-studio",
+      "board_id": "macrodeck",
+      "source": "KiCad",
+      "width_mm": 104,
+      "height_mm": 88,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 84,
+      "components_top": 12,
+      "components_bottom": 72,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/macrodeck__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/macrodeck__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 15,
+      "slug": "pocket-midi-groovebox-synth",
+      "board_id": "pocketsynth",
+      "source": "KiCad",
+      "width_mm": 125,
+      "height_mm": 72,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 123,
+      "components_top": 44,
+      "components_bottom": 79,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/pocketsynth__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/pocketsynth__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 16,
+      "slug": "offline-usb-password-vault-key",
+      "board_id": "zerovault-usb",
+      "source": "KiCad",
+      "width_mm": 68,
+      "height_mm": 26,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 35,
+      "components_top": 6,
+      "components_bottom": 29,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/zerovault-usb__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/zerovault-usb__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 17,
+      "slug": "pocket-usb-pd-bench-power-supply",
+      "board_id": "minipsu",
+      "source": "KiCad",
+      "width_mm": 86,
+      "height_mm": 54,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 39,
+      "components_top": 39,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/minipsu__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/minipsu__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 18,
+      "slug": "lora-meshtastic-pocket-communicator",
+      "board_id": "meshdeck",
+      "source": "KiCad",
+      "width_mm": 57.4,
+      "height_mm": 103.4,
+      "thickness_mm": 0.8,
+      "layers": 4,
+      "component_count": 120,
+      "components_top": 35,
+      "components_bottom": 85,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/meshdeck__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/meshdeck__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 19,
+      "slug": "literary-quote-epaper-desk-clock",
+      "board_id": "quoteclock",
+      "source": "KiCad",
+      "width_mm": 109,
+      "height_mm": 77,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 72,
+      "components_top": 29,
+      "components_bottom": 43,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/quoteclock__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/quoteclock__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 20,
+      "slug": "kinetic-morse-flipdot-notifier",
+      "board_id": "morsedot",
+      "source": "KiCad",
+      "width_mm": 175,
+      "height_mm": 36,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 59,
+      "components_top": 49,
+      "components_bottom": 10,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/morsedot__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/morsedot__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 21,
+      "slug": "contactless-mmwave-sleep-lamp",
+      "board_id": "sleephalo_led_ring",
+      "source": "KiCad",
+      "width_mm": 96,
+      "height_mm": 96,
+      "thickness_mm": 1.5,
+      "layers": 1,
+      "component_count": 25,
+      "components_top": 25,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/sleephalo_led_ring__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/sleephalo_led_ring__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 22,
+      "slug": "contactless-mmwave-sleep-lamp",
+      "board_id": "sleephalo_main",
+      "source": "KiCad",
+      "width_mm": 115,
+      "height_mm": 115,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 54,
+      "components_top": 54,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/sleephalo_main__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/sleephalo_main__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 23,
+      "slug": "wireless-midi-gesture-cube",
+      "board_id": "pipocube",
+      "source": "KiCad",
+      "width_mm": 42,
+      "height_mm": 42,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 47,
+      "components_top": 43,
+      "components_bottom": 4,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/pipocube__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/pipocube__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 24,
+      "slug": "desktop-2axis-kinetic-sand-table",
+      "board_id": "zensand_mini",
+      "source": "KiCad",
+      "width_mm": 85,
+      "height_mm": 55,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 43,
+      "components_top": 43,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/zensand_mini__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/zensand_mini__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 25,
+      "slug": "ai-voice-canvas-epaper-frame",
+      "board_id": "voicecanvas_main",
+      "source": "KiCad",
+      "width_mm": 85,
+      "height_mm": 60,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 62,
+      "components_top": 62,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/voicecanvas_main__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/voicecanvas_main__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 26,
+      "slug": "ai-voice-canvas-epaper-frame",
+      "board_id": "voicecanvas_mic_subboard",
+      "source": "KiCad",
+      "width_mm": 14,
+      "height_mm": 5.2,
+      "thickness_mm": 1,
+      "layers": 2,
+      "component_count": 3,
+      "components_top": 3,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/voicecanvas_mic_subboard__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/voicecanvas_mic_subboard__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 27,
+      "slug": "pocket-wifi-jtag-logic-analyzer",
+      "board_id": "airprobe",
+      "source": "KiCad",
+      "width_mm": 68,
+      "height_mm": 35,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 44,
+      "components_top": 44,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/airprobe__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/airprobe__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 28,
+      "slug": "smart-coffee-roast-brew-scale",
+      "board_id": "brewflow_main",
+      "source": "KiCad",
+      "width_mm": 70,
+      "height_mm": 45,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 66,
+      "components_top": 66,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/brewflow_main__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/brewflow_main__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 29,
+      "slug": "selfhosted-smart-mailbox-package-guard",
+      "board_id": "mailguard-field",
+      "source": "KiCad",
+      "width_mm": 60,
+      "height_mm": 38,
+      "thickness_mm": 1,
+      "layers": 2,
+      "component_count": 34,
+      "components_top": 0,
+      "components_bottom": 34,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/mailguard-field__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/mailguard-field__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 30,
+      "slug": "selfhosted-smart-mailbox-package-guard",
+      "board_id": "mailguard-dock",
+      "source": "KiCad",
+      "width_mm": 48,
+      "height_mm": 48,
+      "thickness_mm": 1.6,
+      "layers": 2,
+      "component_count": 32,
+      "components_top": 32,
+      "components_bottom": 0,
+      "renders": {
+        "top": "hardware/pcb/renders_3d/mailguard-dock__3d_top.png",
+        "bottom": "hardware/pcb/renders_3d/mailguard-dock__3d_bottom.png"
+      }
+    },
+    {
+      "scene_number": 31,
+      "slug": "smart-companion-hardware",
+      "board_id": "PCB1_RevD",
+      "source": "Gerber + DXF + CPL",
+      "width_mm": 96,
+      "height_mm": 64,
+      "thickness_mm": 1.6,
+      "layers": 4,
+      "component_count": 126,
+      "components_top": 121,
+      "components_bottom": 5,
+      "renders": {
+        "top": "hardware/pcb/revD_lceda/PCB1_RevD__3d_top.png",
+        "bottom": "hardware/pcb/revD_lceda/PCB1_RevD__3d_bottom.png"
+      }
+    }
+  ]
+}

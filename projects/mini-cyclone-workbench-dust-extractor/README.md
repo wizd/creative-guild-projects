@@ -4,6 +4,23 @@
 
 ![CycloneBench: Desktop Mini Cyclone Dust & Solder Fume Extractor](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/service.jpg" alt="局部细节与结构特写（Service）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Service）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/section.jpg" alt="内部机构与装配配合图（Section）" width="420" /><br/><code>Step 01</code> <sub>内部机构与装配配合图（Section）</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：紧凑型工作台迷你旋风集尘与焊烟净化原型：上置风机与 HEPA/活性炭滤盒，下置旋风集尘杯免拆滤芯即可倾倒碎屑，吸口可延伸至焊接或打磨工位旁，提供完整 24 件水密 STL/STEP 与 A1 分盘 3MF。

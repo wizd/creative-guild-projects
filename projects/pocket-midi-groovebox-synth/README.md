@@ -4,6 +4,25 @@
 
 ![PocketSynth: Open-Source 4-Track Pocket Groovebox & MIDI Synth](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![整机外观主视觉渲染](docs/images/hero.png)
+
+*整机外观主视觉渲染*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/pocketsynth__3d_top.png" alt="PCB 3D PCBA 正面渲染（125×72mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（125×72mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/pocketsynth__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（125×72mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（125×72mm · 2层）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：PocketSynth 掌机级开源 4 轨步进音序器与复音合成器：125 × 72 mm 双层 PCB 集成 ESP32-S3、PCM5102A 立体声 DAC、MAX97220 耳放与 1.3 寸 OLED，配备实时 C 语言合成引擎、USB/TRS MIDI 与浏览器 Patch Studio。

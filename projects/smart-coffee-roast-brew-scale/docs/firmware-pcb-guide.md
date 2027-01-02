@@ -3,9 +3,27 @@
 **BrewFlow: Connected Pour-Over Coffee Flow Scale & Brew Journal**  
 Creative Guild · Batch 2 / #63 · Slug: `smart-coffee-roast-brew-scale` · Category: `online-service` · License: MIT
 
-![BrewFlow Product Cover](thumbnail.png)
+![BrewFlow Product Cover](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/brewflow_main__3d_top.png" alt="PCB 3D PCBA 正面渲染（70×45mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（70×45mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/brewflow_main__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（70×45mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（70×45mm · 2层）</sub> |
+| <img src="images/software-pcb-overview.png" alt="PCB 2D 正面 / 布局图（Software Pcb Overview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Software Pcb Overview）</sub> |   |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+![软件界面与硬件总览（Software + PCB Overview）](images/software-pcb-overview.png)
+
+*软件界面与硬件总览（Software + PCB Overview）*
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

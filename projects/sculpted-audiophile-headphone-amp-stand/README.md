@@ -4,6 +4,23 @@
 
 ![Headphone Arch: Contoured Headband-Saving Over-Ear Headphone & DAC Stand](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/winding.jpg" alt="3D 模型与成品视图（Winding）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Winding）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly.jpg" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> | <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：从桌面耳机架常见的头梁局部受压、耳机线拖桌和小型解码器无处收纳三个问题出发，支架将承托面做成横向鼓起、前后微凹的鞍面。黑色双肋在中段扭转，左肋背面收进两只滑钩。底座前部用植绒片隔开设备和打印层纹，下面藏有可开启的配重仓。
@@ -50,9 +67,9 @@
 ## 预览图集 / Gallery
 
 ![hero.jpg](docs/images/hero.jpg)
-![hero_2.jpg](docs/images/hero_2.jpg)
+![hero.jpg](docs/images/hero.jpg)
 ![qa_sheet.png](docs/images/qa_sheet.png)
-![qa_sheet_4.png](docs/images/qa_sheet_4.png)
+![qa_sheet.png](docs/images/qa_sheet.png)
 ![assembly.jpg](docs/images/assembly.jpg)
 ![winding.jpg](docs/images/winding.jpg)
 

@@ -4,7 +4,16 @@
 
 薄荷绿连帽短绒衣，帽中三枚蜂蜜黄软刺沿背线接到两枚背刺，后腰夹一条轻填弯尾。前胸两组隐藏式软魔术贴打开到腰线，先穿腿和手，再把帽兜由后向前戴上。全套 7 种纸样、24 片，单套材料估算 **¥12.00**。已完成数字检查，尚未实缝或上机试切。
 
-![正面、侧面、后侧穿着效果](renders/tryon.png)
+![正面、侧面、后侧穿着效果](images/tryon.png)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="images/sewing_steps.png" alt="分步缝制工艺图" width="420" /><br/><code>Step 02</code> <sub>分步缝制工艺图</sub> |
+| <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 先打印或开料
 
@@ -37,7 +46,7 @@
 
 **适用面料** 为 200–250 g/m²、毛长约 1–3 mm 的微弹短毛绒，或厚度相近的薄珊瑚绒。主布按 230 g/m² 计，软刺选薄短绒 180 g/m²。横向有弹性的一边沿围度，单层正面朝上排，镜裁只左右翻转。帽顶向颈、肩向脚、袖山向腕、尾根向尾尖、刺尖向刺底顺毛。厚双面珊瑚绒先做折边和翻刺小样，厚处换薄配布，避免门襟、尾根叠层卡脚。
 
-![24 片裁片与倒毛方向](renders/qa_sheet.png)
+![24 片裁片与倒毛方向](images/qa_sheet.png)
 
 ## 裁片与用料
 
@@ -59,7 +68,7 @@
 
 ## 分步缝制
 
-![六步车缝示意](renders/sewing_steps.png)
+![六步车缝示意](images/sewing_steps.png)
 
 使用细涤纶线和适配底布的针织圆头针，建议先在边角料试 2.0–2.4 mm 针距。弧尖缩至约 1.6–1.8 mm。普通拼缝线距裁边 5 mm，正面相对。先疏缝稳定，再窄锁边。折边只单折一次。修缝份时保留车线，缝后用钝针把压住的毛挑出。
 
@@ -72,7 +81,7 @@
 
 ## 配缝表与质检
 
-![配缝号索引](renders/assembly_guide.png)
+![配缝号索引](images/assembly_guide.png)
 
 每行数值为一处净线的两侧共同长度，单位 mm。17、S1–S5 是叠在主缝上的夹入段，不重复累加周长。
 

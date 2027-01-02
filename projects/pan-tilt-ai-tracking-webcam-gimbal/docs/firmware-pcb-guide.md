@@ -3,9 +3,20 @@
 **TrackCam AI: 2-Axis Pan-Tilt AI Auto-Tracking Desk Webcam Gimbal**  
 Creative Guild · Batch 3 · #83 · `hybrid` · `pan-tilt-ai-tracking-webcam-gimbal` · **MIT License**
 
-![TrackCam AI Studio Render](thumbnail.png)
+![TrackCam AI Studio Render](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="images/pcb_bottom.png" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> | <img src="images/pcb_top.png" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> |
+| <img src="../hardware/pcb/kicad/fab/pcb_bottom.svg" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> | <img src="../hardware/pcb/kicad/fab/pcb_top.svg" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

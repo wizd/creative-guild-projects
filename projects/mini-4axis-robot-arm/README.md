@@ -4,6 +4,23 @@
 
 ![K04 Mini 4-Axis Desktop Robot Arm](docs/images/01_reach.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/01_reach.png" alt="3D 模型与成品视图（Reach）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Reach）</sub> | <img src="docs/images/02_clamp.png" alt="局部细节与结构特写（Clamp）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Clamp）</sub> |
+
+
+### 组装与结构图解
+
+![工程质检与多视图总览（Qa Sheet）](docs/images/qa_sheet.png)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：180 mm 标称臂展、底盘外径 124 mm 的四轴桌面开源机械臂，4 只 SG90 舵机驱动回转/肩/肘/腕滚转，附 21 件水密 STL 与完整零件清单。

@@ -3,9 +3,19 @@
 
 > **Creative Guild（创客公会）· Batch 3 · Sample #86 · `pocket-bluetooth-thermal-label-printer` · Category: `hybrid` · Rev A · MIT License**
 
-![LabelSnap BT](thumbnail.png)
+![LabelSnap BT](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="images/pcb_layout_preview.png" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> | <img src="../hardware/pcb/manufacturing/pcb_layout_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

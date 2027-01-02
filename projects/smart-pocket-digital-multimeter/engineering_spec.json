@@ -1,0 +1,31 @@
+{
+  "slug": "smart-pocket-digital-multimeter",
+  "software_ui": [
+    {
+      "url": "docs/images/web-desktop-dark.png",
+      "viewport": "desktop",
+      "title_zh": "桌面端深色界面（Web Desktop Dark）",
+      "title_en": "Desktop Dark Console (Web Desktop Dark)"
+    },
+    {
+      "url": "docs/images/web-desktop-light-pwm.png",
+      "viewport": "desktop",
+      "title_zh": "桌面端浅色界面（Web Desktop Light Pwm）",
+      "title_en": "Desktop Light Console (Web Desktop Light Pwm)"
+    },
+    {
+      "url": "docs/images/web-mobile-dark.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Web Mobile Dark）",
+      "title_en": "Mobile Web UI (Web Mobile Dark)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/enclosure-3d-render.png",
+      "title_zh": "3D 模型与成品视图（Enclosure 3d Render）",
+      "title_en": "3D Model & Product View (Enclosure 3d Render)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

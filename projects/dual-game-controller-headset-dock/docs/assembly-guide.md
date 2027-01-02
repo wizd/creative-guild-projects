@@ -2,9 +2,17 @@
 
 **Creative Guild · Batch 3 · #97**　`dual-game-controller-headset-dock`　`3d-print`　[MIT](LICENSE)
 
-![双层手柄与耳机的摆放示意 · Example setup](thumbnail.png)
+![双层手柄与耳机的摆放示意 · Example setup](images/thumb.jpg)
 
 [中文工程报告](REPORT.md) · [物料 / BOM](BOM.csv) · [空架 / Stand only](renders/hero.png) · [分仓 / Inside](renders/tray.png) · [桌搭 / Desk](renders/desk.png) · [装配 / Assembly](assembly.glb)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/sheet_4.png" alt="多视角与结构工程表（Sheet 4）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet 4）</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

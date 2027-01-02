@@ -1,0 +1,43 @@
+{
+  "slug": "pet-utility-raincoat-harness",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/assembly_guide.png",
+      "title_zh": "装配指引图（Assembly Guide）",
+      "title_en": "Assembly Guide (Assembly Guide)"
+    },
+    {
+      "step": 2,
+      "url": "docs/images/assembly_S.png",
+      "title_zh": "装配指引图（Assembly S）",
+      "title_en": "Assembly Guide (Assembly S)"
+    },
+    {
+      "step": 3,
+      "url": "docs/images/placement_M.png",
+      "title_zh": "零件排布与下料工艺图（Placement M）",
+      "title_en": "Parts Layout & Pattern Sheet (Placement M)"
+    },
+    {
+      "step": 4,
+      "url": "docs/images/placement_S.png",
+      "title_zh": "零件排布与下料工艺图（Placement S）",
+      "title_en": "Parts Layout & Pattern Sheet (Placement S)"
+    },
+    {
+      "step": 5,
+      "url": "docs/images/qa_sheet.png",
+      "title_zh": "工程质检与多视图总览（Qa Sheet）",
+      "title_en": "Engineering QA Sheet (Qa Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/rear_S.jpg",
+      "title_zh": "背面与接口视图",
+      "title_en": "Rear & Port View",
+      "tag": "背面"
+    }
+  ]
+}

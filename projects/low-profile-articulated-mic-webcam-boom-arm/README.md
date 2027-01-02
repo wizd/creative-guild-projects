@@ -4,6 +4,23 @@
 
 ![BoomArm Studio: Low-Profile Articulated Mic & Webcam Desk Boom Arm](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/detail.jpg" alt="局部细节与结构特写（Detail）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Detail）</sub> | <img src="docs/images/extended.png" alt="展开与使用形态（Extended）" width="420" /><br/><code>使用态</code> <sub>展开与使用形态（Extended）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：直播时，显示器下方的空间往往空着，麦克风线却横在键盘上。这个设计把两段臂放在不同高度，让它们可以上下叠合。打开浅色顶盖就能直接放入线身，大插头留在外面。灵感来自沃尔玛及亚马逊上的低位直播支架品类。结构、外观、代码、图片与文档均为独立原创。项目依 MIT 许可发布。 打开 工程报告 和 物料表。用 装配 STEP 查看零件，用 GLB 预览。按 DXF 制作四条 218 × 20 × 5 mm 铝排，标记下边，孔轴离下边 9 mm，去毛刺。
@@ -67,9 +84,9 @@
 ## 预览图集 / Gallery
 
 ![exploded.jpg](docs/images/exploded.jpg)
-![exploded_2.jpg](docs/images/exploded_2.jpg)
+![exploded.jpg](docs/images/exploded.jpg)
 ![sheet.png](docs/images/sheet.png)
-![sheet_4.png](docs/images/sheet_4.png)
+![sheet.png](docs/images/sheet.png)
 ![detail.jpg](docs/images/detail.jpg)
 ![extended.png](docs/images/extended.png)
 

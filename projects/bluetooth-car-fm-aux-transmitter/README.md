@@ -4,6 +4,24 @@
 
 ![FM-Link Car: Open-Source Bluetooth A2DP to Stereo FM/AUX Car Adapter & Voltage Monitor](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/configurator-alarm-state.png" alt="告警与异常状态界面（Configurator Alarm State）" width="420" /><br/><code>Desktop</code> <sub>告警与异常状态界面（Configurator Alarm State）</sub> | <img src="docs/images/configurator-desktop.png" alt="软件与控制台界面（Configurator Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Configurator Desktop）</sub> |
+| <img src="docs/images/configurator-mobile.png" alt="移动端界面预览（Configurator Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Configurator Mobile）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：大量 2005–2018 年出厂的经典燃油老车只有原厂 FM 收音机或 3.5mm AUX 接口，没有蓝牙音乐与快充口。市面热销的百元内点烟器蓝牙发射器往往存在三大缺陷：点烟器位置偏低导致开车低头盲操危险、共地充电引发严重的发电机电流啸叫（Alternator Whine）、以及无法自定义 RDS 文本与空白频点记忆。 FM-Link Car 采用「仪表台/空调口磁吸主机 + 点烟器独立宽压供电线」的分体式人体工学方案，将所有高频操作抬升至视线平齐位置：
@@ -61,11 +79,11 @@
 ## 预览图集 / Gallery
 
 ![configurator-desktop.png](docs/images/configurator-desktop.png)
-![configurator-desktop_2.png](docs/images/configurator-desktop_2.png)
+![configurator-desktop.png](docs/images/configurator-desktop.png)
 ![configurator-alarm-state.png](docs/images/configurator-alarm-state.png)
 ![configurator-mobile.png](docs/images/configurator-mobile.png)
-![configurator-alarm-state_5.png](docs/images/configurator-alarm-state_5.png)
-![configurator-mobile_6.png](docs/images/configurator-mobile_6.png)
+![configurator-alarm-state.png](docs/images/configurator-alarm-state.png)
+![configurator-mobile.png](docs/images/configurator-mobile.png)
 
 ## 协议 / License
 

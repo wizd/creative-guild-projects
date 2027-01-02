@@ -3,7 +3,15 @@
 **MailGuard: Self-Hosted Smart Mailbox Sensor & Parcel Alert Hub**  
 Creative Guild · Batch 2 · #64 · Phase 1 · `selfhosted-smart-mailbox-package-guard` · `online-service` · MIT
 
-![MailGuard sensor and raised desk flag](thumbnail.png)
+![MailGuard sensor and raised desk flag](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

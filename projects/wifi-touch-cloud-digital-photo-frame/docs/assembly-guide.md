@@ -3,7 +3,7 @@
 **Creative Guild · Batch 3 · #92**  
 `wifi-touch-cloud-digital-photo-frame` · `online-service` · 结构设计 · MIT
 
-![暖色木框与湖畔散步插画](thumbnail.png)
+![暖色木框与湖畔散步插画](images/thumb.jpg)
 
 ## 中文
 

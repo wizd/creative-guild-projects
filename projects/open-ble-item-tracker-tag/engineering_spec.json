@@ -78,6 +78,22 @@
     ],
     "images": [
       {
+        "url": "hardware/pcb/renders_3d/findtag-ble__3d_top.png",
+        "side": "3d_top",
+        "title_zh": "KiCad 原型板 3D PCBA 正面预览（findtag-ble · 嘉立创正式布线待完成）",
+        "title_en": "KiCad Prototype 3D PCBA Top Preview (findtag-ble · EasyEDA Routing Pending)",
+        "caption_zh": "KiCad 原型板 3D PCBA 视觉预览（34×34×1 mm，2 层，正面 30 件 / 背面 1 件），嘉立创正式布线待完成（fab_ready: false，严禁用旧原型 Gerber 投产）。",
+        "caption_en": "KiCad prototype 3D PCBA visual preview (34×34×1 mm, 2L, 30 top / 1 bottom parts). Official EasyEDA Pro PCB routing is still pending (fab_ready: false; DO NOT fabricate legacy Gerber)."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/findtag-ble__3d_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "KiCad 原型板 3D PCBA 背面预览（findtag-ble · 嘉立创正式布线待完成）",
+        "title_en": "KiCad Prototype 3D PCBA Bottom Preview (findtag-ble · EasyEDA Routing Pending)",
+        "caption_zh": "KiCad 原型板背面 3D PCBA 视觉预览，仅用于结构与器件排布直观展示；当前嘉立创云端工程已完成 0-ERC 原理图，正式 PCB 布线与 DRC 签核待完成。",
+        "caption_en": "KiCad prototype bottom 3D PCBA visual preview for layout visualization only. Cloud EasyEDA Pro project passed 0-ERC schematic; final PCB routing and DRC sign-off remain pending."
+      },
+      {
         "url": "eda_lceda_revA/SCH_page1.png",
         "side": "schematic",
         "title_zh": "Rev A 嘉立创 EDA Pro 原生原理图（0-ERC 已验真）",
@@ -479,6 +495,34 @@
       "phase": "product",
       "name": "ASSEMBLY_GUIDE.md",
       "url": "docs/assembly/ASSEMBLY_GUIDE.md"
+    }
+  ],
+  "software_ui": [
+    {
+      "url": "docs/images/desktop-radar-zh.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Desktop Radar Zh）",
+      "title_en": "Software & Console UI (Desktop Radar Zh)"
+    },
+    {
+      "url": "docs/images/desktop-ring-lost.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Desktop Ring Lost）",
+      "title_en": "Software & Console UI (Desktop Ring Lost)"
+    },
+    {
+      "url": "docs/images/mobile-radar.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Mobile Radar）",
+      "title_en": "Mobile Web UI (Mobile Radar)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
     }
   ]
 }

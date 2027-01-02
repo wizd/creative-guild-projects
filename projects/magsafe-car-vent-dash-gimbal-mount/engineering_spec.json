@@ -1,0 +1,31 @@
+{
+  "slug": "magsafe-car-vent-dash-gimbal-mount",
+  "assembly_gallery": [
+    {
+      "step": 0,
+      "url": "docs/images/exploded.jpg",
+      "title_zh": "总装爆炸结构图",
+      "title_en": "Exploded Assembly View"
+    },
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/dash.jpg",
+      "title_zh": "3D 模型与成品视图（Dash）",
+      "title_en": "3D Model & Product View (Dash)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/detail.jpg",
+      "title_zh": "局部细节与结构特写（Detail）",
+      "title_en": "Detail & Close-Up (Detail)",
+      "tag": "细节特写"
+    }
+  ]
+}

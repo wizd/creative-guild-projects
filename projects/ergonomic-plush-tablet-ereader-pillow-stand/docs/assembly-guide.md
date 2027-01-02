@@ -3,9 +3,18 @@
 **Ergonomic 3-Angle Plush Tablet, Kindle & Switch Lap Pillow Stand**  
 Creative Guild · Batch 3 · #110 · `plush` · `ergonomic-plush-tablet-ereader-pillow-stand` · MIT
 
-![PillowTab with a generic display and an original landscape](thumbnail.png)
+![PillowTab with a generic display and an original landscape](images/thumb.jpg)
 
 [1:1 A4 纸格 / Print](patterns/patterns_a4_1to1.pdf) · [裁片 / Cuts](patterns/cut_list.csv) · [配缝 / Seams](renders/seams.png) · [步骤 / Assembly](renders/assembly_guide.png) · [3D](model.glb) · [BOM](BOM.csv) · [工程报告](REPORT.md) · [源文件 / Rebuild](source/BUILD.md)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly_guide.jpg" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+| <img src="images/seams.png" alt="内部机构与装配配合图（Seams）" width="420" /><br/><code>Step 03</code> <sub>内部机构与装配配合图（Seams）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

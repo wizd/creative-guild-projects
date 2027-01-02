@@ -1,0 +1,31 @@
+{
+  "slug": "desktop-studio-monitor-speaker-stands",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/qa_sheet.jpg",
+      "title_zh": "工程质检与多视图总览（Qa Sheet）",
+      "title_en": "Engineering QA Sheet (Qa Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/hero.jpg",
+      "title_zh": "整机外观主视觉渲染",
+      "title_en": "Hero 3D Product Render",
+      "tag": "主视图"
+    },
+    {
+      "url": "docs/images/listening.jpg",
+      "title_zh": "展开与使用形态（Listening）",
+      "title_en": "Deployed / In-Use View (Listening)",
+      "tag": "使用态"
+    },
+    {
+      "url": "docs/images/return.jpg",
+      "title_zh": "3D 模型与成品视图（Return）",
+      "title_en": "3D Model & Product View (Return)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

@@ -3,6 +3,14 @@
 > **Project**: GUILD 16 WiFi Pixel Clock Enclosure (16×16 Matrix) (`wifi-pixel-clock-enclosure`)  
 > **Category**: 跨界组合 / Hybrid · **Difficulty**: ★★★☆☆ (3/5) · **Est. Cost**: ¥20 (壳体耗材 ~416g)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # GUILD 16 · 创客公会 WiFi 像素时钟壳体

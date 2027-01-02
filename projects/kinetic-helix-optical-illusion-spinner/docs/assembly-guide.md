@@ -5,11 +5,20 @@
 
 [循环短片](final.mp4) · [交互模型](model.glb) · [相位对照](renders/phase_guide.png) · [物料](BOM.csv) · [质检](REPORT.md) · [English](#helixwave-in-english)
 
-![HelixWave](thumbnail.png)
+![HelixWave](images/thumb.jpg)
 
 从正面盯住任意一片翼尖，慢慢转动右侧手柄。每片都留在原来的轴向位置，两个波峰却会沿着金色到青色的弧线移动。把视线移到轴端，双波又合成一圈旋花。反转手柄，波就反向流动。
 
 灵感来自手摇动能雕塑和桌面光学玩具。双叶外轮廓、偏心孔、双拱桥架、下置镂空飞轮和分层台座均为本项目独立绘制。设计将曲柄放在下轮，上方用直轴与偏心销建立各片的相位，让两端普通 608 轴承保持同轴。飞轮通过一根开式圆带带动上轴。手摇版本无需电源。
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/contact.jpg" alt="工程质检与多视图总览（Contact）" width="420" /><br/><code>Step 01</code> <sub>工程质检与多视图总览（Contact）</sub> | <img src="images/phase_guide.jpg" alt="装配指引图（Phase Guide）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Phase Guide）</sub> |
+| <img src="images/qa_sheet.jpg" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 规格与文件
 
@@ -31,7 +40,7 @@
 - 先试打 01、02 和一侧轴承座。量孔后再调水平孔补偿。翼片两孔依次为 Ø8.21 和 Ø2.25 mm，轴承沉孔 Ø22.10 × 7 mm。确认能平顺套入再批量打印。轴孔轻修，不要扩大定位销孔。去除首层象脚，尤其注意轮毂端面。
 - 单色机可将 01–04 用琥珀金、05–07 用浅金、08–10 用薄荷色、11–14 用青绿、15–18 用深青蓝，或逐片上色。渲染采用 18 档配色，金边和台座字标为可选表面装饰。相位图用深色标出凸字顶面，实体单色打印后可用漆笔轻扫。避开孔壁和带槽。
 
-![按打印方向查看定位孔与编号](renders/phase_guide.png)
+![按打印方向查看定位孔与编号](images/phase_guide.jpg)
 
 ## 装配与调试
 

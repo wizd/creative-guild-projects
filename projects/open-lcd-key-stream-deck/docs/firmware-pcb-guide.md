@@ -3,9 +3,20 @@
 
 **Creative Guild · Batch 3 · #81**　|　Slug: `open-lcd-key-stream-deck`　|　Category: `hybrid`　|　License: [MIT](LICENSE)
 
-![StreamKey LCD 暖白机身、深色面框与六颗彩屏图标键](thumbnail.png)
+![StreamKey LCD 暖白机身、深色面框与六颗彩屏图标键](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/streamkey_lcd__3d_top.png" alt="PCB 3D PCBA 正面渲染（114×74mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（114×74mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/streamkey_lcd__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（114×74mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（114×74mm · 2层）</sub> |
+| <img src="images/pcb_layout_preview.png" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> | <img src="../hardware/pcb/fabrication/pcb_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Preview）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

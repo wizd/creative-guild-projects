@@ -4,6 +4,23 @@
 
 ![DualCharge Rig: Dual Gamepad & Gaming Headset Desktop Charging Tower](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/desk.jpg" alt="3D 模型与成品视图（Desk）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Desk）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/sheet_4.png" alt="多视角与结构工程表（Sheet 4）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet 4）</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：手柄充电座和耳机架经常占用两块桌面，接收器又容易混进线堆。这个项目从 Walmart 与 Amazon 游戏配件品类获得灵感，把两副弧叉、一处宽头梁托、四格抽屉和三路走线集中在一个可拆底座上。橙色导座可以单换，换手柄或充电线时可单独重打。图片中的手柄、耳机、卡带、配重和供电器都是原创摆放示意，打印内容以 空架图 为准。 版本边界 已做数字装配、实体相交、网格和静态重心检查。尚未进行实物试印、真机插接或通电测试。DualSense、Xbox Series 和 Switch Pro 是适配目标，需核对裸机握把、背键、保护壳和充电端位置。Xbox 手柄的普通 AA 电池不能通过 USB-C 充电，须使用设备明确支持的可充电电池包。耳机使用第三路短线手接。
@@ -53,10 +70,10 @@
 ## 预览图集 / Gallery
 
 ![hero.jpg](docs/images/hero.jpg)
-![hero_2.jpg](docs/images/hero_2.jpg)
+![hero.jpg](docs/images/hero.jpg)
 ![sheet.png](docs/images/sheet.png)
 ![sheet_4.png](docs/images/sheet_4.png)
-![sheet_5.png](docs/images/sheet_5.png)
+![sheet.png](docs/images/sheet.png)
 ![desk.jpg](docs/images/desk.jpg)
 
 ## 协议 / License

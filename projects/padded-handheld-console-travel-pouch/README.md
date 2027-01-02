@@ -4,6 +4,23 @@
 
 ![DeckCozy Sleeve: Quilted Padded Travel Plush Pouch for Switch & Retro Handhelds](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![整机外观主视觉渲染](docs/images/hero.jpg)
+
+*整机外观主视觉渲染*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly_guide.jpg" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：通勤时，散落的卡带、外露的拉链牙和挤到摇杆的配件很容易碰到屏幕。DeckCozy 用一块可翻动的绒面隔板把设备和卡带分开，把耳机等小件留在包外。灵感仅来自 Walmart 与 Amazon 的掌机旅行收纳品类，设计从空白参数模型开始。
@@ -88,11 +105,11 @@
 ## 预览图集 / Gallery
 
 ![assembly_guide.jpg](docs/images/assembly_guide.jpg)
-![assembly_guide_2.jpg](docs/images/assembly_guide_2.jpg)
+![assembly_guide.jpg](docs/images/assembly_guide.jpg)
 ![hero.jpg](docs/images/hero.jpg)
-![hero_4.jpg](docs/images/hero_4.jpg)
+![hero.jpg](docs/images/hero.jpg)
 ![qa_sheet.png](docs/images/qa_sheet.png)
-![qa_sheet_6.png](docs/images/qa_sheet_6.png)
+![qa_sheet.png](docs/images/qa_sheet.png)
 
 ## 协议 / License
 

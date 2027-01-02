@@ -15,8 +15,8 @@
     "surface_finish": "ENIG / HASL",
     "erc_errors": 0,
     "drc_errors": 0,
-    "summary_zh": "执行力小达人 ZXDR-V1 Rev D 三板嘉立创 EDA Pro 云端工程已完成保存、关闭并重开后的原生严格校验：10 页原理图严格 ERC 0 错误，PCB1（96×64 mm 4 层主板）/ PCB2（18×20 mm 4 层 USB-C 子板）/ PCB3（38×76.6 mm 2 层侧键子板）三板严格 DRC 均为 0（passed=true，violations=[]），146 个位号、536 个逻辑引脚与 544 个物理焊盘双向匹配 0 差异。主板总铜线 2,098.771 mm（≤ 2,100 mm，较 Rev B1 缩减 52.97%），USB_FS 差分线全在 L1 零过孔、原生差长 0.0001 mm，17/17 项 IC 同用途去耦供电脚距均 ≤ 2.0 mm（最大 1.7888 mm）、回流孔距均 ≤ 0.8 mm（最大 0.7598 mm），PCB3 KEY_VOL_DN 至 Z52 净距 1.1458 mm。当前已上线 PCB2/PCB3 原生 3D 视图及三板全套正反面实图与可打板制造包；PCB1 主板 3D 渲染正由 Blender Wave 1 生成并将随后补入。投板量产前请继续复核 JLC04161H-3313 叠层控阻/TDR、7 寸屏排线与背光电流、5V 浪涌保护及原单网长度评审项。",
-    "summary_en": "ZXDR-V1 Rev D three-board EasyEDA Pro cloud project passed native strict checks after save, close, and reopen: 0 ERC across all 10 schematic sheets, strict 0/0/0 DRC across PCB1 (96×64 mm 4L mainboard), PCB2 (18×20 mm 4L USB-C board), and PCB3 (38×76.6 mm 2L side-key board), with 0-diff bidirectional matching across 146 designators, 536 logical pins, and 544 physical pads. PCB1 total routed copper is 2,098.771 mm (≤ 2,100 mm, -52.97% vs Rev B1), USB_FS stays on L1 with 0 vias and 0.0001 mm skew, 17/17 same-purpose IC decoupling pairs measure ≤ 2.0 mm (max 1.7888 mm) with return vias ≤ 0.8 mm (max 0.7598 mm), and PCB3 KEY_VOL_DN clears Z52 by 1.1458 mm. Native 3D renders for PCB2/PCB3 plus all 2D copper views and fab packages are live now; PCB1 3D render is being generated in Blender Wave 1 and will follow shortly. Before mass fabrication, confirm JLC04161H-3313 stackup/TDR impedance control, 7-inch LCD FPC & backlight current, 5V surge protection, and remaining single-net length review items.",
+    "summary_zh": "执行力小达人 ZXDR-V1 Rev D 三板嘉立创 EDA Pro 云端工程已完成保存、关闭并重开后的原生严格校验：10 页原理图严格 ERC 0 错误，PCB1（96×64 mm 4 层主板）/ PCB2（18×20 mm 4 层 USB-C 子板）/ PCB3（38×76.6 mm 2 层侧键子板）三板严格 DRC 均为 0（passed=true，violations=[]），146 个位号、536 个逻辑引脚与 544 个物理焊盘双向匹配 0 差异。主板总铜线 2,098.771 mm（≤ 2,100 mm，较 Rev B1 缩减 52.97%），USB_FS 差分线全在 L1 零过孔、原生差长 0.0001 mm，17/17 项 IC 同用途去耦供电脚距均 ≤ 2.0 mm（最大 1.7888 mm）、回流孔距均 ≤ 0.8 mm（最大 0.7598 mm），PCB3 KEY_VOL_DN 至 Z52 净距 1.1458 mm。现已齐备 PCB1（Blender Cycles 3D PCBA 正反面）与 PCB2/PCB3 原生 3D 视图、三板全套 2D 铜层正反实图（共 12 张 PCB 图）及 5 份嘉立创可打板制造包。投板量产前请继续复核 JLC04161H-3313 叠层控阻/TDR、7 寸屏排线与背光电流、5V 浪涌保护及原单网长度评审项。",
+    "summary_en": "ZXDR-V1 Rev D three-board EasyEDA Pro cloud project passed native strict checks after save, close, and reopen: 0 ERC across all 10 schematic sheets, strict 0/0/0 DRC across PCB1 (96×64 mm 4L mainboard), PCB2 (18×20 mm 4L USB-C board), and PCB3 (38×76.6 mm 2L side-key board), with 0-diff bidirectional matching across 146 designators, 536 logical pins, and 544 physical pads. PCB1 total routed copper is 2,098.771 mm (≤ 2,100 mm, -52.97% vs Rev B1), USB_FS stays on L1 with 0 vias and 0.0001 mm skew, 17/17 same-purpose IC decoupling pairs measure ≤ 2.0 mm (max 1.7888 mm) with return vias ≤ 0.8 mm (max 0.7598 mm), and PCB3 KEY_VOL_DN clears Z52 by 1.1458 mm. All three boards now include full 3D renders (Blender Cycles 3D PCBA for PCB1 plus native EasyEDA 3D for PCB2/PCB3), complete 2D top/bottom artwork (12 PCB images total), and 5 JLCPCB fabrication packages. Before mass fabrication, confirm JLC04161H-3313 stackup/TDR impedance control, 7-inch LCD FPC & backlight current, 5V surge protection, and remaining single-net length review items.",
     "metrics": [
       {
         "label_zh": "10 页原理图原生严格 ERC",
@@ -111,6 +111,22 @@
       }
     ],
     "images": [
+      {
+        "url": "hardware/pcb/revD_lceda/PCB1_RevD__3d_top.png",
+        "side": "3d_top",
+        "title_zh": "PCB1 四层主板 3D PCBA 正面渲染（Rev D · 96×64mm · 0-DRC）",
+        "title_en": "PCB1 4-Layer Mainboard 3D PCBA Top Render (Rev D · 96×64mm · 0-DRC)",
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D 渲染（基于嘉立创 Rev D 原生 Gerber + Placement + PAD_CHECK 对齐，96×64×1.6 mm 四层板，正面 121 件 / 背面 5 件，共 126 个装配器件与 294 钻孔）。与 PCB2/PCB3 原生 3D 视图共同构成完整三板 3D 展示。",
+        "caption_en": "Blender Cycles 1920×1200 photorealistic 3D render aligned with native Rev D Gerber + Placement + PAD_CHECK (96×64×1.6 mm 4-layer mainboard, 121 top / 5 bottom components, 294 drills). Completes full 3-board 3D coverage alongside native PCB2/PCB3 3D renders."
+      },
+      {
+        "url": "hardware/pcb/revD_lceda/PCB1_RevD__3d_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "PCB1 四层主板 3D PCBA 背面渲染（Rev D · 底面 5 件 · U6 锁定）",
+        "title_en": "PCB1 4-Layer Mainboard 3D PCBA Bottom Render (Rev D · 5 Bottom Parts)",
+        "caption_zh": "Cycles 1920×1200 背面 3D 渲染，完整呈现底面 5 件（含光学中心锁定的 U6 BH1750）、阻焊开窗、白油丝印与 282 枚标准过孔。",
+        "caption_en": "Cycles 1920×1200 bottom 3D render showing the 5 bottom-side parts (incl. optically locked U6 BH1750), solder-mask openings, silkscreen, and 282 stitched vias."
+      },
       {
         "url": "hardware/pcb/revD_lceda/PCB2_3D_top.png",
         "side": "3d_top",
@@ -219,5 +235,13 @@
         "kind": "cpl"
       }
     ]
-  }
+  },
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ]
 }

@@ -4,6 +4,26 @@
 
 ![SplitFlap Counter: 3-Digit Mechanical Split-Flap Desk Counter](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/open.png" alt="内部结构透视与开盖视图" width="420" /><br/><code>内部结构</code> <sub>内部结构透视与开盖视图</sub> |
+| <img src="docs/images/drum.png" alt="3D 模型与成品视图（Drum）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Drum）</sub> | <img src="docs/images/zero.png" alt="3D 模型与成品视图（Zero）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Zero）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/guide_01.png" alt="装配指引图（Guide 01）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Guide 01）</sub> |
+| <img src="docs/images/guide_02.png" alt="装配指引图（Guide 02）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Guide 02）</sub> | <img src="docs/images/guide_03.png" alt="装配指引图（Guide 03）" width="420" /><br/><code>Step 03</code> <sub>装配指引图（Guide 03）</sub> |
+| <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 04</code> <sub>多视角与结构工程表（Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：SPLIT / 03 三位纯机械手拨翻页计数牌（165 × 78 × 92 mm）：三只滚筒搭载 30 张双面凹字卡，纯 3D 打印 PETG 弹片棘轮与两组五槽轮/16:32 齿轮实现 000–999 机械十进制进位，无需金属轴、弹簧、螺钉或电池。

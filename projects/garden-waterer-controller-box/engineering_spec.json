@@ -1,0 +1,75 @@
+{
+  "slug": "garden-waterer-controller-box",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/plan.png",
+      "title_zh": "内部机构与装配配合图（Plan）",
+      "title_en": "Mechanism & Fit Study (Plan)"
+    },
+    {
+      "step": 2,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/hero.png",
+      "title_zh": "整机外观主视觉渲染",
+      "title_en": "Hero 3D Product Render",
+      "tag": "主视图"
+    },
+    {
+      "url": "docs/images/base.png",
+      "title_zh": "局部细节与结构特写（Base）",
+      "title_en": "Detail & Close-Up (Base)",
+      "tag": "细节特写"
+    },
+    {
+      "url": "docs/images/din_clip.png",
+      "title_zh": "3D 模型与成品视图（Din Clip）",
+      "title_en": "3D Model & Product View (Din Clip)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/tray.png",
+      "title_zh": "3D 模型与成品视图（Tray）",
+      "title_en": "3D Model & Product View (Tray)",
+      "tag": "3D 渲染"
+    }
+  ],
+  "pcb": {
+    "eda_tool": "KiCad 8（电路原理图 / 2D 布局预览）",
+    "fab_ready": false,
+    "summary_zh": "已归档开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false）；3D PCBA 立体渲染将于 Wave 2 补齐，打板前请在 KiCad 中执行原生 ERC/DRC 核验。",
+    "summary_en": "Archived open-source schematic and 2D PCB layout preview (prototype stage, fab_ready: false). 3D PCBA renders are queued for Wave 2; run native KiCad ERC/DRC before fabrication.",
+    "images": [
+      {
+        "url": "hardware/pcb/kicad/preview_grow02_controller.svg",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Preview Grow02 Controller）",
+        "title_en": "PCB 2D Top / Layout Preview (Preview Grow02 Controller)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/kicad/preview_sheet_mcu_power.svg",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Preview Sheet Mcu Power）",
+        "title_en": "PCB 2D Top / Layout Preview (Preview Sheet Mcu Power)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/kicad/preview_sheet_valve_driver.svg",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Preview Sheet Valve Driver）",
+        "title_en": "PCB 2D Top / Layout Preview (Preview Sheet Valve Driver)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      }
+    ]
+  }
+}

@@ -4,6 +4,24 @@
 
 ![CleanTimer Ultra: Smart Degas/Sweep Digital Ultrasonic Cleaner Controller](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/desktop-fault-drill.png" alt="告警与异常状态界面（Desktop Fault Drill）" width="420" /><br/><code>Desktop</code> <sub>告警与异常状态界面（Desktop Fault Drill）</sub> | <img src="docs/images/desktop-running.png" alt="软件与控制台界面（Desktop Running）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Desktop Running）</sub> |
+| <img src="docs/images/mobile-view.png" alt="移动端界面预览（Mobile View）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Mobile View）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：市售入门级超声波清洗机常存在三大痛点：① 仅支持粗放机械定时，缺少脉冲除气（Degas）模式，导致清洗槽内形成驻波盲区与微气泡屏障，PCB 芯片底部助焊剂与喷嘴深孔难以洗净；② 温控粗放或无干烧保护，易损坏光学镀膜、引发 SLA 酒精洗液隐患或烧毁换能器；③ 高低压混装在廉价单面板上，DIY 改装风险高。 CleanTimer Ultra 采用「SELV 5V 低压智能控制面板 + 100% 物理光耦隔离驱动外置成品 SSR」架构，让创客与实验室安全、低成本地将任意不锈钢超声清洗槽升级为专业级智能除气恒温清洗系统：
@@ -56,11 +74,11 @@
 ## 预览图集 / Gallery
 
 ![desktop-fault-drill.png](docs/images/desktop-fault-drill.png)
-![desktop-fault-drill_2.png](docs/images/desktop-fault-drill_2.png)
+![desktop-fault-drill.png](docs/images/desktop-fault-drill.png)
 ![desktop-running.png](docs/images/desktop-running.png)
-![desktop-running_4.png](docs/images/desktop-running_4.png)
+![desktop-running.png](docs/images/desktop-running.png)
 ![mobile-view.png](docs/images/mobile-view.png)
-![mobile-view_6.png](docs/images/mobile-view_6.png)
+![mobile-view.png](docs/images/mobile-view.png)
 
 ## 协议 / License
 

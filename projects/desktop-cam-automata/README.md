@@ -4,6 +4,25 @@
 
 ![TIDE Desktop Cam Automata (Whale & Waves)](docs/images/hero.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![整机外观主视觉渲染](docs/images/hero.png)
+
+*整机外观主视觉渲染*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/assembly_key.jpg" alt="装配指引图（Assembly Key）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Key）</sub> |
+| <img src="docs/images/contact.jpg" alt="工程质检与多视图总览（Contact）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Contact）</sub> | <img src="docs/images/mechanism.png" alt="内部机构与装配配合图（Mechanism）" width="420" /><br/><code>Step 03</code> <sub>内部机构与装配配合图（Mechanism）</sub> |
+| <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 04</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：「TIDE · 鲸鱼跃浪」纯机械手摇凸轮自动机：三片 120° 错相偏心轮驱动鲸鱼与左右海浪波浪起伏，开放底座完整展现传动链，零电机、零电池、零五金轴承，26 件全 3D 打印分件附 A00 公差试片。

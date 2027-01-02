@@ -4,6 +4,24 @@
 
 ![HiFiDesk DAC: 32-Bit/384kHz USB-C Audiophile Headphone DAC & Pre-Amp](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/01-eq-studio-desktop.png" alt="软件与控制台界面（Eq Studio Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Eq Studio Desktop）</sub> | <img src="docs/images/02-autoeq-modal.png" alt="软件与控制台界面（Autoeq Modal）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Autoeq Modal）</sub> |
+| <img src="docs/images/03-eq-studio-mobile.png" alt="移动端界面预览（Eq Studio Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Eq Studio Mobile）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：层数模严格分区低噪声 PCB（92 × 68 mm）：左半区纯数字域（USB-C + SA9123L + 双晶振 + RP2040），右半区纯模拟域（PCM5102A + OPA1656 + 双路 BUF634A + OMRON 继电器），内层 In1.Cu 数模地分离并在 PCM5102A 正下方单点星形桥接（R_STAR1）。 独立超低噪声供电树：双颗 TI TPS7A2033（6.5 µVrms）分别隔离供给 DVDD_3V3 与 AVDD_3V3；LM27762 低噪声负压电荷泵 + 双路 LDO 生成干净的 ±5V 模拟耳放双电源。
@@ -57,11 +75,11 @@
 ## 预览图集 / Gallery
 
 ![01-eq-studio-desktop.png](docs/images/01-eq-studio-desktop.png)
-![01-eq-studio-desktop_2.png](docs/images/01-eq-studio-desktop_2.png)
+![01-eq-studio-desktop.png](docs/images/01-eq-studio-desktop.png)
 ![02-autoeq-modal.png](docs/images/02-autoeq-modal.png)
 ![03-eq-studio-mobile.png](docs/images/03-eq-studio-mobile.png)
-![02-autoeq-modal_5.png](docs/images/02-autoeq-modal_5.png)
-![03-eq-studio-mobile_6.png](docs/images/03-eq-studio-mobile_6.png)
+![02-autoeq-modal.png](docs/images/02-autoeq-modal.png)
+![03-eq-studio-mobile.png](docs/images/03-eq-studio-mobile.png)
 
 ## 协议 / License
 

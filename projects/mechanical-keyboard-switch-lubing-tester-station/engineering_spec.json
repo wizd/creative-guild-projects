@@ -1,0 +1,37 @@
+{
+  "slug": "mechanical-keyboard-switch-lubing-tester-station",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet_2.png",
+      "title_zh": "多视角与结构工程表（Sheet 2）",
+      "title_en": "Multi-View Engineering Sheet (Sheet 2)"
+    },
+    {
+      "step": 2,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/dies.jpg",
+      "title_zh": "3D 模型与成品视图（Dies）",
+      "title_en": "3D Model & Product View (Dies)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/dock.jpg",
+      "title_zh": "3D 模型与成品视图（Dock）",
+      "title_en": "3D Model & Product View (Dock)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/empty.jpg",
+      "title_zh": "3D 模型与成品视图（Empty）",
+      "title_en": "3D Model & Product View (Empty)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

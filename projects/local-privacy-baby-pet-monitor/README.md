@@ -4,6 +4,33 @@
 
 ![NurseryGuard Local: Zero-Cloud LAN Privacy Baby & Pet Video/Cry Monitor](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+![PCB 2D 正面 / 布局图（Pcb Preview）](hardware/pcb/renders/pcb-preview.svg)
+
+*PCB 2D 正面 / 布局图（Pcb Preview）*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/desktop-cry-alert.png" alt="告警与异常状态界面（Desktop Cry Alert）" width="420" /><br/><code>Desktop</code> <sub>告警与异常状态界面（Desktop Cry Alert）</sub> | <img src="docs/images/desktop-dark.png" alt="桌面端深色界面（Desktop Dark）" width="420" /><br/><code>Desktop</code> <sub>桌面端深色界面（Desktop Dark）</sub> |
+| <img src="docs/images/desktop-light.png" alt="桌面端浅色界面（Desktop Light）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Desktop Light）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：本项目汲取大众零售热销母婴/室内看护品类（如 Infant Optics DXR-8 Pro、Wyze Cam Pan 的桌面云台与本地监护体验方向）的真实家庭痛点：市面主流看护摄像头强制绑定云端服务器与月费订阅，且软件“关闭镜头”无法让家长肉眼确认是否真正遮挡。 NurseryGuard Local 提供 100% 独立原创、MIT 开源的软硬一体方案（机械结构 + 电子硬件 硬件电路、离线固件与自托管家长 Web 控制台）：
@@ -72,11 +99,11 @@
 ## 预览图集 / Gallery
 
 ![desktop-cry-alert.png](docs/images/desktop-cry-alert.png)
-![desktop-cry-alert_2.png](docs/images/desktop-cry-alert_2.png)
+![desktop-cry-alert.png](docs/images/desktop-cry-alert.png)
 ![desktop-dark.png](docs/images/desktop-dark.png)
-![desktop-dark_4.png](docs/images/desktop-dark_4.png)
+![desktop-dark.png](docs/images/desktop-dark.png)
 ![desktop-light.png](docs/images/desktop-light.png)
-![desktop-light_6.png](docs/images/desktop-light_6.png)
+![desktop-light.png](docs/images/desktop-light.png)
 
 ## 协议 / License
 

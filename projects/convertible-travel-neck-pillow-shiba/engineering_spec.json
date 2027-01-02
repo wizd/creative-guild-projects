@@ -1,0 +1,37 @@
+{
+  "slug": "convertible-travel-neck-pillow-shiba",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/assembly_guide.png",
+      "title_zh": "装配指引图（Assembly Guide）",
+      "title_en": "Assembly Guide (Assembly Guide)"
+    },
+    {
+      "step": 2,
+      "url": "docs/images/qa_sheet.png",
+      "title_zh": "工程质检与多视图总览（Qa Sheet）",
+      "title_en": "Engineering QA Sheet (Qa Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/A_travel.jpg",
+      "title_zh": "3D 模型与成品视图（A Travel）",
+      "title_en": "3D Model & Product View (A Travel)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/B_reverse.png",
+      "title_zh": "3D 模型与成品视图（B Reverse）",
+      "title_en": "3D Model & Product View (B Reverse)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/B_shiba.jpg",
+      "title_zh": "3D 模型与成品视图（B Shiba）",
+      "title_en": "3D Model & Product View (B Shiba)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

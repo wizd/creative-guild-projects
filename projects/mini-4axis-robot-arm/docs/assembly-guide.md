@@ -7,6 +7,14 @@
 
 ---
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![工程质检与多视图总览（Qa Sheet）](images/qa_sheet.png)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 工程验证报告 / Engineering & Verification Report
 
 # K04 迷你四轴桌面机械臂 · 创客公会

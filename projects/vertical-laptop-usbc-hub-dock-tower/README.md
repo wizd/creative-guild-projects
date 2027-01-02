@@ -4,6 +4,23 @@
 
 ![DeskHub Tower: Weighted Vertical Dual-Laptop & USB-C Hub Integration Dock](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/in_use.jpg" alt="展开与使用形态（In Use）" width="420" /><br/><code>使用态</code> <sub>展开与使用形态（In Use）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly.jpg" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> | <img src="docs/images/qa_sheet.jpg" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：本项目从沃尔玛和亚马逊常见的合盖支架、条形扩展坞两类产品出发，解决合盖设备占桌、插卡要摸到背面、桌上散线三个问题。中央立板固定，两块外板各用一对燕尾脚和两颗旋钮独立调节。双钢块置于底层两侧，线缆从中间通过。三块阶梯立板各有 15 道斜向贯穿通风槽。 先量设备再打印。 这是可复现的无源机械原型。工程中的扩展坞、两台合盖电脑、触控笔与线缆用于展示适配关系。需自备成品电子设备。打印文件不含电路、采购件及表面印字。
@@ -49,9 +66,9 @@
 ## 预览图集 / Gallery
 
 ![hero.jpg](docs/images/hero.jpg)
-![hero_2.jpg](docs/images/hero_2.jpg)
+![hero.jpg](docs/images/hero.jpg)
 ![qa_sheet.jpg](docs/images/qa_sheet.jpg)
-![qa_sheet_4.jpg](docs/images/qa_sheet_4.jpg)
+![qa_sheet.jpg](docs/images/qa_sheet.jpg)
 ![assembly.jpg](docs/images/assembly.jpg)
 ![in_use.jpg](docs/images/in_use.jpg)
 

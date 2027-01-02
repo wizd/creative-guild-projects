@@ -1,0 +1,37 @@
+{
+  "slug": "rugged-airtag-bike-collar-luggage-mounts",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/A_bike.png",
+      "title_zh": "3D 模型与成品视图（A Bike）",
+      "title_en": "3D Model & Product View (A Bike)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/B_collar.png",
+      "title_zh": "3D 模型与成品视图（B Collar）",
+      "title_en": "3D Model & Product View (B Collar)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/C_luggage.png",
+      "title_zh": "3D 模型与成品视图（C Luggage）",
+      "title_en": "3D Model & Product View (C Luggage)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/D_magnetic.png",
+      "title_zh": "3D 模型与成品视图（D Magnetic）",
+      "title_en": "3D Model & Product View (D Magnetic)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

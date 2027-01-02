@@ -3,11 +3,23 @@
 **SleepHalo: Contactless mmWave Sleep & Circadian Bedside Lamp**  
 Creative Guild · Batch 2 · Project #58 · `contactless-mmwave-sleep-lamp` · Category `hybrid` · Phase 1 + Phase 2 · MIT License
 
-![SleepHalo 晚安琥珀光主图 / Amber Dusk Preview](thumbnail.png)
+![SleepHalo 晚安琥珀光主图 / Amber Dusk Preview](images/thumb.jpg)
 
 > **100% 独立原创 MIT 开源设计** · 本项目仅借鉴无接触睡眠监测与昼夜节律床头照明品类理念，全部 3D 外壳几何（Phase 1）、双板 KiCad 8/9 硬件电路、ESP-IDF C/C++ 本地隐私固件、本地低蓝光 Web 看板与文档均为 100% 原创。严禁用于医疗诊断或生命体征监护。
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/sleephalo_led_ring__3d_top.png" alt="PCB 3D PCBA 正面渲染（sleephalo_led_ring · 96×96mm · 1层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（sleephalo_led_ring · 96×96mm · 1层）</sub> | <img src="../hardware/pcb/renders_3d/sleephalo_led_ring__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（sleephalo_led_ring · 96×96mm · 1层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（sleephalo_led_ring · 96×96mm · 1层）</sub> |
+| <img src="../hardware/pcb/renders_3d/sleephalo_main__3d_top.png" alt="PCB 3D PCBA 正面渲染（sleephalo_main · 115×115mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（sleephalo_main · 115×115mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/sleephalo_main__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（sleephalo_main · 115×115mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（sleephalo_main · 115×115mm · 2层）</sub> |
+| <img src="../hardware/pcb/kicad/led_ring/reports/board_preview.svg" alt="PCB 2D 正面 / 布局图（Board Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Board Preview）</sub> | <img src="../hardware/pcb/kicad/mainboard/reports/board_preview.svg" alt="PCB 2D 正面 / 布局图（Board Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Board Preview）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

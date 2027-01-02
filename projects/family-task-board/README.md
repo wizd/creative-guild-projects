@@ -4,6 +4,23 @@
 
 ![Family Task Board (Next.js + ESP32-S3)](docs/images/device-tasks.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+![硬件屏显界面实测（Device Tasks）](docs/images/device-tasks.png)
+
+*硬件屏显界面实测（Device Tasks）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：端云实时同步的开源家庭任务看板：Next.js 16 + WebSocket + SQLite 后台（含任务清单、家庭成员、天气、中国农历节气与微信提醒）联动 ESP32-S3 + 3.5 寸 ILI9488 LVGL 9.6 触摸屏终端，通过 Playwright + QEMU 双端联调。

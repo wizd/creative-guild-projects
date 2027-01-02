@@ -3,7 +3,16 @@
 **Pocket Geared Macro Photography Slider & Phone Rig**  
 Creative Guild · Batch 2 · #38 · `pocket-precision-camera-slider` · `3d-print` · MIT
 
-![MacroRail assembled product render](thumbnail.png)
+![MacroRail assembled product render](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/assembly.png" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> |
+| <img src="images/guide-small.png" alt="装配指引图（Guide Small）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Guide Small）</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 03</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 
@@ -27,7 +36,7 @@ MacroRail 的灵感来自便携桌面滑轨和微距对焦轨的手动操作方�
 
 **验证边界**　已完成 CAD、网格、齿相和开口检查。尚未试制或测试承载、匀速性、回差、抗倾覆和第三方接口。采用固定朝向手机架，具备手动平移和夹紧功能。请勿悬吊贵重设备。
 
-![装配示意图 / Exploded assembly](renders/assembly.png)
+![装配示意图 / Exploded assembly](images/assembly.png)
 
 ## English
 

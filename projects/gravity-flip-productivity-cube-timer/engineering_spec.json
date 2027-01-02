@@ -1,0 +1,25 @@
+{
+  "slug": "gravity-flip-productivity-cube-timer",
+  "software_ui": [
+    {
+      "url": "docs/images/desktop-1440x900.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Desktop 1440x900）",
+      "title_en": "Software & Console UI (Desktop 1440x900)"
+    },
+    {
+      "url": "docs/images/mobile-390x844.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Mobile 390x844）",
+      "title_en": "Mobile Web UI (Mobile 390x844)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ]
+}

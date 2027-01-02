@@ -1,0 +1,31 @@
+{
+  "slug": "mini-cyberpunk-mecha-armor",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/bays.png",
+      "title_zh": "3D 模型与成品视图（Bays）",
+      "title_en": "3D Model & Product View (Bays)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/FUSE-03.png",
+      "title_zh": "3D 模型与成品视图（FUSE 03）",
+      "title_en": "3D Model & Product View (FUSE 03)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/modules.png",
+      "title_zh": "3D 模型与成品视图（Modules）",
+      "title_en": "3D Model & Product View (Modules)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

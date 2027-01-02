@@ -4,6 +4,24 @@
 
 ![Hive 60 Modular Honeycomb Wall Organizer](docs/images/hive60.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/fit.png" alt="3D 模型与成品视图（Fit）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Fit）</sub> | <img src="docs/images/hive60.png" alt="3D 模型与成品视图（Hive60）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Hive60）</sub> |
+| <img src="docs/images/single.png" alt="3D 模型与成品视图（Single）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Single）</sub> |   |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：对边净距 60 mm、深 52 mm 的六面互锁燕尾蜂巢储物模块（CadQuery 参数化），含单格/双格/三格一体分格版、2g 试配件与 A4 墙面定位纸样。

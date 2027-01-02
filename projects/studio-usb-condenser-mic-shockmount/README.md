@@ -4,6 +4,32 @@
 
 ![QuadMic USB: Studio USB-C Condenser Streaming Microphone with Tap-to-Mute & Shockmount](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![整机外观主视觉渲染](docs/images/hero.jpg)
+
+*整机外观主视觉渲染*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/fabrication/pcb_bottom_preview.svg" alt="PCB 2D 背面图（Pcb Bottom Preview）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom Preview）</sub> | <img src="hardware/pcb/fabrication/pcb_top_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Top Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top Preview）</sub> |
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/mixer_desktop_live.png" alt="软件与控制台界面（Mixer Desktop Live）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Mixer Desktop Live）</sub> | <img src="docs/images/mixer_desktop_muted.png" alt="软件与控制台界面（Mixer Desktop Muted）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Mixer Desktop Muted）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：直播、播客与远程语音开发中最常见的三大痛点是：敲键盘的桌面共振轰鸣、找不到盲操的静音键、以及突然提高音量时的数字爆麦削波。本项目借鉴桌面广播级 USB 电容麦克风的品类方向与用户痛点，以 100% 独立原创 MIT 开源 交付完整机电软闭环方案： 机械结构与防震架（上游 20261231-1005c69f）：Ø52 × 168 mm 筒身、1,620 孔蜂窝金属色网罩、四区八段橙色硅胶弹力绳悬架、顶部内凹触控静音盘 + 导光环、底端 90 槽滚花阻尼增益旋钮、0.88 kg 钢配重台座（兼容 5/8"-27 与 3/8"-16 悬臂）。
@@ -81,11 +107,11 @@
 ## 预览图集 / Gallery
 
 ![hero.jpg](docs/images/hero.jpg)
-![hero_2.jpg](docs/images/hero_2.jpg)
+![hero.jpg](docs/images/hero.jpg)
 ![mixer_desktop_live.png](docs/images/mixer_desktop_live.png)
-![mixer_desktop_live_4.png](docs/images/mixer_desktop_live_4.png)
+![mixer_desktop_live.png](docs/images/mixer_desktop_live.png)
 ![mixer_desktop_muted.png](docs/images/mixer_desktop_muted.png)
-![mixer_desktop_muted_6.png](docs/images/mixer_desktop_muted_6.png)
+![mixer_desktop_muted.png](docs/images/mixer_desktop_muted.png)
 
 ## 协议 / License
 

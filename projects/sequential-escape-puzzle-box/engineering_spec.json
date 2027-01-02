@@ -1,0 +1,43 @@
+{
+  "slug": "sequential-escape-puzzle-box",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/assembly-1.png",
+      "title_zh": "装配指引图（Assembly 1）",
+      "title_en": "Assembly Guide (Assembly 1)"
+    },
+    {
+      "step": 2,
+      "url": "docs/images/assembly-2.png",
+      "title_zh": "装配指引图（Assembly 2）",
+      "title_en": "Assembly Guide (Assembly 2)"
+    },
+    {
+      "step": 3,
+      "url": "docs/images/section-1.png",
+      "title_zh": "内部机构与装配配合图（Section 1）",
+      "title_en": "Mechanism & Fit Study (Section 1)"
+    },
+    {
+      "step": 4,
+      "url": "docs/images/section-2.png",
+      "title_zh": "内部机构与装配配合图（Section 2）",
+      "title_en": "Mechanism & Fit Study (Section 2)"
+    },
+    {
+      "step": 5,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/open.jpg",
+      "title_zh": "内部结构透视与开盖视图",
+      "title_en": "Interior & Open Housing View",
+      "tag": "内部结构"
+    }
+  ]
+}

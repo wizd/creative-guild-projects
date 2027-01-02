@@ -19,6 +19,7 @@
  *   node scripts/mcp-ingest.mjs --verify
  */
 
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -935,27 +936,45 @@ function mergeVerificationJson(pcb, verificationPath) {
   return next;
 }
 
-async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
+async function syncEngineeringTarget(targetArg, { dryRun, reportPath, onlySet, offset = 0, limit = null }) {
   if (!dryRun && !API_TOKEN) {
     throw new Error('GUILD_API_TOKEN environment variable is required for --sync-engineering (or pass --dry-run)');
   }
 
   let items = [];
   const candidatePath = path.resolve(targetArg);
-  if (fs.existsSync(candidatePath) && fs.statSync(candidatePath).isFile()) {
+  if (targetArg.trim().toLowerCase() === 'all') {
+    const slugs = fs
+      .readdirSync(PROJECTS_DIR)
+      .filter((d) => fs.statSync(path.join(PROJECTS_DIR, d)).isDirectory())
+      .sort();
+    for (const slug of slugs) {
+      if (onlySet && !onlySet.has(slug)) continue;
+      const projDir = path.join(PROJECTS_DIR, slug);
+      const specFile = findFirstExisting([projDir], ['engineering_spec.json', 'docs/engineering_spec.json', 'hardware/engineering_spec.json']);
+      if (!specFile) continue;
+      const parsed = JSON.parse(fs.readFileSync(specFile, 'utf8'));
+      items.push({ entry: { slug, ...parsed }, manifestDir: path.dirname(specFile), projDir });
+    }
+    if (offset > 0 || limit !== null) {
+      items = items.slice(offset, limit !== null ? offset + limit : undefined);
+    }
+  } else if (fs.existsSync(candidatePath) && fs.statSync(candidatePath).isFile()) {
     const parsed = JSON.parse(fs.readFileSync(candidatePath, 'utf8'));
     const manifestDir = path.dirname(candidatePath);
     const list = Array.isArray(parsed) ? parsed : Array.isArray(parsed.projects) ? parsed.projects : [parsed];
     items = list.map((entry) => ({ entry, manifestDir }));
   } else {
-    const slug = targetArg.trim();
-    const projDir = path.join(PROJECTS_DIR, slug);
-    if (!fs.existsSync(projDir)) {
-      throw new Error(`--sync-engineering target not found as file or project slug directory: ${targetArg}`);
+    const slugList = targetArg.split(',').map((s) => s.trim()).filter(Boolean);
+    for (const slug of slugList) {
+      const projDir = path.join(PROJECTS_DIR, slug);
+      if (!fs.existsSync(projDir)) {
+        throw new Error(`--sync-engineering target not found as file or project slug directory: ${slug}`);
+      }
+      const specFile = findFirstExisting([projDir], ['engineering_spec.json', 'docs/engineering_spec.json', 'hardware/engineering_spec.json']);
+      const parsed = specFile ? JSON.parse(fs.readFileSync(specFile, 'utf8')) : { slug };
+      items.push({ entry: { slug, ...parsed }, manifestDir: specFile ? path.dirname(specFile) : projDir, projDir });
     }
-    const specFile = findFirstExisting([projDir], ['engineering_spec.json', 'docs/engineering_spec.json', 'hardware/engineering_spec.json']);
-    const parsed = specFile ? JSON.parse(fs.readFileSync(specFile, 'utf8')) : { slug };
-    items = [{ entry: { slug, ...parsed }, manifestDir: specFile ? path.dirname(specFile) : projDir, projDir }];
   }
 
   let who = null;
@@ -988,18 +1007,27 @@ async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
     }
 
     const cacheKey = `${kind}:${absPath}`;
-    if (uploadCache.has(cacheKey)) return uploadCache.get(cacheKey);
+    if (uploadCache.has(cacheKey)) return { ...uploadCache.get(cacheKey), reused: true };
+
+    const sha256 = crypto.createHash('sha256').update(fs.readFileSync(absPath)).digest('hex');
+    const hashKey = `${kind}:sha256:${sha256}`;
+    if (uploadCache.has(hashKey)) {
+      const hit = uploadCache.get(hashKey);
+      uploadCache.set(cacheKey, hit);
+      return { ...hit, reused: true };
+    }
 
     const safeName = sanitizeAssetName(slug, path.basename(absPath));
     let result;
     if (dryRun) {
       const dirKey = kind === 'image' ? 'images' : 'files';
-      result = { url: `/assets/${dirKey}/dry-${safeName}`, size_bytes: size, localPath: absPath };
+      result = { url: `/assets/${dirKey}/dry-${sha256.slice(0, 8)}-${safeName}`, size_bytes: size, sha256, localPath: absPath };
     } else {
       const uploaded = await uploadViaMultipart(kind, absPath, safeName);
-      result = { ...uploaded, localPath: absPath };
+      result = { ...uploaded, sha256, localPath: absPath };
     }
     uploadCache.set(cacheKey, result);
+    uploadCache.set(hashKey, result);
     return result;
   }
 
@@ -1014,9 +1042,11 @@ async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
     // Clone raw engineering_spec (either nested under entry.engineering_spec or top-level keys)
     const rawSpec = structuredClone(
       entry.engineering_spec ?? {
+        ...(entry.model_gallery ? { model_gallery: entry.model_gallery } : {}),
         ...(entry.scene_previews ? { scene_previews: entry.scene_previews } : {}),
         ...(entry.pcb ? { pcb: entry.pcb } : {}),
         ...(entry.assembly_gallery ? { assembly_gallery: entry.assembly_gallery } : {}),
+        ...(entry.software_ui ? { software_ui: entry.software_ui } : {}),
         ...(entry.wiring_routes ? { wiring_routes: entry.wiring_routes } : {}),
         ...(entry.pin_check ? { pin_check: entry.pin_check } : {}),
         ...(entry.qc_gates ? { qc_gates: entry.qc_gates } : {}),
@@ -1075,8 +1105,22 @@ async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
     let uploadedImages = 0;
     let uploadedFiles = 0;
 
+    if (Array.isArray(rawSpec.model_gallery)) {
+      for (const item of rawSpec.model_gallery) {
+        const up = await uploadEngineeringAsset('image', item.url, slug, baseDirs);
+        item.url = up.url;
+        if (!up.reused) uploadedImages++;
+      }
+    }
     if (Array.isArray(rawSpec.scene_previews)) {
       for (const item of rawSpec.scene_previews) {
+        const up = await uploadEngineeringAsset('image', item.url, slug, baseDirs);
+        item.url = up.url;
+        if (!up.reused) uploadedImages++;
+      }
+    }
+    if (Array.isArray(rawSpec.software_ui)) {
+      for (const item of rawSpec.software_ui) {
         const up = await uploadEngineeringAsset('image', item.url, slug, baseDirs);
         item.url = up.url;
         if (!up.reused) uploadedImages++;
@@ -1116,7 +1160,7 @@ async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
 
     if (dryRun) {
       console.log(
-        `  [DRY SYNC OK] ${slug} | scenes=${rawSpec.scene_previews?.length || 0} | pcb=${rawSpec.pcb ? 'Y' : '-'} (imgs=${rawSpec.pcb?.images?.length || 0}, fab=${rawSpec.pcb?.fab_files?.length || 0}) | asm=${rawSpec.assembly_gallery?.length || 0} | routes=${rawSpec.wiring_routes?.length || 0} | pins=${rawSpec.pin_check?.length || 0} | qc=${rawSpec.qc_gates?.length || 0} | phase_files=${uploadedPhaseFiles.length} | bom=${enhancedBom?.length || 0}`,
+        `  [DRY SYNC OK] ${slug} | model=${rawSpec.model_gallery?.length || 0} | scenes=${rawSpec.scene_previews?.length || 0} | pcb=${rawSpec.pcb ? 'Y' : '-'} (imgs=${rawSpec.pcb?.images?.length || 0}, fab=${rawSpec.pcb?.fab_files?.length || 0}) | asm=${rawSpec.assembly_gallery?.length || 0} | ui=${rawSpec.software_ui?.length || 0} | routes=${rawSpec.wiring_routes?.length || 0} | pins=${rawSpec.pin_check?.length || 0} | qc=${rawSpec.qc_gates?.length || 0} | phase_files=${uploadedPhaseFiles.length} | bom=${enhancedBom?.length || 0}`,
       );
       results.push({
         slug,
@@ -1208,7 +1252,7 @@ async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
     }
 
     console.log(
-      `  [${mode}] ${slug} -> id=${syncedProject.id} imgs=${uploadedImages} files=${uploadedFiles} has_lceda_pcb=${syncedProject.has_lceda_pcb} has_assembly_gallery=${syncedProject.has_assembly_gallery} has_scene_previews=${syncedProject.has_scene_previews}`,
+      `  [${mode}] ${slug} -> id=${syncedProject.id} imgs=${uploadedImages} files=${uploadedFiles} pcb3d=${syncedProject.has_pcb_3d} fab=${syncedProject.has_lceda_pcb} ui=${syncedProject.has_software_ui} asm=${syncedProject.has_assembly_gallery} scenes=${syncedProject.has_scene_previews} model=${syncedProject.has_model_gallery}`,
     );
     if (rawSpec.pcb && rawSpec.pcb.fab_ready !== true && syncedProject.has_lceda_pcb) {
       console.warn(
@@ -1222,9 +1266,12 @@ async function syncEngineeringTarget(targetArg, { dryRun, reportPath }) {
       uploadedImages,
       uploadedFiles,
       bomCount: syncedProject.bom?.length ?? 0,
+      has_pcb_3d: syncedProject.has_pcb_3d,
       has_lceda_pcb: syncedProject.has_lceda_pcb,
+      has_software_ui: syncedProject.has_software_ui,
       has_assembly_gallery: syncedProject.has_assembly_gallery,
       has_scene_previews: syncedProject.has_scene_previews,
+      has_model_gallery: syncedProject.has_model_gallery,
     });
   }
 
@@ -1252,9 +1299,14 @@ async function main() {
   const syncEngIdx = args.indexOf('--sync-engineering');
   const syncEngTarget = syncEngIdx >= 0 ? args[syncEngIdx + 1] : null;
 
+  const offsetIdx = args.indexOf('--offset');
+  const offsetVal = offsetIdx >= 0 && args[offsetIdx + 1] ? Math.max(0, Math.trunc(Number(args[offsetIdx + 1])) || 0) : 0;
+  const limitIdx = args.indexOf('--limit');
+  const limitVal = limitIdx >= 0 && args[limitIdx + 1] ? Math.max(1, Math.trunc(Number(args[limitIdx + 1])) || 1) : null;
+
   if (syncEngIdx >= 0) {
-    if (!syncEngTarget) throw new Error('--sync-engineering requires a <slug_or_manifest> argument');
-    await syncEngineeringTarget(syncEngTarget, { dryRun, reportPath });
+    if (!syncEngTarget) throw new Error('--sync-engineering requires a <slug_or_manifest|all> argument');
+    await syncEngineeringTarget(syncEngTarget, { dryRun, reportPath, onlySet, offset: offsetVal, limit: limitVal });
     return;
   }
 

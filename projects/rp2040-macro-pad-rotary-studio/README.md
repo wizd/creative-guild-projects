@@ -4,6 +4,25 @@
 
 ![MacroDeck: RP2040 12-Key Hot-Swap Dual-Encoder Macro Pad](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![整机外观主视觉渲染](docs/images/hero.png)
+
+*整机外观主视觉渲染*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/macrodeck__3d_top.png" alt="PCB 3D PCBA 正面渲染（104×88mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（104×88mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/macrodeck__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（104×88mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（104×88mm · 2层）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：MacroDeck RP2040 12 键热插拔双旋钮宏键盘：搭载 Kailh 热插拔轴座、双 EC11 精密旋钮、独立层状态 OLED 屏、C11 嵌入式 USB HID 固件与免驱动浏览器 WebHID 按键宏配置器，含完整 KiCad PCB、嘉立创生产包与 3D 外壳。

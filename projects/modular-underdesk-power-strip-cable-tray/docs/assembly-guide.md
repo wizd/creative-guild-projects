@@ -5,7 +5,15 @@
 
 Creative Guild · Batch 3 · #99 · `3d-print` · `modular-underdesk-power-strip-cable-tray` · [MIT](LICENSE)
 
-![BrickTidy Dock, rear view](thumbnail.png)
+![BrickTidy Dock, rear view](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/sheet_4.png" alt="多视角与结构工程表（Sheet 4）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet 4）</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 
@@ -26,7 +34,7 @@ Creative Guild · Batch 3 · #99 · `3d-print` · `modular-underdesk-power-strip
 3. 顶垫粘在上夹臂，顶丝从活动空间向上拧进下颚，套上圆压鞋。两夹平行贴住桌边，轮流用手拧紧。**先紧夹具再装篮**，48 厚板处手轮下缘与篮沿仅差 6。将空篮由桌下内侧推到两底臂上，四颗 M5×30 从篮内向下穿，装垫圈和锁母，用短内六角扳手配合拧紧。
 4. 后架自上挂入，空载移位，穿带固定适配器，另加防脱约束。前梳扣到外沿，从侧面压入软线。排插靠两条窄带固定，避开插孔和开关。磁铁胶固并充分固化后贴钢腿，穿两根扎带保险。非钢腿只用束带。用空载和无电假负载先试稳。
 
-![桌沿安装示意 / Installed example](renders/installed.png)
+![桌沿安装示意 / Installed example](images/installed.png)
 
 **安全**　这是机械原型，尚无额定载荷。禁止夹在玻璃、空心蜂窝、脆裂或斜边桌板上。确认桌板承载，避免头顶及膝部碰撞区域，设备应有独立防坠措施。不要用工具加力拧手轮。磁铁远离儿童和植入式医疗器械。只放完好的成品绝缘设备，不改接市电、串接排插或覆盖散热口。按电器说明留散热间距与弯曲余量。线缆受夹、发热、部件下垂或松动时立即断电卸载。安装图中桌子、电器、线缆为示意道具。
 

@@ -4,6 +4,32 @@
 
 ![PipoCube: Wireless IMU Gesture & Motion MIDI/OSC Controller](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/inside.png" alt="内部结构透视与开盖视图" width="420" /><br/><code>内部结构</code> <sub>内部结构透视与开盖视图</sub> | <img src="docs/images/base.png" alt="局部细节与结构特写（Base）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Base）</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/pipocube__3d_top.png" alt="PCB 3D PCBA 正面渲染（42×42mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（42×42mm · 4层）</sub> | <img src="hardware/pcb/renders_3d/pipocube__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（42×42mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（42×42mm · 4层）</sub> |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：PipoCube 掌心无线姿态与压感音乐魔方控制器（54 × 54 × 24 mm）：42 × 42 mm 4 层主板搭载 ESP32-S3、ICM-42688-P 6 轴低噪声 IMU、圆形 FSR 压感与侧射 RGB 灯带，支持 BLE-MIDI / WiFi-OSC 与浏览器实时映射工作台。

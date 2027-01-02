@@ -4,6 +4,39 @@
 
 ![ESP32-CAM Smart Video Doorbell](docs/images/finish.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/inside.png" alt="内部结构透视与开盖视图" width="420" /><br/><code>内部结构</code> <sub>内部结构透视与开盖视图</sub> | <img src="docs/images/finish.png" alt="3D 模型与成品视图（Finish）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Finish）</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+![电路原理图（Schematic Preview）](hardware/pcb/docs/schematic-preview.svg)
+
+*电路原理图（Schematic Preview）*
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="software/simulator/assets/porch_visitor.jpg" alt="门铃软件模拟器：访客画面（Visitor Feed）" width="420" /><br/><code>Desktop</code> <sub>门铃软件模拟器：访客画面（Visitor Feed）</sub> | <img src="software/simulator/assets/porch_pir.jpg" alt="门铃软件模拟器：PIR 移动侦测触发" width="420" /><br/><code>Desktop</code> <sub>门铃软件模拟器：PIR 移动侦测触发</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：开源 ESP32-CAM 智能可视门铃：带遮雨檐与门铃按键的 3D 打印壁挂壳体，完整集成 ESP-IDF 5.x MJPEG 实时视频流、WebSocket 双向语音对讲、SD 卡抓拍、消息推送、KiCad 8 原理图及移动端 Web 面板。

@@ -4,6 +4,43 @@
 
 ![HaloThermostat: Open-Source Rotary-Bezel Smart Wall Thermostat & Comfort Hub](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/scenes/scene_01_modern_living_wall.png" alt="现代客厅墙面实装场景（Cycles 日间写实渲染）" width="420" /><br/><code>场景预览</code> <sub>现代客厅墙面实装场景（Cycles 日间写实渲染）</sub> | <img src="docs/scenes/scene_02_closeup_dial_ui.png" alt="35° 旋钮与圆屏界面微距特写" width="420" /><br/><code>场景预览</code> <sub>35° 旋钮与圆屏界面微距特写</sub> |
+| <img src="docs/scenes/scene_03_smart_home_workbench.png" alt="开源智能家居工作台与双板对照场景" width="420" /><br/><code>场景预览</code> <sub>开源智能家居工作台与双板对照场景</sub> | <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/halothermostat-backplate__3d_top.png" alt="背板 Backplate (Ø70mm · 2层) 3D PCBA 正面预览（HOLD 原型）" width="420" /><br/><code>3D 正面</code> <sub>背板 Backplate (Ø70mm · 2层) 3D PCBA 正面预览（HOLD 原型）</sub> | <img src="hardware/pcb/renders_3d/halothermostat-backplate__3d_bottom.png" alt="背板 Backplate (Ø70mm · 2层) 3D PCBA 背面预览（HOLD 原型）" width="420" /><br/><code>3D 背面</code> <sub>背板 Backplate (Ø70mm · 2层) 3D PCBA 背面预览（HOLD 原型）</sub> |
+| <img src="hardware/pcb/renders_3d/halothermostat-front__3d_top.png" alt="前板 Front (Ø72mm · 4层) 3D PCBA 正面预览（HOLD 原型）" width="420" /><br/><code>3D 正面</code> <sub>前板 Front (Ø72mm · 4层) 3D PCBA 正面预览（HOLD 原型）</sub> | <img src="hardware/pcb/renders_3d/halothermostat-front__3d_bottom.png" alt="前板 Front (Ø72mm · 4层) 3D PCBA 背面预览（HOLD 原型）" width="420" /><br/><code>3D 背面</code> <sub>前板 Front (Ø72mm · 4层) 3D PCBA 背面预览（HOLD 原型）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/assembly/assembly_00_exploded_master.png" alt="00 总装爆炸图与八层结构分解（HOLD 设计评审）" width="420" /><br/><code>爆炸图</code> <sub>00 总装爆炸图与八层结构分解（HOLD 设计评审）</sub> | <img src="docs/assembly/assembly_step_01_bezel_dial_display.png" alt="01 前框、144 齿旋钮、止推片与 2.1&quot; 圆屏装入" width="420" /><br/><code>Step 01</code> <sub>01 前框、144 齿旋钮、止推片与 2.1&quot; 圆屏装入</sub> |
+| <img src="docs/assembly/assembly_step_02_pcb_encoder_sensor.png" alt="02 主控前板、96 极磁环双霍尔与热隔离传感仓" width="420" /><br/><code>Step 02</code> <sub>02 主控前板、96 极磁环双霍尔与热隔离传感仓</sub> | <img src="docs/assembly/assembly_step_03_backplate_wiring.png" alt="03 背板四针磁吸接口、六位 HVAC 端子与供电警示（HOLD）" width="420" /><br/><code>Step 03</code> <sub>03 背板四针磁吸接口、六位 HVAC 端子与供电警示（HOLD）</sub> |
+| <img src="docs/assembly/assembly_step_04_snap_closure_mount.png" alt="04 合壳紧固、非对称导销防呆与磁吸上墙" width="420" /><br/><code>Step 04</code> <sub>04 合壳紧固、非对称导销防呆与磁吸上墙</sub> | <img src="docs/assembly/assembly_step_05_qc_sheet.png" alt="05 三视图外形尺寸核对与 H0–H6 质检停检门禁表" width="420" /><br/><code>Step 05</code> <sub>05 三视图外形尺寸核对与 H0–H6 质检停检门禁表</sub> |
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/desktop-dark.png" alt="桌面端深色界面（Desktop Dark）" width="420" /><br/><code>Desktop</code> <sub>桌面端深色界面（Desktop Dark）</sub> | <img src="docs/images/desktop-light-en.png" alt="桌面端浅色界面（Desktop Light En）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Desktop Light En）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：本项目汲取沃尔玛 / 亚马逊热销智能壁挂温控器（Google Nest / Ecobee 品类方向）的用户痛点，以 100% 独立原创 MIT 开源工程 完整交付从 3D 外壳接口、KiCad 8/9 双板 24VAC 光耦暖通硬件、ESP-IDF C/C++ 防短循环固件到自托管全栈舒适度与节能调度 Web 平台的端到端方案： 墙面 24VAC 光耦背板（hardware/backplate-hvac-pcb/）：仅接入北美/中央空调标准 24VAC Class-2 安全低压控制线（R/C/W/Y/G/O-B），内置 500mA PTC + 40V TVS + 600V 整流桥 + LMR16010PDDAR（60V/1A）降压至限流 +5V_SELV；4 路 TLP222A（60V/500mA，2。
@@ -75,11 +112,11 @@
 ## 预览图集 / Gallery
 
 ![desktop-dark.png](docs/images/desktop-dark.png)
-![desktop-dark_2.png](docs/images/desktop-dark_2.png)
+![desktop-dark.png](docs/images/desktop-dark.png)
 ![desktop-light-en.png](docs/images/desktop-light-en.png)
-![desktop-light-en_4.png](docs/images/desktop-light-en_4.png)
+![desktop-light-en.png](docs/images/desktop-light-en.png)
 ![hero.jpg](docs/images/hero.jpg)
-![hero_6.jpg](docs/images/hero_6.jpg)
+![hero.jpg](docs/images/hero.jpg)
 
 ## 协议 / License
 

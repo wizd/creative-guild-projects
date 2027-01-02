@@ -2,7 +2,15 @@
 
 **Creative Guild · Batch 3 · #105**　`mechanical`　`low-profile-articulated-mic-webcam-boom-arm`
 
-![双段低矮悬臂与桌夹](thumbnail.png)
+![双段低矮悬臂与桌夹](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文指南
 
@@ -31,7 +39,7 @@
 
 **安全。** 先接独立防坠绳，避开人员、显示器与易碎物。禁夹玻璃、蜂窝板、松动桌边。未做蠕变、疲劳或冲击验证。用配重逐级试载并检查夹具滑移、裂纹和齿盘跳齿。该项目是无源机械件，无供电或电路。仅通过完好绝缘的低压音频或 USB 线，使用设备规定的隔离、限流电源。
 
-![工作情景](renders/working.png)
+<!-- removed broken legacy image ref: renders/working.png -->
 
 ## English · Low-Profile Articulated Mic & Webcam Desk Boom Arm
 
@@ -61,7 +69,7 @@ python src/rebuild.py regenerated src/params.json --render
 
 `src/model.py` defines the printed solids. `src/studio.py` supplies the purchased-part envelopes and checks eight poses. `src/validate.py` reopens the files and sweeps the elbow in 5° steps. `src/plates.py` contains the fixed plate coordinates. Edit `src/params.json` for this command, then adjust the plate positions and matching hardware if dimensions change. Omit `--render` for geometry and checks only. The optional CAD environment adds the wall-ray check and section sheet with `cad run src/model.py --bed 220x220x220 --out build`. That command reads `PARAMS` in the Python file and accepts `--set` overrides.
 
-![Exploded view](renders/exploded.png)
+![Exploded view](images/exploded.jpg)
 
 ## 许可 / License
 

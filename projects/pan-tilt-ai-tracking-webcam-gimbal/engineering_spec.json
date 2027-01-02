@@ -1,0 +1,59 @@
+{
+  "slug": "pan-tilt-ai-tracking-webcam-gimbal",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ],
+  "pcb": {
+    "eda_tool": "KiCad 8（电路原理图 / 2D 布局预览）",
+    "fab_ready": false,
+    "summary_zh": "已归档开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false）；3D PCBA 立体渲染将于 Wave 2 补齐，打板前请在 KiCad 中执行原生 ERC/DRC 核验。",
+    "summary_en": "Archived open-source schematic and 2D PCB layout preview (prototype stage, fab_ready: false). 3D PCBA renders are queued for Wave 2; run native KiCad ERC/DRC before fabrication.",
+    "images": [
+      {
+        "url": "docs/images/pcb_bottom.png",
+        "side": "bottom",
+        "title_zh": "PCB 2D 背面图（Pcb Bottom）",
+        "title_en": "PCB 2D Bottom View (Pcb Bottom)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "docs/images/pcb_top.png",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Pcb Top）",
+        "title_en": "PCB 2D Top / Layout Preview (Pcb Top)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/kicad/fab/pcb_bottom.svg",
+        "side": "bottom",
+        "title_zh": "PCB 2D 背面图（Pcb Bottom）",
+        "title_en": "PCB 2D Bottom View (Pcb Bottom)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/kicad/fab/pcb_top.svg",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Pcb Top）",
+        "title_en": "PCB 2D Top / Layout Preview (Pcb Top)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      }
+    ]
+  }
+}

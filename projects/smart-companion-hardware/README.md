@@ -2,6 +2,30 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Creative Guild](https://img.shields.io/badge/Creative%20Guild-guild.vcorp.ai-brightgreen)](https://guild.vcorp.ai)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### PCB 3D / 电路预览
+
+> ✅ **嘉立创 EDA Pro 原生 0-ERC / 0-DRC 可打板工程（`fab_ready: true`）**
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/revD_lceda/PCB1_RevD__3d_top.png" alt="PCB1 四层主板 3D PCBA 正面渲染（Rev D · 96×64mm · 0-DRC）" width="420" /><br/><code>3D 正面</code> <sub>PCB1 四层主板 3D PCBA 正面渲染（Rev D · 96×64mm · 0-DRC）</sub> | <img src="hardware/pcb/revD_lceda/PCB1_RevD__3d_bottom.png" alt="PCB1 四层主板 3D PCBA 背面渲染（Rev D · 底面 5 件 · U6 锁定）" width="420" /><br/><code>3D 背面</code> <sub>PCB1 四层主板 3D PCBA 背面渲染（Rev D · 底面 5 件 · U6 锁定）</sub> |
+| <img src="hardware/pcb/revD_lceda/PCB2_3D_top.png" alt="PCB2 USB-C 子板 3D 正面渲染（Rev D · 4 层）" width="420" /><br/><code>3D 正面</code> <sub>PCB2 USB-C 子板 3D 正面渲染（Rev D · 4 层）</sub> | <img src="hardware/pcb/revD_lceda/PCB2_3D_bottom.png" alt="PCB2 USB-C 子板 3D 背面渲染（Rev D · 4 层）" width="420" /><br/><code>3D 背面</code> <sub>PCB2 USB-C 子板 3D 背面渲染（Rev D · 4 层）</sub> |
+| <img src="hardware/pcb/revD_lceda/PCB3_3D_top.png" alt="PCB3 侧键静音子板 3D 正面渲染（Rev D · 2 层）" width="420" /><br/><code>3D 正面</code> <sub>PCB3 侧键静音子板 3D 正面渲染（Rev D · 2 层）</sub> | <img src="hardware/pcb/revD_lceda/PCB3_3D_bottom.png" alt="PCB3 侧键静音子板 3D 背面渲染（Rev D · 2 层）" width="420" /><br/><code>3D 背面</code> <sub>PCB3 侧键静音子板 3D 背面渲染（Rev D · 2 层）</sub> |
+| <img src="hardware/pcb/revD_lceda/PCB1_top.jpg" alt="PCB1 四层主板正面铜层与丝印（96×64mm · 0-DRC）" width="420" /><br/><code>2D 正面</code> <sub>PCB1 四层主板正面铜层与丝印（96×64mm · 0-DRC）</sub> | <img src="hardware/pcb/revD_lceda/PCB1_bottom.jpg" alt="PCB1 四层主板背面铜层与丝印（底面 5 件 · U6 锁定）" width="420" /><br/><code>2D 背面</code> <sub>PCB1 四层主板背面铜层与丝印（底面 5 件 · U6 锁定）</sub> |
+| <img src="hardware/pcb/revD_lceda/PCB2_top.jpg" alt="PCB2 USB-C 子板正面铜层（18×20mm · 4L · 0-DRC）" width="420" /><br/><code>2D 正面</code> <sub>PCB2 USB-C 子板正面铜层（18×20mm · 4L · 0-DRC）</sub> | <img src="hardware/pcb/revD_lceda/PCB2_bottom.jpg" alt="PCB2 USB-C 子板背面铜层（18×20mm · 4L）" width="420" /><br/><code>2D 背面</code> <sub>PCB2 USB-C 子板背面铜层（18×20mm · 4L）</sub> |
+| <img src="hardware/pcb/revD_lceda/PCB3_top.jpg" alt="PCB3 侧键子板正面铜层（38×76.6mm · 2L · 0-DRC）" width="420" /><br/><code>2D 正面</code> <sub>PCB3 侧键子板正面铜层（38×76.6mm · 2L · 0-DRC）</sub> | <img src="hardware/pcb/revD_lceda/PCB3_bottom.jpg" alt="PCB3 侧键子板背面铜层（KEY_VOL_DN 绕行 Z52 净距 1.146 mm）" width="420" /><br/><code>2D 背面</code> <sub>PCB3 侧键子板背面铜层（KEY_VOL_DN 绕行 Z52 净距 1.146 mm）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：面向儿童与专注力训练的 7 英寸 ESP32-S3 桌面 AI 陪伴终端开源硬件基线（Rev D），含立创料号纠偏后的完整供应链 BOM、三板 PCB 布局审计与软硬接口契约。

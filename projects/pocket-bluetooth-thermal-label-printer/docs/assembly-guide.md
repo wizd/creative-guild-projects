@@ -3,9 +3,17 @@
 口袋蓝牙无线热敏标签打印机 · Pocket Wireless Bluetooth Thermal Label & QR Maker  
 Creative Guild · Batch 3 · #86 · `hybrid` · `pocket-bluetooth-thermal-label-printer` · Rev A · MIT
 
-![LabelSnap BT](thumbnail.png)
+![LabelSnap BT](images/thumb.jpg)
 
 [开仓视图 / Open](renders/open.png) · [外观 / Enclosure](renders/shell.png) · [装配 / Assembly](model.glb) · [机械契约 / Interface](MECHANICAL_INTERFACE.json) · [工程检查 / Inspection](REPORT.md)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![工程质检与多视图总览（Qa Sheet）](images/qa_sheet.jpg)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

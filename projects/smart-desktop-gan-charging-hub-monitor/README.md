@@ -4,6 +4,39 @@
 
 ![DockPower 140: Smart 4-Port Desktop USB-C PD Charging Station & Telemetry Hub](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/pcb-alignment-preview.png" alt="PCB 2D 正面 / 布局图（Pcb Alignment Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Alignment Preview）</sub> | <img src="hardware/pcb/kicad/fab/pcb_alignment_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Alignment Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Alignment Preview）</sub> |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+
+
+### 软件与控制台界面
+
+![软件与控制台界面（Dashboard Desktop 1440x900）](docs/images/dashboard-desktop-1440x900.png)
+
+*软件与控制台界面（Dashboard Desktop 1440x900）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：受桌面多设备快充痛点启发（灵感品类参考亚马逊热销带屏桌面 GaN 多口充电站，全部机械几何、电路原理图与 PCB、ESP32-S3 固件、自托管监控平台及文档均为 100% 独立原创 MIT 开源设计），DockPower 140 将 15° 后仰人体工学双区面板（左 2.0" IPS 实时功率屏 + 右 4 口单列 USB-C 与独立导光柱）、侧边内嵌滚花拨轮、4 路独立同步降压 PD 3.0/PPS 功率动态分配硬件 与 自托管桌面充电监控与电池保护平台 整合为一套可复现的软硬件开源工程。
@@ -74,11 +107,11 @@
 ## 预览图集 / Gallery
 
 ![dashboard-desktop-1440x900.png](docs/images/dashboard-desktop-1440x900.png)
-![dashboard-desktop-1440x900_2.png](docs/images/dashboard-desktop-1440x900_2.png)
+![dashboard-desktop-1440x900.png](docs/images/dashboard-desktop-1440x900.png)
 ![pcb-alignment-preview.png](docs/images/pcb-alignment-preview.png)
-![pcb-alignment-preview_4.png](docs/images/pcb-alignment-preview_4.png)
+![pcb-alignment-preview.png](docs/images/pcb-alignment-preview.png)
 ![sheet.png](docs/images/sheet.png)
-![sheet_6.png](docs/images/sheet_6.png)
+![sheet.png](docs/images/sheet.png)
 
 ## 协议 / License
 

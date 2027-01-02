@@ -1,0 +1,31 @@
+{
+  "slug": "usb-headphone-dac-amp",
+  "software_ui": [
+    {
+      "url": "docs/images/01-eq-studio-desktop.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Eq Studio Desktop）",
+      "title_en": "Software & Console UI (Eq Studio Desktop)"
+    },
+    {
+      "url": "docs/images/02-autoeq-modal.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Autoeq Modal）",
+      "title_en": "Software & Console UI (Autoeq Modal)"
+    },
+    {
+      "url": "docs/images/03-eq-studio-mobile.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Eq Studio Mobile）",
+      "title_en": "Mobile Web UI (Eq Studio Mobile)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ]
+}

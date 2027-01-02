@@ -3,6 +3,15 @@
 > **Project**: Guild 7050 Modular Interlocking Screw Organizer (`modular-screw-organizer`)  
 > **Category**: 3D 打印 / 3D Print · **Difficulty**: ★☆☆☆☆ (1/5) · **Est. Cost**: ¥3 / 盒 (PLA ~72g)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/fit-test_sheet.png" alt="内部机构与装配配合图（Fit Test Sheet）" width="420" /><br/><code>Step 01</code> <sub>内部机构与装配配合图（Fit Test Sheet）</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+| <img src="images/variants_flip_sheet.png" alt="零件排布与下料工艺图（Variants Flip Sheet）" width="420" /><br/><code>Step 03</code> <sub>零件排布与下料工艺图（Variants Flip Sheet）</sub> | <img src="images/variants_none_sheet.png" alt="零件排布与下料工艺图（Variants None Sheet）" width="420" /><br/><code>Step 04</code> <sub>零件排布与下料工艺图（Variants None Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # 创客公会 7050 · 模块化螺丝盒

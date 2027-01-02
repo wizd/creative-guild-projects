@@ -3,7 +3,15 @@
 **Connected Pour-Over Coffee Flow Scale & Brew Journal**  
 Creative Guild · Batch 2 / #63 · `smart-coffee-roast-brew-scale` · `online-service` · Phase 1 · MIT
 
-![BrewFlow on a coffee counter](thumbnail.png)
+![BrewFlow on a coffee counter](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/mould.png" alt="零件排布与下料工艺图（Mould）" width="420" /><br/><code>Step 01</code> <sub>零件排布与下料工艺图（Mould）</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

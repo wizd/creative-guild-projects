@@ -4,6 +4,43 @@
 
 ![PocketBit Retro: Open-Source Vertical Pocket Retro Handheld Console (ESP32-S3)](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/scenes/scene_01_desk_hero.png" alt="桌面创作与暖侧逆光主视觉（数字渲染预览）" width="420" /><br/><code>场景预览</code> <sub>桌面创作与暖侧逆光主视觉（数字渲染预览）</sub> | <img src="docs/scenes/scene_02_handheld_commute.png" alt="咖啡馆休憩随身尺度参考场景（无人物手持）" width="420" /><br/><code>场景预览</code> <sub>咖啡馆休憩随身尺度参考场景（无人物手持）</sub> |
+| <img src="docs/scenes/scene_03_workbench_open_source.png" alt="开源硬件防静电工作台与主板示意并排场景" width="420" /><br/><code>场景预览</code> <sub>开源硬件防静电工作台与主板示意并排场景</sub> | <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/pocketbit_retro__3d_top.png" alt="PCB 3D PCBA 正面渲染（66×98mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（66×98mm · 4层）</sub> | <img src="hardware/pcb/renders_3d/pocketbit_retro__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（66×98mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（66×98mm · 4层）</sub> |
+| <img src="docs/images/pcb_layout_preview.png" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> | <img src="hardware/pcb/production/pcb_layout_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/assembly/assembly_00_exploded_master.png" alt="00 总装爆炸图与 01–12 部件索引（HOLD 设计评审）" width="420" /><br/><code>爆炸图</code> <sub>00 总装爆炸图与 01–12 部件索引（HOLD 设计评审）</sub> | <img src="docs/assembly/assembly_step_01_front_screen_keys.png" alt="01 前壳清洁、2.8&quot; IPS 试放与全套按键定位" width="420" /><br/><code>Step 01</code> <sub>01 前壳清洁、2.8&quot; IPS 试放与全套按键定位</sub> |
+| <img src="docs/assembly/assembly_step_02_pcb_fpc_speaker.png" alt="02 主板六孔预对位、18P ZIF 锁扣与声腔净空（HOLD）" width="420" /><br/><code>Step 02</code> <sub>02 主板六孔预对位、18P ZIF 锁扣与声腔净空（HOLD）</sub> | <img src="docs/assembly/assembly_step_03_battery_harness.png" alt="03 绝缘假芯试装、J_BAT 极性核对与仓口走线（HOLD）" width="420" /><br/><code>Step 03</code> <sub>03 绝缘假芯试装、J_BAT 极性核对与仓口走线（HOLD）</sub> |
+| <img src="docs/assembly/assembly_step_04_rear_shell_shoulders.png" alt="04 肩键背视次序、顶边操作件与六点交叉紧固" width="420" /><br/><code>Step 04</code> <sub>04 肩键背视次序、顶边操作件与六点交叉紧固</sub> | <img src="docs/assembly/assembly_step_05_qc_sheet.png" alt="05 成品三视图（74×108×20 R8）与 H0–H6 产测门禁" width="420" /><br/><code>Step 05</code> <sub>05 成品三视图（74×108×20 R8）与 H0–H6 产测门禁</sub> |
+
+
+### 软件与控制台界面
+
+![2.8&quot; IPS 掌机像素画面预览（LastLight）](hardware/3d-models/src/LastLight.png)
+
+*2.8&quot; IPS 掌机像素画面预览（LastLight）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：灵感来自亚马逊/沃尔玛热销的便携竖版复古掌机品类（如 Anbernic RG35XX、Miyoo Mini Plus）对「单手握持、误触肩键、易拆维修、开箱可玩」的痛点总结。本项目 100% 独立原创并采用 MIT 协议开源，不复刻任何第三方专有外观、商标或商业 ROM，完整打通 3D 机械壳体→ 4 层 ESP32-S3 主板→ 60fps C++ 固件与 CHIP-8/Super-CHIP 虚拟机 → 浏览器 1:1 仿真与 8×8 像素卡带工作室全栈闭环。
@@ -70,11 +107,11 @@
 ## 预览图集 / Gallery
 
 ![hero.jpg](docs/images/hero.jpg)
-![hero_2.jpg](docs/images/hero_2.jpg)
+![hero.jpg](docs/images/hero.jpg)
 ![pcb_layout_preview.png](docs/images/pcb_layout_preview.png)
-![pcb_layout_preview_4.png](docs/images/pcb_layout_preview_4.png)
+![pcb_layout_preview.png](docs/images/pcb_layout_preview.png)
 ![qa_sheet.jpg](docs/images/qa_sheet.jpg)
-![qa_sheet_6.jpg](docs/images/qa_sheet_6.jpg)
+![qa_sheet.jpg](docs/images/qa_sheet.jpg)
 
 ## 协议 / License
 

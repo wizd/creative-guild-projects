@@ -4,6 +4,43 @@
 
 ![AirProbe: Wireless WiFi JTAG/SWD Debugger & Browser Logic Analyzer](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/back.png" alt="背面与接口视图" width="420" /><br/><code>背面</code> <sub>背面与接口视图</sub> | <img src="docs/images/inside.png" alt="内部结构透视与开盖视图" width="420" /><br/><code>内部结构</code> <sub>内部结构透视与开盖视图</sub> |
+| <img src="docs/images/plain.png" alt="3D 模型与成品视图（Plain）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Plain）</sub> | <img src="docs/images/plug.png" alt="3D 模型与成品视图（Plug）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Plug）</sub> |
+| <img src="docs/images/top.png" alt="3D 模型与成品视图（Top）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Top）</sub> |   |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/airprobe__3d_top.png" alt="PCB 3D PCBA 正面渲染（68×35mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（68×35mm · 4层）</sub> | <img src="hardware/pcb/renders_3d/airprobe__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（68×35mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（68×35mm · 4层）</sub> |
+| <img src="docs/images/software-pcb-overview.png" alt="PCB 2D 正面 / 布局图（Software Pcb Overview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Software Pcb Overview）</sub> | <img src="hardware/pcb/fab/pcb_bottom.svg" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> |
+| <img src="hardware/pcb/fab/pcb_top.svg" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> |   |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+
+
+### 软件与控制台界面
+
+![软件界面与硬件总览（Software + PCB Overview）](docs/images/software-pcb-overview.png)
+
+*软件界面与硬件总览（Software + PCB Overview）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：AirProbe 口袋级 WiFi 无线调试器与 8 通道浏览器逻辑分析仪：将无线 JTAG/SWD 调试、双路串口桥与 8 通道高速逻辑采样集成于 76 × 42 × 17 mm 磁吸外壳，零安装浏览器 Canvas 实时解码 SPI/I2C/UART 波形。

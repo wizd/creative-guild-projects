@@ -3,7 +3,16 @@
 **Removable Potted Succulent & Sprout Plush Set**  
 Creative Guild · Batch 2 · #40 · `plush` · `sprout-plant-pal-plush-set` · [MIT](LICENSE)
 
-![入盆造型 · SproutPal seated in its pot](thumbnail.png)
+![入盆造型 · SproutPal seated in its pot](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="images/sewing_steps.png" alt="分步缝制工艺图" width="420" /><br/><code>Step 02</code> <sub>分步缝制工艺图</sub> |
+| <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文 · 从这里开始
 
@@ -35,7 +44,7 @@ The assembled design is **180 mm tall**. The four-panel bulb measures about 112 
 3. Stabilize D with J and H. Sew the outer and inner cups separately. Leave 90 mm in the lining base. Close F and G into separate rings and fold wrong sides together. Stitch 8 mm from the G fold, insert 300 mm of 5 mm elastic, overlap 12 mm, secure and close the casing. Stack shell, cuff, collar and lining with shell and lining right sides facing. Match quarters, sew the rim, turn through the lining and close the gap. Fold the cuff out and ease the collar inward.
 4. Insert the roots first. Lift by the bulb. For lightweight dry storage only. Prototype intended for ages 14+. Make and measure a physical sample before production. The assets do not certify toy safety, elasticity, stability or wash performance.
 
-![脱盆与空杯 · Lifted sprout and empty cup](renders/lift.png)
+![脱盆与空杯 · Lifted sprout and empty cup](images/lift.jpg)
 
 ## 打开工程 · Files and reproduction
 

@@ -4,6 +4,24 @@
 
 ![Pet Christmas Cape (Cat & Small Dog)](docs/images/wearing_M.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/back_M.png" alt="背面与接口视图" width="420" /><br/><code>背面</code> <sub>背面与接口视图</sub> | <img src="docs/images/wearing_M.png" alt="展开与使用形态（Wearing M）" width="420" /><br/><code>使用态</code> <sub>展开与使用形态（Wearing M）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="docs/images/sewing_steps.png" alt="分步缝制工艺图" width="420" /><br/><code>Step 02</code> <sub>分步缝制工艺图</sub> |
+| <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：面向 4–6 kg 成年猫及小型犬的初雪圣诞红白绒小披风（含 S/M 双尺码）：白色软立领、低剖面安全魔术贴、整片 U 形翻滚边与后领绒球，无前肢穿洞无垂绳设计，附全套工业打版纸格。

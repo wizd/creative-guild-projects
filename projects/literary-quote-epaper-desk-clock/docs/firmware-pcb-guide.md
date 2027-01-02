@@ -2,11 +2,28 @@
 
 **Creative Guild · Batch 2 · #56**　|　`literary-quote-epaper-desk-clock`　|　`hybrid`　|　**Phase 1 + Phase 2 · MIT**
 
-![QuoteClock 胡桃木文学名句水墨屏桌面时钟](thumbnail.png)
+![QuoteClock 胡桃木文学名句水墨屏桌面时钟](images/thumb.jpg)
 
 [中文说明](#中文说明) · [English Guide](#english-guide) · [物料清单 BOM](BOM.csv) · [技术规范 SPEC](SPEC.md) · [KiCad 硬件](hardware/kicad/) · [固件源码](firmware/) · [离线名句管线](tools/quote_pipeline/) · [Captive Portal](portal/)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/quoteclock__3d_top.png" alt="PCB 3D PCBA 正面渲染（109×77mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（109×77mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/quoteclock__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（109×77mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（109×77mm · 2层）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+![硬件屏显界面实测（Preview 400x300）](images/preview_400x300.png)
+
+*硬件屏显界面实测（Preview 400x300）*
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

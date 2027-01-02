@@ -1,0 +1,55 @@
+{
+  "slug": "smart-doorbell-enclosure",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/inside.png",
+      "title_zh": "内部结构透视与开盖视图",
+      "title_en": "Interior & Open Housing View",
+      "tag": "内部结构"
+    },
+    {
+      "url": "docs/images/finish.png",
+      "title_zh": "3D 模型与成品视图（Finish）",
+      "title_en": "3D Model & Product View (Finish)",
+      "tag": "3D 渲染"
+    }
+  ],
+  "pcb": {
+    "eda_tool": "KiCad 8（电路原理图 / 2D 布局预览）",
+    "fab_ready": false,
+    "summary_zh": "已归档开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false）；3D PCBA 立体渲染将于 Wave 2 补齐，打板前请在 KiCad 中执行原生 ERC/DRC 核验。",
+    "summary_en": "Archived open-source schematic and 2D PCB layout preview (prototype stage, fab_ready: false). 3D PCBA renders are queued for Wave 2; run native KiCad ERC/DRC before fabrication.",
+    "images": [
+      {
+        "url": "hardware/pcb/docs/schematic-preview.svg",
+        "side": "schematic",
+        "title_zh": "电路原理图（Schematic Preview）",
+        "title_en": "Circuit Schematic (Schematic Preview)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      }
+    ]
+  },
+  "software_ui": [
+    {
+      "url": "software/simulator/assets/porch_visitor.jpg",
+      "viewport": "desktop",
+      "title_zh": "门铃软件模拟器：访客画面（Visitor Feed）",
+      "title_en": "Doorbell Simulator: Visitor Feed"
+    },
+    {
+      "url": "software/simulator/assets/porch_pir.jpg",
+      "viewport": "desktop",
+      "title_zh": "门铃软件模拟器：PIR 移动侦测触发",
+      "title_en": "Doorbell Simulator: PIR Motion Trigger"
+    }
+  ]
+}

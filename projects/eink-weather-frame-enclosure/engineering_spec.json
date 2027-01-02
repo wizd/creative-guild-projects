@@ -1,0 +1,63 @@
+{
+  "slug": "eink-weather-frame-enclosure",
+  "software_ui": [
+    {
+      "url": "docs/images/desktop.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Desktop）",
+      "title_en": "Software & Console UI (Desktop)"
+    },
+    {
+      "url": "docs/images/phase2-01_weather_zh_shanghai.png",
+      "viewport": "hardware",
+      "title_zh": "硬件屏显界面实测（Weather Zh Shanghai）",
+      "title_en": "Hardware Display UI (Weather Zh Shanghai)"
+    },
+    {
+      "url": "docs/images/phase2-02_weather_zh_low_batt.png",
+      "viewport": "hardware",
+      "title_zh": "硬件屏显界面实测（Weather Zh Low Batt）",
+      "title_en": "Hardware Display UI (Weather Zh Low Batt)"
+    },
+    {
+      "url": "docs/images/phase2-03_weather_en_owm.png",
+      "viewport": "hardware",
+      "title_zh": "硬件屏显界面实测（Weather En Owm）",
+      "title_en": "Hardware Display UI (Weather En Owm)"
+    },
+    {
+      "url": "docs/images/raw-panel_renders_sheet.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Raw Panel Renders Sheet）",
+      "title_en": "Software & Console UI (Raw Panel Renders Sheet)"
+    }
+  ],
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/rear.png",
+      "title_zh": "背面与接口视图",
+      "title_en": "Rear & Port View",
+      "tag": "背面"
+    },
+    {
+      "url": "docs/images/layout.png",
+      "title_zh": "3D 模型与成品视图（Layout）",
+      "title_en": "3D Model & Product View (Layout)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/phase2-04_weather_offline_cache.png",
+      "title_zh": "3D 模型与成品视图（Weather Offline Cache）",
+      "title_en": "3D Model & Product View (Weather Offline Cache)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

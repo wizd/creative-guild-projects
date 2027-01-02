@@ -4,6 +4,24 @@
 
 ![Tangerine Cat 8-Bit Pixel Plush Pattern](docs/images/front.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/front.png" alt="正面外观视图" width="420" /><br/><code>正面</code> <sub>正面外观视图</sub> | <img src="docs/images/back.png" alt="背面与接口视图" width="420" /><br/><code>背面</code> <sub>背面与接口视图</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="docs/images/core_pressure.png" alt="多视角与结构工程表（Core Pressure）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Core Pressure）</sub> |
+| <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：约 20 cm 高的 8-bit 方块橘猫工业级毛绒纸格（17 片裁片），提供 DXF-AAMA、HPGL PLT、5 页 1:1 A4 PDF 与分步缝制图解，适合初学者。

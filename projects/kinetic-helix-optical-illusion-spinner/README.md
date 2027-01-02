@@ -4,6 +4,25 @@
 
 ![HelixWave: Kinetic Helix Optical Illusion Desktop Sculpture](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/drive.jpg" alt="局部细节与结构特写（Drive）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Drive）</sub> |
+| <img src="docs/images/ripple.jpg" alt="3D 模型与成品视图（Ripple）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Ripple）</sub> |   |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/contact.jpg" alt="工程质检与多视图总览（Contact）" width="420" /><br/><code>Step 01</code> <sub>工程质检与多视图总览（Contact）</sub> | <img src="docs/images/phase_guide.jpg" alt="装配指引图（Phase Guide）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Phase Guide）</sub> |
+| <img src="docs/images/qa_sheet.jpg" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：HelixWave 桌面手摇螺旋视错觉动能雕塑：下置镂空飞轮通过开式圆带带动上轴偏心销，驱动一组双叶翼片产生金色至青色连续流动的双波浪视觉错觉，配普通 608 轴承实现纯机械顺滑手摇运转，含 30 件 STL 与 3MF。

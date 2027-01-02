@@ -3,9 +3,17 @@
 **Magnetic Modular Desk Rail & Accessory Dock**  
 Creative Guild · Batch 2 · #33 · `magnetic-grid-desk-dock` · `3d-print` · [MIT](LICENSE)
 
-![GridDock assembled · 五工位装配图](thumbnail.png)
+![GridDock assembled · 五工位装配图](images/thumb.jpg)
 
 [中文工程报告](REPORT.md) · [English guide](#english-guide) · [3D preview](assembly.glb) · [Four plates](parts.3mf) · [Fit test](test/test.3mf) · [Bill of materials](BOM.csv)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 从短轨开始
 

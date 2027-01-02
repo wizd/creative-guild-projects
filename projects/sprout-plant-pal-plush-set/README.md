@@ -4,6 +4,24 @@
 
 ![SproutPal: Removable Potted Succulent & Sprout Plush Set](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 模型与成品视图（Lift）](docs/images/lift.jpg)
+
+*3D 模型与成品视图（Lift）*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="docs/images/sewing_steps.png" alt="分步缝制工艺图" width="420" /><br/><code>Step 02</code> <sub>分步缝制工艺图</sub> |
+| <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：可脱盆微笑多肉盆栽毛绒玩偶套装：嫩绿球茎小芽配奶油色短根脚与双层抽线卷叶，可从灯芯绒翻边花盆中自由拔出，空盆亦可作桌面小物收纳，提供 1:1 A4 PDF、DXF-AAMA、PLT 工业纸格与 3D 预览。

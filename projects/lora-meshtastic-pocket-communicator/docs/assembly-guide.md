@@ -3,7 +3,15 @@
 **离网 LoRa 口袋加密对讲机 / Off-Grid LoRa Mesh Pocket Communicator**  
 Creative Guild · Batch 2 · #55 · `hybrid` · `lora-meshtastic-pocket-communicator` · MIT
 
-![MeshDeck 机械设计效果图 / Mechanical concept render](thumbnail.png)
+![MeshDeck 机械设计效果图 / Mechanical concept render](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文 · 第一阶段机械设计
 

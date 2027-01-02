@@ -1,0 +1,37 @@
+{
+  "slug": "universal-battery-capacity-tester",
+  "software_ui": [
+    {
+      "url": "docs/images/desktop-dark.png",
+      "viewport": "desktop",
+      "title_zh": "桌面端深色界面（Desktop Dark）",
+      "title_en": "Desktop Dark Console (Desktop Dark)"
+    },
+    {
+      "url": "docs/images/desktop-light-en.png",
+      "viewport": "desktop",
+      "title_zh": "桌面端浅色界面（Desktop Light En）",
+      "title_en": "Desktop Light Console (Desktop Light En)"
+    },
+    {
+      "url": "docs/images/mobile-dark.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Mobile Dark）",
+      "title_en": "Mobile Web UI (Mobile Dark)"
+    },
+    {
+      "url": "docs/images/print-labels-modal.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Print Labels Modal）",
+      "title_en": "Software & Console UI (Print Labels Modal)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ]
+}

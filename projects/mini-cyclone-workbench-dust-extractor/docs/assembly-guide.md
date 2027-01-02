@@ -3,9 +3,17 @@
 **Desktop Mini Cyclone Dust & Solder Fume Extractor**  
 Creative Guild · Batch 2 · #35 · `mini-cyclone-workbench-dust-extractor` · `3d-print` · MIT
 
-![CycloneBench assembled](thumbnail.png)
+![CycloneBench assembled](images/thumb.jpg)
 
 [中文工程报告](REPORT.md) · [BOM](BOM.csv) · [STEP](assembly.step) · [GLB](assembly.glb) · [A1 打印分盘 / Print beds](plates/) · [License](LICENSE)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/section.jpg" alt="内部机构与装配配合图（Section）" width="420" /><br/><code>Step 01</code> <sub>内部机构与装配配合图（Section）</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 
@@ -28,7 +36,7 @@ Creative Guild · Batch 2 · #35 · `mini-cyclone-workbench-dust-extractor` · `
 3. 托盘前端粘面板和拉手，按剖面裁装密封条。滤芯层叠后装入并锁两侧手拧螺钉。风扇朝上排气，加护栅。控制盒内只接低压电，按模块说明接保险、电源、风扇和 PWM，穿线固定后封盒。
 4. 先在台面上压装各球节，末端接喇叭嘴，七个球窝各用一条收紧带调节阻尼。把根部插管胶合到切向口。装杯、确认无松件，先用冷态气流测试。只有验证风量、源头捕集和出口安全后才能判断适用工况。断电待叶轮停稳再取杯、换滤或拆护栅。
 
-![双层滤盒和风机维护 / Filter and fan service](renders/service.png)
+![双层滤盒和风机维护 / Filter and fan service](images/service.jpg)
 
 ## English
 
@@ -51,7 +59,7 @@ CycloneBench is an original open hardware prototype inspired by the compact benc
 3. Bond the fascia to the drawer bridge and the pull to the fascia. Fit a low-friction tray seal, a perimeter gasket below the HEPA frame, a front door seal and a cup seal. Load HEPA first, then carbon. Seat the drawer with both thumbscrews. Fit the exhaust fan and guard with four M4 × 35 screws. Connect the fused DC input and compatible four-wire controller using the actual manufacturers’ pinouts. Keep mains voltage outside the product.
 4. Support the sockets while snapping the arm together on the bench. Adjust one band around each of seven sockets, fit the bell, then bond the inlet spigot into the barrel. Fit the cup. Check tip drift, stability, inlet flow and leaks with clean air before any application. Isolate power and wait for the rotor to stop before cleaning or replacing either filter. Allow 160 mm in front to remove the tray. The custom cup thread is not a standard jar finish.
 
-![Stepped section through arm and separator](renders/section.png)
+![Stepped section through arm and separator](images/section.jpg)
 
 ## 参数化复现 / Rebuild from source
 

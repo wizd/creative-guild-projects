@@ -4,6 +4,23 @@
 
 ![CableBuddy Roll: Padded Plush Tech Travel Cable, GaN Charger & Earbuds Organizer Roll](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：灵感来自沃尔玛、亚马逊旅行电子收纳品类常见的三个问题。长线散开后缠住插头，硬充电器挤到小配件，开包时小件容易滑走。这个设计用独立环收线、两个有深度的软袋分开硬物，再用细弹网和翻檐收住小件。外层五道起伏绗线与檐内云朵线绣呼应。 A4 实际大小打印，关闭适配。每页量取 100 mm 标尺，按 A1–A4 在上、B1–B4 在下拼接。黑色实轮廓已含对应缝份，严禁统一再加。带料按工艺图和报告定长。
@@ -54,9 +71,9 @@
 ## 预览图集 / Gallery
 
 ![assembly_guide.png](docs/images/assembly_guide.png)
-![assembly_guide_2.png](docs/images/assembly_guide_2.png)
+![assembly_guide.png](docs/images/assembly_guide.png)
 ![qa_sheet.png](docs/images/qa_sheet.png)
-![qa_sheet_4.png](docs/images/qa_sheet_4.png)
+![qa_sheet.png](docs/images/qa_sheet.png)
 
 ## 协议 / License
 

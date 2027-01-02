@@ -9,6 +9,16 @@
 
 ---
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="assembly/assembly_00_exploded_master.png" alt="00 总装爆炸图、01–07 零件与 R1 放大（Gerber/结构 HOLD）" width="420" /><br/><code>爆炸图</code> <sub>00 总装爆炸图、01–07 零件与 R1 放大（Gerber/结构 HOLD）</sub> | <img src="assembly/assembly_step_01_pcb_ports.png" alt="01 主板、J1/J2 槽口与 37.0×21.6 孔位干配（背面 J3 复核）" width="420" /><br/><code>Step 01</code> <sub>01 主板、J1/J2 槽口与 37.0×21.6 孔位干配（背面 J3 复核）</sub> |
+| <img src="assembly/assembly_step_02_oled_buttons.png" alt="02 1.14&quot; IPS 屏 J4 8P FPC 与 SW1 侧向三向键" width="420" /><br/><code>Step 02</code> <sub>02 1.14&quot; IPS 屏 J4 8P FPC 与 SW1 侧向三向键</sub> | <img src="assembly/assembly_step_03_cover_screws.png" alt="03 视窗干合与紧固结构停检（M2×6 叠层 HOLD）" width="420" /><br/><code>Step 03</code> <sub>03 视窗干合与紧固结构停检（M2×6 叠层 HOLD）</sub> |
+| <img src="assembly/assembly_step_04_qc_sheet.png" alt="04 三向正交尺寸（62×32×12.6 / 总长 69 mm）与首件质检卡" width="420" /><br/><code>Step 04</code> <sub>04 三向正交尺寸（62×32×12.6 / 总长 69 mm）与首件质检卡</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 1. 设计灵感与原创声明 / Design Inspiration & Originality
 
 - **中文说明**：本项目为 **创客公会（Creative Guild · https://guild.vcorp.ai）Batch 3 #66** 开源样例工程（`slug: usbc-pd-power-meter-tester`，分类：`electronics`）。品类方向受亚马逊热销 USB-C 快充功率测试仪与高功率多口 GaN 快充生态（如 Anker Prime 快充配件与在线 USB-C 功率/线缆检测仪用户痛点）启发，面向电子极客、硬件开发者与维修工程师，解决「虚标 100W/240W 线缆难以分辨、PD 3.1 EPR 28V 握手黑盒、充电头纹波与线损压降不可视」三大痛点。**本项目 100% 为独立原创 MIT 开源设计**——全部原理图、4 层 PCB 布局、3D 透明窗外壳几何、ESP-IDF 固件与 WebSerial 波形分析台均从零原创编写，不包含任何第三方商标、Logo 或受版权保护的专有外观。

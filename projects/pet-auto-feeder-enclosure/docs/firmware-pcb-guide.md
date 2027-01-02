@@ -1,5 +1,15 @@
 # 小爪 · 创客公会项目 #26 宠物自动喂食器（ESP32 固件 + KiCad 原理图 + BOM）交付报告
 
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+![电路原理图（Guild Feeder Schematic）](../hardware/pcb/kicad/guild_feeder_schematic.svg)
+
+*电路原理图（Guild Feeder Schematic）*
+<!-- PCB_UI_VISUALS_END -->
+
 ## 1. 结论与交付物清单
 
 已完成创客公会项目 #26「小爪 · 500 mL 干粮宠物自动喂食器」的 **ESP-IDF 5.x C 固件完整源码仓库、嵌入式 Web 控制面板、KiCad 8 独立原理图、完整电子与结构 BOM / 接线指南，以及 Node.js 22 / TypeScript 本地硬件仿真与自动化验收套件**。全部硬件尺寸、电气边界与运动行程均与上游机械壳体交付（`20261231-bc1aaf00`）1:1 对齐。

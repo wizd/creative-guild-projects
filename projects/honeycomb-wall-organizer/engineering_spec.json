@@ -1,0 +1,31 @@
+{
+  "slug": "honeycomb-wall-organizer",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/fit.png",
+      "title_zh": "3D 模型与成品视图（Fit）",
+      "title_en": "3D Model & Product View (Fit)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/hive60.png",
+      "title_zh": "3D 模型与成品视图（Hive60）",
+      "title_en": "3D Model & Product View (Hive60)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/single.png",
+      "title_zh": "3D 模型与成品视图（Single）",
+      "title_en": "3D Model & Product View (Single)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

@@ -3,9 +3,20 @@
 **VoiceCanvas: Voice-to-Art 6-Color E-Paper Smart Wall Canvas**  
 Creative Guild · Batch 2 · #61 · `ai-voice-canvas-epaper-frame` · `online-service` · MIT License
 
-![VoiceCanvas 画廊渲染主图](thumbnail.png)
+![VoiceCanvas 画廊渲染主图](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/voicecanvas_main__3d_top.png" alt="PCB 3D PCBA 正面渲染（voicecanvas_main · 85×60mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（voicecanvas_main · 85×60mm · 4层）</sub> | <img src="../hardware/pcb/renders_3d/voicecanvas_main__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（voicecanvas_main · 85×60mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（voicecanvas_main · 85×60mm · 4层）</sub> |
+| <img src="../hardware/pcb/renders_3d/voicecanvas_mic_subboard__3d_top.png" alt="PCB 3D PCBA 正面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/voicecanvas_mic_subboard__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

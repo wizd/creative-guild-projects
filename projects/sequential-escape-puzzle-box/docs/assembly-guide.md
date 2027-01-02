@@ -2,7 +2,17 @@
 
 **Creative Guild · Batch 2 · #48**　 `sequential-escape-puzzle-box`　 `mechanical`　 [MIT](LICENSE)
 
-![ArcanaBox · closed](thumbnail.png)
+![ArcanaBox · closed](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly-1.png" alt="装配指引图（Assembly 1）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly 1）</sub> | <img src="images/assembly-2.png" alt="装配指引图（Assembly 2）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Assembly 2）</sub> |
+| <img src="images/section-1.png" alt="内部机构与装配配合图（Section 1）" width="420" /><br/><code>Step 03</code> <sub>内部机构与装配配合图（Section 1）</sub> | <img src="images/section-2.png" alt="内部机构与装配配合图（Section 2）" width="420" /><br/><code>Step 04</code> <sub>内部机构与装配配合图（Section 2）</sub> |
+| <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 05</code> <sub>多视角与结构工程表（Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

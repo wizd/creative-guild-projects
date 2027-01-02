@@ -5,9 +5,17 @@
 
 Creative Guild · Batch 3 · #89 · `matter-wifi-energy-monitoring-plug` · `online-service` · [MIT License](LICENSE)
 
-![SmartPlug Meter 04](thumbnail.png)
+![SmartPlug Meter 04](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/dashboard-desktop-dark.png" alt="桌面端深色界面（Dashboard Desktop Dark）" width="420" /><br/><code>Desktop</code> <sub>桌面端深色界面（Dashboard Desktop Dark）</sub> | <img src="images/dashboard-desktop-light.png" alt="桌面端浅色界面（Dashboard Desktop Light）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Dashboard Desktop Light）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

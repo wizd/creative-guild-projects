@@ -5,9 +5,26 @@
 
 Creative Guild · Batch 3 · Project #87 · Category: `hybrid` · Slug: `studio-usb-condenser-mic-shockmount` · **R2.0 (整机结构与电子硬件 Complete)** · **MIT License**
 
-![QuadMic USB](thumbnail.png)
+![QuadMic USB](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/fabrication/pcb_bottom_preview.svg" alt="PCB 2D 背面图（Pcb Bottom Preview）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom Preview）</sub> | <img src="../hardware/pcb/fabrication/pcb_top_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Top Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top Preview）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/mixer_desktop_live.png" alt="软件与控制台界面（Mixer Desktop Live）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Mixer Desktop Live）</sub> | <img src="images/mixer_desktop_muted.png" alt="软件与控制台界面（Mixer Desktop Muted）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Mixer Desktop Muted）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

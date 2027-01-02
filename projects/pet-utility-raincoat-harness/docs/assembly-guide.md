@@ -3,7 +3,17 @@
 **Technical Waterproof Pet Raincoat & Harness Vest · S / M**  
 Creative Guild · Batch 2 · #42 · `pet-utility-raincoat-harness` · `plush` · MIT
 
-![RainPaws M，透明软檐与双侧快拆腰带](thumbnail.png)
+![RainPaws M，透明软檐与双侧快拆腰带](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="images/assembly_S.png" alt="装配指引图（Assembly S）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Assembly S）</sub> |
+| <img src="images/placement_M.png" alt="零件排布与下料工艺图（Placement M）" width="420" /><br/><code>Step 03</code> <sub>零件排布与下料工艺图（Placement M）</sub> | <img src="images/placement_S.png" alt="零件排布与下料工艺图（Placement S）" width="420" /><br/><code>Step 04</code> <sub>零件排布与下料工艺图（Placement S）</sub> |
+| <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 05</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

@@ -4,6 +4,25 @@
 
 ![GridDock: Magnetic Modular Desk Rail & Accessory Dock](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.png" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/detail.png" alt="局部细节与结构特写（Detail）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Detail）</sub> |
+| <img src="docs/images/rail.png" alt="3D 模型与成品视图（Rail）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Rail）</sub> | <img src="docs/images/travel.png" alt="3D 模型与成品视图（Travel）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Travel）</sub> |
+| <img src="docs/images/underside.png" alt="3D 模型与成品视图（Underside）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Underside）</sub> |   |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：模块化磁吸桌面导轨与配件坞站系统：5 条燕尾滑轨支持常用模块前拉 15 mm 与垂直秒换，兼容手机无线充支架、手表充电座、笔筒与卡槽模块，含 19 mm 短轨公差试件与四盘 3MF 打印配置。

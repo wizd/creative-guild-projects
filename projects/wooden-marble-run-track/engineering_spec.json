@@ -1,0 +1,79 @@
+{
+  "slug": "wooden-marble-run-track",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/assembly_guide-preview.png",
+      "title_zh": "装配指引图（Assembly Guide Preview）",
+      "title_en": "Assembly Guide (Assembly Guide Preview)"
+    },
+    {
+      "step": 2,
+      "url": "docs/images/assembly_layout.png",
+      "title_zh": "装配指引图（Assembly Layout）",
+      "title_en": "Assembly Guide (Assembly Layout)"
+    },
+    {
+      "step": 3,
+      "url": "docs/images/laser_cut_key_A.png",
+      "title_zh": "零件排布与下料工艺图（Laser Cut Key A）",
+      "title_en": "Parts Layout & Pattern Sheet (Laser Cut Key A)"
+    },
+    {
+      "step": 4,
+      "url": "docs/images/laser_cut_key_B.png",
+      "title_zh": "零件排布与下料工艺图（Laser Cut Key B）",
+      "title_en": "Parts Layout & Pattern Sheet (Laser Cut Key B)"
+    },
+    {
+      "step": 5,
+      "url": "docs/images/plan.png",
+      "title_zh": "内部机构与装配配合图（Plan）",
+      "title_en": "Mechanism & Fit Study (Plan)"
+    },
+    {
+      "step": 6,
+      "url": "docs/images/print_types.png",
+      "title_zh": "零件排布与下料工艺图（Print Types）",
+      "title_en": "Parts Layout & Pattern Sheet (Print Types)"
+    },
+    {
+      "step": 7,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/front.png",
+      "title_zh": "正面外观视图",
+      "title_en": "Front View",
+      "tag": "正面"
+    },
+    {
+      "url": "docs/images/overview.png",
+      "title_zh": "3D 模型与成品视图（Overview）",
+      "title_en": "3D Model & Product View (Overview)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/rear.png",
+      "title_zh": "背面与接口视图",
+      "title_en": "Rear & Port View",
+      "tag": "背面"
+    },
+    {
+      "url": "docs/images/finish.png",
+      "title_zh": "3D 模型与成品视图（Finish）",
+      "title_en": "3D Model & Product View (Finish)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/joint.png",
+      "title_zh": "3D 模型与成品视图（Joint）",
+      "title_en": "3D Model & Product View (Joint)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

@@ -4,6 +4,26 @@
 
 ![MemoFrame WiFi: Zero-Subscription Self-Hosted Family Wi-Fi Digital Photo Frame](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![整机外观主视觉渲染](docs/images/hero.jpg)
+
+*整机外观主视觉渲染*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/07-pcb-top.png" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> | <img src="docs/images/08-pcb-bottom.png" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> |
+| <img src="hardware/pcb/renders/pcb-bottom.svg" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> | <img src="hardware/pcb/renders/pcb-top.svg" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：本项目灵感源自 Amazon 与 Walmart 电子礼品类常年热销的 Wi-Fi 电子相框品类（如 Skylight Frame / Nixplay 等产品方向），针对家庭用户最关心的四大痛点提供 100% 独立原创、MIT 开源、零月费订阅、数据全归自己掌控 的完整软硬件方案： 拒绝永久月费：彻底脱离云厂商按年收费的订阅墙，家庭照片全部存在自家局域网 / NAS / 树莓派 SQLite 与本地目录中。
@@ -60,11 +80,11 @@
 ## 预览图集 / Gallery
 
 ![07-pcb-top.png](docs/images/07-pcb-top.png)
-![07-pcb-top_2.png](docs/images/07-pcb-top_2.png)
+![07-pcb-top.png](docs/images/07-pcb-top.png)
 ![08-pcb-bottom.png](docs/images/08-pcb-bottom.png)
-![08-pcb-bottom_4.png](docs/images/08-pcb-bottom_4.png)
+![08-pcb-bottom.png](docs/images/08-pcb-bottom.png)
 ![hero.jpg](docs/images/hero.jpg)
-![hero_6.jpg](docs/images/hero_6.jpg)
+![hero.jpg](docs/images/hero.jpg)
 
 ## 协议 / License
 

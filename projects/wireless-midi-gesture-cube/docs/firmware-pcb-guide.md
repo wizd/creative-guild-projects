@@ -3,9 +3,19 @@
 **PipoCube: Wireless IMU Gesture & Motion MIDI/OSC Controller**  
 Creative Guild（创客公会）· Batch 2 · #59 · `wireless-midi-gesture-cube` · `hybrid` · **MIT Open-Source**
 
-![PipoCube Product Render](thumbnail.png)
+![PipoCube Product Render](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/pipocube__3d_top.png" alt="PCB 3D PCBA 正面渲染（42×42mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（42×42mm · 4层）</sub> | <img src="../hardware/pcb/renders_3d/pipocube__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（42×42mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（42×42mm · 4层）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

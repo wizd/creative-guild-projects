@@ -4,6 +4,24 @@
 
 ![CellCheck Pro: 4-Channel Smart AA/AAA/18650 Battery Capacity & IR Analyzer](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/desktop-dark.png" alt="桌面端深色界面（Desktop Dark）" width="420" /><br/><code>Desktop</code> <sub>桌面端深色界面（Desktop Dark）</sub> | <img src="docs/images/desktop-light-en.png" alt="桌面端浅色界面（Desktop Light En）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Desktop Light En）</sub> |
+| <img src="docs/images/mobile-dark.png" alt="移动端界面预览（Mobile Dark）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Mobile Dark）</sub> | <img src="docs/images/print-labels-modal.png" alt="软件与控制台界面（Print Labels Modal）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Print Labels Modal）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：灵感源自亚马逊与沃尔玛常年热销的万能数字 LCD 电池测试仪与 18650 容量分析仪品类痛点：市面廉价测试仪往往只能测开路电压（虚电严重，无法识别内阻老化），而多通道专业容量仪又缺乏 PC 曲线对比与批量分级标签打印能力。 CellCheck Pro 是一套 100% 独立原创、MIT 开源 的桌面级 4 通道全化学类型电池体检仪，将低成本开源硬件（单台 DIY 物料成本约 ¥90）、高精度 16-bit 采样、两步脉冲直流内阻（DC-IR）算法、恒流电子负载、3D 打印 15° 倾斜测试底座与零安装浏览器 WebSerial 分析面板整合为完整方案。
@@ -59,9 +77,9 @@
 ## 预览图集 / Gallery
 
 ![desktop-dark.png](docs/images/desktop-dark.png)
-![desktop-dark_2.png](docs/images/desktop-dark_2.png)
+![desktop-dark.png](docs/images/desktop-dark.png)
 ![desktop-light-en.png](docs/images/desktop-light-en.png)
-![desktop-light-en_4.png](docs/images/desktop-light-en_4.png)
+![desktop-light-en.png](docs/images/desktop-light-en.png)
 ![mobile-dark.png](docs/images/mobile-dark.png)
 ![print-labels-modal.png](docs/images/print-labels-modal.png)
 

@@ -1,0 +1,19 @@
+{
+  "slug": "family-task-board",
+  "software_ui": [
+    {
+      "url": "docs/images/device-tasks.png",
+      "viewport": "hardware",
+      "title_zh": "硬件屏显界面实测（Device Tasks）",
+      "title_en": "Hardware Display UI (Device Tasks)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ]
+}

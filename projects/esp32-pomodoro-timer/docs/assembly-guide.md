@@ -3,6 +3,15 @@
 > **Project**: ESP32-C3 Desktop Pomodoro Timer (Firmware + KiCad PCB) (`esp32-pomodoro-timer`)  
 > **Category**: 电子硬件 / Electronics · **Difficulty**: ★★★☆☆ (3/5) · **Est. Cost**: ¥45 (元器件 LCSC 估算)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly.png" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> | <img src="images/wiring.png" alt="电气接线与布线图" width="420" /><br/><code>Step 02</code> <sub>电气接线与布线图</sub> |
+| <img src="images/wiring.svg" alt="电气接线与布线图" width="420" /><br/><code>Step 03</code> <sub>电气接线与布线图</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # ESP32-C3 桌面番茄钟

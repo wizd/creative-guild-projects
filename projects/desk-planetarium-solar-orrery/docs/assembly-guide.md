@@ -4,9 +4,19 @@
 
 Creative Guild · Batch 2 · #47 · `desk-planetarium-solar-orrery` · `mechanical`
 
-![HelioOrrery](thumbnail.png)
+![HelioOrrery](images/thumb.jpg)
 
 [六秒展示 / Film](final.mp4) · [动态模型 / Animated GLB](model.glb) · [装配索引 / Assembly key](assembly.png) · [公差块 / Fit coupon](fit_test.stl) · [物料 / BOM](BOM.csv) · [检查报告 / Verification](REPORT.md)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/assembly.jpg" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> |
+| <img src="images/contact.jpg" alt="工程质检与多视图总览（Contact）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Contact）</sub> | <img src="images/earth_gores.png" alt="零件排布与下料工艺图（Earth Gores）" width="420" /><br/><code>Step 03</code> <sub>零件排布与下料工艺图（Earth Gores）</sub> |
+| <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 04</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

@@ -4,6 +4,23 @@
 
 ![AeroCool Stand: Foldable 6-Angle Laptop Riser with Dual 80mm Fan Plenum](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/folded.png" alt="折叠收纳形态" width="420" /><br/><code>收纳态</code> <sub>折叠收纳形态</sub> | <img src="docs/images/cassette.png" alt="3D 模型与成品视图（Cassette）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Cassette）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/sheet-folded.png" alt="多视角与结构工程表（Sheet Folded）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet Folded）</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：灵感来自热销电脑配件常见的三个问题——支架挡进气、清灰要拆螺丝、出门随身带太厚。本项目独立设计双臂一体框、外置锯齿座和可从上方取出的风盒。移除风盒后仍可使用两条承力臂。横向伸出的手机翼带落桌脚和折叠磁吸背板。 架体 在主臂底槽胶入两根 3 × 12 × 135 mm 铝条。M5 前轴从内向外穿过挡爪、摩擦垫、主臂、摩擦垫、齿座，拧上防松螺母。后轴贯穿主臂、13 mm 隔套和撑杆。Ø3 钢销从撑杆内侧伸出 10 mm。粘好脚垫和防滑贴，检查挡爪锁紧后不转动。
@@ -66,9 +83,9 @@
 ## 预览图集 / Gallery
 
 ![sheet-folded.png](docs/images/sheet-folded.png)
-![sheet-folded_2.png](docs/images/sheet-folded_2.png)
+![sheet-folded.png](docs/images/sheet-folded.png)
 ![sheet.png](docs/images/sheet.png)
-![sheet_4.png](docs/images/sheet_4.png)
+![sheet.png](docs/images/sheet.png)
 ![cassette.png](docs/images/cassette.png)
 ![folded.png](docs/images/folded.png)
 

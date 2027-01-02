@@ -3,9 +3,17 @@
 **Contactless mmWave Sleep & Circadian Bedside Lamp**  
 Creative Guild · Batch 2 · #58 · `contactless-mmwave-sleep-lamp` · `hybrid` · Phase 1 · Rev A · MIT
 
-![晚安光效果图 / Amber dusk](thumbnail.png)
+![晚安光效果图 / Amber dusk](images/thumb.jpg)
 
 [清晨效果 / First light](renders/sunrise.png) · [内部装配 / Assembly](renders/assembly.png) · [六视图 / Six views](renders/qa_sheet.png) · [机械接口 / Interfaces](MECHANICAL_INTERFACE.json) · [物料 / BOM](BOM.csv) · [自检 / QA](REPORT.md)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly.png" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> | <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

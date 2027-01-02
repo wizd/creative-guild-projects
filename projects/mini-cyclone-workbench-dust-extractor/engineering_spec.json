@@ -1,0 +1,31 @@
+{
+  "slug": "mini-cyclone-workbench-dust-extractor",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/section.jpg",
+      "title_zh": "内部机构与装配配合图（Section）",
+      "title_en": "Mechanism & Fit Study (Section)"
+    },
+    {
+      "step": 2,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/hero.jpg",
+      "title_zh": "整机外观主视觉渲染",
+      "title_en": "Hero 3D Product Render",
+      "tag": "主视图"
+    },
+    {
+      "url": "docs/images/service.jpg",
+      "title_zh": "局部细节与结构特写（Service）",
+      "title_en": "Detail & Close-Up (Service)",
+      "tag": "细节特写"
+    }
+  ]
+}

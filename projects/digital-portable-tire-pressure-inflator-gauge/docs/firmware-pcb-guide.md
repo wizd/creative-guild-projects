@@ -3,9 +3,26 @@
 **Creative Guild · Batch 3 · #88 · `hybrid` · 整机结构与电子硬件 Full Stack · MIT License**  
 Project Slug: `digital-portable-tire-pressure-inflator-gauge`
 
-![AirGauge Tire Hero Render](thumbnail.png)
+![AirGauge Tire Hero Render](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="images/pcb-layout-preview.png" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> | <img src="../hardware/pcb/airgauge_pcb/pcb_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Preview）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/airgauge-app-desktop-dark.png" alt="桌面端深色界面（Airgauge App Desktop Dark）" width="420" /><br/><code>Desktop</code> <sub>桌面端深色界面（Airgauge App Desktop Dark）</sub> | <img src="images/airgauge-app-desktop-light.png" alt="桌面端浅色界面（Airgauge App Desktop Light）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Airgauge App Desktop Light）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

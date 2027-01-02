@@ -3,9 +3,17 @@
 **Creative Guild · Batch 3 · #108**  
 `counterbalanced-tablet-portable-monitor-stand` · `mechanical` · MIT
 
-![VesaTilt Arm with 75 mm plate](thumbnail.png)
+![VesaTilt Arm with 75 mm plate](images/thumb.jpg)
 
 [两页装配图](assembly.pdf) · [平板夹装机图](renders/clamp.png) · [棘轮齿面](renders/ratchet.png) · [BOM](BOM.csv) · [工程报告](REPORT.md) · [English](#english)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![工程质检与多视图总览（Qa Sheet）](images/qa_sheet.jpg)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

@@ -1,0 +1,55 @@
+{
+  "slug": "wifi-pixel-clock-enclosure",
+  "software_ui": [
+    {
+      "url": "docs/images/desktop.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Desktop）",
+      "title_en": "Software & Console UI (Desktop)"
+    }
+  ],
+  "assembly_gallery": [
+    {
+      "step": 0,
+      "url": "docs/images/exploded.png",
+      "title_zh": "总装爆炸结构图",
+      "title_en": "Exploded Assembly View"
+    },
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/rear_shell.png",
+      "title_zh": "背面与接口视图",
+      "title_en": "Rear & Port View",
+      "tag": "背面"
+    },
+    {
+      "url": "docs/images/diffuser_frame.png",
+      "title_zh": "3D 模型与成品视图（Diffuser Frame）",
+      "title_en": "3D Model & Product View (Diffuser Frame)",
+      "tag": "3D 渲染"
+    }
+  ],
+  "pcb": {
+    "eda_tool": "KiCad 8（电路原理图 / 2D 布局预览）",
+    "fab_ready": false,
+    "summary_zh": "已归档开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false）；3D PCBA 立体渲染将于 Wave 2 补齐，打板前请在 KiCad 中执行原生 ERC/DRC 核验。",
+    "summary_en": "Archived open-source schematic and 2D PCB layout preview (prototype stage, fab_ready: false). 3D PCBA renders are queued for Wave 2; run native KiCad ERC/DRC before fabrication.",
+    "images": [
+      {
+        "url": "hardware/pcb/kicad/schematic_preview.svg",
+        "side": "schematic",
+        "title_zh": "电路原理图（Schematic Preview）",
+        "title_en": "Circuit Schematic (Schematic Preview)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      }
+    ]
+  }
+}

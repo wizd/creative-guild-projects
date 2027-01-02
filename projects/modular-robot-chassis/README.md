@@ -4,6 +4,42 @@
 
 ![R150 Modular Dual-Layer Robot Chassis & Controller](docs/images/R150.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/phase2-schematic_overview.png" alt="3D 模型与成品视图（Schematic Overview）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Schematic Overview）</sub> | <img src="docs/images/interior.png" alt="内部结构透视与开盖视图" width="420" /><br/><code>内部结构</code> <sub>内部结构透视与开盖视图</sub> |
+| <img src="docs/images/R150.png" alt="3D 模型与成品视图（R150）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（R150）</sub> | <img src="docs/images/underbody.png" alt="3D 模型与成品视图（Underbody）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Underbody）</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/r150_motor_board__3d_top.png" alt="PCB 3D PCBA 正面渲染（88×68mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（88×68mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/r150_motor_board__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（88×68mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（88×68mm · 2层）</sub> |
+| <img src="docs/images/phase2-pcb_layout.png" alt="PCB 2D 正面 / 布局图（Pcb Layout）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout）</sub> | <img src="hardware/pcb/fab/preview/pcb_layout.svg" alt="PCB 2D 正面 / 布局图（Pcb Layout）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout）</sub> |
+| <img src="hardware/pcb/fab/preview/r150_fit_overlay.svg" alt="PCB 2D 正面 / 布局图（R150 Fit Overlay）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（R150 Fit Overlay）</sub> | <img src="hardware/pcb/fab/preview/schematic_overview.svg" alt="电路原理图（Schematic Overview）" width="420" /><br/><code>原理图</code> <sub>电路原理图（Schematic Overview）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/phase2-r150_fit_overlay.png" alt="内部机构与装配配合图（R150 Fit Overlay）" width="420" /><br/><code>Step 01</code> <sub>内部机构与装配配合图（R150 Fit Overlay）</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+
+
+### 软件与控制台界面
+
+![软件与控制台界面（Web Panel Desktop）](docs/images/phase2-web_panel_desktop.png)
+
+*软件与控制台界面（Web Panel Desktop）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：R150 模块化双层差速机器人完整开发平台：Ø150 mm M3 孔阵双层 3D 打印底盘 + 88×68 mm KiCad 8 双层电机驱动与传感器扩展板（双路编码器 PID、超声波避障、红外巡线、18650 供电）+ ESP-IDF 5.x Web 遥控固件。

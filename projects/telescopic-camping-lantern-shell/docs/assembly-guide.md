@@ -3,7 +3,15 @@
 **CampMast · Telescopic Outdoor Camping Lantern & Tripod Kit**  
 Creative Guild · Batch 2 · #37 · `telescopic-camping-lantern-shell` · `3d-print` · MIT
 
-![CampMast in travel, raised and ambient poses](thumbnail.png)
+![CampMast in travel, raised and ambient poses](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 
@@ -25,7 +33,7 @@ CampMast 把三条支腿收进手柄的弧面槽。翻出支腿、插上定位�
 3. 断电穿线。将柔性卷线穿过中空杆，分别接轴向聚光灯和三片带限流的圆板。每片留弯线余量，试转 180° 后再装柔光片和顶压圈。先试插 Type-C 线，再固定接口框、开关与电源板。由合格人员装入受保护的 1S2P 电池组件并锁底。
 4. 展开时先扶住机身，三腿到止挡后插好三根 Ø2 mm 定位销，依次松开、拉长、适度旋紧每节。收纳先断电、回缩杆、合灯瓣，再托住灯身拔销收腿。不要在灯瓣合起时点亮侧灯。仅限干燥处原型试用，磁铁只辅助静态定位，禁止车辆行驶中、头顶或无防坠条件下使用。
 
-![三组打印件拆解图 / Exploded parts](renders/exploded.png)
+![三组打印件拆解图 / Exploded parts](images/exploded.png)
 
 ## English
 

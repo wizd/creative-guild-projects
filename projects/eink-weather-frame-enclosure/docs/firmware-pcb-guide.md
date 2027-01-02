@@ -4,6 +4,16 @@
 
 ---
 
+<!-- PCB_UI_VISUALS_START -->
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/desktop.png" alt="软件与控制台界面（Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Desktop）</sub> | <img src="images/phase2-01_weather_zh_shanghai.png" alt="硬件屏显界面实测（Weather Zh Shanghai）" width="420" /><br/><code>Hardware</code> <sub>硬件屏显界面实测（Weather Zh Shanghai）</sub> |
+| <img src="images/phase2-02_weather_zh_low_batt.png" alt="硬件屏显界面实测（Weather Zh Low Batt）" width="420" /><br/><code>Hardware</code> <sub>硬件屏显界面实测（Weather Zh Low Batt）</sub> | <img src="images/phase2-03_weather_en_owm.png" alt="硬件屏显界面实测（Weather En Owm）" width="420" /><br/><code>Hardware</code> <sub>硬件屏显界面实测（Weather En Owm）</sub> |
+| <img src="images/raw-panel_renders_sheet.png" alt="软件与控制台界面（Raw Panel Renders Sheet）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Raw Panel Renders Sheet）</sub> |   |
+<!-- PCB_UI_VISUALS_END -->
+
 ## 1. 交付结论与产物清单
 
 已完成 **晨光 296 (Daybreak-296) v1.0.0** 完整可编译、可烧录、可仿真验证的开源固件工程与配套像素资产，并通过 ESP32-C3 双版本真实交叉编译、52 项 `-Werror` Host 原生单元测试、7 种 296×128 像素级画面渲染目视验收、Captive Portal 无头 Chromium 手机/桌面端到端验收以及 `gitleaks` / `ruff` 门禁检查。

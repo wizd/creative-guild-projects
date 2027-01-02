@@ -3,9 +3,19 @@
 **SplitFlap Counter · 3-Digit Mechanical Split-Flap Desk Counter**  
 Creative Guild · Batch 2 · #50 · `mechanical` · `micro-mechanical-split-flap-counter`
 
-![SPLIT / 03 机械计数牌，展示读数 328](thumbnail.png)
+![SPLIT / 03 机械计数牌，展示读数 328](images/thumb.jpg)
 
 [装配图 / Assembly guide](Assembly-guide.pdf) · [三维预览 / GLB](assembly.glb) · [整机 / STEP](assembly.step) · [分盘 / Plates](plates/) · [自检报告 / Engineering report](REPORT.md) · [BOM](BOM.csv) · [MIT](LICENSE)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/guide_01.png" alt="装配指引图（Guide 01）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Guide 01）</sub> |
+| <img src="images/guide_02.png" alt="装配指引图（Guide 02）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Guide 02）</sub> | <img src="images/guide_03.png" alt="装配指引图（Guide 03）" width="420" /><br/><code>Step 03</code> <sub>装配指引图（Guide 03）</sub> |
+| <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 04</code> <sub>多视角与结构工程表（Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

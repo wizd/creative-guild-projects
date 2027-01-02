@@ -4,7 +4,7 @@
 
 Creative Guild · Batch 3 · #87 · `hybrid` · `studio-usb-condenser-mic-shockmount` · R1 · MIT
 
-![QuadMic USB assembled](thumbnail.png)
+![QuadMic USB assembled](images/thumb.jpg)
 
 ## 中文
 

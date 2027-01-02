@@ -4,6 +4,24 @@
 
 ![AcoustiTilt Pair: 15-Degree Acoustic Isolation Desktop Studio Monitor Speaker Stands](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/listening.jpg" alt="展开与使用形态（Listening）" width="420" /><br/><code>使用态</code> <sub>展开与使用形态（Listening）</sub> |
+| <img src="docs/images/return.jpg" alt="3D 模型与成品视图（Return）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Return）</sub> |   |
+
+
+### 组装与结构图解
+
+![工程质检与多视图总览（Qa Sheet）](docs/images/qa_sheet.jpg)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：桌面近场监听常遇到三个问题：高音单元偏低、箱体振动传入桌板、声卡占去摆位空间。AcoustiTilt 用一条连续 C 形截面把音箱前侧抬起，让下方仍能收纳设备。两道橙色蜂窝把接触区放在左右两侧，中间七道通孔借用了声波轮廓。前缘挡唇限定位置，靠背止挡承接向后滑动的箱体，后弯内留两道理线槽。上下使用同一种垫片，坏一片只补打一片。 先量箱底。 3″–5″ 是目标单元口径。建议从宽 100–115 mm、深 100–118 mm 的平底紧凑箱体开始。许多 5″ 监听箱底深会超过两挡间距。把 A4 纸样 按 100% 实际大小打印，校准 100 mm 标尺后，描出箱底与原装脚垫。确保两排蜂窝同时受力，前后不骑挡唇，重心投影在支承范围内且留有余量。
@@ -40,9 +58,9 @@
 ## 预览图集 / Gallery
 
 ![hero.jpg](docs/images/hero.jpg)
-![hero_2.jpg](docs/images/hero_2.jpg)
+![hero.jpg](docs/images/hero.jpg)
 ![qa_sheet.jpg](docs/images/qa_sheet.jpg)
-![qa_sheet_4.jpg](docs/images/qa_sheet_4.jpg)
+![qa_sheet.jpg](docs/images/qa_sheet.jpg)
 ![listening.jpg](docs/images/listening.jpg)
 ![return.jpg](docs/images/return.jpg)
 

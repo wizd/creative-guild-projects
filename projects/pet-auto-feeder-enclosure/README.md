@@ -4,6 +4,33 @@
 
 ![GuildFeeder Smart Automatic Pet Feeder](docs/images/cover.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/cover.png" alt="3D 模型与成品视图（Cover）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Cover）</sub> | <img src="docs/images/details.png" alt="局部细节与结构特写（Details）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Details）</sub> |
+| <img src="docs/images/gate.png" alt="3D 模型与成品视图（Gate）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Gate）</sub> |   |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+![电路原理图（Guild Feeder Schematic）](hardware/pcb/kicad/guild_feeder_schematic.svg)
+
+*电路原理图（Guild Feeder Schematic）*
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：小爪 500 mL 联网智能宠物自动喂食器：防卡粮斜坡粮仓与舵机闸门 3D 打印结构，配合 ESP-IDF 5.x 定时喂食/红外落粮防堵检测/NVS 日志固件、嵌入式 Web 控制面板及 KiCad 8 原理图与 Node.js 模拟器。

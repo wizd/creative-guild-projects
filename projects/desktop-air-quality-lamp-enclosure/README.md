@@ -4,6 +4,24 @@
 
 ![Myco Desktop Air Quality Ambient Lamp](docs/images/base.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/product.png" alt="3D 模型与成品视图（Product）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Product）</sub> | <img src="docs/images/base.png" alt="局部细节与结构特写（Base）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Base）</sub> |
+| <img src="docs/images/deck.png" alt="3D 模型与成品视图（Deck）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Deck）</sub> |   |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：菌光 Myco 桌面空气质量氛围灯：参数化 3D 打印柔光蘑菇灯罩与风道底座，配合 ESP32-C3 固件实时采集 PMS5003 PM2.5 数据、12 颗 WS2812B 呼吸渐变色温映射，支持 MQTT/Home Assistant 与零依赖 Web 仪表盘。

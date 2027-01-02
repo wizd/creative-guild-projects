@@ -4,6 +4,23 @@
 
 ![StudyFocus Flip: Gravity-Flip 6-Face Haptic Productivity Cube Timer](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/desktop-1440x900.png" alt="软件与控制台界面（Desktop 1440x900）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Desktop 1440x900）</sub> | <img src="docs/images/mobile-390x844.png" alt="移动端界面预览（Mobile 390x844）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Mobile 390x844）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：受亚马逊热销桌面重力翻转专注计时品类（Ticktime / Hexagon 等）的用户痛点启发，StudyFocus Flip 是 100% 独立原创的 MIT 开源硬件、固件与网页配套生态方案——专为图书馆、自习室与深度工作场景打造「极简零干扰」的实体专注仪表： 六面一翻即计时，倒扣即暂停：将 5 / 10 / 15 / 25 / 45 / 60 分钟（可自由改写为 1–180 分钟）以浮雕/凹刻形式刻在 56mm 倒角正方体六面；翻至任意一面稳定 400ms 即锁定时长并自动计时，计时中将屏幕面朝下倒扣（-Z）即瞬间暂停并熄屏省电，翻回原面自动续接。
@@ -54,9 +71,9 @@
 ## 预览图集 / Gallery
 
 ![desktop-1440x900.png](docs/images/desktop-1440x900.png)
-![desktop-1440x900_2.png](docs/images/desktop-1440x900_2.png)
+![desktop-1440x900.png](docs/images/desktop-1440x900.png)
 ![mobile-390x844.png](docs/images/mobile-390x844.png)
-![mobile-390x844_4.png](docs/images/mobile-390x844_4.png)
+![mobile-390x844.png](docs/images/mobile-390x844.png)
 
 ## 协议 / License
 

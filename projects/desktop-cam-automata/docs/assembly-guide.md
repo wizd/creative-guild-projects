@@ -4,7 +4,17 @@
 
 **状态为数字样机。** 已完成 Blender 5.3 建模、分件水密复验、几何运动检查与影像交付。未在 Bambu Studio 实际切片，未上机打印、试装或耐久测试。固定接头采用有余量的插接设计，端帽、摇臂和销根需要点胶锁固，不能把松配合当作压紧锁止。先印 A00 试片和配对件，试转后再固化。
 
-![主视角](renders/hero.png)
+![主视角](images/hero.png)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/assembly_key.jpg" alt="装配指引图（Assembly Key）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Key）</sub> |
+| <img src="images/contact.jpg" alt="工程质检与多视图总览（Contact）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Contact）</sub> | <img src="images/mechanism.png" alt="内部机构与装配配合图（Mechanism）" width="420" /><br/><code>Step 03</code> <sub>内部机构与装配配合图（Mechanism）</sub> |
+| <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 04</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 取用文件
 
@@ -30,7 +40,7 @@
 
 ## 装配顺序
 
-![编号爆炸图](assembly_key.jpg)
+![编号爆炸图](images/assembly_key.jpg)
 
 正视铭牌，鲸头和摇把在右。左右编号始终按该方向，爆炸图表示空间分组。**尤其注意，三根 T 杆须从甲板下方向上穿入。**
 

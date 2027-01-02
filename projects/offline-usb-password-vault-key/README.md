@@ -4,6 +4,25 @@
 
 ![ZeroVault USB: Air-Gapped Hardware Password Vault & TOTP Key](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![整机外观主视觉渲染](docs/images/hero.png)
+
+*整机外观主视觉渲染*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/zerovault-usb__3d_top.png" alt="PCB 3D PCBA 正面渲染（68×26mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（68×26mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/zerovault-usb__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（68×26mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（68×26mm · 2层）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：ZeroVault USB 离线气隙硬件密码与 TOTP 动态口令管家：U 盘钥匙扣形态，支持本地主密码解锁、AES-GCM 加密存储、RFC 6238 TOTP 生成与 USB HID 模拟键盘自动键入，零云依赖，含 KiCad PCB、固件、CLI 与 3D 外壳。

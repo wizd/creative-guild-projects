@@ -6,9 +6,17 @@
 Creative Guild · Batch 3 · #106 · `mechanical`  
 `mechanical-keyboard-switch-lubing-tester-station` · MIT · CAD prototype
 
-![SwitchLab 9 with example switches and keycaps](thumbnail.png)
+![SwitchLab 9 with example switches and keycaps](images/thumb.jpg)
 
 [中文工程报告](REPORT.md) · [材料表 / BOM](BOM.csv) · [四盘 / 4 plates](parts.3mf) · [装配 / Assembly STEP](assembly.step) · [3D preview](assembly.glb) · [License](LICENSE)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/sheet_2.png" alt="多视角与结构工程表（Sheet 2）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet 2）</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

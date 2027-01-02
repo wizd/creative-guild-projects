@@ -80,6 +80,40 @@
         "target": "文件级基准对齐",
         "status": "pass"
       }
+    ],
+    "images": [
+      {
+        "url": "hardware/pcb/renders_3d/pocketbit_retro__3d_top.png",
+        "side": "3d_top",
+        "title_zh": "PCB 3D PCBA 正面渲染（66×98mm · 4层）",
+        "title_en": "PCB 3D PCBA Top Render (66×98mm · 4L)",
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1.2 mm，正面 24 件 / 背面 48 件，共 72 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），投板前请完成原生 KiCad ERC/DRC 与打板签核。",
+        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1.2 mm thick, 24 top / 48 bottom, 72 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false); run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/pocketbit_retro__3d_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "PCB 3D PCBA 背面渲染（66×98mm · 4层）",
+        "title_en": "PCB 3D PCBA Bottom Render (66×98mm · 4L)",
+        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（pocketbit_retro），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
+        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (pocketbit_retro) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
+      },
+      {
+        "url": "docs/images/pcb_layout_preview.png",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Pcb Layout Preview）",
+        "title_en": "PCB 2D Top / Layout Preview (Pcb Layout Preview)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/production/pcb_layout_preview.svg",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Pcb Layout Preview）",
+        "title_en": "PCB 2D Top / Layout Preview (Pcb Layout Preview)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      }
     ]
   },
   "assembly_gallery": [
@@ -1260,6 +1294,22 @@
       "phase": "product",
       "name": "ASSEMBLY_GUIDE.md",
       "url": "docs/assembly/ASSEMBLY_GUIDE.md"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/hero.jpg",
+      "title_zh": "整机外观主视觉渲染",
+      "title_en": "Hero 3D Product Render",
+      "tag": "主视图"
+    }
+  ],
+  "software_ui": [
+    {
+      "url": "hardware/3d-models/src/LastLight.png",
+      "viewport": "hardware",
+      "title_zh": "2.8\" IPS 掌机像素画面预览（LastLight）",
+      "title_en": "2.8\" IPS Handheld Game Screen Preview (LastLight)"
     }
   ]
 }

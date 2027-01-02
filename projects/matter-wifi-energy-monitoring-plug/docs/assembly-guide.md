@@ -5,7 +5,15 @@
 
 Creative Guild · Batch 3 · #89 · `matter-wifi-energy-monitoring-plug` · `online-service` · [MIT](LICENSE)
 
-![SmartPlug Meter 的装机效果示意 / Illustrative populated enclosure](thumbnail.png)
+![SmartPlug Meter 的装机效果示意 / Illustrative populated enclosure](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

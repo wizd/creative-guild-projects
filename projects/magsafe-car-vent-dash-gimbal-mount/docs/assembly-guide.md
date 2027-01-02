@@ -5,7 +5,15 @@
 
 [中文](#中文) · [English](#english) · [3MF](parts.3mf) · [STEP](assembly.step) · [GLB](assembly.glb) · [BOM](BOM.csv) · [工程验证](REPORT.md)
 
-![MagVent Pro with vent and dash bases](thumbnail.png)
+![MagVent Pro with vent and dash bases](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 
@@ -31,7 +39,7 @@
 4. 让 03 的大螺纹口朝手机，从球顶穿过螺母并退向球颈。把硅胶圈拉过球头放入螺母内肩，球入 01，再旋 03 到所需阻尼。切勿硬拧到底，缺圈禁止使用。更换底座时卸下圈与螺母。
 5. 停车操作。出风口先伸钩，越过叶片后缘再收紧至软垫贴实，两翼都要受支撑。仪表台先干试贴合，再清洁、按压并按胶厂规定静置至完全固化。用等重假机做静载、热浸、拉脱和振动试验后再考虑上车。
 
-![拆解 / Exploded assembly](renders/exploded.png)
+![拆解 / Exploded assembly](images/exploded.jpg)
 
 避开气囊、驾驶视线、仪表、控制件与高温风口。老化、易碎或电动叶片不适用。磁体远离儿童和植入式医疗设备。高温停车卸下手机，发现松脱、热变形或胶层翘边立即停用。图中手机、车辆、磁环、胶圈、螺钉及软垫均作装配示意，不在打印盘内。材料和外购件估算约 **¥48.40**，详见 [BOM](BOM.csv)。
 
@@ -61,8 +69,8 @@ This is a **passive magnetic prototype**. It accepts a magnet array and parks an
 
 Keep clear of airbags, sightlines, controls, gauges and hot air. Avoid powered or brittle louvers. Keep magnets away from children and implanted medical devices. Remove the phone when parked in heat. Stop use if the clamp loosens, the mount warps or the adhesive lifts. Vehicle, phone, magnets, screws, seal and pads in illustrations are reference items. Budget about CNY 48.40 for materials and bought parts, excluding shipping and labour.
 
-![Vent installation concept](renders/vent.png)
-![Dashboard installation concept](renders/dash.png)
+<!-- removed broken legacy image ref: renders/vent.png -->
+![Dashboard installation concept](images/dash.jpg)
 
 ## 复现 / Rebuild
 

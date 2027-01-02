@@ -3,6 +3,14 @@
 > **Project**: R150 Modular Two-Deck Robot Chassis (`modular-robot-chassis`)  
 > **Category**: 机械结构 / Mechanical · **Difficulty**: ★★★☆☆ (3/5) · **Est. Cost**: ¥35 (双 N20 电机 + 轮 + 18650)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/phase2-r150_fit_overlay.png" alt="内部机构与装配配合图（R150 Fit Overlay）" width="420" /><br/><code>Step 01</code> <sub>内部机构与装配配合图（R150 Fit Overlay）</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # R150 · 创客公会模块化差速底盘

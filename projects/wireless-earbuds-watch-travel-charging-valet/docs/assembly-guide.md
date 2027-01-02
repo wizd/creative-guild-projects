@@ -4,9 +4,18 @@
 Creative Guild · Batch 3 · #100 · `3d-print` · MIT  
 `wireless-earbuds-watch-travel-charging-valet`
 
-![EarPod Valet with the travel drawer pulled out](thumbnail.png)
+![EarPod Valet with the travel drawer pulled out](images/thumb.jpg)
 
 [中文工程报告](REPORT.md) · [FDM 3MF](parts.3mf) · [三轴连印 / Linked 3MF](print-in-place/linked.3mf) · [Open GLB](assembly.glb) · [Folded GLB](folded.glb) · [BOM](BOM.csv) · [MIT](LICENSE)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/sheet-folded.png" alt="多视角与结构工程表（Sheet Folded）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet Folded）</sub> | <img src="images/sheet-linked.png" alt="多视角与结构工程表（Sheet Linked）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet Linked）</sub> |
+| <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 03</code> <sub>多视角与结构工程表（Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 
@@ -30,12 +39,12 @@ Creative Guild · Batch 3 · #100 · `3d-print` · MIT
 3. 用 43.8 长的非金属轴穿前板与底座。另用两根 70.8 轴分别穿表托和后撑、后撑和底座，固定前轴于底座外耳、另两轴于后撑外耳，保持中间件自由。余下一根 70.8 轴留作可退锁销。锁销外端用可剥止滑胶防窜，试推确认不会自行滑出。
 4. 需要三轴一体打印时改用 `print-in-place/linked.3mf`，适合能释放 0.40 间隙的 PA12 粉末床工艺。保留 `chassis` 四个活动壳体的相对位置，清粉确认三轴转动后再装盖、盘座、抽屉及锁销。先向工厂确认最小轴、清粉和间隙能力。此版本无需三根固定轴。
 
-![从左到右四个动作 / Four opening stages from left to right](renders/opening.png)
+<!-- removed broken legacy image ref: renders/opening.png -->
 
 5. 扶稳底座，前板向外翻到约 125°，抬后撑至约 55°，从中间将表托翻至横梁托住，再把前板收回 65°，对准上部四个轴耳穿锁销。按反顺序收合。**不可在锁销未退时压平**。抽屉可完全抽出，携行时用束带压住抽屉口并收好锁销。
 6. 断电装盘，出线避开所有转轴，按盘厂说明固定盘背和线尾。盒子从后方在两臂间滑入，朝外一端抬约 5°，越过后轴再放平。手表带打开，手机横向居中，托住手机先验证磁力。图中的设备均为尺寸示意。
 
-![背面装载示意 / Clearance mock-up with generic device envelopes](renders/fit.png)
+<!-- removed broken legacy image ref: renders/fit.png -->
 
 **安全**　选用完整绝缘、具过温与限流保护的合规安全特低电压 USB 成品及支持异物保护的发射器。核对三口同时使用时的供电协议。禁止接入裸线圈、裸板或在支架内接市电。通电前把余线放开，清走卡针、转接头等金属物，勿遮孔。发现异响、滑移、反复断充、发热异常或塑料软化应立即断电。未完成实测前不要无人值守或整夜充电。磁体和小件远离儿童及受影响的医疗器械。
 

@@ -2,7 +2,7 @@
 
 > **Creative Guild Batch 3 Open-Source Hardware Project #73** · Slug: `wifi-camera-streaming-tally-light` · Category: `electronics` · License: **MIT**
 
-![AirTally OBS Studio Render](thumbnail.png)
+![AirTally OBS Studio Render](images/thumb.jpg)
 
 ---
 

@@ -2,7 +2,16 @@
 
 Creative Guild · Batch 3 · #107 · `mechanical` · `cinema-camera-lens-geared-follow-focus` · MIT
 
-![带示意镜头与导管的手动跟焦器 / Follow focus with illustrative lens and rod](thumbnail.png)
+![带示意镜头与导管的手动跟焦器 / Follow focus with illustrative lens and rod](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/assembly.jpg" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> |
+| <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

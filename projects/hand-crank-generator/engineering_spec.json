@@ -1,0 +1,43 @@
+{
+  "slug": "hand-crank-generator",
+  "assembly_gallery": [
+    {
+      "step": 0,
+      "url": "docs/images/exploded.png",
+      "title_zh": "总装爆炸结构图",
+      "title_en": "Exploded Assembly View"
+    },
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/hero.png",
+      "title_zh": "整机外观主视觉渲染",
+      "title_en": "Hero 3D Product Render",
+      "tag": "主视图"
+    },
+    {
+      "url": "docs/images/folded.png",
+      "title_zh": "折叠收纳形态",
+      "title_en": "Folded / Stowed Form",
+      "tag": "收纳态"
+    },
+    {
+      "url": "docs/images/reverse.png",
+      "title_zh": "3D 模型与成品视图（Reverse）",
+      "title_en": "3D Model & Product View (Reverse)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/train.png",
+      "title_zh": "3D 模型与成品视图（Train）",
+      "title_en": "3D Model & Product View (Train)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

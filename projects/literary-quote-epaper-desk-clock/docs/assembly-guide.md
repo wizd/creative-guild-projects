@@ -2,9 +2,17 @@
 
 **Creative Guild · Batch 2 · #56**　`literary-quote-epaper-desk-clock`　`hybrid`　**P1.0 · MIT**
 
-![QuoteClock 胡桃木桌面时钟，屏幕显示正午与《达洛维夫人》引文](thumbnail.png)
+![QuoteClock 胡桃木桌面时钟，屏幕显示正午与《达洛维夫人》引文](images/thumb.jpg)
 
 [打印件](print/) · [装配预览](model.glb) · [机械接口](MECHANICAL_INTERFACE.json) · [板框](PCB_OUTLINE.dxf) · [采购估算](BOM.csv) · [工程报告](REPORT.md) · [English](#english)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![工程质检与多视图总览（Qa Sheet）](images/qa_sheet.png)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 一本停在正午的书
 

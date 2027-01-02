@@ -4,9 +4,19 @@
 `open-esp32-retro-handheld-console`  
 PocketBit Retro: Open-Source Vertical Pocket Retro Handheld Console (ESP32-S3)
 
-![PocketBit Retro 正背面 / Front and back](renders/pair.png)
+<!-- removed broken legacy image ref: renders/pair.png -->
 
 [机械契约 / Mechanical interface](MECHANICAL_INTERFACE.json) · [板框 / Board DXF](PCB_66x98.dxf) · [打印件 / Parts](print/) · [物料 / BOM](BOM.csv) · [验收 / Verification](REPORT.md) · [MIT](LICENSE)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="assembly/assembly_00_exploded_master.png" alt="00 总装爆炸图与 01–12 部件索引（HOLD 设计评审）" width="420" /><br/><code>爆炸图</code> <sub>00 总装爆炸图与 01–12 部件索引（HOLD 设计评审）</sub> | <img src="assembly/assembly_step_01_front_screen_keys.png" alt="01 前壳清洁、2.8&quot; IPS 试放与全套按键定位" width="420" /><br/><code>Step 01</code> <sub>01 前壳清洁、2.8&quot; IPS 试放与全套按键定位</sub> |
+| <img src="assembly/assembly_step_02_pcb_fpc_speaker.png" alt="02 主板六孔预对位、18P ZIF 锁扣与声腔净空（HOLD）" width="420" /><br/><code>Step 02</code> <sub>02 主板六孔预对位、18P ZIF 锁扣与声腔净空（HOLD）</sub> | <img src="assembly/assembly_step_03_battery_harness.png" alt="03 绝缘假芯试装、J_BAT 极性核对与仓口走线（HOLD）" width="420" /><br/><code>Step 03</code> <sub>03 绝缘假芯试装、J_BAT 极性核对与仓口走线（HOLD）</sub> |
+| <img src="assembly/assembly_step_04_rear_shell_shoulders.png" alt="04 肩键背视次序、顶边操作件与六点交叉紧固" width="420" /><br/><code>Step 04</code> <sub>04 肩键背视次序、顶边操作件与六点交叉紧固</sub> | <img src="assembly/assembly_step_05_qc_sheet.png" alt="05 成品三视图（74×108×20 R8）与 H0–H6 产测门禁" width="420" /><br/><code>Step 05</code> <sub>05 成品三视图（74×108×20 R8）与 H0–H6 产测门禁</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

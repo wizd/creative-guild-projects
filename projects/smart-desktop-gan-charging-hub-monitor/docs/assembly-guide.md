@@ -5,7 +5,15 @@ Smart 4-Port Desktop USB-C PD Charging Station & Telemetry Hub · 结构设计 e
 
 Creative Guild · Batch 3 · #94 · `smart-desktop-gan-charging-hub-monitor` · `online-service` · MIT
 
-![DockPower 140 产品设计渲染，屏幕为模拟读数 / Product render with illustrative telemetry](thumbnail.png)
+![DockPower 140 产品设计渲染，屏幕为模拟读数 / Product render with illustrative telemetry](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

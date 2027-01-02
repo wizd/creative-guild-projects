@@ -3,6 +3,14 @@
 > **Project**: Sprout 80 Smart Plant Care Enclosure (`smart-plant-care-enclosure`)  
 > **Category**: 跨界组合 / Hybrid · **Difficulty**: ★★★☆☆ (3/5) · **Est. Cost**: ¥10 (壳体耗材) / 完整版待 Phase2 固件
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # 青芽 80 · Sprout 80

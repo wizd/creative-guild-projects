@@ -4,6 +4,34 @@
 
 ![Sprout 80 Smart Plant Watering & Care Station](docs/images/overview.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/overview.png" alt="3D 模型与成品视图（Overview）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Overview）</sub> | <img src="docs/images/lower_base.png" alt="局部细节与结构特写（Lower Base）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Lower Base）</sub> |
+| <img src="docs/images/tank_lid.png" alt="3D 模型与成品视图（Tank Lid）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Tank Lid）</sub> | <img src="docs/images/upper_cover.png" alt="3D 模型与成品视图（Upper Cover）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Upper Cover）</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/sprout80_esp32c3__3d_top.png" alt="PCB 3D PCBA 正面渲染（76.2×55.88mm · 1层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（76.2×55.88mm · 1层）</sub> | <img src="hardware/pcb/renders_3d/sprout80_esp32c3__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（76.2×55.88mm · 1层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（76.2×55.88mm · 1层）</sub> |
+| <img src="hardware/pcb/schematic/preview/pcb_single_layer.svg" alt="电路原理图（Pcb Single Layer）" width="420" /><br/><code>原理图</code> <sub>电路原理图（Pcb Single Layer）</sub> | <img src="hardware/pcb/schematic/preview/schematic.svg" alt="电路原理图（Schematic）" width="420" /><br/><code>原理图</code> <sub>电路原理图（Schematic）</sub> |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：100×100×120 mm 干湿分离智能花盆养护站：上盖盆托 + 200 mL 潜水泵水箱 + 硅胶密封垫 DXF，集成 ESP32-C3 自动浇水固件（89/89 单元测试通过）、KiCad 7 单层洞洞板电路与 mDNS 内置 Web 监控台。

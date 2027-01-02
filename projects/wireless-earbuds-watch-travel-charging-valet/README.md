@@ -4,6 +4,24 @@
 
 ![EarPod Valet: Pocket Fold-Flat 3-in-1 Phone, Watch & Earbuds Travel Charging Stand](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/sheet-folded.png" alt="多视角与结构工程表（Sheet Folded）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet Folded）</sub> | <img src="docs/images/sheet-linked.png" alt="多视角与结构工程表（Sheet Linked）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet Linked）</sub> |
+| <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 03</code> <sub>多视角与结构工程表（Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：出差时，床头最难找的是放下三块充电盘、线材和小转接头的地方。这个设计从热销折叠充电站的使用场景出发，让手机板、后撑和底座形成三角形。橙色表托从后撑中翻出，耳机盒从背后滑入，四格抽屉从右侧拉出。前面五条圆头长孔兼作退盘口。无第三方 CAD 或品牌装饰。 这是供自备成品充电盘使用的开源机械架。 磁力、充电协议和电源保护由所配产品提供。项目已完成 CAD 检查，尚未实物打印、带电或做寿命试验。下表单位为 mm。
@@ -51,11 +69,11 @@
 ## 预览图集 / Gallery
 
 ![sheet-folded.png](docs/images/sheet-folded.png)
-![sheet-folded_2.png](docs/images/sheet-folded_2.png)
+![sheet-folded.png](docs/images/sheet-folded.png)
 ![sheet-linked.png](docs/images/sheet-linked.png)
-![sheet-linked_4.png](docs/images/sheet-linked_4.png)
+![sheet-linked.png](docs/images/sheet-linked.png)
 ![sheet.png](docs/images/sheet.png)
-![sheet_6.png](docs/images/sheet_6.png)
+![sheet.png](docs/images/sheet.png)
 
 ## 协议 / License
 

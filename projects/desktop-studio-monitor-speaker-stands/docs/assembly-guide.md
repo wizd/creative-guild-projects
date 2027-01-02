@@ -3,9 +3,17 @@
 **15-Degree Acoustic Isolation Desktop Studio Monitor Speaker Stands**  
 Creative Guild · Batch 3 · #101 · `desktop-studio-monitor-speaker-stands` · `3d-print` · MIT
 
-![AcoustiTilt Pair](thumbnail.png)
+![AcoustiTilt Pair](images/thumb.jpg)
 
 [打印前试配 / A4 fit check](fit-A4.pdf) · [打印文件 / Plates](print/) · [装配预览 / GLB](model.glb) · [桌面示例 / In use](renders/listening.png) · [后部细节 / Detail](renders/return.png) · [物料 / BOM](BOM.csv) · [工程验证 / Verification](REPORT.md)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![工程质检与多视图总览（Qa Sheet）](images/qa_sheet.jpg)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

@@ -4,6 +4,34 @@
 
 ![SleepHalo: Contactless mmWave Sleep & Circadian Bedside Lamp](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/amber.jpg" alt="3D 模型与成品视图（Amber）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Amber）</sub> | <img src="docs/images/sunrise.jpg" alt="3D 模型与成品视图（Sunrise）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Sunrise）</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/sleephalo_led_ring__3d_top.png" alt="PCB 3D PCBA 正面渲染（sleephalo_led_ring · 96×96mm · 1层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（sleephalo_led_ring · 96×96mm · 1层）</sub> | <img src="hardware/pcb/renders_3d/sleephalo_led_ring__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（sleephalo_led_ring · 96×96mm · 1层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（sleephalo_led_ring · 96×96mm · 1层）</sub> |
+| <img src="hardware/pcb/renders_3d/sleephalo_main__3d_top.png" alt="PCB 3D PCBA 正面渲染（sleephalo_main · 115×115mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（sleephalo_main · 115×115mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/sleephalo_main__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（sleephalo_main · 115×115mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（sleephalo_main · 115×115mm · 2层）</sub> |
+| <img src="hardware/pcb/kicad/led_ring/reports/board_preview.svg" alt="PCB 2D 正面 / 布局图（Board Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Board Preview）</sub> | <img src="hardware/pcb/kicad/mainboard/reports/board_preview.svg" alt="PCB 2D 正面 / 布局图（Board Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Board Preview）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly.png" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> | <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：SleepHalo 毫米波无接触助眠呼吸台灯：无摄像头纯本地隐私架构，融合柔光散射 3D 壳体、双板 KiCad 硬件、24 GHz 毫米波存在/呼吸感知与昼夜节律无频闪调光固件，配套局域网低蓝光睡眠趋势 Web 看板。

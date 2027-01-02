@@ -3,9 +3,18 @@
 **Creative Guild · Batch 2 · #57 · hybrid · P1-A**  
 `kinetic-morse-flipdot-notifier` · [MIT](LICENSE)
 
-![MorseDot 正面 / front view](thumbnail.png)
+![MorseDot 正面 / front view](images/thumb.jpg)
 
 [五秒演示 / Film](final.mp4) · [动画模型 / Animated GLB](model.glb) · [分解图 / Exploded view](renders/exploded.png) · [物料 / BOM](BOM.csv) · [PCB 接口 / Mechanical interface](MECHANICAL_INTERFACE.json) · [检验报告 / QA](REPORT.md)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/contact.jpg" alt="工程质检与多视图总览（Contact）" width="420" /><br/><code>Step 01</code> <sub>工程质检与多视图总览（Contact）</sub> |
+| <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

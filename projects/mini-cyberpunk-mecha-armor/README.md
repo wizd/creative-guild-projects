@@ -4,6 +4,24 @@
 
 ![FUSE 03 Articulated Mini Cyberpunk Mecha](docs/images/FUSE-03.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/bays.png" alt="3D 模型与成品视图（Bays）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Bays）</sub> | <img src="docs/images/FUSE-03.png" alt="3D 模型与成品视图（FUSE 03）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（FUSE 03）</sub> |
+| <img src="docs/images/modules.png" alt="3D 模型与成品视图（Modules）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Modules）</sub> |   |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：高 151 mm 的 27 件水密赛博朋克桌面机甲（CadQuery 参数化）：双肩支持 2 只 SG90 舵机摆动与双眼 LED，另有 6 处 Ø3 销轴可动关节，附纯展示与电动双配置 3MF。

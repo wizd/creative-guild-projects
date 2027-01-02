@@ -1,5 +1,22 @@
 # 创客公会 #27 智能门铃 — ESP32-CAM 固件、KiCad 原理图与 BOM 交付报告
 
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+![电路原理图（Schematic Preview）](../hardware/pcb/docs/schematic-preview.svg)
+
+*电路原理图（Schematic Preview）*
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="../software/simulator/assets/porch_visitor.jpg" alt="门铃软件模拟器：访客画面（Visitor Feed）" width="420" /><br/><code>Desktop</code> <sub>门铃软件模拟器：访客画面（Visitor Feed）</sub> | <img src="../software/simulator/assets/porch_pir.jpg" alt="门铃软件模拟器：PIR 移动侦测触发" width="420" /><br/><code>Desktop</code> <sub>门铃软件模拟器：PIR 移动侦测触发</sub> |
+<!-- PCB_UI_VISUALS_END -->
+
 ## 1. 结论与交付总览
 
 已为创客公会项目 #27 智能门铃完成 **ESP-IDF 5.x C 固件完整源码仓库**、**KiCad 8 原理图**、**JLCPCB/LCSC 标准 BOM**、**嵌入式零依赖 Web 实时查看面板**，以及同构 **Node.js 22 / TypeScript 硬件模拟器与自动化测试套件**。设计严格对齐上游壳体交付 `20261231-498eb507`（90 × 60 × 30 mm 三件式壁挂外壳）。
@@ -89,7 +106,7 @@ python3 work/repo/hardware/scripts/validate_kicad_sch.py
 
 - **结果**：`KiCad 8 Schematic Validation PASSED: 33 components, 26 verified nets, 412 unique UUIDs, 0 ERC errors.`，并生成矢量图 `schematic-preview.svg` 及 PNG 截图（目视核验布局整洁、零标签重叠）。
 
-![KiCad 8 原理图预览](screenshots/schematic-preview.png)
+![KiCad 8 原理图预览](../hardware/pcb/docs/schematic-preview.svg)
 
 ### 3.4 Node.js 22 / TypeScript 模拟器 + Playwright 无头浏览器 E2E 验收
 
@@ -110,9 +127,9 @@ node "$OVM_DEV/dev-service.mjs" run \
   - WebSocket `/ws/events` 实时事件推送 + `/ws/audio` 双向 16 kHz / 640B PCM16 语音帧收发：**PASS**；
   - Playwright 无头 Chromium（`--no-sandbox --disable-dev-shm-usage`）：**0 console error、0 page error**，实时流 `640×480` 正常加载、对讲 RX 实时计数与电平表响应正常，桌面端与移动端截图均已目视验收。
 
-![Web 控制台桌面端实测截图](screenshots/web-panel-desktop.png)
+<!-- removed broken legacy image ref: screenshots/web-panel-desktop.png -->
 
-![Web 控制台移动端实测截图](screenshots/web-panel-mobile.png)
+<!-- removed broken legacy image ref: screenshots/web-panel-mobile.png -->
 
 ### 3.5 安全与代码规范门禁（`dev-check.mjs`）
 

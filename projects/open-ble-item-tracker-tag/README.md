@@ -4,6 +4,44 @@
 
 ![FindTag BLE: Open-Source Low-Power BLE Item Tracker & Proximity Beacon](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/scenes/scene_01_edc_desk.png" alt="日常 EDC 桌面场景" width="420" /><br/><code>场景预览</code> <sub>日常 EDC 桌面场景</sub> | <img src="docs/scenes/scene_02_travel_luggage.png" alt="差旅箱包挂接场景" width="420" /><br/><code>场景预览</code> <sub>差旅箱包挂接场景</sub> |
+| <img src="docs/scenes/scene_03_closeup_pairing.png" alt="近距寻物与配对特写（界面示意）" width="420" /><br/><code>场景预览</code> <sub>近距寻物与配对特写（界面示意）</sub> | <img src="docs/images/thumb.jpg" alt="3D 成品外观主预览图" width="420" /><br/><code>外观主图</code> <sub>3D 成品外观主预览图</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/findtag-ble__3d_top.png" alt="KiCad 原型板 3D PCBA 正面预览（findtag-ble · 嘉立创正式布线待完成）" width="420" /><br/><code>3D 正面</code> <sub>KiCad 原型板 3D PCBA 正面预览（findtag-ble · 嘉立创正式布线待完成）</sub> | <img src="hardware/pcb/renders_3d/findtag-ble__3d_bottom.png" alt="KiCad 原型板 3D PCBA 背面预览（findtag-ble · 嘉立创正式布线待完成）" width="420" /><br/><code>3D 背面</code> <sub>KiCad 原型板 3D PCBA 背面预览（findtag-ble · 嘉立创正式布线待完成）</sub> |
+| <img src="eda_lceda_revA/SCH_page1.png" alt="Rev A 嘉立创 EDA Pro 原生原理图（0-ERC 已验真）" width="420" /><br/><code>原理图</code> <sub>Rev A 嘉立创 EDA Pro 原生原理图（0-ERC 已验真）</sub> | <img src="eda_lceda_revA/SCH_reading.svg" alt="Rev A 原理图矢量阅读版（SVG）" width="420" /><br/><code>原理图</code> <sub>Rev A 原理图矢量阅读版（SVG）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/assembly/assembly_00_exploded_master.png" alt="00 总装爆炸图与 01–08 零件索引" width="420" /><br/><code>爆炸图</code> <sub>00 总装爆炸图与 01–08 零件索引</sub> | <img src="docs/assembly/assembly_step_01_pcb_battery.png" alt="01 空板定位、板背 J1 烧录与 CR2032 极性（H1 停检）" width="420" /><br/><code>Step 01</code> <sub>01 空板定位、板背 J1 烧录与 CR2032 极性（H1 停检）</sub> |
+| <img src="docs/assembly/assembly_step_02_button_seal.png" alt="02 键帽偏心对位与止口余深核查（H2 停检）" width="420" /><br/><code>Step 02</code> <sub>02 键帽偏心对位与止口余深核查（H2 停检）</sub> | <img src="docs/assembly/assembly_step_03_shell_snap.png" alt="03 对角扣合试装与挂环穿接（H3 停检 · 无螺钉）" width="420" /><br/><code>Step 03</code> <sub>03 对角扣合试装与挂环穿接（H3 停检 · 无螺钉）</sub> |
+| <img src="docs/assembly/assembly_step_04_qc_sheet.png" alt="04 三向正交尺寸基准与 H4 出厂质检卡" width="420" /><br/><code>Step 04</code> <sub>04 三向正交尺寸基准与 H4 出厂质检卡</sub> |   |
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/desktop-radar-zh.png" alt="软件与控制台界面（Desktop Radar Zh）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Desktop Radar Zh）</sub> | <img src="docs/images/desktop-ring-lost.png" alt="软件与控制台界面（Desktop Ring Lost）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Desktop Ring Lost）</sub> |
+| <img src="docs/images/mobile-radar.png" alt="移动端界面预览（Mobile Radar）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Mobile Radar）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：本项目灵感汲取自亚马逊/沃尔玛常年热销的个人蓝牙寻物标签品类（如 Apple AirTag、Tile Mate 所解决的钥匙/背包防丢与近场响铃寻物痛点），全部硬件原理图、Ø34mm 圆形 PCB、2.4GHz 倒 F 天线布局、3D 钥匙扣卡扣外壳、防追踪 MAC 轮换 C 固件与浏览器 WebBluetooth 寻物雷达均为 100% 独立原创 MIT 开源设计，不包含任何第三方商标、Logo、专有协议或受版权保护外观。
@@ -56,11 +94,11 @@
 ## 预览图集 / Gallery
 
 ![desktop-radar-zh.png](docs/images/desktop-radar-zh.png)
-![desktop-radar-zh_2.png](docs/images/desktop-radar-zh_2.png)
+![desktop-radar-zh.png](docs/images/desktop-radar-zh.png)
 ![desktop-ring-lost.png](docs/images/desktop-ring-lost.png)
-![desktop-ring-lost_4.png](docs/images/desktop-ring-lost_4.png)
+![desktop-ring-lost.png](docs/images/desktop-ring-lost.png)
 ![mobile-radar.png](docs/images/mobile-radar.png)
-![mobile-radar_6.png](docs/images/mobile-radar_6.png)
+![mobile-radar.png](docs/images/mobile-radar.png)
 
 ## 协议 / License
 

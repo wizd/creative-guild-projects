@@ -3,9 +3,18 @@
 **Creative Guild · Batch 2 · #36**  
 `cyberpunk-ramen-alley-booknook` · `3d-print` · [MIT](LICENSE)
 
-![NeoRamen Nook, a warm noodle bar opposite a cold blue vending machine](thumbnail.png)
+![NeoRamen Nook, a warm noodle bar opposite a cold blue vending machine](images/thumb.jpg)
 
 [正面 Front](renders/front.png) · [45°](renders/quarter.png) · [俯视 Plan](renders/plan.png) · [拆解 Exploded](renders/exploded.png) · [吧台 Detail](renders/broth.png) · [6 秒展示 Film](final.mp4)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/contact.jpg" alt="工程质检与多视图总览（Contact）" width="420" /><br/><code>Step 01</code> <sub>工程质检与多视图总览（Contact）</sub> |
+| <img src="images/plan.jpg" alt="内部机构与装配配合图（Plan）" width="420" /><br/><code>Step 02</code> <sub>内部机构与装配配合图（Plan）</sub> | <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文 · 从打印到点灯
 

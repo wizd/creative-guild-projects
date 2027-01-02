@@ -1,0 +1,31 @@
+{
+  "slug": "bluetooth-car-fm-aux-transmitter",
+  "software_ui": [
+    {
+      "url": "docs/images/configurator-alarm-state.png",
+      "viewport": "desktop",
+      "title_zh": "告警与异常状态界面（Configurator Alarm State）",
+      "title_en": "Alert & Fault State UI (Configurator Alarm State)"
+    },
+    {
+      "url": "docs/images/configurator-desktop.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Configurator Desktop）",
+      "title_en": "Software & Console UI (Configurator Desktop)"
+    },
+    {
+      "url": "docs/images/configurator-mobile.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Configurator Mobile）",
+      "title_en": "Mobile Web UI (Configurator Mobile)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ]
+}

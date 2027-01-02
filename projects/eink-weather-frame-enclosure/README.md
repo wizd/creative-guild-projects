@@ -4,6 +4,33 @@
 
 ![Daybreak 296 E-Ink Weather Display Frame](docs/images/desktop.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/rear.png" alt="背面与接口视图" width="420" /><br/><code>背面</code> <sub>背面与接口视图</sub> | <img src="docs/images/layout.png" alt="3D 模型与成品视图（Layout）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Layout）</sub> |
+| <img src="docs/images/phase2-04_weather_offline_cache.png" alt="3D 模型与成品视图（Weather Offline Cache）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Weather Offline Cache）</sub> |   |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/desktop.png" alt="软件与控制台界面（Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Desktop）</sub> | <img src="docs/images/phase2-01_weather_zh_shanghai.png" alt="硬件屏显界面实测（Weather Zh Shanghai）" width="420" /><br/><code>Hardware</code> <sub>硬件屏显界面实测（Weather Zh Shanghai）</sub> |
+| <img src="docs/images/phase2-02_weather_zh_low_batt.png" alt="硬件屏显界面实测（Weather Zh Low Batt）" width="420" /><br/><code>Hardware</code> <sub>硬件屏显界面实测（Weather Zh Low Batt）</sub> | <img src="docs/images/phase2-03_weather_en_owm.png" alt="硬件屏显界面实测（Weather En Owm）" width="420" /><br/><code>Hardware</code> <sub>硬件屏显界面实测（Weather En Owm）</sub> |
+| <img src="docs/images/raw-panel_renders_sheet.png" alt="软件与控制台界面（Raw Panel Renders Sheet）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Raw Panel Renders Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：晨光 296 超低功耗桌面电子墨水天气相框：适配 2.9 寸 296×128 黑白红三色墨水屏的参数化立式相框，内置 ESP32-C3 深度休眠固件、自研中英文像素字库、三色天气像素图标与 Captive Portal 配网页面。

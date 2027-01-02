@@ -3,9 +3,19 @@
 
 > **Creative Guild Batch 3 · Project #65** | Slug: `open-ble-item-tracker-tag` | Category: `electronics` | License: **MIT**
 
-![FindTag BLE Hero Preview](output/thumbnail.png)
+![FindTag BLE Hero Preview](images/thumb.jpg)
 
 ---
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="assembly/assembly_00_exploded_master.png" alt="00 总装爆炸图与 01–08 零件索引" width="420" /><br/><code>爆炸图</code> <sub>00 总装爆炸图与 01–08 零件索引</sub> | <img src="assembly/assembly_step_01_pcb_battery.png" alt="01 空板定位、板背 J1 烧录与 CR2032 极性（H1 停检）" width="420" /><br/><code>Step 01</code> <sub>01 空板定位、板背 J1 烧录与 CR2032 极性（H1 停检）</sub> |
+| <img src="assembly/assembly_step_02_button_seal.png" alt="02 键帽偏心对位与止口余深核查（H2 停检）" width="420" /><br/><code>Step 02</code> <sub>02 键帽偏心对位与止口余深核查（H2 停检）</sub> | <img src="assembly/assembly_step_03_shell_snap.png" alt="03 对角扣合试装与挂环穿接（H3 停检 · 无螺钉）" width="420" /><br/><code>Step 03</code> <sub>03 对角扣合试装与挂环穿接（H3 停检 · 无螺钉）</sub> |
+| <img src="assembly/assembly_step_04_qc_sheet.png" alt="04 三向正交尺寸基准与 H4 出厂质检卡" width="420" /><br/><code>Step 04</code> <sub>04 三向正交尺寸基准与 H4 出厂质检卡</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 1. 设计灵感与原创声明 / Inspiration & Originality
 

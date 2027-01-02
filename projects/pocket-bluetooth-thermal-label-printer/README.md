@@ -4,6 +4,32 @@
 
 ![LabelSnap BT: Pocket Wireless Bluetooth Thermal Label & QR Maker](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![整机外观主视觉渲染](docs/images/hero.jpg)
+
+*整机外观主视觉渲染*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/pcb_layout_preview.png" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> | <img src="hardware/pcb/manufacturing/pcb_layout_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> |
+
+
+### 组装与结构图解
+
+![工程质检与多视图总览（Qa Sheet）](docs/images/qa_sheet.jpg)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：LabelSnap BT 面向电子创客、实验室、工作室与桌面收纳场景，解决市面便携热敏标签机（品类灵感参考 Phomemo D30/M110、Niimbot 与 Brother P-touch）常见的 专有加密耗材、必须装手机 App、宽幅与窄幅切换繁琐、1S 电池满行打印压降发虚 四大痛点。 本项目为 100% 独立原创 MIT 开源全栈硬件工程（机械结构 工业外观与机械结构 + 电子硬件 KiCad 硬件电路、ESP-IDF 热敏打印固件与浏览器零安装标签工作室），不依赖厂商私有 App 或加密标签芯片，支持市面通用 15–58 mm（外径 ≤ 40 mm）普通热敏纸与模切标签卷。
@@ -64,11 +90,11 @@
 ## 预览图集 / Gallery
 
 ![hero.jpg](docs/images/hero.jpg)
-![hero_2.jpg](docs/images/hero_2.jpg)
+![hero.jpg](docs/images/hero.jpg)
 ![pcb_layout_preview.png](docs/images/pcb_layout_preview.png)
-![pcb_layout_preview_4.png](docs/images/pcb_layout_preview_4.png)
+![pcb_layout_preview.png](docs/images/pcb_layout_preview.png)
 ![qa_sheet.jpg](docs/images/qa_sheet.jpg)
-![qa_sheet_6.jpg](docs/images/qa_sheet_6.jpg)
+![qa_sheet.jpg](docs/images/qa_sheet.jpg)
 
 ## 协议 / License
 

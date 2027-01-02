@@ -4,9 +4,20 @@
 **Creative Guild · Batch 3 · #92**  
 Slug: `wifi-touch-cloud-digital-photo-frame` · Category: `online-service` · 整机结构与电子硬件 Complete · License: **MIT**
 
-![MemoFrame WiFi Studio Product Hero](thumbnail.png)
+![MemoFrame WiFi Studio Product Hero](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="images/07-pcb-top.png" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> | <img src="images/08-pcb-bottom.png" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> |
+| <img src="../hardware/pcb/renders/pcb-bottom.svg" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> | <img src="../hardware/pcb/renders/pcb-top.svg" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

@@ -2,9 +2,17 @@
 
 Creative Guild · Batch 3 · #95 · `active-fan-laptop-cooling-riser` · `3d-print` · MIT
 
-![AeroCool Stand at 25 degrees](thumbnail.png)
+![AeroCool Stand at 25 degrees](images/thumb.jpg)
 
 **工程样机设计，尚未实物定载。** 适合先打样再验证。折叠态与 25° 工作态的全装配 CAD 实体求交均为 0 mm³。5 kg 是试验目标，只有计算估值。切勿直接用贵重设备试载。
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/sheet-folded.png" alt="多视角与结构工程表（Sheet Folded）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet Folded）</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

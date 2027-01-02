@@ -3,9 +3,17 @@
 **Creative Guild · Batch 3 · #109**  
 `manual-gear-vinyl-record-cleaner-stand` · `mechanical` · MIT
 
-![VinylSpin Clean on a walnut listening bench](thumbnail.png)
+![VinylSpin Clean on a walnut listening bench](images/thumb.jpg)
 
 [中文装配与使用](#中文装配与使用) · [English build guide](#english-build-guide) · [BOM](BOM.csv) · [工程自检](REPORT.md) · [连接表](source/CONNECTIONS.md)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![工程质检与多视图总览（Qa Sheet）](images/qa_sheet.jpg)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文装配与使用
 

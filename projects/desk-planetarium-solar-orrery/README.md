@@ -4,6 +4,25 @@
 
 ![HelioOrrery: Hand-Crank Sun-Earth-Moon Mechanical Orrery](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/dial.jpg" alt="局部细节与结构特写（Dial）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Dial）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/assembly.jpg" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> |
+| <img src="docs/images/contact.jpg" alt="工程质检与多视图总览（Contact）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Contact）</sub> | <img src="docs/images/earth_gores.png" alt="零件排布与下料工艺图（Earth Gores）" width="420" /><br/><code>Step 03</code> <sub>零件排布与下料工艺图（Earth Gores）</sub> |
+| <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 04</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：手摇日地月三球仪精密行星齿轮模型：透过深蓝黄道刻度盘可见 112 齿年轮，单手柄同步驱动太阳自转、地球公转与月球绕地独立旋转，纯机械无电路（仅需 1 颗 608ZZ 轴承与 M3 螺钉），含 66 件分件 STL 与装配图。

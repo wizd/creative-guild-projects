@@ -4,6 +4,33 @@
 
 ![TrackCam AI: 2-Axis Pan-Tilt AI Auto-Tracking Desk Webcam Gimbal](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/pcb_bottom.png" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> | <img src="docs/images/pcb_top.png" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> |
+| <img src="hardware/pcb/kicad/fab/pcb_bottom.svg" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> | <img src="hardware/pcb/kicad/fab/pcb_top.svg" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：在视频会议、在线授课与硬件直播中，讲解者需要在正脸、白板和桌面俯拍之间流畅切换，并在离席时获得肉眼可见的物理隐私保护。本项目借鉴 Amazon 热销 AI 追踪摄像头（OBSBOT Tiny 2 / Insta360 Link 2 等）的品类使用场景与痛点，100% 独立原创 MIT 开源，完整交付 机械结构 + 电子硬件 / 嵌入式固件 / 浏览器 AI 追踪控制台 全栈工程包，整机散买物料预算仅 ¥262.00： 精确对齐 机械结构 的 Ø54 mm 4 层沉金圆板（KiCad 8/9）：严格匹配 MECHANICAL_INTERFACE.json（3×M2.5 @ Ø45 mm PCD、后置 USB-C 外伸 4.0 mm、20.5×20.5 mm 电机下方净空 ≤2.4 mm）。
@@ -75,11 +102,11 @@
 ## 预览图集 / Gallery
 
 ![pcb_bottom.png](docs/images/pcb_bottom.png)
-![pcb_bottom_2.png](docs/images/pcb_bottom_2.png)
+![pcb_bottom.png](docs/images/pcb_bottom.png)
 ![pcb_top.png](docs/images/pcb_top.png)
-![pcb_top_4.png](docs/images/pcb_top_4.png)
+![pcb_top.png](docs/images/pcb_top.png)
 ![sheet.png](docs/images/sheet.png)
-![sheet_6.png](docs/images/sheet_6.png)
+![sheet.png](docs/images/sheet.png)
 
 ## 协议 / License
 

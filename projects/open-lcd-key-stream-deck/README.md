@@ -4,6 +4,36 @@
 
 ![StreamKey LCD: 6-Key Color IPS Icon Macro Stream Deck](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/scenes/scene_01_creator_desk_setup.png" alt="双屏创作与直播桌面场景" width="420" /><br/><code>场景预览</code> <sub>双屏创作与直播桌面场景</sub> | <img src="docs/scenes/scene_02_closeup_lcd_keys.png" alt="35° 仰角六枚发光 PMMA 导光键特写" width="420" /><br/><code>场景预览</code> <sub>35° 仰角六枚发光 PMMA 导光键特写</sub> |
+| <img src="docs/scenes/scene_03_minimal_studio_hero.png" alt="极简石材桌面棚拍主视觉" width="420" /><br/><code>场景预览</code> <sub>极简石材桌面棚拍主视觉</sub> | <img src="docs/images/thumb.jpg" alt="3D 成品外观主预览图" width="420" /><br/><code>外观主图</code> <sub>3D 成品外观主预览图</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/streamkey_lcd__3d_top.png" alt="PCB 3D PCBA 正面渲染（114×74mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（114×74mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/streamkey_lcd__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（114×74mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（114×74mm · 2层）</sub> |
+| <img src="docs/images/pcb_layout_preview.png" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> | <img src="hardware/pcb/fabrication/pcb_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Preview）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/assembly/assembly_00_exploded_master.png" alt="00 总装爆炸图与 12 组光学/机身索引（方案 A 整屏电容）" width="420" /><br/><code>爆炸图</code> <sub>00 总装爆炸图与 12 组光学/机身索引（方案 A 整屏电容）</sub> | <img src="docs/assembly/assembly_step_01_inserts_frame.png" alt="01 空壳清理与 8 枚 M2.5×3 铜嵌件热熔（严禁代换 M3）" width="420" /><br/><code>Step 01</code> <sub>01 空壳清理与 8 枚 M2.5×3 铜嵌件热熔（严禁代换 M3）</sub> |
+| <img src="docs/assembly/assembly_step_02_keys_lcd.png" alt="02 3.5&quot; 整屏 IPS、0.30 OCA 贴合与 K1–K6 固定 PMMA 盖" width="420" /><br/><code>Step 02</code> <sub>02 3.5&quot; 整屏 IPS、0.30 OCA 贴合与 K1–K6 固定 PMMA 盖</sub> | <img src="docs/assembly/assembly_step_03_pcb_fpc.png" alt="03 钢配重绝缘、主板锁附与 J1–J7 排线插接" width="420" /><br/><code>Step 03</code> <sub>03 钢配重绝缘、主板锁附与 J1–J7 排线插接</sub> |
+| <img src="docs/assembly/assembly_step_04_rear_stand.png" alt="04 竖直合壳、底钉对角锁紧与 Ø12 硅胶脚垫" width="420" /><br/><code>Step 04</code> <sub>04 竖直合壳、底钉对角锁紧与 Ø12 硅胶脚垫</sub> | <img src="docs/assembly/assembly_step_05_qc_sheet.png" alt="05 三向正交尺寸（132×92×48 mm · 40°）与 H0–H6 产测门禁" width="420" /><br/><code>Step 05</code> <sub>05 三向正交尺寸（132×92×48 mm · 40°）与 H0–H6 产测门禁</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：直播、剪辑、编程与桌面自动化场景中，创作者需要在不切出主窗口的前提下，一眼辨认当前场景并盲操翻页。
@@ -68,11 +98,11 @@
 ## 预览图集 / Gallery
 
 ![exploded.jpg](docs/images/exploded.jpg)
-![exploded_2.jpg](docs/images/exploded_2.jpg)
+![exploded.jpg](docs/images/exploded.jpg)
 ![pcb_layout_preview.png](docs/images/pcb_layout_preview.png)
-![pcb_layout_preview_4.png](docs/images/pcb_layout_preview_4.png)
+![pcb_layout_preview.png](docs/images/pcb_layout_preview.png)
 ![sheet.png](docs/images/sheet.png)
-![sheet_6.png](docs/images/sheet_6.png)
+![sheet.png](docs/images/sheet.png)
 
 ## 协议 / License
 

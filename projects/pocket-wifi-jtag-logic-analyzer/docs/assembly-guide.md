@@ -3,7 +3,15 @@
 **AirProbe · Wireless WiFi JTAG/SWD Debugger & Browser Logic Analyzer**  
 Creative Guild · Batch 2 · #62 · `pocket-wifi-jtag-logic-analyzer` · `online-service` · Phase 1 · MIT
 
-![AirProbe 机身 / Enclosure](thumbnail.png)
+![AirProbe 机身 / Enclosure](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 
@@ -47,7 +55,7 @@ Phase 1 covers mechanical design. The board, plugs, fasteners and illuminated in
 3. Snap the cover down vertically. Verify button return and connector access before tightening the screws by hand. Fold the crimped ribbon over the IDC plug and engage both clip hooks. Align the red edge with pin 1. Test magnetic retention low over a safe surface before mounting on steel.
 4. With the key up, look straight into the socket. The upper row reads CH0, CH2, CH4, CH6, GND. The lower row reads CH1, CH3, CH5, CH7, GND. Smaller captions are proposed alternate functions. Check target pinout, levels and direction before connection. No target power or Vref is provided. See the [machine-readable interface](MECHANICAL_INTERFACE.json) for XYZ coordinates and the proposed mode map.
 
-![IDC strain relief / 排线夹](renders/plug.png)
+![IDC strain relief / 排线夹](images/plug.png)
 
 ## 重建 / Rebuild
 

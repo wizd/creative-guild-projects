@@ -4,6 +4,32 @@
 
 ![AirGauge Tire: Digital Auto-Shutoff Portable Tire Pressure Gauge & Inflator Controller](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/pcb-layout-preview.png" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> | <img src="hardware/pcb/airgauge_pcb/pcb_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Preview）</sub> |
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/airgauge-app-desktop-dark.png" alt="桌面端深色界面（Airgauge App Desktop Dark）" width="420" /><br/><code>Desktop</code> <sub>桌面端深色界面（Airgauge App Desktop Dark）</sub> | <img src="docs/images/airgauge-app-desktop-light.png" alt="桌面端浅色界面（Airgauge App Desktop Light）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Airgauge App Desktop Light）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：AirGauge Tire 汲取 Amazon 与 Walmart 车载电子畅销品类（便携式数显定压充气泵与胎压表）的真实用户痛点——夜间单手接管照明、戴手套盲操调压、低头直视斜角屏幕、消除微型气泵活塞脉动误停机、防止长时间空转过热烧泵，以及家庭多辆车/单车不同胎压快速切换——以 100% 独立原创 MIT 开源工程实现从 3D 分舱外壳到 KiCad 8/9 硬件电路、ESP-IDF 定压自动停机固件及浏览器多车型预设与校准工作台的完整闭环。
@@ -75,11 +101,11 @@
 ## 预览图集 / Gallery
 
 ![airgauge-app-desktop-dark.png](docs/images/airgauge-app-desktop-dark.png)
-![airgauge-app-desktop-dark_2.png](docs/images/airgauge-app-desktop-dark_2.png)
+![airgauge-app-desktop-dark.png](docs/images/airgauge-app-desktop-dark.png)
 ![airgauge-app-desktop-light.png](docs/images/airgauge-app-desktop-light.png)
-![airgauge-app-desktop-light_4.png](docs/images/airgauge-app-desktop-light_4.png)
+![airgauge-app-desktop-light.png](docs/images/airgauge-app-desktop-light.png)
 ![pcb-layout-preview.png](docs/images/pcb-layout-preview.png)
-![pcb-layout-preview_6.png](docs/images/pcb-layout-preview_6.png)
+![pcb-layout-preview.png](docs/images/pcb-layout-preview.png)
 
 ## 协议 / License
 

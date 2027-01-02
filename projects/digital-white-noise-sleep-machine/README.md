@@ -4,6 +4,23 @@
 
 ![SoundCalm Mini: Non-Looping Procedural White/Pink/Brown Noise Sleep Machine](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/studio-desktop.png" alt="软件与控制台界面（Studio Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Studio Desktop）</sub> | <img src="docs/images/studio-mobile.png" alt="移动端界面预览（Studio Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Studio Mobile）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：市面上大量廉价助眠白噪音机依赖 10–30 秒短音频循环（MP3/WAV Loop），安静夜里极易听出“循环接缝”让人更加清醒；刺眼的蓝白光 LED 与粗糙按键也会破坏褪黑素分泌。 受桌面级无循环助眠白噪音品类痛点启发（借鉴 Amazon 热销品类方向如 LectroFan Classic 与 Yogasleep 机械风声的使用场景，100% 独立原创设计，不含任何第三方商标、Logo 或受版权保护的专有外观），我们打造了这款完全开源（MIT）的 SoundCalm Mini：
@@ -59,9 +76,9 @@
 ## 预览图集 / Gallery
 
 ![studio-desktop.png](docs/images/studio-desktop.png)
-![studio-desktop_2.png](docs/images/studio-desktop_2.png)
+![studio-desktop.png](docs/images/studio-desktop.png)
 ![studio-mobile.png](docs/images/studio-mobile.png)
-![studio-mobile_4.png](docs/images/studio-mobile_4.png)
+![studio-mobile.png](docs/images/studio-mobile.png)
 
 ## 协议 / License
 

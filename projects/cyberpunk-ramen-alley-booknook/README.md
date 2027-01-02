@@ -4,6 +4,25 @@
 
 ![NeoRamen Nook: Cyberpunk Ramen Alley 3D-Printable Book Nook](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/front.jpg" alt="正面外观视图" width="420" /><br/><code>正面</code> <sub>正面外观视图</sub> | <img src="docs/images/broth.jpg" alt="3D 模型与成品视图（Broth）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Broth）</sub> |
+| <img src="docs/images/quarter.jpg" alt="3D 模型与成品视图（Quarter）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Quarter）</sub> |   |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/contact.jpg" alt="工程质检与多视图总览（Contact）" width="420" /><br/><code>Step 01</code> <sub>工程质检与多视图总览（Contact）</sub> |
+| <img src="docs/images/plan.jpg" alt="内部机构与装配配合图（Plan）" width="420" /><br/><code>Step 02</code> <sub>内部机构与装配配合图（Plan）</sub> | <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：185 mm 进深赛博拉面微缩书立 Diorama（夜麺）：四道透视缩小的霓虹拱门串联午夜拉面摊、自动售货机与远景街巷，内建 5V 低压 LED 灯带走线槽，提供 6 盘 3MF 与 34 件独立分色 STL。

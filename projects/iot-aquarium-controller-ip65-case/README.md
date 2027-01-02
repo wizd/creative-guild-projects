@@ -4,6 +4,43 @@
 
 ![IoT Smart Aquarium Controller](docs/images/base.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/open.png" alt="内部结构透视与开盖视图" width="420" /><br/><code>内部结构</code> <sub>内部结构透视与开盖视图</sub> | <img src="docs/images/base.png" alt="局部细节与结构特写（Base）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Base）</sub> |
+| <img src="docs/images/installed.png" alt="展开与使用形态（Installed）" width="420" /><br/><code>使用态</code> <sub>展开与使用形态（Installed）</sub> |   |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/aquarium_controller__3d_top.png" alt="PCB 3D PCBA 正面渲染（80×60mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（80×60mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/aquarium_controller__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（80×60mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（80×60mm · 2层）</sub> |
+| <img src="hardware/pcb/docs/enclosure_fit.svg" alt="PCB 2D 正面 / 布局图（Enclosure Fit）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Enclosure Fit）</sub> | <img src="hardware/pcb/docs/pcb_top_bottom.svg" alt="PCB 2D 背面图（Pcb Top Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Top Bottom）</sub> |
+| <img src="hardware/pcb/docs/schematic_block.svg" alt="电路原理图（Schematic Block）" width="420" /><br/><code>原理图</code> <sub>电路原理图（Schematic Block）</sub> |   |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/phase2-enclosure_fit.png" alt="内部机构与装配配合图（Enclosure Fit）" width="420" /><br/><code>Step 01</code> <sub>内部机构与装配配合图（Enclosure Fit）</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/phase2-dashboard_alarm_dark.png" alt="告警与异常状态界面（Dashboard Alarm Dark）" width="420" /><br/><code>Desktop</code> <sub>告警与异常状态界面（Dashboard Alarm Dark）</sub> | <img src="docs/images/phase2-dashboard_desktop.png" alt="软件与控制台界面（Dashboard Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Dashboard Desktop）</sub> |
+| <img src="docs/images/phase2-dashboard_mobile.png" alt="移动端界面预览（Dashboard Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Dashboard Mobile）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：全栈物联网鱼缸智能控制器：130×90×40 mm IP65 透明整盖 O 型圈密封壳体，精准适配 80×60 mm KiCad 8 双层控制板（DS18B20 水温、pH 探头、定时光照与加热/过滤继电器保护），附 ESP-IDF 5.x 固件与嘉立创生产包。

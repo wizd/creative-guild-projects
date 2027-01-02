@@ -3,9 +3,17 @@
 **Creative Guild · Batch 3 · #112 · `plush`**  
 `plush-tech-cable-charger-organizer-roll` · Rev A · MIT
 
-![展开收纳与空卷外观 / Open layout and unloaded roll](thumbnail.png)
+![展开收纳与空卷外观 / Open layout and unloaded roll](images/thumb.jpg)
 
 [1∶1 打印稿](patterns/patterns_a4_1to1.pdf) · [车缝定位图](renders/assembly_guide.png) · [双态 3D](model.glb) · [工艺与自检](REPORT.md) · [采购清单](BOM.csv) · [复现](source/BUILD.md)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

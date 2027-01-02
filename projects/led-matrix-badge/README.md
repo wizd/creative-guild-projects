@@ -4,6 +4,33 @@
 
 ![8x8 WS2812B LED Matrix Badge](docs/images/pcb-top.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/led-badge__3d_top.png" alt="PCB 3D PCBA 正面渲染（50×50mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（50×50mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/led-badge__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（50×50mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（50×50mm · 2层）</sub> |
+| <img src="docs/images/pcb-bottom.png" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> | <img src="docs/images/pcb-top.png" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> |
+
+
+### 软件与控制台界面
+
+![移动端界面预览（Web Mobile）](docs/images/web-mobile.png)
+
+*移动端界面预览（Web Mobile）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：50×50 mm 可穿戴 8×8 WS2812B-2020 全彩 LED 矩阵徽章：搭载 ESP32-C3、MPU-6050 姿态感应、USB-C 锂电充放电保护及手机端 Wi-Fi 像素动画编辑器，附全套 KiCad 工程与嘉立创贴片文件。

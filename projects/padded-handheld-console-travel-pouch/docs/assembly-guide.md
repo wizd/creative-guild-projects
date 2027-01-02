@@ -2,7 +2,15 @@
 
 Creative Guild · Batch 3 · #111 · `plush` · `padded-handheld-console-travel-pouch` · MIT
 
-![青绿色菱格软包、橙色双拉头和外网兜 / Quilted shell, twin pulls and mesh pocket](thumbnail.png)
+![青绿色菱格软包、橙色双拉头和外网兜 / Quilted shell, twin pulls and mesh pocket](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly_guide.jpg" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 选码与开工
 
@@ -21,7 +29,7 @@ Creative Guild · Batch 3 · #111 · `plush` · `padded-handheld-console-travel-
 3. 双头反装拉链沿三边开启。折绒护唇包住内侧链牙，后脊固定翻片和 D 扣。包好内缝，经打开的拉链翻正，再扣腕带。详见[六步图](renders/assembly_guide.png)、[工程单](REPORT.md)及[散买预算](BOM.csv)。
 4. 先用等尺寸软模试装，装满卡槽复测。凡有压键、勾链或需用力合包的情况，先改版。清洁绒面，避免砂粒划屏。外兜只临时放轻薄物，充电宝须断电、冷却、端口隔离，装入后不得挤压掌机。包内禁止充电或运行设备。腕带不可用于悬吊或防坠。
 
-![隔板背面与六格卡位 / Open pouch and six-slot leaf](renders/interior.png)
+<!-- removed broken legacy image ref: renders/interior.png -->
 
 ## Build and use
 

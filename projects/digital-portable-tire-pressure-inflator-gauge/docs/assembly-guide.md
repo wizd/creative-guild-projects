@@ -3,7 +3,7 @@
 **Creative Guild · Batch 3 · #88 · hybrid · 结构设计 · MIT**  
 `digital-portable-tire-pressure-inflator-gauge`
 
-![AirGauge Tire 机壳概念渲染，屏显和金属快接为使用情境示例 / Enclosure with illustrative display and coupler](thumbnail.png)
+![AirGauge Tire 机壳概念渲染，屏显和金属快接为使用情境示例 / Enclosure with illustrative display and coupler](images/thumb.jpg)
 
 ## 中文
 
@@ -78,6 +78,6 @@ cadpython -I src/verify.py trial
 cadpython -I src/interface.py trial
 ```
 
-![装配层次 / Exploded fit study](renders/layers.png)
+<!-- removed broken legacy image ref: renders/layers.png -->
 
 绿色为板框，青色为电池，灰色为微泵预留体。 / Green, teal and grey blocks represent board, battery and pump envelopes.

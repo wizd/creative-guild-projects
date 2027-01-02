@@ -4,6 +4,39 @@
 
 ![QuoteClock: Literary Quote E-Paper Desk Clock](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/crown.jpg" alt="局部细节与结构特写（Crown）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Crown）</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/quoteclock__3d_top.png" alt="PCB 3D PCBA 正面渲染（109×77mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（109×77mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/quoteclock__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（109×77mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（109×77mm · 2层）</sub> |
+
+
+### 组装与结构图解
+
+![工程质检与多视图总览（Qa Sheet）](docs/images/qa_sheet.png)
+
+*工程质检与多视图总览（Qa Sheet）*
+
+
+### 软件与控制台界面
+
+![硬件屏显界面实测（Preview 400x300）](docs/images/preview_400x300.png)
+
+*硬件屏显界面实测（Preview 400x300）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：QuoteClock 文学名句水墨屏桌面时钟：12° 后倾书本造型壳体搭配滚花黄铜旋钮与磁吸快拆背板，内置低功耗 ESP32 + 精密 RTC 与 4.2 寸水墨屏驱动板，随时间流转自动切换中英文精选文学名句并支持自建语录包。

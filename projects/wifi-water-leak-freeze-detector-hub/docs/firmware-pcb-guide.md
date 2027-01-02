@@ -4,9 +4,26 @@
 
 Creative Guild · Batch 3 · Project #90 · `wifi-water-leak-freeze-detector-hub` · `online-service` · **MIT License**
 
-![AquaGuard Hub Overview](thumbnail.png)
+![AquaGuard Hub Overview](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="images/pcb-assembly.png" alt="PCB 2D 正面 / 布局图（Pcb Assembly）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Assembly）</sub> | <img src="../hardware/pcb/aquaguard-sensor-pcb/preview/aquaguard-pcb-assembly.svg" alt="PCB 2D 正面 / 布局图（Aquaguard Pcb Assembly）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Aquaguard Pcb Assembly）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/desktop-alarm.png" alt="告警与异常状态界面（Desktop Alarm）" width="420" /><br/><code>Desktop</code> <sub>告警与异常状态界面（Desktop Alarm）</sub> | <img src="images/desktop-normal.png" alt="软件与控制台界面（Desktop Normal）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Desktop Normal）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

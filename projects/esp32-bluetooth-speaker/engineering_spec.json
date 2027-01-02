@@ -1,0 +1,70 @@
+{
+  "slug": "esp32-bluetooth-speaker",
+  "pcb": {
+    "eda_tool": "KiCad 8（开源原型板 · 3D PCBA 视觉预览）",
+    "fab_ready": false,
+    "board_size_mm": "80×50 mm (2L)",
+    "layers": 2,
+    "thickness_mm": "1.6 mm",
+    "summary_zh": "开源 KiCad 原型板 3D PCBA 立体渲染预览（共 1 块板：80×50 mm (2L)）。当前标注为原型预览态（fab_ready: false），尚未完成嘉立创 EDA Pro 原生 0-ERC / 0-DRC 量产打板签核；投板前请在 KiCad 中复核封装、电气规则、间距与真实物料库存。",
+    "summary_en": "Open-source KiCad prototype 3D PCBA visualization (1 board(s): 80×50 mm (2L)). Marked as prototype preview (fab_ready: false) pending full native ERC/DRC and fabrication sign-off. Verify footprints, rules, clearances, and BOM availability before ordering PCBs.",
+    "images": [
+      {
+        "url": "hardware/pcb/renders_3d/bt-speaker__3d_top.png",
+        "side": "3d_top",
+        "title_zh": "PCB 3D PCBA 正面渲染（80×50mm · 2层）",
+        "title_en": "PCB 3D PCBA Top Render (80×50mm · 2L)",
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1.6 mm，正面 85 件 / 背面 0 件，共 85 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），投板前请完成原生 KiCad ERC/DRC 与打板签核。",
+        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1.6 mm thick, 85 top / 0 bottom, 85 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false); run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/bt-speaker__3d_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "PCB 3D PCBA 背面渲染（80×50mm · 2层）",
+        "title_en": "PCB 3D PCBA Bottom Render (80×50mm · 2L)",
+        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（bt-speaker），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
+        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (bt-speaker) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
+      },
+      {
+        "url": "docs/images/board-bottom.png",
+        "side": "bottom",
+        "title_zh": "PCB 2D 背面图（Board Bottom）",
+        "title_en": "PCB 2D Bottom View (Board Bottom)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "docs/images/board-top.png",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Board Top）",
+        "title_en": "PCB 2D Top / Layout Preview (Board Top)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/docs/oled.png",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Oled）",
+        "title_en": "PCB 2D Top / Layout Preview (Oled)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      }
+    ]
+  },
+  "software_ui": [
+    {
+      "url": "docs/images/oled.png",
+      "viewport": "oled",
+      "title_zh": "OLED 机身屏显界面（Oled）",
+      "title_en": "On-Device OLED Interface (Oled)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ]
+}

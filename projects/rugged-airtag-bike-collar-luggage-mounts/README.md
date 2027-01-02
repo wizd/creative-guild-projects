@@ -4,6 +4,24 @@
 
 ![TagArmor Pack: 4-in-1 Rugged Tracker Mount Kit (Bike, Pet Collar, Luggage, Magnetic)](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/A_bike.png" alt="3D 模型与成品视图（A Bike）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（A Bike）</sub> | <img src="docs/images/B_collar.png" alt="3D 模型与成品视图（B Collar）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（B Collar）</sub> |
+| <img src="docs/images/C_luggage.png" alt="3D 模型与成品视图（C Luggage）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（C Luggage）</sub> | <img src="docs/images/D_magnetic.png" alt="3D 模型与成品视图（D Magnetic）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（D Magnetic）</sub> |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：自行车不想多挂一个盒子，项圈不想多一件会摆动的吊坠，行李牌不想一直露出电话，工具箱则需要一个可取下的背贴。TagArmor 用同一规格的防丢器腔解决这四个问题。四套互相独立，可只打印其中一套，也可在不同场景间移用同一枚设备。 设计只取材于沃尔玛和亚马逊防丢器配件的使用场景。几何、刻纹、源码和文档均为本项目独立原创，未引入第三方商品模型、标志或专有外观。AirTag 仅用于说明目标尺寸，品牌权利属于其所有者。本项目与相关厂商无隶属或背书关系。
@@ -52,7 +70,7 @@
 ## 预览图集 / Gallery
 
 ![sheet.png](docs/images/sheet.png)
-![sheet_2.png](docs/images/sheet_2.png)
+![sheet.png](docs/images/sheet.png)
 ![A_bike.png](docs/images/A_bike.png)
 ![B_collar.png](docs/images/B_collar.png)
 ![C_luggage.png](docs/images/C_luggage.png)

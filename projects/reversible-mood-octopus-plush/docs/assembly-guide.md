@@ -3,6 +3,14 @@
 > **Project**: Mood Tide Reversible Octopus Plush Pattern (`reversible-mood-octopus-plush`)  
 > **Category**: 毛绒打版 / Plush · **Difficulty**: ★★★☆☆ (3/5) · **Est. Cost**: ¥15 (双色超柔 + 40g 棉)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # 潮汐八爪 · Mood Tide

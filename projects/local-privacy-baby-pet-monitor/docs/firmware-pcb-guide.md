@@ -3,9 +3,27 @@
 **Zero-Cloud LAN Privacy Baby & Pet Video/Cry Monitor**  
 Creative Guild · Batch 3 · Sample #93 · `local-privacy-baby-pet-monitor` · Category: `online-service` · **MIT Open Source**
 
-![NurseryGuard Local Showcase](thumbnail.png)
+![NurseryGuard Local Showcase](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+![PCB 2D 正面 / 布局图（Pcb Preview）](../hardware/pcb/renders/pcb-preview.svg)
+
+*PCB 2D 正面 / 布局图（Pcb Preview）*
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/desktop-cry-alert.png" alt="告警与异常状态界面（Desktop Cry Alert）" width="420" /><br/><code>Desktop</code> <sub>告警与异常状态界面（Desktop Cry Alert）</sub> | <img src="images/desktop-dark.png" alt="桌面端深色界面（Desktop Dark）" width="420" /><br/><code>Desktop</code> <sub>桌面端深色界面（Desktop Dark）</sub> |
+| <img src="images/desktop-light.png" alt="桌面端浅色界面（Desktop Light）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Desktop Light）</sub> |   |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

@@ -3,6 +3,14 @@
 > **Project**: Atmos Parametric Desktop Weather Station Case (`desktop-weather-station-case`)  
 > **Category**: 3D 打印 / 3D Print · **Difficulty**: ★★☆☆☆ (2/5) · **Est. Cost**: ¥45 (整机参考) / ~¥5 (耗材)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # 创客公会 01 / 32 · Atmos 桌面气象站外壳

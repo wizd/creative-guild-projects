@@ -1,0 +1,31 @@
+{
+  "slug": "cinema-camera-lens-geared-follow-focus",
+  "assembly_gallery": [
+    {
+      "step": 0,
+      "url": "docs/images/exploded.jpg",
+      "title_zh": "总装爆炸结构图",
+      "title_en": "Exploded Assembly View"
+    },
+    {
+      "step": 1,
+      "url": "docs/images/assembly.jpg",
+      "title_zh": "装配指引图（Assembly）",
+      "title_en": "Assembly Guide (Assembly)"
+    },
+    {
+      "step": 2,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/controls.jpg",
+      "title_zh": "局部细节与结构特写（Controls）",
+      "title_en": "Detail & Close-Up (Controls)",
+      "tag": "细节特写"
+    }
+  ]
+}

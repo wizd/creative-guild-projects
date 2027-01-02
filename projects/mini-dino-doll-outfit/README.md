@@ -4,6 +4,24 @@
 
 ![20cm Mini Dino Doll Outfit Set](docs/images/tryon.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![展开与使用形态（Tryon）](docs/images/tryon.png)
+
+*展开与使用形态（Tryon）*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="docs/images/sewing_steps.png" alt="分步缝制工艺图" width="420" /><br/><code>Step 02</code> <sub>分步缝制工艺图</sub> |
+| <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：专为 20 cm 棉花娃娃设计的薄荷绿连帽恐龙连体衣，含帽顶三枚与背部两枚蜂蜜黄软刺及轻填弯尾；共 7 种工业纸样 24 片，附 A4 1:1 校准打印稿、DXF-AAMA 与激光裁切 PLT。

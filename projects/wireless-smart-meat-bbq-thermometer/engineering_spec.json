@@ -1,0 +1,49 @@
+{
+  "slug": "wireless-smart-meat-bbq-thermometer",
+  "software_ui": [
+    {
+      "url": "docs/images/dashboard_desktop_dark_alert.png",
+      "viewport": "desktop",
+      "title_zh": "告警与异常状态界面（Dashboard Desktop Dark Alert）",
+      "title_en": "Alert & Fault State UI (Dashboard Desktop Dark Alert)"
+    },
+    {
+      "url": "docs/images/dashboard_desktop_light.png",
+      "viewport": "desktop",
+      "title_zh": "桌面端浅色界面（Dashboard Desktop Light）",
+      "title_en": "Desktop Light Console (Dashboard Desktop Light)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ],
+  "pcb": {
+    "eda_tool": "KiCad 8（电路原理图 / 2D 布局预览）",
+    "fab_ready": false,
+    "summary_zh": "已归档开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false）；3D PCBA 立体渲染将于 Wave 2 补齐，打板前请在 KiCad 中执行原生 ERC/DRC 核验。",
+    "summary_en": "Archived open-source schematic and 2D PCB layout preview (prototype stage, fab_ready: false). 3D PCBA renders are queued for Wave 2; run native KiCad ERC/DRC before fabrication.",
+    "images": [
+      {
+        "url": "docs/images/pcb_preview.png",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Pcb Preview）",
+        "title_en": "PCB 2D Top / Layout Preview (Pcb Preview)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/roastprobe-pcb/manufacturing/pcb_preview.svg",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Pcb Preview）",
+        "title_en": "PCB 2D Top / Layout Preview (Pcb Preview)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      }
+    ]
+  }
+}

@@ -3,7 +3,15 @@
 **TrackCam AI: 2-Axis Pan-Tilt AI Auto-Tracking Desk Webcam Gimbal**  
 Creative Guild · Batch 3 · #83 · `hybrid` · `pan-tilt-ai-tracking-webcam-gimbal` · MIT
 
-![TrackCam AI CAD rendering](thumbnail.png)
+![TrackCam AI CAD rendering](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

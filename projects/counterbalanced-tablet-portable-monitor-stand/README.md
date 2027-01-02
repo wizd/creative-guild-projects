@@ -4,6 +4,24 @@
 
 ![VesaTilt Arm: Geared Friction-Clutch Cantilever Stand for Tablets & Portable Monitors](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/clamp.jpg" alt="局部细节与结构特写（Clamp）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Clamp）</sub> |
+| <img src="docs/images/ratchet.jpg" alt="局部细节与结构特写（Ratchet）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Ratchet）</sub> |   |
+
+
+### 组装与结构图解
+
+![工程质检与多视图总览（Qa Sheet）](docs/images/qa_sheet.jpg)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：这套桌面支架专为平板和有 75 mm 安装孔的便携屏设计。灵感来自沃尔玛、亚马逊同类产品的三个使用问题：调高时屏幕跟着翻转、长时间放置后点头、换设备要拆整条臂。左右两套平行杆保持三角板姿态，独立俯仰叉调节屏幕角度。橙色内轮套住六角长螺母，深色手轮通过端面棘齿调预紧。角度由摩擦片连续保持。底部钢块提供抗倾覆力矩，抬臂时需用手托住设备。 kg 是设计和假载验证目标。尚无实体额定载荷。 先完成防坠、夹持、抗倾覆、蠕变与循环试验。15.6 英寸是目标对角线，安装前还须确认孔距、重心、设备厚度、接口和实际外形。
@@ -76,9 +94,9 @@
 ## 预览图集 / Gallery
 
 ![hero.jpg](docs/images/hero.jpg)
-![hero_2.jpg](docs/images/hero_2.jpg)
+![hero.jpg](docs/images/hero.jpg)
 ![qa_sheet.jpg](docs/images/qa_sheet.jpg)
-![qa_sheet_4.jpg](docs/images/qa_sheet_4.jpg)
+![qa_sheet.jpg](docs/images/qa_sheet.jpg)
 ![clamp.jpg](docs/images/clamp.jpg)
 ![ratchet.jpg](docs/images/ratchet.jpg)
 

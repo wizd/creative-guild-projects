@@ -4,6 +4,23 @@
 
 ![AirTally OBS: Wireless Wi-Fi Camera Hot-Shoe & Desk OBS Tally Light](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/console-desktop.png" alt="软件与控制台界面（Console Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Console Desktop）</sub> | <img src="docs/images/console-mobile.png" alt="移动端界面预览（Console Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Console Mobile）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：多机位直播、播客录制与桌面评测创作者在切换机位时，出镜主播常常不知道哪一台相机正在直播（Program），而摄影师在暗光环境下又需要低眩光的提示灯确认当前预监（Preview）或录音静音状态。借鉴亚马逊热销直播演播室配件与 OBS Live 提示灯的品类痛点，AirTally OBS 是一套 100% 独立原创、MIT 开源 的 Wi-Fi 无线相机热靴/桌面双面直播状态提示灯系统，包含：
@@ -58,9 +75,9 @@
 ## 预览图集 / Gallery
 
 ![console-desktop.png](docs/images/console-desktop.png)
-![console-desktop_2.png](docs/images/console-desktop_2.png)
+![console-desktop.png](docs/images/console-desktop.png)
 ![console-mobile.png](docs/images/console-mobile.png)
-![console-mobile_4.png](docs/images/console-mobile_4.png)
+![console-mobile.png](docs/images/console-mobile.png)
 
 ## 协议 / License
 

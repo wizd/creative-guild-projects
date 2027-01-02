@@ -4,6 +4,34 @@
 
 ![GROW 02 Remote 4-Zone Smart Garden Irrigator](docs/images/base.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.png" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/base.png" alt="局部细节与结构特写（Base）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Base）</sub> |
+| <img src="docs/images/din_clip.png" alt="3D 模型与成品视图（Din Clip）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Din Clip）</sub> | <img src="docs/images/tray.png" alt="3D 模型与成品视图（Tray）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Tray）</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/kicad/preview_grow02_controller.svg" alt="PCB 2D 正面 / 布局图（Preview Grow02 Controller）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Preview Grow02 Controller）</sub> | <img src="hardware/pcb/kicad/preview_sheet_mcu_power.svg" alt="PCB 2D 正面 / 布局图（Preview Sheet Mcu Power）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Preview Sheet Mcu Power）</sub> |
+| <img src="hardware/pcb/kicad/preview_sheet_valve_driver.svg" alt="PCB 2D 正面 / 布局图（Preview Sheet Valve Driver）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Preview Sheet Valve Driver）</sub> |   |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/plan.png" alt="内部机构与装配配合图（Plan）" width="420" /><br/><code>Step 01</code> <sub>内部机构与装配配合图（Plan）</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：GROW 02 远程多路花园自动浇水系统：120×80×50 mm IP54 DIN 导轨透明盖防水控制盒，搭配 ESP-IDF 智能灌溉策略/土壤湿度联动/历史日志固件、双板 KiCad 8 分层原理图（MCU 电源 + 阀门驱动）及离线 Web 控制页。

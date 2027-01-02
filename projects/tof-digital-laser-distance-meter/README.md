@@ -4,6 +4,23 @@
 
 ![LaserTape Mini: Pocket Time-of-Flight Laser Distance Meter & Digital Level](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/lasertape-sketch-desktop.png" alt="软件与控制台界面（Lasertape Sketch Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Lasertape Sketch Desktop）</sub> | <img src="docs/images/lasertape-sketch-mobile.png" alt="移动端界面预览（Lasertape Sketch Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Lasertape Sketch Mobile）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：装修、木工、定制橱柜与 3D 建模测绘中，便携式数字激光测距仪（如亚马逊工具热销品类 Bosch Blaze / Huepar 便携测距仪）解决了传统卷尺单手拉尺难、高处测高麻烦的痛点。但在创客、开源家装与 CAD 测绘工作流中，市售成品大多封闭协议、无法直接向电脑吐出结构化毫米数据，更无法边测边画 2D 户型草图。 LaserTape Mini 是 100% 独立原创的 MIT 开源软硬件全栈方案：
@@ -57,9 +74,9 @@
 ## 预览图集 / Gallery
 
 ![lasertape-sketch-desktop.png](docs/images/lasertape-sketch-desktop.png)
-![lasertape-sketch-desktop_2.png](docs/images/lasertape-sketch-desktop_2.png)
+![lasertape-sketch-desktop.png](docs/images/lasertape-sketch-desktop.png)
 ![lasertape-sketch-mobile.png](docs/images/lasertape-sketch-mobile.png)
-![lasertape-sketch-mobile_4.png](docs/images/lasertape-sketch-mobile_4.png)
+![lasertape-sketch-mobile.png](docs/images/lasertape-sketch-mobile.png)
 
 ## 协议 / License
 

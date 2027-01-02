@@ -3,7 +3,7 @@
 **Screen-Synced RGBIC Monitor & TV Ambient Backlight Kit (Complete Open Hardware + Firmware + Web Studio)**  
 Creative Guild · Batch 3 · Project #82 · `ambient-rgbic-tv-monitor-backlight` · Category: `hybrid` · **MIT License** · v1.0.0
 
-![BiasSync TV 产品主图 / Product Hero](thumbnail.png)
+![BiasSync TV 产品主图 / Product Hero](images/thumb.jpg)
 
 ---
 

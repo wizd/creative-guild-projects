@@ -3,6 +3,15 @@
 > **Project**: Tangerine Cat 8-Bit Pixel Plush Pattern (`pixel-cat-plush`)  
 > **Category**: 毛绒打版 / Plush · **Difficulty**: ★★☆☆☆ (2/5) · **Est. Cost**: ¥18 (面料 + PP 棉)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="images/core_pressure.png" alt="多视角与结构工程表（Core Pressure）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Core Pressure）</sub> |
+| <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # 橘子方猫 · Tangerine Cat

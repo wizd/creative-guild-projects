@@ -1,0 +1,61 @@
+{
+  "slug": "foldable-pour-over-coffee-dripper",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/deployed.jpg",
+      "title_zh": "展开与使用形态（Deployed）",
+      "title_en": "Deployed / In-Use View (Deployed)",
+      "tag": "使用态"
+    },
+    {
+      "url": "docs/images/folded.png",
+      "title_zh": "折叠收纳形态",
+      "title_en": "Folded / Stowed Form",
+      "tag": "收纳态"
+    },
+    {
+      "url": "docs/images/inside.jpg",
+      "title_zh": "内部结构透视与开盖视图",
+      "title_en": "Interior & Open Housing View",
+      "tag": "内部结构"
+    },
+    {
+      "url": "docs/images/accessories.jpg",
+      "title_zh": "3D 模型与成品视图（Accessories）",
+      "title_en": "3D Model & Product View (Accessories)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/joint.jpg",
+      "title_zh": "3D 模型与成品视图（Joint）",
+      "title_en": "3D Model & Product View (Joint)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/poses.jpg",
+      "title_zh": "3D 模型与成品视图（Poses）",
+      "title_en": "3D Model & Product View (Poses)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/stowed.png",
+      "title_zh": "折叠收纳形态",
+      "title_en": "Folded / Stowed Form",
+      "tag": "收纳态"
+    },
+    {
+      "url": "docs/images/use.jpg",
+      "title_zh": "3D 模型与成品视图（Use）",
+      "title_en": "3D Model & Product View (Use)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 
 Two 6× stages give **36 motor turns per crank revolution**. The handle folds from a 57 mm radius to 5 mm. Print 17 parts for a 130 motor or 16 for an RF-300. Printed shafts run in plain bores and use M3 fasteners. Estimated materials cost **CNY 17.67**. The digital fit checks passed. Printing, assembly and electrical output remain untested. Check the winding and shaft projection before printing. A fast toy motor may produce too little voltage at hand speed.
 
-[![130 装配预览 / Assembly](renders/hero_small.png)](renders/hero.png)
+[<!-- removed broken legacy image ref: renders/hero_small.png -->](renders/hero.png)
 
 | 打开文件 / Open | 内容 / Contents |
 |---|---|
@@ -13,7 +13,15 @@ Two 6× stages give **36 motor turns per crank revolution**. The handle folds fr
 | [零件](parts/) · [源码](src/model.py) · [参数](src/params.json) · [MIT](LICENSE) | 每个文件名对应同名 STL 和 STEP。STL 已转到打印方向，STEP 使用装配坐标，单位 mm。 / STLs sit on the bed. STEP solids share the assembly origin in mm. |
 | [背面](renders/reverse.png) · [爆炸](renders/exploded.png) · [折叠](renders/folded.png) · [传动](renders/train.png) · [检查总图](renders/sheet.png) | 点击图片可看大图。自动检查图仅含打印件，透明件在该图中显示为实色。 / Open the full-resolution views. The inspection sheet shows prints only, with opaque shading. |
 
-![多视图与剖面 / CAD inspection sheet](renders/sheet.png)
+![多视图与剖面 / CAD inspection sheet](images/sheet.png)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 01　零件与打印 / Parts and printing
 
@@ -47,7 +55,7 @@ Two 6× stages give **36 motor turns per crank revolution**. The handle folds fr
 
 ## 02　尺寸、参数与检查 / Dimensions, parameters and checks
 
-[![传动特写 / Gear train](renders/train_small.png)](renders/train.png)
+[<!-- removed broken legacy image ref: renders/train_small.png -->](renders/train.png)
 
 |参数 Parameters|默认值与作用 / Default and purpose|
 |---|---|
@@ -73,7 +81,7 @@ Inspect the 0.96 / 0.79 mm tooth tips in the slicer. Local thin readings occur a
 
 ## 03　选电机与拼装 / Motor selection and assembly
 
-[![分解图 / Exploded assembly](renders/exploded_small.png)](renders/exploded.png)
+[<!-- removed broken legacy image ref: renders/exploded_small.png -->](renders/exploded.png)
 
 **开工前**　用卡尺、电表、M3 丝锥、手钻或铰刀、内六角扳手及焊接工具。将模型正面朝向自己，左侧输入，右侧电机，底板刻字在前。优先选低转速、高反电势的有刷永磁电机，如空载约 6 V / 5000 rpm 或更慢的绕组。型号只描述外壳系列。若铭牌为 3 V / 15000 rpm，手摇 90 rpm 时按空载比例粗估仅 0.65 V，通常不够。先测现有电机更可靠。
 
@@ -91,7 +99,7 @@ Inspect the 0.96 / 0.79 mm tooth tips in the slicer. Local thin readings occur a
 5. **装折臂与握套。** 内臂沉孔朝外，对准小 D 端，M3×10 配 Ø12 垫片锁到轴肩。红色外臂靠输入轴的一孔是枢轴，中孔是定位孔，两处各用 M3×16。将握套套到 `grip_pin`，帽朝操作者，M3×40 从帽端贯穿拧入外臂末端，握套应能自由旋转。收纳时停转，取下中间定位螺钉，略松枢轴，将外臂翻转 180°，定位螺钉拧回另一预留孔。折叠改变摇距，握套仍朝前伸出。使用前恢复展开并锁紧。
 6. **预接顶板。** 从下往上穿入 5 mm LED，凸缘贴板底，少量胶固定。两颗导电 M3×16 同样从下穿入，底部压好预接引线，上面各用一颗螺母固定，垫片与第二颗螺母夹电机线。立柱间距 30 mm。先接好下方元件并绝缘，再用四颗 M3×10 将顶板固定于两架。线沿背面走，离开齿轮。顶板左正右负，先按下一节判定极性。
 
-[![背面接线 / Rear wiring](renders/reverse_small.png)](renders/reverse.png)
+[<!-- removed broken legacy image ref: renders/reverse_small.png -->](renders/reverse.png)
 
 **Before starting**　Gather callipers, a multimeter, M3 tap, pin vise or reamer, hex keys and soldering tools. Face the lettering with the crank on the left and motor on the right. Prefer a brushed permanent-magnet motor with a low-speed winding, for example around 5000 rpm at 6 V or slower. Can size alone cannot establish output. A 3 V, 15000 rpm toy motor might give only about 0.65 V at 90 crank rpm. Measure first.
 
@@ -102,7 +110,7 @@ Inspect the 0.96 / 0.79 mm tooth tips in the slicer. Local thin readings occur a
 5. **Install the folding crank.** Put the inner arm on the smaller D end with the recess out. Use an M3×10 and Ø12 washer. Attach the red arm with an M3×16 pivot in the hole nearest the input and an M3×16 lock in the middle hole. Slide the roller over the grip pin, cap toward you. Pass an M3×40 through the cap into the tip of the red arm. Confirm the roller spins freely. To stow, stop, remove the lock, loosen the pivot slightly, swing the red arm 180° and secure it in the other hole. The grip still projects forward. Extend and lock before cranking.
 6. **Prewire the deck.** Insert the LED from below until its flange seats, then tack it in place. Insert two conductive M3×16 bolts from below, trapping the internal leads under the heads. Use one nut above each hole and clamp the motor lead with a washer and second nut. Wire and insulate the underside before mounting the deck with four M3×10 screws. Route the leads behind the frame away from the teeth. The left post is positive from the operator side. Check polarity as described below.
 
-[![收纳 / Stowed crank](renders/folded_small.png)](renders/folded.png)
+[<!-- removed broken legacy image ref: renders/folded_small.png -->](renders/folded.png)
 
 ## 04　点灯实验 / Lighting experiment
 

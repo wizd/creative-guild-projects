@@ -1,5 +1,22 @@
 # GUILD 16 · 创客公会 #23 WiFi 像素时钟固件与硬件原理图交付报告
 
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+![电路原理图（Schematic Preview）](../hardware/pcb/kicad/schematic_preview.svg)
+
+*电路原理图（Schematic Preview）*
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+![软件与控制台界面（Desktop）](images/desktop.png)
+
+*软件与控制台界面（Desktop）*
+<!-- PCB_UI_VISUALS_END -->
+
 ## 一、交付结论与产物清单
 
 已完成 **GUILD 16（创客公会项目 #23）** WiFi 像素时钟的完整 **ESP-IDF 5.x + C 固件源码仓库**、**离线 Web 控制面板与 AP 配网强制门户**、**KiCad 8 控制器原理图** 与 **嘉立创/LCSC 生产级 BOM**，并与上游已完成壳体（任务 `20261231-e47ca87c`，`180 × 180 × 30 mm` 机身、16×16 刚性 WS2812B 矩阵、左上 `55 × 29 × 11 mm` 主控仓、右下 `50 × 27 × 12 mm` 电源仓、5V/3A 供电预算及合壳无外部 USB 约束）完整对齐。

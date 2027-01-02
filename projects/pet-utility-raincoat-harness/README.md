@@ -4,6 +4,25 @@
 
 ![RainPaws: Technical Waterproof Pet Raincoat & Harness Vest (S/M Sizes)](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![背面与接口视图](docs/images/rear_S.jpg)
+
+*背面与接口视图*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="docs/images/assembly_S.png" alt="装配指引图（Assembly S）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Assembly S）</sub> |
+| <img src="docs/images/placement_M.png" alt="零件排布与下料工艺图（Placement M）" width="420" /><br/><code>Step 03</code> <sub>零件排布与下料工艺图（Placement M）</sub> | <img src="docs/images/placement_S.png" alt="零件排布与下料工艺图（Placement S）" width="420" /><br/><code>Step 04</code> <sub>零件排布与下料工艺图（Placement S）</sub> |
+| <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 05</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：中小型犬机能反光护腹雨衣套装（S/M 双码）：日光黄 TPU 防泼水外层配深青色护腹胸桥与透气网里，支持卷收透明雨帽、全周反光包边与独立 Y 形胸背 D 环开口，含 S/M 双码 3D 试穿 GLB 与工业纸格。

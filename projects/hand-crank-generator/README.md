@@ -4,6 +4,24 @@
 
 ![Hand-Crank Generator Educational Model](docs/images/hero.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.png" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/folded.png" alt="折叠收纳形态" width="420" /><br/><code>收纳态</code> <sub>折叠收纳形态</sub> |
+| <img src="docs/images/reverse.png" alt="3D 模型与成品视图（Reverse）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Reverse）</sub> | <img src="docs/images/train.png" alt="3D 模型与成品视图（Train）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Train）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：两级 72→12、72→12 正齿轮实现 36 倍增速传动，摇臂可由 57 mm 折叠至 5 mm，兼容 130 与 RF-300 直流电机，免 608 轴承全 3D 打印结构，附透明开窗观察架与红灯负载演示。

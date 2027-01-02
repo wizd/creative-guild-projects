@@ -4,6 +4,24 @@
 
 ![AutoScan OBD2: Open-Source BLE/Wi-Fi CAN-Bus Car Diagnostic Scanner](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/dtc-encyclopedia.png" alt="软件与控制台界面（Dtc Encyclopedia）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Dtc Encyclopedia）</sub> | <img src="docs/images/hud-desktop.png" alt="软件与控制台界面（Hud Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Hud Desktop）</sub> |
+| <img src="docs/images/hud-mobile.png" alt="移动端界面预览（Hud Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Hud Mobile）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：本项目受亚马逊与沃尔玛车载电子爆款品类（TOPDON TopScan、ANCEL BD310、Hyper Tough OBD2 诊断仪）的真实车主痛点启发：原厂/商用诊断仪往往闭源、需要年度订阅费、无法导出原始行车日志、或协议黑盒不可扩展。 % 独立原创 MIT 开源声明：本项目仅借鉴该品类的功能方向与用户体验痛点，所有电路原理图、48×38 mm PCB 布局、防滑拔插 3D 外壳、ESP-IDF CAN/ELM327 固件、Web HUD 仪表台及故障码双语百科均为 100% 独立原创 MIT 开源设计，不含任何第三方商标、专有外壳外观或受版权保护的二进制固件。
@@ -61,11 +79,11 @@
 ## 预览图集 / Gallery
 
 ![hud-desktop.png](docs/images/hud-desktop.png)
-![hud-desktop_2.png](docs/images/hud-desktop_2.png)
+![hud-desktop.png](docs/images/hud-desktop.png)
 ![dtc-encyclopedia.png](docs/images/dtc-encyclopedia.png)
 ![hud-mobile.png](docs/images/hud-mobile.png)
-![dtc-encyclopedia_5.png](docs/images/dtc-encyclopedia_5.png)
-![hud-mobile_6.png](docs/images/hud-mobile_6.png)
+![dtc-encyclopedia.png](docs/images/dtc-encyclopedia.png)
+![hud-mobile.png](docs/images/hud-mobile.png)
 
 ## 协议 / License
 

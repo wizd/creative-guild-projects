@@ -3,6 +3,14 @@
 > **Project**: Myco Desktop Air Quality Lamp Enclosure (`desktop-air-quality-lamp-enclosure`)  
 > **Category**: 跨界组合 / Hybrid · **Difficulty**: ★★☆☆☆ (2/5) · **Est. Cost**: ¥8 (壳体耗材+五金)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # 菌光 Myco · 桌面空气质量指示灯

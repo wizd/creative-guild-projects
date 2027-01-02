@@ -3,7 +3,7 @@
 > **创客公会（Creative Guild · https://guild.vcorp.ai）Batch 2 开源样例项目 #51**  
 > 统一标识（Slug）：`rp2040-macro-pad-rotary-studio` · 分类：`electronics` · 协议：`MIT License`
 
-![MacroDeck RP2040 Hero Preview](./thumbnail.png)
+![MacroDeck RP2040 Hero Preview](images/thumb.jpg)
 
 ---
 

@@ -4,6 +4,24 @@
 
 ![6-Axis Mechanical Gear Pendulum Clock](docs/images/01_front.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/01_front.png" alt="正面外观视图" width="420" /><br/><code>正面</code> <sub>正面外观视图</sub> | <img src="docs/images/02_anchor_45.png" alt="3D 模型与成品视图（Anchor 45）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Anchor 45）</sub> |
+| <img src="docs/images/03_mesh_pairs.png" alt="3D 模型与成品视图（Mesh Pairs）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Mesh Pairs）</sub> |   |
+
+
+### 组装与结构图解
+
+![工程质检与多视图总览（Qa Sheet）](docs/images/qa_sheet.png)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：200×150×62 mm 六轴齿轮摆钟开源原型（Blender 5.3），完整渐开线轮系速比与擒纵结构，提供全部 36 件独立打印 STL 与 1:1 A4 钻孔定位纸样。

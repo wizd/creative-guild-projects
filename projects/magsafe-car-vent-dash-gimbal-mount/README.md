@@ -4,6 +4,23 @@
 
 ![MagVent Pro: Locking-Hook MagSafe Car Vent & Dashboard Ball-Joint Phone Mount](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/dash.jpg" alt="3D 模型与成品视图（Dash）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Dash）</sub> | <img src="docs/images/detail.jpg" alt="局部细节与结构特写（Detail）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Detail）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：针对出风口夹易滑、手机下垂和换车不便三个问题，MagVent Pro 把手机端和车端分开。一个通风磁吸头可以在出风口夹和弧面胶粘座之间更换。灵感来自 Amazon 和 Walmart 的车载配件品类。几何、外观、代码及文档均为独立原创，未使用第三方产品模型、标志或专有造型。 这是供打样的被动磁吸支架。 采用 Ø56 mm 磁环方案，无线充电盘、电源和电路均不在设计中。侧夹可收纳外接线。八件均已通过数字几何校核，尚无实物承载、热浸或道路测试。
@@ -47,9 +64,9 @@
 ## 预览图集 / Gallery
 
 ![exploded.jpg](docs/images/exploded.jpg)
-![exploded_2.jpg](docs/images/exploded_2.jpg)
+![exploded.jpg](docs/images/exploded.jpg)
 ![sheet.png](docs/images/sheet.png)
-![sheet_4.png](docs/images/sheet_4.png)
+![sheet.png](docs/images/sheet.png)
 ![dash.jpg](docs/images/dash.jpg)
 ![detail.jpg](docs/images/detail.jpg)
 

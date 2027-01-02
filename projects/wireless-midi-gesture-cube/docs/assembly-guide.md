@@ -3,7 +3,15 @@
 **Wireless IMU Gesture & Motion MIDI/OSC Controller**  
 Creative Guild · Batch 2 · #59 · `wireless-midi-gesture-cube` · `hybrid` · Phase 1 · MIT
 
-![PipoCube · 机械设计渲染 / enclosure render](thumbnail.png)
+![PipoCube · 机械设计渲染 / enclosure render](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

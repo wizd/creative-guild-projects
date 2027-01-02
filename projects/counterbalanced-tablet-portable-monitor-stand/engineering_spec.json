@@ -1,0 +1,31 @@
+{
+  "slug": "counterbalanced-tablet-portable-monitor-stand",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/qa_sheet.jpg",
+      "title_zh": "工程质检与多视图总览（Qa Sheet）",
+      "title_en": "Engineering QA Sheet (Qa Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/hero.jpg",
+      "title_zh": "整机外观主视觉渲染",
+      "title_en": "Hero 3D Product Render",
+      "tag": "主视图"
+    },
+    {
+      "url": "docs/images/clamp.jpg",
+      "title_zh": "局部细节与结构特写（Clamp）",
+      "title_en": "Detail & Close-Up (Clamp)",
+      "tag": "细节特写"
+    },
+    {
+      "url": "docs/images/ratchet.jpg",
+      "title_zh": "局部细节与结构特写（Ratchet）",
+      "title_en": "Detail & Close-Up (Ratchet)",
+      "tag": "细节特写"
+    }
+  ]
+}

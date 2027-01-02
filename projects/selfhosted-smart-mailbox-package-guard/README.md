@@ -4,6 +4,35 @@
 
 ![MailGuard: Self-Hosted Smart Mailbox Sensor & Parcel Alert Hub](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/inside.png" alt="内部结构透视与开盖视图" width="420" /><br/><code>内部结构</code> <sub>内部结构透视与开盖视图</sub> | <img src="docs/images/rear.png" alt="背面与接口视图" width="420" /><br/><code>背面</code> <sub>背面与接口视图</sub> |
+| <img src="docs/images/covers.png" alt="3D 模型与成品视图（Covers）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Covers）</sub> |   |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/mailguard-field__3d_top.png" alt="PCB 3D PCBA 正面渲染（mailguard-field · 60×38mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（mailguard-field · 60×38mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/mailguard-field__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（mailguard-field · 60×38mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（mailguard-field · 60×38mm · 2层）</sub> |
+| <img src="hardware/pcb/renders_3d/mailguard-dock__3d_top.png" alt="PCB 3D PCBA 正面渲染（mailguard-dock · 48×48mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（mailguard-dock · 48×48mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/mailguard-dock__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（mailguard-dock · 48×48mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（mailguard-dock · 48×48mm · 2层）</sub> |
+| <img src="hardware/pcb/field-sensor-pcb/preview-field.svg" alt="PCB 2D 正面 / 布局图（Preview Field）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Preview Field）</sub> | <img src="hardware/pcb/indoor-dock-pcb/preview-dock.svg" alt="PCB 2D 正面 / 布局图（Preview Dock）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Preview Dock）</sub> |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：MailGuard 零月费自托管智能信箱与快递传感枢纽：户外深度睡眠 ESP32 磁簧/投递传感节点经 ESP-NOW 超低功耗唤醒室内底座，本地自托管 Hub 记录开箱/投递事件并推送 Webhook/通知，彻底摆脱云端订阅锁定。

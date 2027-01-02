@@ -3,6 +3,14 @@
 > **Project**: GuildFeeder 500 mL Automatic Pet Feeder Enclosure (`pet-auto-feeder-enclosure`)  
 > **Category**: 跨界组合 / Hybrid · **Difficulty**: ★★★☆☆ (3/5) · **Est. Cost**: ¥15 (PETG 耗材 ~376g)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # 小爪 · 500 mL 干粮喂食器壳体

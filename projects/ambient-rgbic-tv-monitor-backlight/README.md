@@ -4,6 +4,23 @@
 
 ![BiasSync TV: Screen-Synced RGBIC Monitor & TV Ambient Backlight Kit](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 模型与成品视图（Preview）](docs/images/preview.jpg)
+
+*3D 模型与成品视图（Preview）*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：本项目汲取 Amazon 与 Walmart 畅销智能氛围灯品类（如屏幕色彩同步 TV 背光与 RGBIC 氛围灯带）的用户痛点与使用场景，以 100% 独立原创 MIT 开源架构 完成从 3D 快拆结构、74×44 mm 双层 PCB、ESP32-S3 RMT DMA 零抖动固件到浏览器实时取色仿真控制台的全链路工程设计： 检修不费劲：机械结构 设计的双燕尾快拆背板让主控盒可一键滑出，免拆电视即可换线/刷机；45° 倾斜灯槽将光漫反射到墙面，消除灯珠亮斑。
@@ -64,11 +81,11 @@
 ## 预览图集 / Gallery
 
 ![exploded.jpg](docs/images/exploded.jpg)
-![exploded_2.jpg](docs/images/exploded_2.jpg)
+![exploded.jpg](docs/images/exploded.jpg)
 ![preview.jpg](docs/images/preview.jpg)
-![preview_4.jpg](docs/images/preview_4.jpg)
+![preview.jpg](docs/images/preview.jpg)
 ![sheet.png](docs/images/sheet.png)
-![sheet_6.png](docs/images/sheet_6.png)
+![sheet.png](docs/images/sheet.png)
 
 ## 协议 / License
 

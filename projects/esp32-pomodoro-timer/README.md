@@ -4,6 +4,42 @@
 
 ![ESP32-C3 Desktop Pomodoro Timer (Firmware + KiCad PCB)](docs/images/assembly.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/pomodoro__3d_top.png" alt="PCB 3D PCBA 正面渲染（50×40mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（50×40mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/pomodoro__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（50×40mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（50×40mm · 2层）</sub> |
+| <img src="docs/images/board-bottom.png" alt="PCB 2D 背面图（Board Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Board Bottom）</sub> | <img src="docs/images/board-top.png" alt="PCB 2D 正面 / 布局图（Board Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Board Top）</sub> |
+| <img src="docs/images/schematic.png" alt="电路原理图（Schematic）" width="420" /><br/><code>原理图</code> <sub>电路原理图（Schematic）</sub> |   |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly.png" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> | <img src="docs/images/wiring.png" alt="电气接线与布线图" width="420" /><br/><code>Step 02</code> <sub>电气接线与布线图</sub> |
+| <img src="docs/images/wiring.svg" alt="电气接线与布线图" width="420" /><br/><code>Step 03</code> <sub>电气接线与布线图</sub> |   |
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/screens.png" alt="OLED 机身屏显界面（Screens）" width="420" /><br/><code>OLED</code> <sub>OLED 机身屏显界面（Screens）</sub> | <img src="docs/images/web.png" alt="软件与控制台界面（Web）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Web）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：基于 ESP32-C3 的桌面番茄钟完整开源硬件与固件：OLED 显示、旋转编码器、12 颗 WS2812 灯环、蜂鸣器与本地统计 Web UI，含嘉立创一键打板生产文件。

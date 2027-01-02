@@ -3,9 +3,27 @@
 
 > **Creative Guild · Batch 3 · Sample #91** · Slug: `open-smart-dial-thermostat-hub` · Category: `online-service` · Rev B (整机结构与电子硬件 Full Stack) · **MIT License**
 
-![HaloThermostat Installed View](thumbnail.png)
+![HaloThermostat Installed View](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/halothermostat-backplate__3d_top.png" alt="背板 Backplate (Ø70mm · 2层) 3D PCBA 正面预览（HOLD 原型）" width="420" /><br/><code>3D 正面</code> <sub>背板 Backplate (Ø70mm · 2层) 3D PCBA 正面预览（HOLD 原型）</sub> | <img src="../hardware/pcb/renders_3d/halothermostat-backplate__3d_bottom.png" alt="背板 Backplate (Ø70mm · 2层) 3D PCBA 背面预览（HOLD 原型）" width="420" /><br/><code>3D 背面</code> <sub>背板 Backplate (Ø70mm · 2层) 3D PCBA 背面预览（HOLD 原型）</sub> |
+| <img src="../hardware/pcb/renders_3d/halothermostat-front__3d_top.png" alt="前板 Front (Ø72mm · 4层) 3D PCBA 正面预览（HOLD 原型）" width="420" /><br/><code>3D 正面</code> <sub>前板 Front (Ø72mm · 4层) 3D PCBA 正面预览（HOLD 原型）</sub> | <img src="../hardware/pcb/renders_3d/halothermostat-front__3d_bottom.png" alt="前板 Front (Ø72mm · 4层) 3D PCBA 背面预览（HOLD 原型）" width="420" /><br/><code>3D 背面</code> <sub>前板 Front (Ø72mm · 4层) 3D PCBA 背面预览（HOLD 原型）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/desktop-dark.png" alt="桌面端深色界面（Desktop Dark）" width="420" /><br/><code>Desktop</code> <sub>桌面端深色界面（Desktop Dark）</sub> | <img src="images/desktop-light-en.png" alt="桌面端浅色界面（Desktop Light En）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Desktop Light En）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

@@ -3,6 +3,14 @@
 > **Project**: ESP32-CAM Smart Doorbell Wall-Mount Enclosure (`smart-doorbell-enclosure`)  
 > **Category**: 跨界组合 / Hybrid · **Difficulty**: ★★☆☆☆ (2/5) · **Est. Cost**: ¥8 (壳体耗材 ~73g)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # 创客公会 · 智能门铃壳体

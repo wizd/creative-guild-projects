@@ -4,6 +4,32 @@
 
 ![RoastProbe BLE: Wireless Dual-Probe Smart Meat & BBQ Thermometer Hub](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/pcb_preview.png" alt="PCB 2D 正面 / 布局图（Pcb Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Preview）</sub> | <img src="hardware/pcb/roastprobe-pcb/manufacturing/pcb_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Preview）</sub> |
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/dashboard_desktop_dark_alert.png" alt="告警与异常状态界面（Dashboard Desktop Dark Alert）" width="420" /><br/><code>Desktop</code> <sub>告警与异常状态界面（Dashboard Desktop Dark Alert）</sub> | <img src="docs/images/dashboard_desktop_light.png" alt="桌面端浅色界面（Dashboard Desktop Light）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Dashboard Desktop Light）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：本项目灵感源自亚马逊热销的智能无线烤肉温度计品类（如 MEATER+、ThermoPro 等产品的常见厨房痛点：灶台空间局促、双探针通道易混淆、肉芯熟度难以把握且出炉余温极易烤老），采用 100% 独立原创 MIT 开源架构，完整交付 机械结构接口 + 电子硬件 KiCad 8 硬件电路 + ESP32-C3 固件 + 浏览器智能烹饪仪表盘 全栈工程： % 机械-电子精准对齐：PCB 外形严格按 机械结构 MECHANICAL_INTERFACE.json 生成（103.4 × 51.4 × 1.6 mm，四角 R4，配合 104 × 52 mm 腔体留 0.30 mm 间隙），4 × M2.5 固定孔（96 × 44 mm）、3 颗轻触按键、顶部双 2.5 mm 探针母座（±25 mm）、右侧 US。
@@ -69,11 +95,11 @@
 ## 预览图集 / Gallery
 
 ![dashboard_desktop_dark_alert.png](docs/images/dashboard_desktop_dark_alert.png)
-![dashboard_desktop_dark_alert_2.png](docs/images/dashboard_desktop_dark_alert_2.png)
+![dashboard_desktop_dark_alert.png](docs/images/dashboard_desktop_dark_alert.png)
 ![dashboard_desktop_light.png](docs/images/dashboard_desktop_light.png)
-![dashboard_desktop_light_4.png](docs/images/dashboard_desktop_light_4.png)
+![dashboard_desktop_light.png](docs/images/dashboard_desktop_light.png)
 ![pcb_preview.png](docs/images/pcb_preview.png)
-![pcb_preview_6.png](docs/images/pcb_preview_6.png)
+![pcb_preview.png](docs/images/pcb_preview.png)
 
 ## 协议 / License
 

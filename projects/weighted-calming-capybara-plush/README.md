@@ -4,6 +4,25 @@
 
 ![CalmCapy: Weighted Calming Capybara Comfort Plush with Removable Warm Pack](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/front.png" alt="正面外观视图" width="420" /><br/><code>正面</code> <sub>正面外观视图</sub> | <img src="docs/images/back.png" alt="背面与接口视图" width="420" /><br/><code>背面</code> <sub>背面与接口视图</sub> |
+| <img src="docs/images/bottom.png" alt="3D 模型与成品视图（Bottom）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Bottom）</sub> | <img src="docs/images/side.png" alt="3D 模型与成品视图（Side）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Side）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="docs/images/insert_guide.png" alt="装配指引图（Insert Guide）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Insert Guide）</sub> |
+| <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：400 × 220 × 180 mm 重力安抚水豚毛绒抱枕：闭眼微笑刺绣与头顶可拆四瓣柚子，腹侧隐藏拉链内置三仓防移位玻璃微珠配重/热敷内胆，交付 19 页 1:1 A4 打印纸格、DXF-AAMA R12、HPGL PLT 与 3D 仿真 GLB。

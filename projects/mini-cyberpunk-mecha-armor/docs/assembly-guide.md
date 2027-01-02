@@ -3,6 +3,14 @@
 > **Project**: FUSE 03 Articulated Mini Cyberpunk Mecha (`mini-cyberpunk-mecha-armor`)  
 > **Category**: 机械结构 / Mechanical · **Difficulty**: ★★★★☆ (4/5) · **Est. Cost**: ¥24 (2×SG90 + 双 LED + PLA)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # FUSE 03 ｜ 创客公会迷你机甲

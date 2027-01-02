@@ -4,6 +4,40 @@
 
 ![BrewFlow: Connected Pour-Over Coffee Flow Scale & Brew Journal](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![内部结构透视与开盖视图](docs/images/interior.jpg)
+
+*内部结构透视与开盖视图*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/brewflow_main__3d_top.png" alt="PCB 3D PCBA 正面渲染（70×45mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（70×45mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/brewflow_main__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（70×45mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（70×45mm · 2层）</sub> |
+| <img src="docs/images/software-pcb-overview.png" alt="PCB 2D 正面 / 布局图（Software Pcb Overview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Software Pcb Overview）</sub> |   |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/mould.png" alt="零件排布与下料工艺图（Mould）" width="420" /><br/><code>Step 01</code> <sub>零件排布与下料工艺图（Mould）</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+
+
+### 软件与控制台界面
+
+![软件界面与硬件总览（Software + PCB Overview）](docs/images/software-pcb-overview.png)
+
+*软件界面与硬件总览（Software + PCB Overview）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：BrewFlow 联网手冲咖啡流速称与云端风味日志：132 × 132 × 21 mm 防滴溅波纹硅胶秤盘配 25° 烟色斜面操作台与 1 kg 平行梁传感器，ESP32-S3 实时计算克重/流速/粉水比并通过 WebSocket 同步至自托管风味日志与冲煮曲线 Web 应用。

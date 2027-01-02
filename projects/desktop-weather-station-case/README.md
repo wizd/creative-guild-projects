@@ -4,6 +4,23 @@
 
 ![Atmos Parametric Desktop Weather Station Case](docs/images/exterior.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exterior.png" alt="3D 模型与成品视图（Exterior）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Exterior）</sub> | <img src="docs/images/inside.png" alt="内部结构透视与开盖视图" width="420" /><br/><code>内部结构</code> <sub>内部结构透视与开盖视图</sub> |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：120×80×45 mm CadQuery 全参数化立式双壳，适配 ESP32-S3 + BME280 + BH1750 + 1.3寸 SH1106 OLED + 18650 电池仓，0 错误 0 警告、0 mm³ 干涉。

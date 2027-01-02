@@ -4,6 +4,25 @@
 
 ![PocketBrew: Collapsible Travel Pour-Over Coffee Stand](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/deployed.jpg" alt="展开与使用形态（Deployed）" width="420" /><br/><code>使用态</code> <sub>展开与使用形态（Deployed）</sub> | <img src="docs/images/folded.png" alt="折叠收纳形态" width="420" /><br/><code>收纳态</code> <sub>折叠收纳形态</sub> |
+| <img src="docs/images/inside.jpg" alt="内部结构透视与开盖视图" width="420" /><br/><code>内部结构</code> <sub>内部结构透视与开盖视图</sub> | <img src="docs/images/accessories.jpg" alt="3D 模型与成品视图（Accessories）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Accessories）</sub> |
+| <img src="docs/images/joint.jpg" alt="3D 模型与成品视图（Joint）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Joint）</sub> | <img src="docs/images/poses.jpg" alt="3D 模型与成品视图（Poses）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Poses）</sub> |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：便携折叠手冲咖啡滤杯支架：三条双段折叠支腿从环座旋出并收纳进倒置滤杯环内，扣上接盘即压薄为 20 mm 圆盘，另配保留原厂折线的扇形滤纸收纳盒，适合露营与差旅 EDC。

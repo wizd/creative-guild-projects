@@ -1,0 +1,49 @@
+{
+  "slug": "desk-planetarium-solar-orrery",
+  "assembly_gallery": [
+    {
+      "step": 0,
+      "url": "docs/images/exploded.jpg",
+      "title_zh": "总装爆炸结构图",
+      "title_en": "Exploded Assembly View"
+    },
+    {
+      "step": 1,
+      "url": "docs/images/assembly.jpg",
+      "title_zh": "装配指引图（Assembly）",
+      "title_en": "Assembly Guide (Assembly)"
+    },
+    {
+      "step": 2,
+      "url": "docs/images/contact.jpg",
+      "title_zh": "工程质检与多视图总览（Contact）",
+      "title_en": "Engineering QA Sheet (Contact)"
+    },
+    {
+      "step": 3,
+      "url": "docs/images/earth_gores.png",
+      "title_zh": "零件排布与下料工艺图（Earth Gores）",
+      "title_en": "Parts Layout & Pattern Sheet (Earth Gores)"
+    },
+    {
+      "step": 4,
+      "url": "docs/images/qa_sheet.png",
+      "title_zh": "工程质检与多视图总览（Qa Sheet）",
+      "title_en": "Engineering QA Sheet (Qa Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/hero.jpg",
+      "title_zh": "整机外观主视觉渲染",
+      "title_en": "Hero 3D Product Render",
+      "tag": "主视图"
+    },
+    {
+      "url": "docs/images/dial.jpg",
+      "title_zh": "局部细节与结构特写（Dial）",
+      "title_en": "Detail & Close-Up (Dial)",
+      "tag": "细节特写"
+    }
+  ]
+}

@@ -6,6 +6,24 @@
 
 ---
 
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/pocketbit_retro__3d_top.png" alt="PCB 3D PCBA 正面渲染（66×98mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（66×98mm · 4层）</sub> | <img src="../hardware/pcb/renders_3d/pocketbit_retro__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（66×98mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（66×98mm · 4层）</sub> |
+| <img src="images/pcb_layout_preview.png" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> | <img src="../hardware/pcb/production/pcb_layout_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Layout Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout Preview）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+![2.8&quot; IPS 掌机像素画面预览（LastLight）](../hardware/3d-models/src/LastLight.png)
+
+*2.8&quot; IPS 掌机像素画面预览（LastLight）*
+<!-- PCB_UI_VISUALS_END -->
+
 ## 中文说明
 
 ### 1. 设计灵感与项目定位

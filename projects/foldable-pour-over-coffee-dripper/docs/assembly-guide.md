@@ -3,9 +3,17 @@
 **Collapsible Travel Pour-Over Coffee Stand**  
 Creative Guild · Batch 2 · #34 · `3d-print` · `foldable-pour-over-coffee-dripper` · MIT
 
-![PocketBrew 展开与折叠状态并陈，附滤纸盒及量勺夹 / Two poses of the same stand with paper case and scoop](thumbnail.png)
+![PocketBrew 展开与折叠状态并陈，附滤纸盒及量勺夹 / Two poses of the same stand with paper case and scoop](images/thumb.jpg)
 
 [工程报告](REPORT.md) · [物料清单](BOM.csv) · [展开全套](assembly.glb) · [主机](stand.glb) · [收纳](folded.glb) · [装配分解](renders/joint.png) · [MIT](LICENSE)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 
@@ -19,7 +27,7 @@ PocketBrew 借鉴了海外众筹露营咖啡器具节省行囊空间的思路。
 |滤纸盒|210.33 × 154 × 19.8 mm，11 道通气槽，三对磁铁。以 90°、母线 130 mm、叠厚 12.75 mm 的 15 张纸规校验。|
 |豆勺夹|约 15.00 mL 平勺，袋夹喉隙 0.48 mm。用秤标定每种豆的克重。|
 
-![两种姿态 / Both configurations](renders/poses.png)
+![两种姿态 / Both configurations](images/poses.jpg)
 
 ### 从打印到收纳
 

@@ -1,0 +1,33 @@
+{
+  "slug": "matter-wifi-energy-monitoring-plug",
+  "software_ui": [
+    {
+      "url": "docs/images/dashboard-desktop-dark.png",
+      "viewport": "desktop",
+      "title_zh": "桌面端深色界面（Dashboard Desktop Dark）",
+      "title_en": "Desktop Dark Console (Dashboard Desktop Dark)"
+    },
+    {
+      "url": "docs/images/dashboard-desktop-light.png",
+      "viewport": "desktop",
+      "title_zh": "桌面端浅色界面（Dashboard Desktop Light）",
+      "title_en": "Desktop Light Console (Dashboard Desktop Light)"
+    }
+  ],
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ]
+}

@@ -4,6 +4,17 @@
 
 ---
 
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/kicad/preview_grow02_controller.svg" alt="PCB 2D 正面 / 布局图（Preview Grow02 Controller）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Preview Grow02 Controller）</sub> | <img src="../hardware/pcb/kicad/preview_sheet_mcu_power.svg" alt="PCB 2D 正面 / 布局图（Preview Sheet Mcu Power）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Preview Sheet Mcu Power）</sub> |
+| <img src="../hardware/pcb/kicad/preview_sheet_valve_driver.svg" alt="PCB 2D 正面 / 布局图（Preview Sheet Valve Driver）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Preview Sheet Valve Driver）</sub> |   |
+<!-- PCB_UI_VISUALS_END -->
+
 ## 1. 交付摘要与产物清单
 
 本次在 Git 仓库 `work/repo/`（3 次原子提交，最终 HEAD `0ae059e`）完成了全部 7 项固件功能、双板模块化 KiCad 8 分层原理图、LCSC/整机 BOM，以及主机端 C 测试、真实固件 Web 模拟器与 Playwright 浏览器 E2E 验证。

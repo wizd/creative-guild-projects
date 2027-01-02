@@ -4,6 +4,34 @@
 
 ![ZenSand Mini: Desktop 2-Axis Polar Kinetic Sand Art Table](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/macro.jpg" alt="局部细节与结构特写（Macro）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Macro）</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/zensand_mini__3d_top.png" alt="PCB 3D PCBA 正面渲染（85×55mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（85×55mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/zensand_mini__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（85×55mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（85×55mm · 2层）</sub> |
+| <img src="hardware/pcb/fab/pcb_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Preview）</sub> |   |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/contact.jpg" alt="工程质检与多视图总览（Contact）" width="420" /><br/><code>Step 01</code> <sub>工程质检与多视图总览（Contact）</sub> | <img src="docs/images/mechanism.jpg" alt="内部机构与装配配合图（Mechanism）" width="420" /><br/><code>Step 02</code> <sub>内部机构与装配配合图（Mechanism）</sub> |
+| <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：ZenSand Mini 桌面迷你双轴极坐标磁力沙画禅意茶几：17 件可 3D 打印水密壳体与齿轮导轨，配 85 × 55 mm ESP32 + 静音步进驱动 KiCad 主板、极坐标运动学固件、12 款数学图案库及浏览器 `.thr` 轨迹预览与播放控制台。

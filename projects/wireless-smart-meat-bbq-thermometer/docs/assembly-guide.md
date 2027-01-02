@@ -3,7 +3,7 @@
 **Wireless Dual-Probe Smart Meat & BBQ Thermometer Hub**  
 Creative Guild · Batch 3 · #85 · `hybrid` · `wireless-smart-meat-bbq-thermometer` · MIT
 
-![RoastProbe BLE 台面效果图 / counter concept](thumbnail.png)
+![RoastProbe BLE 台面效果图 / counter concept](images/thumb.jpg)
 
 ## 中文
 

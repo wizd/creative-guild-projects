@@ -1,0 +1,31 @@
+{
+  "slug": "wireless-earbuds-watch-travel-charging-valet",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet-folded.png",
+      "title_zh": "多视角与结构工程表（Sheet Folded）",
+      "title_en": "Multi-View Engineering Sheet (Sheet Folded)"
+    },
+    {
+      "step": 2,
+      "url": "docs/images/sheet-linked.png",
+      "title_zh": "多视角与结构工程表（Sheet Linked）",
+      "title_en": "Multi-View Engineering Sheet (Sheet Linked)"
+    },
+    {
+      "step": 3,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ]
+}

@@ -4,6 +4,32 @@
 
 ![AquaGuard Hub: Self-Hosted Wi-Fi Water Leak & Pipe Freeze Detector System](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/pcb-assembly.png" alt="PCB 2D 正面 / 布局图（Pcb Assembly）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Assembly）</sub> | <img src="hardware/pcb/aquaguard-sensor-pcb/preview/aquaguard-pcb-assembly.svg" alt="PCB 2D 正面 / 布局图（Aquaguard Pcb Assembly）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Aquaguard Pcb Assembly）</sub> |
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/desktop-alarm.png" alt="告警与异常状态界面（Desktop Alarm）" width="420" /><br/><code>Desktop</code> <sub>告警与异常状态界面（Desktop Alarm）</sub> | <img src="docs/images/desktop-normal.png" alt="软件与控制台界面（Desktop Normal）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Desktop Normal）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：厨卫软管爆裂、洗衣机排水倒灌与冬季地下室水管结冰往往发生在隐蔽角落。本项目汲取亚马逊/沃尔玛热销家庭安防品类（Wi-Fi 漏水与防冻传感器）的用户痛点与使用场景，打造 100% 独立原创、完全可自托管、无云端月费订阅 的 MIT 开源软硬件全栈方案： 机械套件（已交付于上游 Rev A）：Ø68 × 21 mm 厨卫防泼溅探测圆饼（底面 3 枚 316L 不锈钢探针 0.30 mm 离地 + 顶部集水斗双镀金针 + 60×1.5 mm 硅胶 O 圈 + 疏水 ePTFE 声膜 + 全封闭水滴电容静音区）及可选桌立声光网关壳体。
@@ -71,11 +97,11 @@
 ## 预览图集 / Gallery
 
 ![desktop-alarm.png](docs/images/desktop-alarm.png)
-![desktop-alarm_2.png](docs/images/desktop-alarm_2.png)
+![desktop-alarm.png](docs/images/desktop-alarm.png)
 ![desktop-normal.png](docs/images/desktop-normal.png)
-![desktop-normal_4.png](docs/images/desktop-normal_4.png)
+![desktop-normal.png](docs/images/desktop-normal.png)
 ![pcb-assembly.png](docs/images/pcb-assembly.png)
-![pcb-assembly_6.png](docs/images/pcb-assembly_6.png)
+![pcb-assembly.png](docs/images/pcb-assembly.png)
 
 ## 协议 / License
 

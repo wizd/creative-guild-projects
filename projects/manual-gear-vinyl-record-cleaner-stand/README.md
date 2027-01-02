@@ -4,6 +4,24 @@
 
 ![VinylSpin Clean: Hand-Cranked Geared Vinyl Record Wet-Washer & Folding Drying Rack](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/bath.jpg" alt="3D 模型与成品视图（Bath）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Bath）</sub> |
+| <img src="docs/images/drive.jpg" alt="局部细节与结构特写（Drive）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Drive）</sub> |   |
+
+
+### 组装与结构图解
+
+![工程质检与多视图总览（Qa Sheet）](docs/images/qa_sheet.jpg)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：面向希望一次清洗多张唱片、又不想在桌面常放一个大晾架的收藏者。灵感取自沃尔玛、亚马逊唱片护理品类的操作痛点。固定唱片轴高，操作者可以在槽外夹好纸标再垂直装入。曲柄转四圈，唱片同向转一圈。两面绒刷独立可换，晾架通过平行连杆错动收窄。所有外形、机械结构、代码、场景与文档由本项目独立设计。纯手动，无电源、泵或电路。 状态为数字工程样机。 已做网格、尺寸和运动抽检，尚未制造或实测防水。纸标须居中且直径建议 ≤101 mm，直径 103.4–111.4 mm 的整圈接触带必须平整、干净且没有纸边或要播放的音槽。先以废片和纸巾验证。异形片、翘曲片、虫胶片、水敏涂层及超大标请勿直接使用。
@@ -61,9 +79,9 @@
 ## 预览图集 / Gallery
 
 ![hero.jpg](docs/images/hero.jpg)
-![hero_2.jpg](docs/images/hero_2.jpg)
+![hero.jpg](docs/images/hero.jpg)
 ![qa_sheet.jpg](docs/images/qa_sheet.jpg)
-![qa_sheet_4.jpg](docs/images/qa_sheet_4.jpg)
+![qa_sheet.jpg](docs/images/qa_sheet.jpg)
 ![bath.jpg](docs/images/bath.jpg)
 ![drive.jpg](docs/images/drive.jpg)
 

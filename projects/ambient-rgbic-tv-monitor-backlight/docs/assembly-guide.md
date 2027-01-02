@@ -3,7 +3,15 @@
 **Screen-Synced RGBIC Monitor & TV Ambient Backlight Kit**  
 Creative Guild · Batch 3 · #82 · `ambient-rgbic-tv-monitor-backlight` · `hybrid` · MIT · v1.0.0
 
-![BiasSync TV 产品效果图 / Product visualization](thumbnail.png)
+![BiasSync TV 产品效果图 / Product visualization](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

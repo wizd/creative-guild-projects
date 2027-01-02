@@ -4,9 +4,26 @@
 > **Creative Guild（创客公会 · https://guild.vcorp.ai）Batch 3 开源样例项目 #94**  
 > Slug: `smart-desktop-gan-charging-hub-monitor` · Category: `online-service` · License: **MIT**
 
-![DockPower 140 产品主图 / Product Hero Render](thumbnail.png)
+![DockPower 140 产品主图 / Product Hero Render](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="images/pcb-alignment-preview.png" alt="PCB 2D 正面 / 布局图（Pcb Alignment Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Alignment Preview）</sub> | <img src="../hardware/pcb/kicad/fab/pcb_alignment_preview.svg" alt="PCB 2D 正面 / 布局图（Pcb Alignment Preview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Alignment Preview）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+![软件与控制台界面（Dashboard Desktop 1440x900）](images/dashboard-desktop-1440x900.png)
+
+*软件与控制台界面（Dashboard Desktop 1440x900）*
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

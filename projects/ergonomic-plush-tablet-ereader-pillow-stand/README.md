@@ -4,6 +4,24 @@
 
 ![PillowTab Stand: Ergonomic 3-Angle Plush Tablet, Kindle & Switch Lap Pillow Stand](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 模型与成品视图（Left）](docs/images/left.jpg)
+
+*3D 模型与成品视图（Left）*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly_guide.jpg" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+| <img src="docs/images/seams.png" alt="内部机构与装配配合图（Seams）" width="420" /><br/><code>Step 03</code> <sub>内部机构与装配配合图（Seams）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：在床上阅读，设备容易顺着软枕下滑。到了桌边，又需要更直的靠面。PillowTab 从大众平板靠枕这一品类出发，用一只三棱软芯、六个贴缝软套和两根可移圆芯解决这两个问题。一根在屏幕下沿形成防滑挡唇，另一根垫起前方底面。两根装在同一条棱的相邻两面，其他四套压平。每次换档先拿走设备并清空侧袋。 这些是理想硬平面上的设计角度和支承轮廓，未计外突附件。外罩用 1.5 mm 水晶超柔，开口 260 mm。68° 工位左边是双松紧笔环，右边是两只开口朝上的弹力兜，提带在顶棱后侧。其他工位请压平提带并取出笔和袋中物品。目标覆盖 6 英寸电子书、11–13 英寸平板横放和掌机，实际适配取决于外壳、重心及散热孔位置。
@@ -51,9 +69,9 @@
 ## 预览图集 / Gallery
 
 ![assembly_guide.jpg](docs/images/assembly_guide.jpg)
-![assembly_guide_2.jpg](docs/images/assembly_guide_2.jpg)
+![assembly_guide.jpg](docs/images/assembly_guide.jpg)
 ![qa_sheet.png](docs/images/qa_sheet.png)
-![qa_sheet_4.png](docs/images/qa_sheet_4.png)
+![qa_sheet.png](docs/images/qa_sheet.png)
 ![left.jpg](docs/images/left.jpg)
 ![seams.png](docs/images/seams.png)
 

@@ -4,6 +4,24 @@
 
 ![IR-Blaster Hub: 360-Degree Wi-Fi Universal Smart TV & AC IR Remote Hub](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/desktop-automation.png" alt="软件与控制台界面（Desktop Automation）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Desktop Automation）</sub> | <img src="docs/images/desktop-studio.png" alt="软件与控制台界面（Desktop Studio）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Desktop Studio）</sub> |
+| <img src="docs/images/mobile-studio.png" alt="移动端界面预览（Mobile Studio）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Mobile Studio）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：灵感源自亚马逊 / 沃尔玛热销的万能电视遥控器与智能红外中枢品类（如客厅老电视、变频空调、风扇、功放/音响仍大量依赖传统红外遥控，遥控器散落且无法接入本地智能家居的痛点）。本项目为 100% 独立原创 MIT 开源软硬件实现，不含任何第三方商标、云端绑定或专有协议依赖，整机物料成本仅约 ¥46.26 RMB，即可把家中所有老旧红外家电一键接入手机浏览器与 Home Assistant 本地局域网控制。 颗 940nm 大功率红外发射管：环周 5 颗（间隔 72° 水平外射）+ 中心 1 颗广角向上（天花板漫反射补盲），采用 3 路串联平衡限流 + AO3400A N-MOSFET 脉冲大电流驱动（33% 占空比峰值约 660mA）+ 470µF 低 ESR 储能电容，轻松覆盖 10 米房间无死角；
@@ -57,11 +75,11 @@
 ## 预览图集 / Gallery
 
 ![desktop-automation.png](docs/images/desktop-automation.png)
-![desktop-automation_2.png](docs/images/desktop-automation_2.png)
+![desktop-automation.png](docs/images/desktop-automation.png)
 ![desktop-studio.png](docs/images/desktop-studio.png)
-![desktop-studio_4.png](docs/images/desktop-studio_4.png)
+![desktop-studio.png](docs/images/desktop-studio.png)
 ![mobile-studio.png](docs/images/mobile-studio.png)
-![mobile-studio_6.png](docs/images/mobile-studio_6.png)
+![mobile-studio.png](docs/images/mobile-studio.png)
 
 ## 协议 / License
 

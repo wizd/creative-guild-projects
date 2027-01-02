@@ -4,6 +4,24 @@
 
 ![ShibaFlip: Convertible Zip-Up Shiba Inu Travel Neck Pillow Plush](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/A_travel.jpg" alt="3D 模型与成品视图（A Travel）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（A Travel）</sub> | <img src="docs/images/B_reverse.png" alt="3D 模型与成品视图（B Reverse）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（B Reverse）</sub> |
+| <img src="docs/images/B_shiba.jpg" alt="3D 模型与成品视图（B Shiba）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（B Shiba）</sub> |   |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：柴犬拉链变形二合一旅行护颈枕：打开双面双滑头拉链即可在 310 mm 人体工学 U 形护颈枕与 232 mm 蜜糖色柴犬毛绒球之间翻转切换，内置封闭双层粒子胆与两档前扣，含全套 1:1 工业纸格包。

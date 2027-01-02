@@ -1,0 +1,31 @@
+{
+  "slug": "universal-smart-ir-tv-remote-hub",
+  "software_ui": [
+    {
+      "url": "docs/images/desktop-automation.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Desktop Automation）",
+      "title_en": "Software & Console UI (Desktop Automation)"
+    },
+    {
+      "url": "docs/images/desktop-studio.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Desktop Studio）",
+      "title_en": "Software & Console UI (Desktop Studio)"
+    },
+    {
+      "url": "docs/images/mobile-studio.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Mobile Studio）",
+      "title_en": "Mobile Web UI (Mobile Studio)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ]
+}

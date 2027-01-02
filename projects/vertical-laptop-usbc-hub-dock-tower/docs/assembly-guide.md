@@ -3,9 +3,17 @@
 **Weighted Vertical Dual-Laptop & USB-C Hub Integration Dock**  
 Creative Guild · Batch 3 · #103 · `3d-print` · `vertical-laptop-usbc-hub-dock-tower` · MIT
 
-![DeskHub Tower](thumbnail.png)
+![DeskHub Tower](images/thumb.jpg)
 
 [双机使用 / Loaded](renders/in_use.png) · [装配分解 / Exploded](renders/assembly.png) · [后出线 / Rear](renders/saddle.png) · [六视图 / Review](renders/qa_sheet.png) · [物料 / BOM](BOM.csv) · [工程报告 / Report](REPORT.md)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly.jpg" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> | <img src="images/qa_sheet.jpg" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

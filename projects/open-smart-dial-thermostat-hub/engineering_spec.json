@@ -1,0 +1,2023 @@
+{
+  "slug": "open-smart-dial-thermostat-hub",
+  "scene_previews": [
+    {
+      "url": "docs/scenes/scene_01_modern_living_wall.png",
+      "title_zh": "现代客厅墙面实装场景（Cycles 日间写实渲染）",
+      "title_en": "Modern Living Room Wall Scene (Cycles Daylight Render)",
+      "caption_zh": "香槟金阳极氧化 144 齿直纹旋钮与 2.1\" 圆形 IPS 屏安装于暖灰客厅墙面，展现侧窗自然光下的金属拉丝质感与磁吸挂墙贴合效果（数字外观预览，硬件 H0 维持 HOLD）。",
+      "caption_en": "Champagne-anodized 144-flute rotary bezel and 2.1\" round IPS mounted on a warm living-room wall in natural daylight (digital visual preview; hardware H0 remains on HOLD).",
+      "resolution": "2400×1350"
+    },
+    {
+      "url": "docs/scenes/scene_02_closeup_dial_ui.png",
+      "title_zh": "35° 旋钮与圆屏界面微距特写",
+      "title_en": "35° Fluted Bezel & Round Dial UI Close-Up",
+      "caption_zh": "微距展现 CNC 144 道直纹滚花、倒角高光、黑曜石面板与暖色供暖 UI 光学贴合层次（界面为示例设计图）。",
+      "caption_en": "Macro close-up highlighting 144-flute knurling, diamond-cut chamfers, obsidian fascia, and warm heating UI optical bonding (illustrative UI preview).",
+      "resolution": "2400×1350"
+    },
+    {
+      "url": "docs/scenes/scene_03_smart_home_workbench.png",
+      "title_zh": "开源智能家居工作台与双板对照场景",
+      "title_en": "Open-Source Smart Home Workbench & PCB Reference Scene",
+      "caption_zh": "整机、一期磁吸壁挂底座、二期 Ø72mm 前板示意与 Home Assistant 温控卡片同框展示（未上电状态，仅供工程对照与外观评审）。",
+      "caption_en": "Assembled thermostat, magnetic wall dock, Ø72mm front PCB reference, and Home Assistant climate card on an unpowered workbench for engineering review.",
+      "resolution": "2400×1350"
+    }
+  ],
+  "pcb": {
+    "eda_tool": "KiCad 8 · P2 Rev B (H0 HOLD · 禁止投板/上电)",
+    "fab_ready": false,
+    "revision": "P2 Rev B (H0 HOLD)",
+    "board_size_mm": "前板 Ø72 mm (4L) + 背板 Ø70 mm (2L)",
+    "layers": 4,
+    "thickness_mm": "1.6 mm",
+    "copper_oz": "1 oz",
+    "surface_finish": "ENIG（待修版后签核）",
+    "summary_zh": "【硬件 H0 HOLD · 严禁直接制板、上电或接入暖通负载】本页包含前板（Ø72 mm 4 层）与背板（Ø70 mm 2 层）双板 3D PCBA 渲染图与 218 焊盘逐针核查表，仅供外观评审、无源结构试配与工程对照。静态审计检出硬阻断项：① 同层异网走线严格交叉共 7 对（前板 F.Cu 5 对：`+5V_SELV`/`I2C_SCL`、`+5V_SELV`/`I2C_SDA`、`BUS_A`/`BUS_B` 及两处 `I2C_SDA`/`I2C_SCL`；背板 F.Cu 2 对：`HVAC_R_FUSED`/`HVAC_W`、`BUS_A`/`BUS_B`）；② 屏座 J2 标称 18P 0.5mm 实际仅 9 焊盘（1.0mm 间距），U1/U3 为精简焊盘封装；③ 背板 J_HVAC 端子（y −28.6 至 −19.4）与一期中心开窗错位且未开墙装孔；④ 24VAC Class 2 隔离与防反灌尚未签核。须完成改板并通过官方 KiCad ERC/DRC 与安全复检后方可投产。",
+    "summary_en": "[HARD HOLD (H0) — DO NOT FABRICATE, POWER ON, OR WIRE TO HVAC LOAD] Includes dual-board 3D PCBA renders (Ø72 mm 4L front + Ø70 mm 2L backplate) and a 218-pad pin check table for unpowered dry-fit and review only. Static audit flagged: (1) 7 strict same-layer cross-net copper intersections (5 on front F.Cu, 2 on backplate F.Cu); (2) J2 display connector nominal 18P 0.5mm vs 9 actual pads (1.0mm pitch) and simplified U1/U3 footprints; (3) backplate J_HVAC offset vs dock window and missing wall-mount holes; (4) Class 2 24VAC isolation & reverse protection unverified. Full layout revision and native KiCad ERC/DRC sign-off required before fabrication.",
+    "metrics": [
+      {
+        "label_zh": "同层异网走线严格交叉",
+        "label_en": "Same-Layer Cross-Net Intersections",
+        "value": "前板 5 对 + 背板 2 对 (共 7 对)",
+        "target": "0 对（原生 DRC 签核）",
+        "status": "hold"
+      },
+      {
+        "label_zh": "屏座 J2 与主控封装完整性",
+        "label_en": "J2 Display & MCU Footprint Audit",
+        "value": "J2 仅 9 盘 · U1 20 盘 / U3 9 盘",
+        "target": "补全原厂完整封装与网表",
+        "status": "hold"
+      },
+      {
+        "label_zh": "背板 J_HVAC 与底座开窗对齐",
+        "label_en": "Backplate J_HVAC vs Dock Window",
+        "value": "y −28.6..-19.4 与中心窗错位",
+        "target": "联合改板并开墙装孔",
+        "status": "hold"
+      },
+      {
+        "label_zh": "24VAC 隔离与防反灌安全签核",
+        "label_en": "24VAC Isolation & Backfeed Safety",
+        "value": "待隔离与爬电复核",
+        "target": "Class 2 安全签核",
+        "status": "hold"
+      },
+      {
+        "label_zh": "符号引脚与物理焊盘网络一致性",
+        "label_en": "Symbol Pin vs Pad Net Consistency",
+        "value": "218 / 218 一致",
+        "target": "218 / 218",
+        "status": "pass"
+      },
+      {
+        "label_zh": "一期 50 件 STL 网格几何质检",
+        "label_en": "Phase-1 50-Part STL Geometry QA",
+        "value": "143,568 面 · 0 悬空 / 0 开放边",
+        "target": "0 几何错误",
+        "status": "pass"
+      }
+    ],
+    "images": [
+      {
+        "url": "hardware/pcb/renders_3d/halothermostat-backplate__3d_top.png",
+        "side": "3d_top",
+        "title_zh": "背板 Backplate (Ø70mm · 2层) 3D PCBA 正面预览（HOLD 原型）",
+        "title_en": "Backplate Board (Ø70mm · 2L) 3D PCBA Top Preview (HOLD Prototype)",
+        "caption_zh": "Blender Cycles 1920×1200 3D 渲染（70×70×1.6 mm，2 层，正面 26 件 / 背面 1 件）。硬件 H0 处于 HOLD（存在同层异网交叉），仅作外观与布局评审，严禁直接投板。",
+        "caption_en": "Blender Cycles 1920×1200 3D render (70×70×1.6 mm, 2L, 26 top / 1 bottom parts). Hardware H0 is on HOLD (same-layer net crossings) — visual review only, DO NOT fabricate."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/halothermostat-backplate__3d_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "背板 Backplate (Ø70mm · 2层) 3D PCBA 背面预览（HOLD 原型）",
+        "title_en": "Backplate Board (Ø70mm · 2L) 3D PCBA Bottom Preview (HOLD Prototype)",
+        "caption_zh": "Cycles 3D 背面视图（halothermostat-backplate），展示焊盘、安装孔与背面元件；投板前必须修复同层走线交叉、J2 屏座焊盘与背板墙装净空并完成原生 ERC/DRC。",
+        "caption_en": "Cycles 3D bottom view (halothermostat-backplate) showing pads, vias, and underside placement. Fix cross-net tracks, J2 display header footprint, and backplate clearance before fabrication."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/halothermostat-front__3d_top.png",
+        "side": "3d_top",
+        "title_zh": "前板 Front (Ø72mm · 4层) 3D PCBA 正面预览（HOLD 原型）",
+        "title_en": "Front Board (Ø72mm · 4L) 3D PCBA Top Preview (HOLD Prototype)",
+        "caption_zh": "Blender Cycles 1920×1200 3D 渲染（72×72×1.6 mm，4 层，正面 33 件 / 背面 1 件）。硬件 H0 处于 HOLD（存在同层异网交叉），仅作外观与布局评审，严禁直接投板。",
+        "caption_en": "Blender Cycles 1920×1200 3D render (72×72×1.6 mm, 4L, 33 top / 1 bottom parts). Hardware H0 is on HOLD (same-layer net crossings) — visual review only, DO NOT fabricate."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/halothermostat-front__3d_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "前板 Front (Ø72mm · 4层) 3D PCBA 背面预览（HOLD 原型）",
+        "title_en": "Front Board (Ø72mm · 4L) 3D PCBA Bottom Preview (HOLD Prototype)",
+        "caption_zh": "Cycles 3D 背面视图（halothermostat-front），展示焊盘、安装孔与背面元件；投板前必须修复同层走线交叉、J2 屏座焊盘与背板墙装净空并完成原生 ERC/DRC。",
+        "caption_en": "Cycles 3D bottom view (halothermostat-front) showing pads, vias, and underside placement. Fix cross-net tracks, J2 display header footprint, and backplate clearance before fabrication."
+      }
+    ]
+  },
+  "assembly_gallery": [
+    {
+      "step": 0,
+      "url": "docs/assembly/assembly_00_exploded_master.png",
+      "title_zh": "00 总装爆炸图与八层结构分解（HOLD 设计评审）",
+      "title_en": "00 Master Exploded View & 8-Layer Breakdown (HOLD)",
+      "caption_zh": "整机 86×86×28 mm 八层轴向分解与九处关键机械接口索引，标注一期香槟金 144 齿旋钮与二期 31 项基础 BOM 估算 ¥866.40（不含改板/工装/运费）。",
+      "caption_en": "8-layer axial exploded breakdown of the 86×86×28 mm assembly with 9 key interface callouts and Phase-2 baseline BOM reference (¥866.40 excl. PCB spin/tooling).",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 1,
+      "url": "docs/assembly/assembly_step_01_bezel_dial_display.png",
+      "title_zh": "01 前框、144 齿旋钮、止推片与 2.1\" 圆屏装入",
+      "title_en": "01 Fascia, 144-Flute Bezel, Thrust Washers & 2.1\" Round IPS",
+      "caption_zh": "展示光学盖板、红外滤光窗口、前后低摩擦止推片与 360° 连续滑动轴套结构，核对圆屏排线出线方向与轴向 0.10 mm 止挡间隙。",
+      "caption_en": "Shows cover glass, IR pass window, front/rear low-friction thrust washers, 360° continuous sliding journal, and display FPC orientation.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 2,
+      "url": "docs/assembly/assembly_step_02_pcb_encoder_sensor.png",
+      "title_zh": "02 主控前板、96 极磁环双霍尔与热隔离传感仓",
+      "title_en": "02 Front PCB, 96-Pole Dual-Hall Encoder & Thermal Fence Sensor Island",
+      "caption_zh": "对照一期载盘、双霍尔读头（0.50 mm 面隙）、热隔离围栏 B06 与温湿度探头孤岛 B07，标出二期 U6 与 B07 坐标偏差待修项。",
+      "caption_en": "Compares carrier tray, dual-Hall encoder (0.50 mm air gap), thermal fence B06, and RH/Temp sensor island B07, flagging Phase-2 U6 offset for revision.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 3,
+      "url": "docs/assembly/assembly_step_03_backplate_wiring.png",
+      "title_zh": "03 背板四针磁吸接口、六位 HVAC 端子与供电警示（HOLD）",
+      "title_en": "03 Backplate 4-Pin Pogo Interface, 6-Way HVAC Terminal & Safety Warning (HOLD)",
+      "caption_zh": "标注四针弹簧针（GND / +5V_SELV / BUS_A / BUS_B）与暖通端子分区，给出背板错位正投影对照及严禁市电/24VAC 直入四针警示。",
+      "caption_en": "Details 4-pin dock pogo assignment (GND/+5V_SELV/BUS_A/BUS_B), 6-way HVAC terminal layout, orthographic offset audit, and high-voltage safety warnings.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 4,
+      "url": "docs/assembly/assembly_step_04_snap_closure_mount.png",
+      "title_zh": "04 合壳紧固、非对称导销防呆与磁吸上墙",
+      "title_en": "04 Enclosure Closure, Asymmetric Index Pins & Magnetic Wall Mount",
+      "caption_zh": "演示两孔交替收紧、非对称防呆导销 A20/A21、四枚 N52 磁铁吸附上墙与 86 盒/美标面板选件安装关系。",
+      "caption_en": "Illustrates alternating 2-screw closure, asymmetric indexing pins A20/A21, quad N52 magnetic wall docking, and 86-box/US trim plate options.",
+      "resolution": "2400×1350"
+    },
+    {
+      "step": 5,
+      "url": "docs/assembly/assembly_step_05_qc_sheet.png",
+      "title_zh": "05 三视图外形尺寸核对与 H0–H6 质检停检门禁表",
+      "title_en": "05 Orthographic Dimensions & H0–H6 QC Hold-Point Sheet",
+      "caption_zh": "汇总正视/俯视/右视包络尺寸（86×86×28 mm）及 H0（HOLD）至 H6 完整台架与暖通负载放行条件。",
+      "caption_en": "Summarizes front/top/right orthographic envelope (86×86×28 mm) and complete H0 (HOLD) through H6 bench and HVAC release criteria.",
+      "resolution": "2400×1350"
+    }
+  ],
+  "pin_check": [
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "1",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "2",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "3",
+      "signal": "MCU_EN",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "4",
+      "signal": "I2C_SDA",
+      "note_zh": "固件:GPIO4 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO4 · HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "5",
+      "signal": "I2C_SCL",
+      "note_zh": "固件:GPIO5 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO5 · HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "6",
+      "signal": "ENC_A",
+      "note_zh": "固件:GPIO6 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO6 · HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "7",
+      "signal": "ENC_B",
+      "note_zh": "固件:GPIO7 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO7 · HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "8",
+      "signal": "RS485_TX",
+      "note_zh": "固件:GPIO17 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO17 · HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "9",
+      "signal": "RS485_RX",
+      "note_zh": "固件:GPIO18 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO18 · HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "10",
+      "signal": "RS485_DE",
+      "note_zh": "固件:GPIO8 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO8 · HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "11",
+      "signal": "LCD_SCLK",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "12",
+      "signal": "LCD_MOSI",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "13",
+      "signal": "LCD_CS",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "14",
+      "signal": "LCD_DC",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "15",
+      "signal": "LCD_RST",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "16",
+      "signal": "LCD_BL_PWM",
+      "note_zh": "固件:GPIO14 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO14 · HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "17",
+      "signal": "USB_DP",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "18",
+      "signal": "USB_DN",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "19",
+      "signal": "PROX_INT",
+      "note_zh": "固件:GPIO15 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO15 · HOLD · 一致"
+    },
+    {
+      "group": "front:U1",
+      "endpoint": "U1 (ESP32-S3-MINI-1-N4R2)",
+      "pin": "20",
+      "signal": "BOOT_GPIO0",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U2",
+      "endpoint": "U2 (AP2112K-3.3TRG1)",
+      "pin": "1",
+      "signal": "+5V_PROT",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U2",
+      "endpoint": "U2 (AP2112K-3.3TRG1)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U2",
+      "endpoint": "U2 (AP2112K-3.3TRG1)",
+      "pin": "3",
+      "signal": "+5V_PROT",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U2",
+      "endpoint": "U2 (AP2112K-3.3TRG1)",
+      "pin": "4",
+      "signal": "LDO_NC",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U2",
+      "endpoint": "U2 (AP2112K-3.3TRG1)",
+      "pin": "5",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U3",
+      "endpoint": "U3 (SP3485EN-L/TR)",
+      "pin": "1",
+      "signal": "RS485_RX",
+      "note_zh": "固件:GPIO18 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO18 · HOLD · 一致"
+    },
+    {
+      "group": "front:U3",
+      "endpoint": "U3 (SP3485EN-L/TR)",
+      "pin": "2",
+      "signal": "RS485_DE",
+      "note_zh": "固件:GPIO8 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO8 · HOLD · 一致"
+    },
+    {
+      "group": "front:U3",
+      "endpoint": "U3 (SP3485EN-L/TR)",
+      "pin": "3",
+      "signal": "RS485_DE",
+      "note_zh": "固件:GPIO8 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO8 · HOLD · 一致"
+    },
+    {
+      "group": "front:U3",
+      "endpoint": "U3 (SP3485EN-L/TR)",
+      "pin": "4",
+      "signal": "RS485_TX",
+      "note_zh": "固件:GPIO17 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO17 · HOLD · 一致"
+    },
+    {
+      "group": "front:U3",
+      "endpoint": "U3 (SP3485EN-L/TR)",
+      "pin": "5",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U3",
+      "endpoint": "U3 (SP3485EN-L/TR)",
+      "pin": "6",
+      "signal": "BUS_A",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U3",
+      "endpoint": "U3 (SP3485EN-L/TR)",
+      "pin": "7",
+      "signal": "BUS_B",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U3",
+      "endpoint": "U3 (SP3485EN-L/TR)",
+      "pin": "8",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U4",
+      "endpoint": "U4 (AS5600-ASOM)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 0x36 替代编码路线",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U4",
+      "endpoint": "U4 (AS5600-ASOM)",
+      "pin": "2",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 0x36 替代编码路线",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U4",
+      "endpoint": "U4 (AS5600-ASOM)",
+      "pin": "3",
+      "signal": "AS5600_OUT",
+      "note_zh": "HOLD · 0x36 替代编码路线",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U4",
+      "endpoint": "U4 (AS5600-ASOM)",
+      "pin": "4",
+      "signal": "GND",
+      "note_zh": "HOLD · 0x36 替代编码路线",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U4",
+      "endpoint": "U4 (AS5600-ASOM)",
+      "pin": "5",
+      "signal": "AS5600_PGO",
+      "note_zh": "HOLD · 0x36 替代编码路线",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U4",
+      "endpoint": "U4 (AS5600-ASOM)",
+      "pin": "6",
+      "signal": "I2C_SDA",
+      "note_zh": "固件:GPIO4 · HOLD · 0x36 替代编码路线",
+      "note_en": "FW:GPIO4 · HOLD · 一致"
+    },
+    {
+      "group": "front:U4",
+      "endpoint": "U4 (AS5600-ASOM)",
+      "pin": "7",
+      "signal": "I2C_SCL",
+      "note_zh": "固件:GPIO5 · HOLD · 0x36 替代编码路线",
+      "note_en": "FW:GPIO5 · HOLD · 一致"
+    },
+    {
+      "group": "front:U4",
+      "endpoint": "U4 (AS5600-ASOM)",
+      "pin": "8",
+      "signal": "GND",
+      "note_zh": "HOLD · 0x36 替代编码路线",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U5",
+      "endpoint": "U5 (VCNL4040M3OE-H5)",
+      "pin": "1",
+      "signal": "GND",
+      "note_zh": "HOLD · 0x60 近接",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U5",
+      "endpoint": "U5 (VCNL4040M3OE-H5)",
+      "pin": "2",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 0x60 近接",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U5",
+      "endpoint": "U5 (VCNL4040M3OE-H5)",
+      "pin": "3",
+      "signal": "I2C_SDA",
+      "note_zh": "固件:GPIO4 · HOLD · 0x60 近接",
+      "note_en": "FW:GPIO4 · HOLD · 一致"
+    },
+    {
+      "group": "front:U5",
+      "endpoint": "U5 (VCNL4040M3OE-H5)",
+      "pin": "4",
+      "signal": "I2C_SCL",
+      "note_zh": "固件:GPIO5 · HOLD · 0x60 近接",
+      "note_en": "FW:GPIO5 · HOLD · 一致"
+    },
+    {
+      "group": "front:U5",
+      "endpoint": "U5 (VCNL4040M3OE-H5)",
+      "pin": "5",
+      "signal": "PROX_INT",
+      "note_zh": "固件:GPIO15 · HOLD · 0x60 近接",
+      "note_en": "FW:GPIO15 · HOLD · 一致"
+    },
+    {
+      "group": "front:U5",
+      "endpoint": "U5 (VCNL4040M3OE-H5)",
+      "pin": "6",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 0x60 近接",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U6",
+      "endpoint": "U6 (SHT41-AD1B-R2)",
+      "pin": "1",
+      "signal": "I2C_SDA",
+      "note_zh": "固件:GPIO4 · HOLD · 0x44 板载与外置二选一",
+      "note_en": "FW:GPIO4 · HOLD · 一致"
+    },
+    {
+      "group": "front:U6",
+      "endpoint": "U6 (SHT41-AD1B-R2)",
+      "pin": "2",
+      "signal": "I2C_SCL",
+      "note_zh": "固件:GPIO5 · HOLD · 0x44 板载与外置二选一",
+      "note_en": "FW:GPIO5 · HOLD · 一致"
+    },
+    {
+      "group": "front:U6",
+      "endpoint": "U6 (SHT41-AD1B-R2)",
+      "pin": "3",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 0x44 板载与外置二选一",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:U6",
+      "endpoint": "U6 (SHT41-AD1B-R2)",
+      "pin": "4",
+      "signal": "GND",
+      "note_zh": "HOLD · 0x44 板载与外置二选一",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J1",
+      "endpoint": "J1 (Conn_01x04_Dock_2.54mm)",
+      "pin": "1",
+      "signal": "GND",
+      "note_zh": "HOLD · 两板同名同位；需核镜像、防反及隔离",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J1",
+      "endpoint": "J1 (Conn_01x04_Dock_2.54mm)",
+      "pin": "2",
+      "signal": "+5V_SELV",
+      "note_zh": "HOLD · 两板同名同位；需核镜像、防反及隔离",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J1",
+      "endpoint": "J1 (Conn_01x04_Dock_2.54mm)",
+      "pin": "3",
+      "signal": "BUS_A",
+      "note_zh": "HOLD · 两板同名同位；需核镜像、防反及隔离",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J1",
+      "endpoint": "J1 (Conn_01x04_Dock_2.54mm)",
+      "pin": "4",
+      "signal": "BUS_B",
+      "note_zh": "HOLD · 两板同名同位；需核镜像、防反及隔离",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J2",
+      "endpoint": "J2 (FPC_18P_0.5mm_IPS_2.1in)",
+      "pin": "1",
+      "signal": "GND",
+      "note_zh": "HOLD · 18P/0.5标称与9焊盘/1.0不符",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J2",
+      "endpoint": "J2 (FPC_18P_0.5mm_IPS_2.1in)",
+      "pin": "2",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 18P/0.5标称与9焊盘/1.0不符",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J2",
+      "endpoint": "J2 (FPC_18P_0.5mm_IPS_2.1in)",
+      "pin": "3",
+      "signal": "LCD_SCLK",
+      "note_zh": "HOLD · 18P/0.5标称与9焊盘/1.0不符",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J2",
+      "endpoint": "J2 (FPC_18P_0.5mm_IPS_2.1in)",
+      "pin": "4",
+      "signal": "LCD_MOSI",
+      "note_zh": "HOLD · 18P/0.5标称与9焊盘/1.0不符",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J2",
+      "endpoint": "J2 (FPC_18P_0.5mm_IPS_2.1in)",
+      "pin": "5",
+      "signal": "LCD_CS",
+      "note_zh": "HOLD · 18P/0.5标称与9焊盘/1.0不符",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J2",
+      "endpoint": "J2 (FPC_18P_0.5mm_IPS_2.1in)",
+      "pin": "6",
+      "signal": "LCD_DC",
+      "note_zh": "HOLD · 18P/0.5标称与9焊盘/1.0不符",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J2",
+      "endpoint": "J2 (FPC_18P_0.5mm_IPS_2.1in)",
+      "pin": "7",
+      "signal": "LCD_RST",
+      "note_zh": "HOLD · 18P/0.5标称与9焊盘/1.0不符",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J2",
+      "endpoint": "J2 (FPC_18P_0.5mm_IPS_2.1in)",
+      "pin": "8",
+      "signal": "LCD_BL_A",
+      "note_zh": "HOLD · 18P/0.5标称与9焊盘/1.0不符",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J2",
+      "endpoint": "J2 (FPC_18P_0.5mm_IPS_2.1in)",
+      "pin": "9",
+      "signal": "LCD_BL_K",
+      "note_zh": "HOLD · 18P/0.5标称与9焊盘/1.0不符",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J3",
+      "endpoint": "J3 (SH1.0_4P_Hall_Encoder)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 正交霍尔",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J3",
+      "endpoint": "J3 (SH1.0_4P_Hall_Encoder)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 正交霍尔",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J3",
+      "endpoint": "J3 (SH1.0_4P_Hall_Encoder)",
+      "pin": "3",
+      "signal": "ENC_A",
+      "note_zh": "固件:GPIO6 · HOLD · 正交霍尔",
+      "note_en": "FW:GPIO6 · HOLD · 一致"
+    },
+    {
+      "group": "front:J3",
+      "endpoint": "J3 (SH1.0_4P_Hall_Encoder)",
+      "pin": "4",
+      "signal": "ENC_B",
+      "note_zh": "固件:GPIO7 · HOLD · 正交霍尔",
+      "note_en": "FW:GPIO7 · HOLD · 一致"
+    },
+    {
+      "group": "front:J4",
+      "endpoint": "J4 (SH1.0_4P_SHT41_Island)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 外接探头选装，防0x44冲突",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J4",
+      "endpoint": "J4 (SH1.0_4P_SHT41_Island)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 外接探头选装，防0x44冲突",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J4",
+      "endpoint": "J4 (SH1.0_4P_SHT41_Island)",
+      "pin": "3",
+      "signal": "I2C_SDA",
+      "note_zh": "固件:GPIO4 · HOLD · 外接探头选装，防0x44冲突",
+      "note_en": "FW:GPIO4 · HOLD · 一致"
+    },
+    {
+      "group": "front:J4",
+      "endpoint": "J4 (SH1.0_4P_SHT41_Island)",
+      "pin": "4",
+      "signal": "I2C_SCL",
+      "note_zh": "固件:GPIO5 · HOLD · 外接探头选装，防0x44冲突",
+      "note_en": "FW:GPIO5 · HOLD · 一致"
+    },
+    {
+      "group": "front:J5",
+      "endpoint": "J5 (USB_C_Receptacle_Service)",
+      "pin": "1",
+      "signal": "GND",
+      "note_zh": "HOLD · 与J1共+5V_SELV，防回灌待核",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J5",
+      "endpoint": "J5 (USB_C_Receptacle_Service)",
+      "pin": "2",
+      "signal": "+5V_SELV",
+      "note_zh": "HOLD · 与J1共+5V_SELV，防回灌待核",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J5",
+      "endpoint": "J5 (USB_C_Receptacle_Service)",
+      "pin": "3",
+      "signal": "USB_DP",
+      "note_zh": "HOLD · 与J1共+5V_SELV，防回灌待核",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J5",
+      "endpoint": "J5 (USB_C_Receptacle_Service)",
+      "pin": "4",
+      "signal": "USB_DN",
+      "note_zh": "HOLD · 与J1共+5V_SELV，防回灌待核",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J5",
+      "endpoint": "J5 (USB_C_Receptacle_Service)",
+      "pin": "5",
+      "signal": "USB_CC1",
+      "note_zh": "HOLD · 与J1共+5V_SELV，防回灌待核",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:J5",
+      "endpoint": "J5 (USB_C_Receptacle_Service)",
+      "pin": "6",
+      "signal": "USB_CC2",
+      "note_zh": "HOLD · 与J1共+5V_SELV，防回灌待核",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:F1",
+      "endpoint": "F1 (MF-MSMF110_1.1A_PTC)",
+      "pin": "1",
+      "signal": "+5V_SELV",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:F1",
+      "endpoint": "F1 (MF-MSMF110_1.1A_PTC)",
+      "pin": "2",
+      "signal": "+5V_PROT",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:D1",
+      "endpoint": "D1 (SMBJ5.0A)",
+      "pin": "1",
+      "signal": "+5V_PROT",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:D1",
+      "endpoint": "D1 (SMBJ5.0A)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:D2",
+      "endpoint": "D2 (SM712-02HTG)",
+      "pin": "1",
+      "signal": "BUS_A",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:D2",
+      "endpoint": "D2 (SM712-02HTG)",
+      "pin": "2",
+      "signal": "BUS_B",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:D2",
+      "endpoint": "D2 (SM712-02HTG)",
+      "pin": "3",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:Q1",
+      "endpoint": "Q1 (AO3400A)",
+      "pin": "1",
+      "signal": "LCD_BL_PWM",
+      "note_zh": "固件:GPIO14 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO14 · HOLD · 一致"
+    },
+    {
+      "group": "front:Q1",
+      "endpoint": "Q1 (AO3400A)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:Q1",
+      "endpoint": "Q1 (AO3400A)",
+      "pin": "3",
+      "signal": "LCD_BL_K",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:SW1",
+      "endpoint": "SW1 (TS-1187A_RESET)",
+      "pin": "1",
+      "signal": "MCU_EN",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:SW1",
+      "endpoint": "SW1 (TS-1187A_RESET)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:SW2",
+      "endpoint": "SW2 (TS-1187A_BOOT)",
+      "pin": "1",
+      "signal": "BOOT_GPIO0",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:SW2",
+      "endpoint": "SW2 (TS-1187A_BOOT)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R1",
+      "endpoint": "R1 (10k)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R1",
+      "endpoint": "R1 (10k)",
+      "pin": "2",
+      "signal": "MCU_EN",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R2",
+      "endpoint": "R2 (4.7k)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R2",
+      "endpoint": "R2 (4.7k)",
+      "pin": "2",
+      "signal": "I2C_SDA",
+      "note_zh": "固件:GPIO4 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO4 · HOLD · 一致"
+    },
+    {
+      "group": "front:R3",
+      "endpoint": "R3 (4.7k)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R3",
+      "endpoint": "R3 (4.7k)",
+      "pin": "2",
+      "signal": "I2C_SCL",
+      "note_zh": "固件:GPIO5 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO5 · HOLD · 一致"
+    },
+    {
+      "group": "front:R4",
+      "endpoint": "R4 (120R)",
+      "pin": "1",
+      "signal": "BUS_A",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R4",
+      "endpoint": "R4 (120R)",
+      "pin": "2",
+      "signal": "BUS_B",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R5",
+      "endpoint": "R5 (5.1k)",
+      "pin": "1",
+      "signal": "USB_CC1",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R5",
+      "endpoint": "R5 (5.1k)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R6",
+      "endpoint": "R6 (5.1k)",
+      "pin": "1",
+      "signal": "USB_CC2",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R6",
+      "endpoint": "R6 (5.1k)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R7",
+      "endpoint": "R7 (10k)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R7",
+      "endpoint": "R7 (10k)",
+      "pin": "2",
+      "signal": "PROX_INT",
+      "note_zh": "固件:GPIO15 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO15 · HOLD · 一致"
+    },
+    {
+      "group": "front:R8",
+      "endpoint": "R8 (22R)",
+      "pin": "1",
+      "signal": "+5V_PROT",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R8",
+      "endpoint": "R8 (22R)",
+      "pin": "2",
+      "signal": "LCD_BL_A",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R9",
+      "endpoint": "R9 (10k)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R9",
+      "endpoint": "R9 (10k)",
+      "pin": "2",
+      "signal": "ENC_A",
+      "note_zh": "固件:GPIO6 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO6 · HOLD · 一致"
+    },
+    {
+      "group": "front:R10",
+      "endpoint": "R10 (10k)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:R10",
+      "endpoint": "R10 (10k)",
+      "pin": "2",
+      "signal": "ENC_B",
+      "note_zh": "固件:GPIO7 · HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "FW:GPIO7 · HOLD · 一致"
+    },
+    {
+      "group": "front:C1",
+      "endpoint": "C1 (10uF/16V)",
+      "pin": "1",
+      "signal": "+5V_PROT",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:C1",
+      "endpoint": "C1 (10uF/16V)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:C2",
+      "endpoint": "C2 (10uF/16V)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:C2",
+      "endpoint": "C2 (10uF/16V)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:C3",
+      "endpoint": "C3 (100nF)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:C3",
+      "endpoint": "C3 (100nF)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:C4",
+      "endpoint": "C4 (1uF)",
+      "pin": "1",
+      "signal": "MCU_EN",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:C4",
+      "endpoint": "C4 (1uF)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:C5",
+      "endpoint": "C5 (100nF)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:C5",
+      "endpoint": "C5 (100nF)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:C6",
+      "endpoint": "C6 (100nF)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:C6",
+      "endpoint": "C6 (100nF)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:C7",
+      "endpoint": "C7 (100nF)",
+      "pin": "1",
+      "signal": "+3V3",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "front:C7",
+      "endpoint": "C7 (100nF)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 按网络名关联，未核实器件真实管脚",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:J1",
+      "endpoint": "J1 (Conn_01x04_Dock_Pins)",
+      "pin": "1",
+      "signal": "GND",
+      "note_zh": "HOLD · 两板同名同位；需核镜像、防反及隔离",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:J1",
+      "endpoint": "J1 (Conn_01x04_Dock_Pins)",
+      "pin": "2",
+      "signal": "+5V_SELV",
+      "note_zh": "HOLD · 两板同名同位；需核镜像、防反及隔离",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:J1",
+      "endpoint": "J1 (Conn_01x04_Dock_Pins)",
+      "pin": "3",
+      "signal": "BUS_A",
+      "note_zh": "HOLD · 两板同名同位；需核镜像、防反及隔离",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:J1",
+      "endpoint": "J1 (Conn_01x04_Dock_Pins)",
+      "pin": "4",
+      "signal": "BUS_B",
+      "note_zh": "HOLD · 两板同名同位；需核镜像、防反及隔离",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:J_HVAC",
+      "endpoint": "J_HVAC (TB_6P_3.5mm_24VAC_HVAC)",
+      "pin": "1",
+      "signal": "HVAC_R",
+      "note_zh": "HOLD · B面取正投影；背视镜像。偏离一期窗口24mm，严禁接线",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:J_HVAC",
+      "endpoint": "J_HVAC (TB_6P_3.5mm_24VAC_HVAC)",
+      "pin": "2",
+      "signal": "HVAC_C",
+      "note_zh": "HOLD · B面取正投影；背视镜像。偏离一期窗口24mm，严禁接线",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:J_HVAC",
+      "endpoint": "J_HVAC (TB_6P_3.5mm_24VAC_HVAC)",
+      "pin": "3",
+      "signal": "HVAC_W",
+      "note_zh": "HOLD · B面取正投影；背视镜像。偏离一期窗口24mm，严禁接线",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:J_HVAC",
+      "endpoint": "J_HVAC (TB_6P_3.5mm_24VAC_HVAC)",
+      "pin": "4",
+      "signal": "HVAC_Y",
+      "note_zh": "HOLD · B面取正投影；背视镜像。偏离一期窗口24mm，严禁接线",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:J_HVAC",
+      "endpoint": "J_HVAC (TB_6P_3.5mm_24VAC_HVAC)",
+      "pin": "5",
+      "signal": "HVAC_G",
+      "note_zh": "HOLD · B面取正投影；背视镜像。偏离一期窗口24mm，严禁接线",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:J_HVAC",
+      "endpoint": "J_HVAC (TB_6P_3.5mm_24VAC_HVAC)",
+      "pin": "6",
+      "signal": "HVAC_OB",
+      "note_zh": "HOLD · B面取正投影；背视镜像。偏离一期窗口24mm，严禁接线",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K1",
+      "endpoint": "K1 (TLP222A)",
+      "pin": "1",
+      "signal": "RLY_W_DRV",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K1",
+      "endpoint": "K1 (TLP222A)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K1",
+      "endpoint": "K1 (TLP222A)",
+      "pin": "3",
+      "signal": "HVAC_R_FUSED",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K1",
+      "endpoint": "K1 (TLP222A)",
+      "pin": "4",
+      "signal": "HVAC_W",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K2",
+      "endpoint": "K2 (TLP222A)",
+      "pin": "1",
+      "signal": "RLY_Y_DRV",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K2",
+      "endpoint": "K2 (TLP222A)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K2",
+      "endpoint": "K2 (TLP222A)",
+      "pin": "3",
+      "signal": "HVAC_R_FUSED",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K2",
+      "endpoint": "K2 (TLP222A)",
+      "pin": "4",
+      "signal": "HVAC_Y",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K3",
+      "endpoint": "K3 (TLP222A)",
+      "pin": "1",
+      "signal": "RLY_G_DRV",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K3",
+      "endpoint": "K3 (TLP222A)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K3",
+      "endpoint": "K3 (TLP222A)",
+      "pin": "3",
+      "signal": "HVAC_R_FUSED",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K3",
+      "endpoint": "K3 (TLP222A)",
+      "pin": "4",
+      "signal": "HVAC_G",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K4",
+      "endpoint": "K4 (TLP222A)",
+      "pin": "1",
+      "signal": "RLY_OB_DRV",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K4",
+      "endpoint": "K4 (TLP222A)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K4",
+      "endpoint": "K4 (TLP222A)",
+      "pin": "3",
+      "signal": "HVAC_R_FUSED",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:K4",
+      "endpoint": "K4 (TLP222A)",
+      "pin": "4",
+      "signal": "HVAC_OB",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:F1",
+      "endpoint": "F1 (0ZCF0050FF2C_500mA_60V)",
+      "pin": "1",
+      "signal": "HVAC_R",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:F1",
+      "endpoint": "F1 (0ZCF0050FF2C_500mA_60V)",
+      "pin": "2",
+      "signal": "HVAC_R_FUSED",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:D1",
+      "endpoint": "D1 (SMBJ40CA)",
+      "pin": "1",
+      "signal": "HVAC_R_FUSED",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:D1",
+      "endpoint": "D1 (SMBJ40CA)",
+      "pin": "2",
+      "signal": "HVAC_C",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:BR1",
+      "endpoint": "BR1 (MB6S)",
+      "pin": "1",
+      "signal": "HVAC_R_FUSED",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:BR1",
+      "endpoint": "BR1 (MB6S)",
+      "pin": "2",
+      "signal": "HVAC_C",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:BR1",
+      "endpoint": "BR1 (MB6S)",
+      "pin": "3",
+      "signal": "VRECT_34V",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:BR1",
+      "endpoint": "BR1 (MB6S)",
+      "pin": "4",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U1",
+      "endpoint": "U1 (LMR16010PDDAR)",
+      "pin": "1",
+      "signal": "BUCK_BOOT",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U1",
+      "endpoint": "U1 (LMR16010PDDAR)",
+      "pin": "2",
+      "signal": "VRECT_34V",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U1",
+      "endpoint": "U1 (LMR16010PDDAR)",
+      "pin": "3",
+      "signal": "VRECT_34V",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U1",
+      "endpoint": "U1 (LMR16010PDDAR)",
+      "pin": "4",
+      "signal": "BUCK_RT",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U1",
+      "endpoint": "U1 (LMR16010PDDAR)",
+      "pin": "5",
+      "signal": "BUCK_FB",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U1",
+      "endpoint": "U1 (LMR16010PDDAR)",
+      "pin": "6",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U1",
+      "endpoint": "U1 (LMR16010PDDAR)",
+      "pin": "7",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U1",
+      "endpoint": "U1 (LMR16010PDDAR)",
+      "pin": "8",
+      "signal": "BUCK_SW",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:L1",
+      "endpoint": "L1 (47uH_2A_Shielded)",
+      "pin": "1",
+      "signal": "BUCK_SW",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:L1",
+      "endpoint": "L1 (47uH_2A_Shielded)",
+      "pin": "2",
+      "signal": "+5V_SELV",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:D2",
+      "endpoint": "D2 (SS36_60V_3A)",
+      "pin": "1",
+      "signal": "BUCK_SW",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:D2",
+      "endpoint": "D2 (SS36_60V_3A)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:C1",
+      "endpoint": "C1 (220uF/50V)",
+      "pin": "1",
+      "signal": "VRECT_34V",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:C1",
+      "endpoint": "C1 (220uF/50V)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U2",
+      "endpoint": "U2 (AP2112K-3.3TRG1)",
+      "pin": "1",
+      "signal": "+5V_SELV",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U2",
+      "endpoint": "U2 (AP2112K-3.3TRG1)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U2",
+      "endpoint": "U2 (AP2112K-3.3TRG1)",
+      "pin": "3",
+      "signal": "+5V_SELV",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U2",
+      "endpoint": "U2 (AP2112K-3.3TRG1)",
+      "pin": "4",
+      "signal": "BP_LDO_NC",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U2",
+      "endpoint": "U2 (AP2112K-3.3TRG1)",
+      "pin": "5",
+      "signal": "+3V3_BP",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U3",
+      "endpoint": "U3 (STM32G030F6P6)",
+      "pin": "1",
+      "signal": "+3V3_BP",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U3",
+      "endpoint": "U3 (STM32G030F6P6)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U3",
+      "endpoint": "U3 (STM32G030F6P6)",
+      "pin": "3",
+      "signal": "RLY_W_CTRL",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U3",
+      "endpoint": "U3 (STM32G030F6P6)",
+      "pin": "4",
+      "signal": "RLY_Y_CTRL",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U3",
+      "endpoint": "U3 (STM32G030F6P6)",
+      "pin": "5",
+      "signal": "RLY_G_CTRL",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U3",
+      "endpoint": "U3 (STM32G030F6P6)",
+      "pin": "6",
+      "signal": "RLY_OB_CTRL",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U3",
+      "endpoint": "U3 (STM32G030F6P6)",
+      "pin": "7",
+      "signal": "BP_RS485_TX",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U3",
+      "endpoint": "U3 (STM32G030F6P6)",
+      "pin": "8",
+      "signal": "BP_RS485_RX",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U3",
+      "endpoint": "U3 (STM32G030F6P6)",
+      "pin": "9",
+      "signal": "BP_RS485_DE",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U4",
+      "endpoint": "U4 (SP3485EN-L/TR)",
+      "pin": "1",
+      "signal": "BP_RS485_RX",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U4",
+      "endpoint": "U4 (SP3485EN-L/TR)",
+      "pin": "2",
+      "signal": "BP_RS485_DE",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U4",
+      "endpoint": "U4 (SP3485EN-L/TR)",
+      "pin": "3",
+      "signal": "BP_RS485_DE",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U4",
+      "endpoint": "U4 (SP3485EN-L/TR)",
+      "pin": "4",
+      "signal": "BP_RS485_TX",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U4",
+      "endpoint": "U4 (SP3485EN-L/TR)",
+      "pin": "5",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U4",
+      "endpoint": "U4 (SP3485EN-L/TR)",
+      "pin": "6",
+      "signal": "BUS_A",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U4",
+      "endpoint": "U4 (SP3485EN-L/TR)",
+      "pin": "7",
+      "signal": "BUS_B",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:U4",
+      "endpoint": "U4 (SP3485EN-L/TR)",
+      "pin": "8",
+      "signal": "+3V3_BP",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R1",
+      "endpoint": "R1 (330R)",
+      "pin": "1",
+      "signal": "RLY_W_CTRL",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R1",
+      "endpoint": "R1 (330R)",
+      "pin": "2",
+      "signal": "RLY_W_DRV",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R2",
+      "endpoint": "R2 (330R)",
+      "pin": "1",
+      "signal": "RLY_Y_CTRL",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R2",
+      "endpoint": "R2 (330R)",
+      "pin": "2",
+      "signal": "RLY_Y_DRV",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R3",
+      "endpoint": "R3 (330R)",
+      "pin": "1",
+      "signal": "RLY_G_CTRL",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R3",
+      "endpoint": "R3 (330R)",
+      "pin": "2",
+      "signal": "RLY_G_DRV",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R4",
+      "endpoint": "R4 (330R)",
+      "pin": "1",
+      "signal": "RLY_OB_CTRL",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R4",
+      "endpoint": "R4 (330R)",
+      "pin": "2",
+      "signal": "RLY_OB_DRV",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R5",
+      "endpoint": "R5 (120R)",
+      "pin": "1",
+      "signal": "BUS_A",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R5",
+      "endpoint": "R5 (120R)",
+      "pin": "2",
+      "signal": "BUS_B",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R6",
+      "endpoint": "R6 (52.3k)",
+      "pin": "1",
+      "signal": "+5V_SELV",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R6",
+      "endpoint": "R6 (52.3k)",
+      "pin": "2",
+      "signal": "BUCK_FB",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R7",
+      "endpoint": "R7 (10k)",
+      "pin": "1",
+      "signal": "BUCK_FB",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R7",
+      "endpoint": "R7 (10k)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R8",
+      "endpoint": "R8 (100k)",
+      "pin": "1",
+      "signal": "BUCK_RT",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:R8",
+      "endpoint": "R8 (100k)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:C2",
+      "endpoint": "C2 (100nF/50V)",
+      "pin": "1",
+      "signal": "BUCK_BOOT",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:C2",
+      "endpoint": "C2 (100nF/50V)",
+      "pin": "2",
+      "signal": "BUCK_SW",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:C3",
+      "endpoint": "C3 (22uF/16V)",
+      "pin": "1",
+      "signal": "+5V_SELV",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:C3",
+      "endpoint": "C3 (22uF/16V)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:C4",
+      "endpoint": "C4 (100nF)",
+      "pin": "1",
+      "signal": "+3V3_BP",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    },
+    {
+      "group": "backplate:C4",
+      "endpoint": "C4 (100nF)",
+      "pin": "2",
+      "signal": "GND",
+      "note_zh": "HOLD · 继电器及电源路径未验证",
+      "note_en": "HOLD · 一致"
+    }
+  ],
+  "qc_gates": [
+    {
+      "gate": "H0",
+      "title_zh": "文件签核（HOLD · 禁止投板/上电）",
+      "title_en": "Pre-Fab Design Sign-off (HOLD — Do Not Fabricate/Power)",
+      "criteria_zh": "修复前板 5 对 + 背板 2 对同层异网走线交叉；核实 J2 18P/9P 焊盘与背板 J_HVAC/墙装孔净空；重建完整器件封装并通过官方 KiCad ERC/DRC 与安全隔离签核。",
+      "criteria_en": "Fix 5 front + 2 backplate same-layer cross-net intersections; resolve J2 18P/9P pad mismatch & backplate J_HVAC/mounting conflict; pass native KiCad ERC/DRC & safety isolation sign-off.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H1",
+      "title_zh": "结构合缝与旋钮阻尼",
+      "title_en": "Mechanical Fit & Rotary Dial Feel",
+      "criteria_zh": "断电核对轴向 0.10 mm、径向 0.30/0.45 mm 间隙、36 道通风槽畅通、连续旋转阻尼扭矩与磁吸拉脱力。",
+      "criteria_en": "Unpowered dry-fit check of 0.10 mm axial & 0.30/0.45 mm radial clearances, 36 ventilation slots, smooth rotary torque, and magnetic retention.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H2",
+      "title_zh": "限流上电与背光电源轨",
+      "title_en": "Current-Limited Power-Up & Backlight Rail",
+      "criteria_zh": "H0/H1 放行后限流台架核验 +5V_SELV/+3V3 电源轨、静态电流、背光 PWM 与反向/USB 防回灌保护。",
+      "criteria_en": "After H0/H1 sign-off, verify +5V_SELV/+3V3 rails under current limit, quiescent draw, backlight PWM, and reverse/USB backfeed protection.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H3",
+      "title_zh": "2.1\" 圆屏与双霍尔编码器",
+      "title_en": "2.1\" Round IPS & Dual-Hall Rotary Encoder",
+      "criteria_zh": "核验 480×480 显示、96 极磁环双向旋转与回差、A/B 相序、192 计数/圈与 0.5°C 设定步进。",
+      "criteria_en": "Verify 480×480 IPS output, 96-pole magnetic ring quadrature A/B phase, 192 counts/rev, and 0.5°C UI setpoint steps.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H4",
+      "title_zh": "温湿度热隔离校准",
+      "title_en": "Thermal Isolation & Temp/RH Calibration",
+      "criteria_zh": "探头与基准温湿度计并置，测量背光与 Wi-Fi 稳态负载下热漂与校准偏差。",
+      "criteria_en": "Co-locate with calibrated reference sensor and measure thermal drift under steady backlight and Wi-Fi load.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H5",
+      "title_zh": "Wi-Fi / MQTT / Home Assistant 联调",
+      "title_en": "Wi-Fi / MQTT / Home Assistant Integration",
+      "criteria_zh": "核验断网自动重连、MQTT Discovery 自动发现、状态回读与双向控温指令闭环。",
+      "criteria_en": "Verify Wi-Fi auto-reconnect, MQTT Discovery entity creation, state feedback, and bidirectional climate commands.",
+      "status": "bench_pending"
+    },
+    {
+      "gate": "H6",
+      "title_zh": "HVAC 负载互锁与温升测试",
+      "title_en": "HVAC Interlock, Failsafe & Thermal Soak",
+      "criteria_zh": "经隔离模拟负载验证四路继电器输出、W/Y 互锁、300 s 防短循环压缩机保护与 3 s 失联自动关断。",
+      "criteria_en": "Verify 4-channel relay outputs on isolated dummy load, W/Y interlock, 300 s anti-short-cycle guard, and 3 s loss-of-comm failsafe.",
+      "status": "bench_pending"
+    }
+  ],
+  "phase_files": [
+    {
+      "phase": "manufacturing",
+      "name": "HaloThermostat_Assembly_Plates.pdf (6页无损分步装配图册)",
+      "url": "docs/assembly/Assembly_Plates.pdf"
+    },
+    {
+      "phase": "manufacturing",
+      "name": "HaloThermostat_BOM_P2.csv (二期33行复核BOM)",
+      "url": "docs/assembly/BOM_P2.csv"
+    },
+    {
+      "phase": "manufacturing",
+      "name": "HaloThermostat_PIN_CHECK.csv (双板218焊盘逐针核对表)",
+      "url": "docs/assembly/PIN_CHECK.csv"
+    },
+    {
+      "phase": "product",
+      "name": "HaloThermostat_QC_RECORD.csv (H0-H6停检与实测记录表)",
+      "url": "docs/assembly/QC_RECORD.csv"
+    }
+  ],
+  "software_ui": [
+    {
+      "url": "docs/images/desktop-dark.png",
+      "viewport": "desktop",
+      "title_zh": "桌面端深色界面（Desktop Dark）",
+      "title_en": "Desktop Dark Console (Desktop Dark)"
+    },
+    {
+      "url": "docs/images/desktop-light-en.png",
+      "viewport": "desktop",
+      "title_zh": "桌面端浅色界面（Desktop Light En）",
+      "title_en": "Desktop Light Console (Desktop Light En)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/hero.jpg",
+      "title_zh": "整机外观主视觉渲染",
+      "title_en": "Hero 3D Product Render",
+      "tag": "主视图"
+    }
+  ]
+}

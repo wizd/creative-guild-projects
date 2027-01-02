@@ -1,0 +1,52 @@
+{
+  "slug": "wireless-midi-gesture-cube",
+  "pcb": {
+    "eda_tool": "KiCad 8（开源原型板 · 3D PCBA 视觉预览）",
+    "fab_ready": false,
+    "board_size_mm": "42×42 mm (4L)",
+    "layers": 4,
+    "thickness_mm": "1.6 mm",
+    "summary_zh": "开源 KiCad 原型板 3D PCBA 立体渲染预览（共 1 块板：42×42 mm (4L)）。当前标注为原型预览态（fab_ready: false），尚未完成嘉立创 EDA Pro 原生 0-ERC / 0-DRC 量产打板签核；投板前请在 KiCad 中复核封装、电气规则、间距与真实物料库存。",
+    "summary_en": "Open-source KiCad prototype 3D PCBA visualization (1 board(s): 42×42 mm (4L)). Marked as prototype preview (fab_ready: false) pending full native ERC/DRC and fabrication sign-off. Verify footprints, rules, clearances, and BOM availability before ordering PCBs.",
+    "images": [
+      {
+        "url": "hardware/pcb/renders_3d/pipocube__3d_top.png",
+        "side": "3d_top",
+        "title_zh": "PCB 3D PCBA 正面渲染（42×42mm · 4层）",
+        "title_en": "PCB 3D PCBA Top Render (42×42mm · 4L)",
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1.6 mm，正面 43 件 / 背面 4 件，共 47 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），投板前请完成原生 KiCad ERC/DRC 与打板签核。",
+        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1.6 mm thick, 43 top / 4 bottom, 47 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false); run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/pipocube__3d_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "PCB 3D PCBA 背面渲染（42×42mm · 4层）",
+        "title_en": "PCB 3D PCBA Bottom Render (42×42mm · 4L)",
+        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（pipocube），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
+        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (pipocube) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
+      }
+    ]
+  },
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/inside.png",
+      "title_zh": "内部结构透视与开盖视图",
+      "title_en": "Interior & Open Housing View",
+      "tag": "内部结构"
+    },
+    {
+      "url": "docs/images/base.png",
+      "title_zh": "局部细节与结构特写（Base）",
+      "title_en": "Detail & Close-Up (Base)",
+      "tag": "细节特写"
+    }
+  ]
+}

@@ -4,6 +4,34 @@
 
 ![MeshDeck: Off-Grid LoRa Mesh Pocket Communicator (QWERTY + E-Ink)](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/front.jpg" alt="正面外观视图" width="420" /><br/><code>正面</code> <sub>正面外观视图</sub> | <img src="docs/images/interior.png" alt="内部结构透视与开盖视图" width="420" /><br/><code>内部结构</code> <sub>内部结构透视与开盖视图</sub> |
+| <img src="docs/images/rear.png" alt="背面与接口视图" width="420" /><br/><code>背面</code> <sub>背面与接口视图</sub> |   |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/meshdeck__3d_top.png" alt="PCB 3D PCBA 正面渲染（57.4×103.4mm · 4层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（57.4×103.4mm · 4层）</sub> | <img src="hardware/pcb/renders_3d/meshdeck__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（57.4×103.4mm · 4层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（57.4×103.4mm · 4层）</sub> |
+| <img src="hardware/pcb/verification/pcb_overview.png" alt="PCB 2D 正面 / 布局图（Pcb Overview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Overview）</sub> | <img src="hardware/pcb/verification/pcb_overview.svg" alt="PCB 2D 正面 / 布局图（Pcb Overview）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Overview）</sub> |
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：MeshDeck 离网 LoRa 加密多跳口袋对讲机：集 35 键 QWERTY 实体拇指键盘、2.13 寸强光可读电子墨水屏、免工具快换 18650 电池仓、ESP32-S3 + SX1262 射频 4 层主板、加密 Mesh 固件与 Web 配置工具于一体。

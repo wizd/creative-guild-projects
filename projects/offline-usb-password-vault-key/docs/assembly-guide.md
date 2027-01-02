@@ -3,7 +3,7 @@
 
 > **Creative Guild Batch 2 Open-Source Sample #53** · Slug: `offline-usb-password-vault-key` · Category: `electronics` · License: **MIT**
 
-![ZeroVault USB Product Hero](thumbnail.png)
+![ZeroVault USB Product Hero](images/thumb.jpg)
 
 ---
 

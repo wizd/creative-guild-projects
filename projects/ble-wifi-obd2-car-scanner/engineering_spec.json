@@ -1,0 +1,31 @@
+{
+  "slug": "ble-wifi-obd2-car-scanner",
+  "software_ui": [
+    {
+      "url": "docs/images/dtc-encyclopedia.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Dtc Encyclopedia）",
+      "title_en": "Software & Console UI (Dtc Encyclopedia)"
+    },
+    {
+      "url": "docs/images/hud-desktop.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Hud Desktop）",
+      "title_en": "Software & Console UI (Hud Desktop)"
+    },
+    {
+      "url": "docs/images/hud-mobile.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Hud Mobile）",
+      "title_en": "Mobile Web UI (Hud Mobile)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ]
+}

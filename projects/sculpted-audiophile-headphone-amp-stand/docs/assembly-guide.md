@@ -3,9 +3,17 @@
 **Creative Guild · Batch 3 · #102**  
 `sculpted-audiophile-headphone-amp-stand` · `3d-print` · MIT
 
-![暖木与石墨黑支架](thumbnail.png)
+![暖木与石墨黑支架](images/thumb.jpg)
 
 [装配分解图](renders/assembly.png) · [背面绕线](renders/winding.png) · [A4 试放与裁切纸样](print/Fit_A4.pdf) · [物料](BOM.csv) · [自检报告](REPORT.md) · [English](#english)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly.jpg" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> | <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 设计与适配
 

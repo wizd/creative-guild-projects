@@ -4,6 +4,34 @@
 
 ![ESP32 Bluetooth Stereo Speaker](docs/images/board-top.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/bt-speaker__3d_top.png" alt="PCB 3D PCBA 正面渲染（80×50mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（80×50mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/bt-speaker__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（80×50mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（80×50mm · 2层）</sub> |
+| <img src="docs/images/board-bottom.png" alt="PCB 2D 背面图（Board Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Board Bottom）</sub> | <img src="docs/images/board-top.png" alt="PCB 2D 正面 / 布局图（Board Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Board Top）</sub> |
+| <img src="hardware/pcb/docs/oled.png" alt="PCB 2D 正面 / 布局图（Oled）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Oled）</sub> |   |
+
+
+### 软件与控制台界面
+
+![OLED 机身屏显界面（Oled）](docs/images/oled.png)
+
+*OLED 机身屏显界面（Oled）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：基于 ESP32-WROOM-32E 经典蓝牙 A2DP 的双声道数字蓝牙音箱主板（80×50 mm）：双 MAX98357A I2S 功放直推立体声扬声器 + PCM5102A 3.5 mm 线路输出 + 18650 边充边放保护 + 0.96 寸 OLED 状态屏。

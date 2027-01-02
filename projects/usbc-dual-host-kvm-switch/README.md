@@ -4,6 +4,24 @@
 
 ![KVM-Switch 2C: Dual-Host 4-Port USB Peripheral Switch with Hotkey & OLED](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/companion-desktop-host-a.png" alt="软件与控制台界面（Companion Desktop Host A）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Companion Desktop Host A）</sub> | <img src="docs/images/companion-desktop-host-b.png" alt="软件与控制台界面（Companion Desktop Host B）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Companion Desktop Host B）</sub> |
+| <img src="docs/images/companion-mobile.png" alt="移动端界面预览（Companion Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Companion Mobile）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：在“办公笔记本（MacBook / ThinkPad）+ 桌面主机（台式机 / Linux 工作站）”双机办公场景中，市面常见桌面 USB KVM 切换器（灵感品类参考：亚马逊热销桌面 USB 3.0/USB-C 外设切换器品类方向）普遍存在三大痛点： KVM-Switch 2C 是 100% 独立原创 MIT 开源硬件与软件方案，彻底解决以上痛点。
@@ -60,11 +78,11 @@
 ## 预览图集 / Gallery
 
 ![companion-desktop-host-a.png](docs/images/companion-desktop-host-a.png)
-![companion-desktop-host-a_2.png](docs/images/companion-desktop-host-a_2.png)
+![companion-desktop-host-a.png](docs/images/companion-desktop-host-a.png)
 ![companion-desktop-host-b.png](docs/images/companion-desktop-host-b.png)
-![companion-desktop-host-b_4.png](docs/images/companion-desktop-host-b_4.png)
+![companion-desktop-host-b.png](docs/images/companion-desktop-host-b.png)
 ![companion-mobile.png](docs/images/companion-mobile.png)
-![companion-mobile_6.png](docs/images/companion-mobile_6.png)
+![companion-mobile.png](docs/images/companion-mobile.png)
 
 ## 协议 / License
 

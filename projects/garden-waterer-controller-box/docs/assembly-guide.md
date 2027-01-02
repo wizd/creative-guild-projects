@@ -3,6 +3,14 @@
 > **Project**: GROW 02 Dual-Channel Garden Waterer Control Box (`garden-waterer-controller-box`)  
 > **Category**: 跨界组合 / Hybrid · **Difficulty**: ★★★☆☆ (3/5) · **Est. Cost**: ¥10 (PETG 耗材 ~174g)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/plan.png" alt="内部机构与装配配合图（Plan）" width="420" /><br/><code>Step 01</code> <sub>内部机构与装配配合图（Plan）</sub> | <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # GROW 02 · 双路花园浇水控制盒

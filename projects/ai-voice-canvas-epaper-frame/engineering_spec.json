@@ -1,0 +1,80 @@
+{
+  "slug": "ai-voice-canvas-epaper-frame",
+  "pcb": {
+    "eda_tool": "KiCad 8（开源原型板 · 3D PCBA 视觉预览）",
+    "fab_ready": false,
+    "board_size_mm": "voicecanvas_main: 85×60 mm (4L) + voicecanvas_mic_subboard: 14×5.2 mm (2L)",
+    "layers": 4,
+    "thickness_mm": "1.6 mm",
+    "summary_zh": "开源 KiCad 原型板 3D PCBA 立体渲染预览（共 2 块板：voicecanvas_main: 85×60 mm (4L) + voicecanvas_mic_subboard: 14×5.2 mm (2L)）。当前标注为原型预览态（fab_ready: false），尚未完成嘉立创 EDA Pro 原生 0-ERC / 0-DRC 量产打板签核；投板前请在 KiCad 中复核封装、电气规则、间距与真实物料库存。",
+    "summary_en": "Open-source KiCad prototype 3D PCBA visualization (2 board(s): voicecanvas_main: 85×60 mm (4L) + voicecanvas_mic_subboard: 14×5.2 mm (2L)). Marked as prototype preview (fab_ready: false) pending full native ERC/DRC and fabrication sign-off. Verify footprints, rules, clearances, and BOM availability before ordering PCBs.",
+    "images": [
+      {
+        "url": "hardware/pcb/renders_3d/voicecanvas_main__3d_top.png",
+        "side": "3d_top",
+        "title_zh": "PCB 3D PCBA 正面渲染（voicecanvas_main · 85×60mm · 4层）",
+        "title_en": "PCB 3D PCBA Top Render (voicecanvas_main · 85×60mm · 4L)",
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1.6 mm，正面 62 件 / 背面 0 件，共 62 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），投板前请完成原生 KiCad ERC/DRC 与打板签核。",
+        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1.6 mm thick, 62 top / 0 bottom, 62 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false); run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/voicecanvas_main__3d_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "PCB 3D PCBA 背面渲染（voicecanvas_main · 85×60mm · 4层）",
+        "title_en": "PCB 3D PCBA Bottom Render (voicecanvas_main · 85×60mm · 4L)",
+        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（voicecanvas_main），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
+        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (voicecanvas_main) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/voicecanvas_mic_subboard__3d_top.png",
+        "side": "3d_top",
+        "title_zh": "PCB 3D PCBA 正面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）",
+        "title_en": "PCB 3D PCBA Top Render (voicecanvas_mic_subboard · 14×5.2mm · 2L)",
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1 mm，正面 3 件 / 背面 0 件，共 3 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），投板前请完成原生 KiCad ERC/DRC 与打板签核。",
+        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1 mm thick, 3 top / 0 bottom, 3 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false); run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/voicecanvas_mic_subboard__3d_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "PCB 3D PCBA 背面渲染（voicecanvas_mic_subboard · 14×5.2mm · 2层）",
+        "title_en": "PCB 3D PCBA Bottom Render (voicecanvas_mic_subboard · 14×5.2mm · 2L)",
+        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（voicecanvas_mic_subboard），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
+        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (voicecanvas_mic_subboard) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
+      }
+    ]
+  },
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/interior.jpg",
+      "title_zh": "内部结构透视与开盖视图",
+      "title_en": "Interior & Open Housing View",
+      "tag": "内部结构"
+    },
+    {
+      "url": "docs/images/easel.png",
+      "title_zh": "3D 模型与成品视图（Easel）",
+      "title_en": "3D Model & Product View (Easel)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/evening-ferry.jpg",
+      "title_zh": "3D 模型与成品视图（Evening Ferry）",
+      "title_en": "3D Model & Product View (Evening Ferry)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/six-ink.png",
+      "title_zh": "3D 模型与成品视图（Six Ink）",
+      "title_en": "3D Model & Product View (Six Ink)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

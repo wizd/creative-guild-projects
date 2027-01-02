@@ -3,6 +3,17 @@
 > **Project**: Twin Circuit Laser-Cut Wooden Marble Run Track (`wooden-marble-run-track`)  
 > **Category**: 机械结构 / Mechanical · **Difficulty**: ★★★☆☆ (3/5) · **Est. Cost**: ¥20 (椴木板 + PLA + 钢珠)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly_guide-preview.png" alt="装配指引图（Assembly Guide Preview）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide Preview）</sub> | <img src="images/assembly_layout.png" alt="装配指引图（Assembly Layout）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Assembly Layout）</sub> |
+| <img src="images/laser_cut_key_A.png" alt="零件排布与下料工艺图（Laser Cut Key A）" width="420" /><br/><code>Step 03</code> <sub>零件排布与下料工艺图（Laser Cut Key A）</sub> | <img src="images/laser_cut_key_B.png" alt="零件排布与下料工艺图（Laser Cut Key B）" width="420" /><br/><code>Step 04</code> <sub>零件排布与下料工艺图（Laser Cut Key B）</sub> |
+| <img src="images/plan.png" alt="内部机构与装配配合图（Plan）" width="420" /><br/><code>Step 05</code> <sub>内部机构与装配配合图（Plan）</sub> | <img src="images/print_types.png" alt="零件排布与下料工艺图（Print Types）" width="420" /><br/><code>Step 06</code> <sub>零件排布与下料工艺图（Print Types）</sub> |
+| <img src="images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 07</code> <sub>多视角与结构工程表（Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # 双圈木质弹珠轨道 · Twin Circuit

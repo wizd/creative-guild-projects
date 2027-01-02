@@ -1,0 +1,25 @@
+{
+  "slug": "smart-electric-precision-screwdriver-ctrl",
+  "software_ui": [
+    {
+      "url": "docs/images/spindrive-cal-desktop.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Spindrive Cal Desktop）",
+      "title_en": "Software & Console UI (Spindrive Cal Desktop)"
+    },
+    {
+      "url": "docs/images/spindrive-cal-mobile.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Spindrive Cal Mobile）",
+      "title_en": "Mobile Web UI (Spindrive Cal Mobile)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ]
+}

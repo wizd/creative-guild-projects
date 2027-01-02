@@ -3,9 +3,21 @@
 **MailGuard: Self-Hosted Smart Mailbox Sensor & Parcel Alert Hub**  
 Creative Guild (https://guild.vcorp.ai) · Batch 2 · Sample #64 · `selfhosted-smart-mailbox-package-guard` · `online-service` · **MIT License**
 
-![MailGuard Outdoor Sensor and Indoor Red-Flag Dock](thumbnail.png)
+![MailGuard Outdoor Sensor and Indoor Red-Flag Dock](images/thumb.jpg)
 
 ---
+
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/mailguard-field__3d_top.png" alt="PCB 3D PCBA 正面渲染（mailguard-field · 60×38mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（mailguard-field · 60×38mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/mailguard-field__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（mailguard-field · 60×38mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（mailguard-field · 60×38mm · 2层）</sub> |
+| <img src="../hardware/pcb/renders_3d/mailguard-dock__3d_top.png" alt="PCB 3D PCBA 正面渲染（mailguard-dock · 48×48mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（mailguard-dock · 48×48mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/mailguard-dock__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（mailguard-dock · 48×48mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（mailguard-dock · 48×48mm · 2层）</sub> |
+| <img src="../hardware/pcb/field-sensor-pcb/preview-field.svg" alt="PCB 2D 正面 / 布局图（Preview Field）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Preview Field）</sub> | <img src="../hardware/pcb/indoor-dock-pcb/preview-dock.svg" alt="PCB 2D 正面 / 布局图（Preview Dock）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Preview Dock）</sub> |
+<!-- PCB_UI_VISUALS_END -->
 
 ## 中文说明
 

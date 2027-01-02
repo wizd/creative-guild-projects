@@ -4,6 +4,24 @@
 
 ![SwitchLab 9: Mechanical Keyboard 9-Switch Tester, Dual Opener & 24-Slot Lubing Station](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/dies.jpg" alt="3D 模型与成品视图（Dies）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Dies）</sub> | <img src="docs/images/dock.jpg" alt="3D 模型与成品视图（Dock）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Dock）</sub> |
+| <img src="docs/images/empty.jpg" alt="3D 模型与成品视图（Empty）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Empty）</sub> |   |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/sheet_2.png" alt="多视角与结构工程表（Sheet 2）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet 2）</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：把同批轴的底壳按拆解顺序放回原位，润好一组就拿到旁边试手感。这个工作台把这两个动作放在一起，减少轴体、弹簧和上盖混放。灵感来自大众机械键盘和维护套件的使用场景，几何、外观、代码和说明独立设计，无第三方标志或专有外观。封面键帽、示例轴、胶圈、销及填色文字用于展示，空台图 展示未装轴时的状态。 只有机械手感测试，无电路、供电或按键扫描。已完成数字量规和几何检查，未实打。个别轴的外壳宽度、卡窗和压肩高度不同。低矮轴、光轴、磁轴和专用灯罩须单独验证。详见 检查数据。
@@ -53,7 +71,7 @@
 
 ![sheet.png](docs/images/sheet.png)
 ![sheet_2.png](docs/images/sheet_2.png)
-![sheet_3.png](docs/images/sheet_3.png)
+![sheet.png](docs/images/sheet.png)
 ![dies.jpg](docs/images/dies.jpg)
 ![dock.jpg](docs/images/dock.jpg)
 ![empty.jpg](docs/images/empty.jpg)

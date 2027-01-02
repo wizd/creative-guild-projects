@@ -1,0 +1,110 @@
+{
+  "slug": "modular-robot-chassis",
+  "pcb": {
+    "eda_tool": "KiCad 8（开源原型板 · 3D PCBA 视觉预览）",
+    "fab_ready": false,
+    "board_size_mm": "88×68 mm (2L)",
+    "layers": 2,
+    "thickness_mm": "1.6 mm",
+    "summary_zh": "开源 KiCad 原型板 3D PCBA 立体渲染预览（共 1 块板：88×68 mm (2L)）。当前标注为原型预览态（fab_ready: false），尚未完成嘉立创 EDA Pro 原生 0-ERC / 0-DRC 量产打板签核；投板前请在 KiCad 中复核封装、电气规则、间距与真实物料库存。",
+    "summary_en": "Open-source KiCad prototype 3D PCBA visualization (1 board(s): 88×68 mm (2L)). Marked as prototype preview (fab_ready: false) pending full native ERC/DRC and fabrication sign-off. Verify footprints, rules, clearances, and BOM availability before ordering PCBs.",
+    "images": [
+      {
+        "url": "hardware/pcb/renders_3d/r150_motor_board__3d_top.png",
+        "side": "3d_top",
+        "title_zh": "PCB 3D PCBA 正面渲染（88×68mm · 2层）",
+        "title_en": "PCB 3D PCBA Top Render (88×68mm · 2L)",
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 1.6 mm，正面 77 件 / 背面 0 件，共 77 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），投板前请完成原生 KiCad ERC/DRC 与打板签核。",
+        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (1.6 mm thick, 77 top / 0 bottom, 77 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false); run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/r150_motor_board__3d_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "PCB 3D PCBA 背面渲染（88×68mm · 2层）",
+        "title_en": "PCB 3D PCBA Bottom Render (88×68mm · 2L)",
+        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（r150_motor_board），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
+        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (r150_motor_board) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
+      },
+      {
+        "url": "docs/images/phase2-pcb_layout.png",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Pcb Layout）",
+        "title_en": "PCB 2D Top / Layout Preview (Pcb Layout)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/fab/preview/pcb_layout.svg",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Pcb Layout）",
+        "title_en": "PCB 2D Top / Layout Preview (Pcb Layout)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/fab/preview/r150_fit_overlay.svg",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（R150 Fit Overlay）",
+        "title_en": "PCB 2D Top / Layout Preview (R150 Fit Overlay)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/fab/preview/schematic_overview.svg",
+        "side": "schematic",
+        "title_zh": "电路原理图（Schematic Overview）",
+        "title_en": "Circuit Schematic (Schematic Overview)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      }
+    ]
+  },
+  "software_ui": [
+    {
+      "url": "docs/images/phase2-web_panel_desktop.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Web Panel Desktop）",
+      "title_en": "Software & Console UI (Web Panel Desktop)"
+    }
+  ],
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/phase2-r150_fit_overlay.png",
+      "title_zh": "内部机构与装配配合图（R150 Fit Overlay）",
+      "title_en": "Mechanism & Fit Study (R150 Fit Overlay)"
+    },
+    {
+      "step": 2,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/phase2-schematic_overview.png",
+      "title_zh": "3D 模型与成品视图（Schematic Overview）",
+      "title_en": "3D Model & Product View (Schematic Overview)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/interior.png",
+      "title_zh": "内部结构透视与开盖视图",
+      "title_en": "Interior & Open Housing View",
+      "tag": "内部结构"
+    },
+    {
+      "url": "docs/images/R150.png",
+      "title_zh": "3D 模型与成品视图（R150）",
+      "title_en": "3D Model & Product View (R150)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/underbody.png",
+      "title_zh": "3D 模型与成品视图（Underbody）",
+      "title_en": "3D Model & Product View (Underbody)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

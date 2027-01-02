@@ -4,6 +4,23 @@
 
 ![Mood Tide Reversible Octopus Plush Pattern](docs/images/moods.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 模型与成品视图（Moods）](docs/images/moods.png)
+
+*3D 模型与成品视图（Moods）*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="docs/images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 02</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：高约 15 cm 的双面可翻转情绪章鱼（12 片裁片、7 mm 统一缝份），粉/紫双色共用八足，含 DXF-AAMA、PLT、1:1 A4 纸格及双面表情刺绣矢量图。

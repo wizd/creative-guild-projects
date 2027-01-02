@@ -5,7 +5,7 @@
 
 Creative Guild · Batch 3 · #90 · `wifi-water-leak-freeze-detector-hub` · `online-service` · MIT · Rev A
 
-![AquaGuard Hub 圆饼与网关 / Puck and gateway](thumbnail.png)
+![AquaGuard Hub 圆饼与网关 / Puck and gateway](images/thumb.jpg)
 
 ## 中文
 

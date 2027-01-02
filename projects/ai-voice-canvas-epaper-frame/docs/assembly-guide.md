@@ -3,7 +3,15 @@
 **Voice-to-Art 6-Color E-Paper Smart Wall Canvas**  
 Creative Guild · Batch 2 · #61 · `ai-voice-canvas-epaper-frame` · `online-service` · Phase 1 · MIT
 
-![画廊效果与原创画面《晚渡》](thumbnail.png)
+![画廊效果与原创画面《晚渡》](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 

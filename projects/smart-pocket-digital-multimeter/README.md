@@ -4,6 +4,24 @@
 
 ![PocketMeter DMM: Safe Low-Voltage Auto-Ranging Smart Pocket Multimeter](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 模型与成品视图（Enclosure 3d Render）](docs/images/enclosure-3d-render.png)
+
+*3D 模型与成品视图（Enclosure 3d Render）*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/web-desktop-dark.png" alt="桌面端深色界面（Web Desktop Dark）" width="420" /><br/><code>Desktop</code> <sub>桌面端深色界面（Web Desktop Dark）</sub> | <img src="docs/images/web-desktop-light-pwm.png" alt="桌面端浅色界面（Web Desktop Light Pwm）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Web Desktop Light Pwm）</sub> |
+| <img src="docs/images/web-mobile-dark.png" alt="移动端界面预览（Web Mobile Dark）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Web Mobile Dark）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：品类灵感 / Category Inspiration：汲取亚马逊与沃尔玛工具类畅销自动量程万用表（AstroAI / Klein Tools auto-ranging DMMs）的品类方向与创客核心痛点——传统台式/便携表笨重、无电脑实时趋势记录、弱电调试（树莓派/Arduino/ESP32）缺乏低电压高分辨率与安全限流保护。 % 独立原创 MIT 开源 / 100% Original MIT Design：本项目所有电路原理图、108×52 mm PCB 版图、防滑人体工学外壳 3D 几何结构（STL/GLB）、ESP-IDF 固件及浏览器大屏记录仪代码均为 100% 独立原创 MIT 开源工程，不包含任何第三方商标、Logo 或受版权保护的专有外观。
@@ -59,9 +77,9 @@
 ## 预览图集 / Gallery
 
 ![web-desktop-dark.png](docs/images/web-desktop-dark.png)
-![web-desktop-dark_2.png](docs/images/web-desktop-dark_2.png)
+![web-desktop-dark.png](docs/images/web-desktop-dark.png)
 ![web-desktop-light-pwm.png](docs/images/web-desktop-light-pwm.png)
-![web-desktop-light-pwm_4.png](docs/images/web-desktop-light-pwm_4.png)
+![web-desktop-light-pwm.png](docs/images/web-desktop-light-pwm.png)
 ![enclosure-3d-render.png](docs/images/enclosure-3d-render.png)
 ![web-mobile-dark.png](docs/images/web-mobile-dark.png)
 

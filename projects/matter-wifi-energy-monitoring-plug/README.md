@@ -4,6 +4,30 @@
 
 ![SmartPlug Meter: Self-Hosted Multi-Channel USB-PD/DC Energy Monitoring Smart Strip](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 组装与结构图解
+
+![多视角与结构工程表（Sheet）](docs/images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/dashboard-desktop-dark.png" alt="桌面端深色界面（Dashboard Desktop Dark）" width="420" /><br/><code>Desktop</code> <sub>桌面端深色界面（Dashboard Desktop Dark）</sub> | <img src="docs/images/dashboard-desktop-light.png" alt="桌面端浅色界面（Dashboard Desktop Light）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Dashboard Desktop Light）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：受 Amazon / Walmart 热销智能计量插座（如 TP-Link Kasa / Tapo Energy Monitoring Plugs）的使用场景启发，SmartPlug Meter · 04 是 100% 独立原创 MIT 开源的桌面低压直流 / USB-PD 四路独立计量排插与自托管能耗平台： 路独立计量与物理同轴控制：左侧 0.96 英寸 OLED 实时显示总功耗，右侧 4 枚带双色导光圈的浮动按键与正面 PD 01、PD 02（USB-C PD）、DC 03、DC 04（5.5×2.1 mm）输出口一一对齐。
@@ -72,11 +96,11 @@
 ## 预览图集 / Gallery
 
 ![dashboard-desktop-dark.png](docs/images/dashboard-desktop-dark.png)
-![dashboard-desktop-dark_2.png](docs/images/dashboard-desktop-dark_2.png)
+![dashboard-desktop-dark.png](docs/images/dashboard-desktop-dark.png)
 ![dashboard-desktop-light.png](docs/images/dashboard-desktop-light.png)
-![dashboard-desktop-light_4.png](docs/images/dashboard-desktop-light_4.png)
+![dashboard-desktop-light.png](docs/images/dashboard-desktop-light.png)
 ![sheet.png](docs/images/sheet.png)
-![sheet_6.png](docs/images/sheet_6.png)
+![sheet.png](docs/images/sheet.png)
 
 ## 协议 / License
 

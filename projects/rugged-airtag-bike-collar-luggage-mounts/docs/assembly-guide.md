@@ -3,9 +3,17 @@
 **Creative Guild · Batch 3 · #98**  
 `rugged-airtag-bike-collar-luggage-mounts` · `3d-print` · MIT
 
-![四套外壳合盖效果 / Four closed mounts](thumbnail.png)
+![四套外壳合盖效果 / Four closed mounts](images/thumb.jpg)
 
 [中文](#中文) · [English](#english) · [工程报告](REPORT.md) · [物料清单](BOM.csv) · [许可](LICENSE)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 
@@ -27,7 +35,7 @@
 - 默认 Ø32 × 8 mm 圆柱，腔体 Ø32.6 × 8.4 mm。AirTag 和 #65 FindTag BLE 均需按实物最大外形复核，凸起、外贴标签、挂耳也要计入。9 件网格闭合，尚未做实物或 IP 防水测试。
 - 建议 PETG、0.4 mm 喷嘴、0.2 mm 层高、4–5 圈外墙、上下各 6 层、35% 填充起试。对孔周、套筒座和系绳区局部加强。A 盖的外表面朝下，其他件平底朝下。检查首层扩边和沉孔。印件避开暴晒高温，尤其车内。
 
-![迷宫槽、磁铁井、穿带耳和卡窗 / Interfaces](renders/interiors.png)
+<!-- removed broken legacy image ref: renders/interiors.png -->
 
 ### 装配和使用
 

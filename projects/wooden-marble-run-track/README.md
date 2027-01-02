@@ -4,6 +4,28 @@
 
 ![Twin Circuit Laser-Cut Wooden Marble Run Track](docs/images/finish.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/front.png" alt="正面外观视图" width="420" /><br/><code>正面</code> <sub>正面外观视图</sub> | <img src="docs/images/overview.png" alt="3D 模型与成品视图（Overview）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Overview）</sub> |
+| <img src="docs/images/rear.png" alt="背面与接口视图" width="420" /><br/><code>背面</code> <sub>背面与接口视图</sub> | <img src="docs/images/finish.png" alt="3D 模型与成品视图（Finish）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Finish）</sub> |
+| <img src="docs/images/joint.png" alt="3D 模型与成品视图（Joint）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Joint）</sub> |   |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly_guide-preview.png" alt="装配指引图（Assembly Guide Preview）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide Preview）</sub> | <img src="docs/images/assembly_layout.png" alt="装配指引图（Assembly Layout）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Assembly Layout）</sub> |
+| <img src="docs/images/laser_cut_key_A.png" alt="零件排布与下料工艺图（Laser Cut Key A）" width="420" /><br/><code>Step 03</code> <sub>零件排布与下料工艺图（Laser Cut Key A）</sub> | <img src="docs/images/laser_cut_key_B.png" alt="零件排布与下料工艺图（Laser Cut Key B）" width="420" /><br/><code>Step 04</code> <sub>零件排布与下料工艺图（Laser Cut Key B）</sub> |
+| <img src="docs/images/plan.png" alt="内部机构与装配配合图（Plan）" width="420" /><br/><code>Step 05</code> <sub>内部机构与装配配合图（Plan）</sub> | <img src="docs/images/print_types.png" alt="零件排布与下料工艺图（Print Types）" width="420" /><br/><code>Step 06</code> <sub>零件排布与下料工艺图（Print Types）</sub> |
+| <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 07</code> <sub>多视角与结构工程表（Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：393×302×348 mm 混合制造双圈螺旋木质弹珠轨道（适配 Ø16 mm 钢珠）：2 张 A3 椴木胶合板激光切割 127 件木片 + 14 种 52 件 3D 打印连接件，含跷跷板与阶梯漏斗。

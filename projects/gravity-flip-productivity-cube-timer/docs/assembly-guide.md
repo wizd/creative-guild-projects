@@ -1,7 +1,7 @@
 # StudyFocus Flip — 重力翻转六面体专注计时魔方
 ### Gravity-Flip 6-Face Haptic Productivity Cube Timer
 
-![StudyFocus Flip Product Hero](docs/thumbnail.png)
+![StudyFocus Flip Product Hero](images/thumb.jpg)
 
 > **Creative Guild Batch 3 Open-Source Hardware Sample #80** · Slug: `gravity-flip-productivity-cube-timer` · Category: `electronics` · License: **MIT**
 

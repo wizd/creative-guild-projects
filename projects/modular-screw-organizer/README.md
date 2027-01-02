@@ -4,6 +4,24 @@
 
 ![Guild 7050 Modular Interlocking Screw Organizer](docs/images/stack.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 模型与成品视图（Stack）](docs/images/stack.png)
+
+*3D 模型与成品视图（Stack）*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/fit-test_sheet.png" alt="内部机构与装配配合图（Fit Test Sheet）" width="420" /><br/><code>Step 01</code> <sub>内部机构与装配配合图（Fit Test Sheet）</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+| <img src="docs/images/variants_flip_sheet.png" alt="零件排布与下料工艺图（Variants Flip Sheet）" width="420" /><br/><code>Step 03</code> <sub>零件排布与下料工艺图（Variants Flip Sheet）</sub> | <img src="docs/images/variants_none_sheet.png" alt="零件排布与下料工艺图（Variants None Sheet）" width="420" /><br/><code>Step 04</code> <sub>零件排布与下料工艺图（Variants None Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：70×50×40 mm 模块化卡扣拼接收纳盒，含双格抽屉、四格翻盖、单格敞口三款，采用双燕尾滑键免五金拼装，经 422 次零干涉几何验证。

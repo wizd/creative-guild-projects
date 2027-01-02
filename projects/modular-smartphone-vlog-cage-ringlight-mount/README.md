@@ -4,6 +4,24 @@
 
 ![CamRing Rig: Modular Dual-Handle Smartphone Cinema Vlog Cage & Accessory Mount](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.jpg" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/bare.jpg" alt="3D 模型与成品视图（Bare）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Bare）</sub> |
+| <img src="docs/images/parts.jpg" alt="3D 模型与成品视图（Parts）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Parts）</sub> |   |
+
+
+### 组装与结构图解
+
+![工程质检与多视图总览（Qa Sheet）](docs/images/qa_sheet.png)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：这个设计从沃尔玛、亚马逊手机拍摄套件的使用场景出发。双手握稳手机时，补光灯和麦克风需要各自的安装位。上脚架、换竖拍或接移动硬盘时，创作者还需要保留线缆空间。CamRing 用一个窄边主框承力，握把、镜框与背夹可以分别拆下。整套几何、造型、代码和文档均独立设计。环形补光灯须自备带锁紧冷靴脚的轻型款，正面圆环是滤镜座。 以上为设计值和数字检查。未逐款验证手机、补光灯或 #73 实物。夹口范围不能保证镜头、按键和插头同时适配。带套手机先测量最厚处。背夹会挡住部分屏幕，可在需要取景时卸下。
@@ -57,9 +75,9 @@
 ## 预览图集 / Gallery
 
 ![hero.jpg](docs/images/hero.jpg)
-![hero_2.jpg](docs/images/hero_2.jpg)
+![hero.jpg](docs/images/hero.jpg)
 ![qa_sheet.png](docs/images/qa_sheet.png)
-![qa_sheet_4.png](docs/images/qa_sheet_4.png)
+![qa_sheet.png](docs/images/qa_sheet.png)
 ![bare.jpg](docs/images/bare.jpg)
 ![parts.jpg](docs/images/parts.jpg)
 

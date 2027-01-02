@@ -4,6 +4,25 @@
 
 ![ArcanaBox: 7-Step Sequential Discovery Mechanical Puzzle Box](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![内部结构透视与开盖视图](docs/images/open.jpg)
+
+*内部结构透视与开盖视图*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/assembly-1.png" alt="装配指引图（Assembly 1）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly 1）</sub> | <img src="docs/images/assembly-2.png" alt="装配指引图（Assembly 2）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Assembly 2）</sub> |
+| <img src="docs/images/section-1.png" alt="内部机构与装配配合图（Section 1）" width="420" /><br/><code>Step 03</code> <sub>内部机构与装配配合图（Section 1）</sub> | <img src="docs/images/section-2.png" alt="内部机构与装配配合图（Section 2）" width="420" /><br/><code>Step 04</code> <sub>内部机构与装配配合图（Section 2）</sub> |
+| <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 05</code> <sub>多视角与结构工程表（Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：ArcanaBox 七步顺序探索纯机械解谜魔盒（95 mm 立方体，内置 161.5 mL 暗格）：无需磁铁、钢珠、弹簧或螺钉，通过 18 件打印件实现双折线导槽、弧槽凸轮、可取出机械钥匙与重力主闩七步连锁机关。

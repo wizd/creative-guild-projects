@@ -1,5 +1,24 @@
 # 创客公会项目 #32 · R150 模块化机器人底盘 — ESP32 固件与电机驱动 PCB 交付报告
 
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/r150_motor_board__3d_top.png" alt="PCB 3D PCBA 正面渲染（88×68mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（88×68mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/r150_motor_board__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（88×68mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（88×68mm · 2层）</sub> |
+| <img src="images/phase2-pcb_layout.png" alt="PCB 2D 正面 / 布局图（Pcb Layout）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout）</sub> | <img src="../hardware/pcb/fab/preview/pcb_layout.svg" alt="PCB 2D 正面 / 布局图（Pcb Layout）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Layout）</sub> |
+| <img src="../hardware/pcb/fab/preview/r150_fit_overlay.svg" alt="PCB 2D 正面 / 布局图（R150 Fit Overlay）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（R150 Fit Overlay）</sub> | <img src="../hardware/pcb/fab/preview/schematic_overview.svg" alt="电路原理图（Schematic Overview）" width="420" /><br/><code>原理图</code> <sub>电路原理图（Schematic Overview）</sub> |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+![软件与控制台界面（Web Panel Desktop）](images/phase2-web_panel_desktop.png)
+
+*软件与控制台界面（Web Panel Desktop）*
+<!-- PCB_UI_VISUALS_END -->
+
 ## 1. 交付摘要与产物清单
 
 面向已完成的 R150 双层差速机器人底盘（上游任务 `20261231-7bbf3f43`，Ø150 mm 圆板、40 mm 层间净空、上板 10 mm M3 孔阵、双 N20 电机、Ø65 mm 轮子、双节 18650 电池仓、车头 HC-SR04、侧向双红外与车底巡线位），完成全套 **ESP-IDF 5.x + C 嵌入式固件**与 **KiCad 8 双层电机驱动与主控 PCB 工程及 JLCPCB 生产制造包**。
@@ -31,7 +50,7 @@
 - **结构避让**：左右两侧距上板 4 处走线槽 `(±50, ±30)` 保持 **3.0 mm** 净距（左右电机+编码器接口 `J_MOT_L` / `J_MOT_R` 正好紧邻走线槽），距前后 4 根 M3×40 铜柱 `(±30, -50)` / `(±40, +50)` 保持 **16.0 mm** 净距。
 - **运动学常数同步**：固件 `firmware/main/board_config.h` 直接锁死 R150 实测参数（轮径 `65.0 mm`、轮距 `182.8 mm`）。
 
-![R150 上板机械配合叠图](screenshots/r150_fit_overlay.png)
+![R150 上板机械配合叠图](../hardware/pcb/fab/preview/r150_fit_overlay.svg)
 
 ### 2.2 硬件电路架构（KiCad 8）
 - **主控与自动烧录**：`ESP32-WROOM-32E-N4`（LCSC `C701341`，天线置于顶部中央 `X∈[34,54], Y∈[0,7]` 净空区，B.Cu 铺铜避让）+ `CH340C`（内置晶振，LCSC `C84681`）+ USB-C 16P（5.1 kΩ CC 下拉 + `SS34` 防倒灌）+ 双 `S8050` DTR/RTS 自动复位电路，免按 BOOT 一键 `idf.py flash`。
@@ -42,8 +61,8 @@
   - **I2C 红外传感中枢（`U5: PCF8574T @ 0x20`）**：单次 I2C 读取（~50 µs）同时采集 5 路车底巡线传感器（`P0–P4`）、R150 左右侧向红外避障传感器（`P5–P6`）与板载模式切换按键（`P7`），从而将 ESP32 原生 **`I2C0`（含 Qwiic/STEMMA QT）、`SPI3`（VSPI 6-pin）、`UART2`（4-pin）** 扩展口完整保留、零引脚复用冲突。
   - **零启动引导冲突**：全部 23 个 ESP32 GPIO 均避开 Flash 引脚（GPIO6–11）、WiFi 冲突的 ADC2 及 Strapping 陷阱（GPIO12 蜂鸣器基极 10 kΩ 下拉确保上电为 LOW）。
 
-![原理图功能架构与引脚映射](screenshots/schematic_overview.png)
-![双层 PCB 布局与布线渲染图](screenshots/pcb_layout.png)
+![原理图功能架构与引脚映射](../hardware/pcb/fab/preview/schematic_overview.svg)
+![双层 PCB 布局与布线渲染图](../hardware/pcb/fab/preview/pcb_layout.svg)
 
 ### 2.3 嵌入式固件架构（ESP-IDF 5.x + C）
 9 个高内聚组件 + `main/`，严格分离纯 C 算法层与 ESP-IDF 5.x 硬件驱动层：
@@ -67,8 +86,8 @@
 | **Web 控制面板真浏览器端到端验收**（Playwright + Headless Chromium） | `node tools/e2e_web_panel.mjs` | **`ok: true`，0 Console 错误、0 Page 错误**；实测通过 WS 遥测推流、MANUAL 虚拟摇杆拖拽驱动轮速与里程计轨迹、在线 PID 参数下发、LINE_FOLLOW/OBSTACLE_AVOID 模式切换、E-STOP 急停，并已人工目视审阅桌面与移动端截图 |
 | **安全与静态代码质量门禁** | `node "$OVM_DEV/dev-check.mjs" --repo work/repo --clean-export` | **`gitleaks`（0 密钥泄露）、`shellcheck`（0 警告）、`ruff`（0 警告）全部通过** |
 
-![Web 控制面板桌面端实测（MANUAL 虚拟摇杆驱动与轨迹）](screenshots/web_panel_desktop.png)
-![Web 控制面板移动端实测（390×844 LINE_FOLLOW 模式）](screenshots/web_panel_mobile.png)
+<!-- removed broken legacy image ref: screenshots/web_panel_desktop.png -->
+<!-- removed broken legacy image ref: screenshots/web_panel_mobile.png -->
 
 ---
 

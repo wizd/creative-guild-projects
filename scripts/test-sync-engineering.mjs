@@ -71,7 +71,7 @@ test('#65 --sync-engineering --dry-run preserves existing assets, enforces fab_r
     const spec = r.engineering_spec;
 
     // Allowed top-level keys in guild.vcorp.ai update_project.engineering_spec (additionalProperties: false)
-    const allowedSpecKeys = new Set(['scene_previews', 'pcb', 'assembly_gallery', 'wiring_routes', 'pin_check', 'qc_gates']);
+    const allowedSpecKeys = new Set(['model_gallery', 'scene_previews', 'pcb', 'assembly_gallery', 'software_ui', 'wiring_routes', 'pin_check', 'qc_gates']);
     for (const k of Object.keys(spec)) {
       assert.ok(allowedSpecKeys.has(k), `Unexpected engineering_spec key: ${k}`);
     }
@@ -103,12 +103,14 @@ test('#65 --sync-engineering --dry-run preserves existing assets, enforces fab_r
     assert.ok(!pcb.board_size_mm.includes('[object Object]'));
     assert.ok(pcb.summary_zh.includes('嘉立创 EDA Pro 云端 0-ERC 原理图与立创 BOM 已验真 · PCB 待打板（禁止用旧 Gerber 投产）'));
 
-    // Only verified schematic images; zero empty-board PCB renders
-    assert.equal(pcb.images.length, 2);
+    // Wave 1 KiCad prototype 3D PCBA previews + verified 0-ERC schematics; zero empty-board EasyEDA renders
+    assert.equal(pcb.images.length, 4);
+    assert.equal(pcb.images.filter((i) => i.side === '3d_top' || i.side === '3d_bottom').length, 2);
+    assert.equal(pcb.images.filter((i) => i.side === 'schematic').length, 2);
     for (const img of pcb.images) {
-      assert.equal(img.side, 'schematic');
       assert.ok(!/PCB_RF_DETAIL|PCB_BOTTOM_SILK_ONLY/i.test(img.url));
     }
+    assert.ok(Array.isArray(spec.software_ui) && spec.software_ui.length >= 3);
 
     // Zero legacy Gerber or CPL in fab_files
     assert.equal(pcb.fab_files.length, 4);
@@ -199,7 +201,8 @@ test('#84 PocketBit Retro archive & --sync-engineering --dry-run enforce HOLD ga
     const r = report.results[0];
     const spec = r.engineering_spec;
 
-    assert.equal(r.uploadedImages, 9);
+    assert.ok(r.uploadedImages >= 12, `Expected >=12 uploaded images for #84 (got ${r.uploadedImages})`);
+    assert.equal(spec.pcb.images.filter((i) => i.side === '3d_top' || i.side === '3d_bottom').length, 2);
     assert.equal(r.uploadedFiles, 6);
     assert.equal(r.bomCount, 0, 'Must leave existing online BOM untouched');
 
@@ -226,6 +229,85 @@ test('#84 PocketBit Retro archive & --sync-engineering --dry-run enforce HOLD ga
     for (const reqFile of ['Assembly_Plates.pdf', 'ASSEMBLY_GUIDE.md', 'BOM_P2.csv', 'PIN_CHECK.csv', 'QC_RECORD.csv', 'Overview.jpg']) {
       assert.ok(phaseFileNames.has(reqFile), `Missing phase_file: ${reqFile}`);
     }
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('smart-companion-hardware preserves fab_ready=true and has 12 PCB images (PCB1/2/3 3D + 2D) + 5 fab packages', () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cg-zxdr-test-'));
+  const reportPath = path.join(tmpDir, 'dry.json');
+  try {
+    execFileSync(
+      process.execPath,
+      [INGEST_SCRIPT, '--sync-engineering', 'smart-companion-hardware', '--dry-run', '--report', reportPath],
+      { cwd: REPO_ROOT, stdio: 'pipe' },
+    );
+    const report = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
+    const spec = report.results[0].engineering_spec;
+    assert.equal(spec.pcb.fab_ready, true);
+    assert.equal(spec.pcb.erc_errors, 0);
+    assert.equal(spec.pcb.drc_errors, 0);
+    assert.equal(spec.pcb.images.length, 12);
+    assert.equal(spec.pcb.images.filter((i) => i.side === '3d_top' || i.side === '3d_bottom').length, 6);
+    assert.equal(spec.pcb.fab_files.length, 5);
+    assert.ok(spec.model_gallery.length >= 1);
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('#91 HaloThermostat integrates 6 assembly plates, 3 Cycles scenes, dual-board 3D PCB, UI, and strict H0 HOLD', () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cg091-test-'));
+  const reportPath = path.join(tmpDir, 'dry.json');
+  try {
+    execFileSync(
+      process.execPath,
+      [INGEST_SCRIPT, '--sync-engineering', 'open-smart-dial-thermostat-hub', '--dry-run', '--report', reportPath],
+      { cwd: REPO_ROOT, stdio: 'pipe' },
+    );
+    const report = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
+    const r = report.results[0];
+    const spec = r.engineering_spec;
+    assert.equal(spec.pcb.fab_ready, false);
+    assert.equal(spec.pcb.images.filter((i) => i.side === '3d_top' || i.side === '3d_bottom').length, 4);
+    assert.equal(spec.scene_previews.length, 3);
+    assert.equal(spec.assembly_gallery.length, 6);
+    assert.equal(spec.pin_check.length, 218);
+    assert.equal(spec.qc_gates.length, 7);
+    assert.equal(spec.software_ui.length, 2);
+    assert.ok(spec.model_gallery.length >= 1);
+    assert.ok(r.phaseFiles.some((f) => /Assembly_Plates.pdf/.test(f.name)));
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('--sync-engineering all --dry-run validates all 104 projects with strict lceda_pcb===1 and pcb_3d===27', () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cg-all-test-'));
+  const reportPath = path.join(tmpDir, 'dry-all.json');
+  try {
+    execFileSync(
+      process.execPath,
+      [INGEST_SCRIPT, '--sync-engineering', 'all', '--dry-run', '--report', reportPath],
+      { cwd: REPO_ROOT, stdio: 'pipe' },
+    );
+    const report = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
+    assert.equal(report.count, 104);
+    const fabReady = report.results.filter((x) => x.engineering_spec?.pcb?.fab_ready === true);
+    assert.deepEqual(fabReady.map((x) => x.slug), ['smart-companion-hardware']);
+    const pcb3d = report.results.filter((x) =>
+      (x.engineering_spec?.pcb?.images || []).some((i) => i.side === '3d_top' || i.side === '3d_bottom'),
+    );
+    assert.equal(pcb3d.length, 27);
+    const withUi = report.results.filter((x) => (x.engineering_spec?.software_ui || []).length > 0);
+    assert.ok(withUi.length >= 35, `Expected >=35 software_ui projects, got ${withUi.length}`);
+    const withModel = report.results.filter((x) => (x.engineering_spec?.model_gallery || []).length > 0);
+    assert.equal(withModel.length, 104);
+    const withAsm = report.results.filter((x) => (x.engineering_spec?.assembly_gallery || []).length > 0);
+    assert.ok(withAsm.length >= 70, `Expected >=70 assembly_gallery projects, got ${withAsm.length}`);
+    const withScenes = report.results.filter((x) => (x.engineering_spec?.scene_previews || []).length > 0);
+    assert.ok(withScenes.length >= 5, `Expected >=5 scene_previews projects, got ${withScenes.length}`);
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }

@@ -1,0 +1,74 @@
+{
+  "slug": "lora-meshtastic-pocket-communicator",
+  "pcb": {
+    "eda_tool": "KiCad 8（开源原型板 · 3D PCBA 视觉预览）",
+    "fab_ready": false,
+    "board_size_mm": "57.4×103.4 mm (4L)",
+    "layers": 4,
+    "thickness_mm": "0.8 mm",
+    "summary_zh": "开源 KiCad 原型板 3D PCBA 立体渲染预览（共 1 块板：57.4×103.4 mm (4L)）。当前标注为原型预览态（fab_ready: false），尚未完成嘉立创 EDA Pro 原生 0-ERC / 0-DRC 量产打板签核；投板前请在 KiCad 中复核封装、电气规则、间距与真实物料库存。",
+    "summary_en": "Open-source KiCad prototype 3D PCBA visualization (1 board(s): 57.4×103.4 mm (4L)). Marked as prototype preview (fab_ready: false) pending full native ERC/DRC and fabrication sign-off. Verify footprints, rules, clearances, and BOM availability before ordering PCBs.",
+    "images": [
+      {
+        "url": "hardware/pcb/renders_3d/meshdeck__3d_top.png",
+        "side": "3d_top",
+        "title_zh": "PCB 3D PCBA 正面渲染（57.4×103.4mm · 4层）",
+        "title_en": "PCB 3D PCBA Top Render (57.4×103.4mm · 4L)",
+        "caption_zh": "Blender Cycles 1920×1200 写实 3D PCBA 渲染（板厚 0.8 mm，正面 35 件 / 背面 85 件，共 120 件）。基于开源 KiCad 原型板文件可视化重建（fab_ready: false），投板前请完成原生 KiCad ERC/DRC 与打板签核。",
+        "caption_en": "Blender Cycles 1920×1200 3D PCBA render (0.8 mm thick, 35 top / 85 bottom, 120 parts total). Visual preview built from open-source KiCad prototype (fab_ready: false); run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/renders_3d/meshdeck__3d_bottom.png",
+        "side": "3d_bottom",
+        "title_zh": "PCB 3D PCBA 背面渲染（57.4×103.4mm · 4层）",
+        "title_en": "PCB 3D PCBA Bottom Render (57.4×103.4mm · 4L)",
+        "caption_zh": "Cycles 1920×1200 背面 3D PCBA 视图（meshdeck），呈现底层走线、过孔金环、丝印与背面元器件布局；原型板仅供工程预览（fab_ready: false）。",
+        "caption_en": "Cycles 1920×1200 bottom 3D PCBA render (meshdeck) showing underside copper, via rings, silkscreen, and components. Prototype visual preview only (fab_ready: false)."
+      },
+      {
+        "url": "hardware/pcb/verification/pcb_overview.png",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Pcb Overview）",
+        "title_en": "PCB 2D Top / Layout Preview (Pcb Overview)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      },
+      {
+        "url": "hardware/pcb/verification/pcb_overview.svg",
+        "side": "top",
+        "title_zh": "PCB 2D 正面 / 布局图（Pcb Overview）",
+        "title_en": "PCB 2D Top / Layout Preview (Pcb Overview)",
+        "caption_zh": "开源电路原理图 / 2D PCB 布局预览（原型阶段，fab_ready: false），投板前请完成原生 ERC/DRC 审查。",
+        "caption_en": "Open-source schematic / 2D PCB layout preview (prototype stage, fab_ready: false). Run native ERC/DRC before fabrication."
+      }
+    ]
+  },
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/sheet.png",
+      "title_zh": "多视角与结构工程表（Sheet）",
+      "title_en": "Multi-View Engineering Sheet (Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/front.jpg",
+      "title_zh": "正面外观视图",
+      "title_en": "Front View",
+      "tag": "正面"
+    },
+    {
+      "url": "docs/images/interior.png",
+      "title_zh": "内部结构透视与开盖视图",
+      "title_en": "Interior & Open Housing View",
+      "tag": "内部结构"
+    },
+    {
+      "url": "docs/images/rear.png",
+      "title_zh": "背面与接口视图",
+      "title_en": "Rear & Port View",
+      "tag": "背面"
+    }
+  ]
+}

@@ -4,6 +4,23 @@
 
 ![SpinDrive Mini: Torque-Limiting Smart Electric Precision Screwdriver Controller](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/spindrive-cal-desktop.png" alt="软件与控制台界面（Spindrive Cal Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Spindrive Cal Desktop）</sub> | <img src="docs/images/spindrive-cal-mobile.png" alt="移动端界面预览（Spindrive Cal Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Spindrive Cal Mobile）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：本项目为 创客公会（Creative Guild · https://guild.vcorp.ai）Batch 3 开源样例项目 #75。品类方向与核心痛点汲取自亚马逊维修工具热销爆款 Fanttik E1 Max 与 Xiaomi Wowstick 等笔式电动精密螺丝刀——传统入门款电动螺丝刀往往缺乏真实电流闭环扭力控制，在拆装手机主板（M1.2–M1.4）或笔记本铜柱时极易打滑滑丝，且厂商固件封闭、无法自定义各档扭力或查看拧紧曲线。 SpinDrive Mini 是一款 100% 独立原创、MIT 开源 的可编程定扭力电动精密螺丝刀全栈驱动套件，适配标准 4mm（H4）精密批头、N20 全金属减速电机 与 14500 圆柱锂电池：
@@ -59,9 +76,9 @@
 ## 预览图集 / Gallery
 
 ![spindrive-cal-desktop.png](docs/images/spindrive-cal-desktop.png)
-![spindrive-cal-desktop_2.png](docs/images/spindrive-cal-desktop_2.png)
+![spindrive-cal-desktop.png](docs/images/spindrive-cal-desktop.png)
 ![spindrive-cal-mobile.png](docs/images/spindrive-cal-mobile.png)
-![spindrive-cal-mobile_4.png](docs/images/spindrive-cal-mobile_4.png)
+![spindrive-cal-mobile.png](docs/images/spindrive-cal-mobile.png)
 
 ## 协议 / License
 

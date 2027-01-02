@@ -4,6 +4,35 @@
 
 ![ESP32 Environmental Monitor](docs/images/pcb-top.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+| | |
+|:---:|:---:|
+| <img src="hardware/pcb/renders_3d/envmon__3d_top.png" alt="PCB 3D PCBA 正面渲染（60×45mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（60×45mm · 2层）</sub> | <img src="hardware/pcb/renders_3d/envmon__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（60×45mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（60×45mm · 2层）</sub> |
+| <img src="docs/images/pcb-bottom.png" alt="PCB 2D 背面图（Pcb Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Bottom）</sub> | <img src="docs/images/pcb-top.png" alt="PCB 2D 正面 / 布局图（Pcb Top）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Pcb Top）</sub> |
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/dashboard-desktop-dark.png" alt="桌面端深色界面（Dashboard Desktop Dark）" width="420" /><br/><code>Desktop</code> <sub>桌面端深色界面（Dashboard Desktop Dark）</sub> | <img src="docs/images/dashboard-desktop-light.png" alt="桌面端浅色界面（Dashboard Desktop Light）" width="420" /><br/><code>Desktop</code> <sub>桌面端浅色界面（Dashboard Desktop Light）</sub> |
+| <img src="docs/images/dashboard-mobile.png" alt="移动端界面预览（Dashboard Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Dashboard Mobile）</sub> | <img src="docs/images/dashboard.png" alt="软件与控制台界面（Dashboard）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Dashboard）</sub> |
+| <img src="docs/images/oled-pages.png" alt="OLED 机身屏显界面（Oled Pages）" width="420" /><br/><code>OLED</code> <sub>OLED 机身屏显界面（Oled Pages）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：基于 ESP32-S3-MINI-1 的全能桌面环境监测仪（EnvMon v1.0）：板载 BME280 温湿度气压、BH1750 光照、PMS5003 PM2.5 接口与 OLED 显示，内置零依赖实时曲线 Web 仪表盘，通过 QEMU 28 项全链路实测。

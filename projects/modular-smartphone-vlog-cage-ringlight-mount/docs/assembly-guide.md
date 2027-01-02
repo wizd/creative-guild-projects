@@ -3,9 +3,17 @@
 **Creative Guild · Batch 3 · #104**  
 `modular-smartphone-vlog-cage-ringlight-mount`　·　`3d-print`　·　MIT　·　2026
 
-![CamRing Rig](thumbnail.png)
+![CamRing Rig](images/thumb.jpg)
 
 [零件对照 / Parts key](renders/parts.png) · [空框 / Bare rig](renders/bare.png) · [背夹 / Rear carrier](renders/rear.png) · [物料 / BOM](BOM.csv) · [检验 / Verification](REPORT.md)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![工程质检与多视图总览（Qa Sheet）](images/qa_sheet.png)
+
+*工程质检与多视图总览（Qa Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 
@@ -27,7 +35,7 @@
 
 ### 打印
 
-![零件](renders/parts.png)
+![零件](images/parts.jpg)
 
 `print/` 有四个独立毫米制 3MF，每盘配同名整盘 STL，`print/parts/` 提供单件。三种入口任选一种，避免重复打印。3MF 为通用网格容器，导入后选本机与材料配置。若出现“作为一个多零件对象导入”，选择保留各对象位置。使用 256 × 256 平台、原尺寸。小平台按单件重新排版，A01 至少需要 218 × 151 有效区域，另留裙边。请勿全局缩放补偿孔径。
 

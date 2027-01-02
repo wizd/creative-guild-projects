@@ -4,6 +4,39 @@
 
 ![GUILD 16 WiFi 16x16 Pixel Clock](docs/images/desktop.png)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/rear_shell.png" alt="背面与接口视图" width="420" /><br/><code>背面</code> <sub>背面与接口视图</sub> | <img src="docs/images/diffuser_frame.png" alt="3D 模型与成品视图（Diffuser Frame）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Diffuser Frame）</sub> |
+
+
+### PCB 3D / 电路预览
+
+> ⚠️ **原型预览态（`fab_ready: false`）**：展示 3D PCBA 渲染或电路原理/布局图，投板打样前须完成原生 ERC/DRC 核验。
+
+![电路原理图（Schematic Preview）](hardware/pcb/kicad/schematic_preview.svg)
+
+*电路原理图（Schematic Preview）*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet）</sub> |
+
+
+### 软件与控制台界面
+
+![软件与控制台界面（Desktop）](docs/images/desktop.png)
+
+*软件与控制台界面（Desktop）*
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：GUILD 16 16×16 全彩像素时钟：CadQuery 精密防串光蜂巢格栅与柔光面板壳体，集成 ESP-IDF 5.x NTP 校时与动画引擎固件、离线 Web 控制面板、OTA 升级及 KiCad 8 控制器原理图与 LCSC BOM。

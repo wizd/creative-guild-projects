@@ -4,6 +4,24 @@
 
 ![FollowFocus Gear: 0.8-Mod Cinema Camera Lens Geared Follow Focus with A/B Hard Stops](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![局部细节与结构特写（Controls）](docs/images/controls.jpg)
+
+*局部细节与结构特写（Controls）*
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.jpg" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/assembly.jpg" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> |
+| <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |   |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：这套跟焦器面向需要重复拉焦的单人拍摄。灵感来自零售市场常见的迷你跟焦器和单导管支架。手轮与镜头光轴平行，手轮每转一圈，四行星机构让输出盘转 90°。在默认 Ø72 mm 对焦筒上，镜圈反转约 91.84°。两枚拨块各配一枚手拧螺钉，可在环槽内单独滑动、锁紧，触碰橙色指针即止。 状态 已经完成 CAD 设计、导出和数值验证，尚未打印或上机。建议先在空载夹具和替代筒上试装。测量实际旋转对焦段外径，滤镜螺纹标称值不能代替这项测量。
@@ -60,9 +78,9 @@
 ## 预览图集 / Gallery
 
 ![exploded.jpg](docs/images/exploded.jpg)
-![exploded_2.jpg](docs/images/exploded_2.jpg)
+![exploded.jpg](docs/images/exploded.jpg)
 ![sheet.png](docs/images/sheet.png)
-![sheet_4.png](docs/images/sheet_4.png)
+![sheet.png](docs/images/sheet.png)
 ![assembly.jpg](docs/images/assembly.jpg)
 ![controls.jpg](docs/images/controls.jpg)
 

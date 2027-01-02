@@ -4,7 +4,16 @@
 
 [两页中文速览](Quickstart_ZH.pdf)　｜　[M 号打印稿](patterns/patterns_a4_1to1.pdf)　｜　[S 号打印稿](patterns/S/patterns_a4_1to1.pdf)　｜　[裁片与成本 BOM](BOM.csv)　｜　[旋转查看 M 号 GLB](draped.glb)　｜　[许可](LICENSE)
 
-![M 号侧前穿着效果，红色短披身、整片白绒翻边、软立领及固定绒球](renders/wearing_M.png)
+![M 号侧前穿着效果，红色短披身、整片白绒翻边、软立领及固定绒球](images/wearing_M.png)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="images/sewing_steps.png" alt="分步缝制工艺图" width="420" /><br/><code>Step 02</code> <sub>分步缝制工艺图</sub> |
+| <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 先试领，再裁披身
 
@@ -65,7 +74,7 @@
 
 ## 六步车缝
 
-![从单层裁剪到试穿的六步图，含领片正反面和返口方向](renders/sewing_steps.png)
+![从单层裁剪到试穿的六步图，含领片正反面和返口方向](images/sewing_steps.png)
 
 1. **校尺、裁布、标记。** 选 75/11–90/14 圆头针试缝，涤纶线 40s/2，针距约 2.8–3.2。小样无跳针、无拉波后再上件。长绒先拨入片内，浅剪只剪底布 2，转印后中、领口止点、两侧弧位、扣位及球心。A 后中领弧先疏缝定形。
 2. **白边外翻。** 先锁 B 内弧，锁边刀不削净宽。B 正面贴 A 反面，由后中向两端对齐剪口，车 U1、U2，离边 8。修薄底布缝份至约 4–5，凸弧按需剪小三角，距车线留至少 2。将 B 绕外缘翻到 A 正面，整理白边后沿 F 压线，F 离 B 内弧 3。两端疏缝固定在领缝内，挑出压住的长毛。
@@ -97,7 +106,7 @@ N、I 共用同一条后领弧，在配色图上重叠。F 是贴压线。B 内�
 - **仅 M 有 3D 试穿。** 按 M 胸颈尺度另建四足猫模，将 2D 披身及白边分区三角化后预弯，使用 `plush garment drape` 在躯干、颈和腿部碰撞体上进行 55 帧重力模拟，关闭压力。外包约从 140.3 × 244.7 × 85.3 变至 140.2 × 244.6 × 87.3。末帧 2,251 个披身顶点按最近面法线检查未发现负向穿入。该检查不覆盖所有三角面、运动或真实压强。为表现厚度，成图将 531 个近身点沿表面法线补至最少约 1.9 的显示间距，另建滚边立体厚度、闭合软领、球和绒毛，调整猫头与后足展示姿势。闭合领简化为环形，未模拟搭接、粘扣剥离或球体自重。
 - [scene.blend](scene.blend) 含原始末帧隐藏网格、成衣、猫模、纤维和两台相机。[draped.glb](draped.glb) 为成衣展示模型，按米导出，省略单根纤维、灯光和背景。[背面图](renders/back_M.png) 可查看覆盖范围。模拟仅供垂坠趋势预览，S 号和犬体未做独立仿真，未做任何实宠试穿或物理充棉测试。
 
-![M 号背面试穿示意](renders/back_M.png)
+![M 号背面试穿示意](images/back_M.png)
 
 ## 首版校准与开源改版
 

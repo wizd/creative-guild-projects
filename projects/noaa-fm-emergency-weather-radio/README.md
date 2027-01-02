@@ -4,6 +4,23 @@
 
 ![SolarAlert Radio: Open-Source FM/AM/NOAA Weather Band Emergency Solar Radio](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+![3D 成品外观主预览图](docs/images/thumb.jpg)
+
+*3D 成品外观主预览图*
+
+
+### 软件与控制台界面
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/web-desktop.png" alt="软件与控制台界面（Web Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Web Desktop）</sub> | <img src="docs/images/web-mobile.png" alt="移动端界面预览（Web Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Web Mobile）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：设计灵感 / Inspiration：本项目汲取亚马逊与沃尔玛热销应急防灾气象收音机（如 Midland / FosPower 应急手摇太阳能气象收音机品类）在户外露营、停电防汛、飓风/地震应急场景下的真实用户痛点，以 100% 独立原创 MIT 开源硬件、固件与 Web 配置器 重新设计： 全波段双芯数字接收 / Full-Band Dual-Chip RF: ESP32-C3 主控通过共享 I2C 总线驱动 Si4735-D60（FM 64–108 MHz / AM 520–1710 kHz / SW）+ Si4707-B20（北美 NOAA 7 频道 162.400–162.550 MHz 气象警报波段），配合 380 mm 拉杆天线、AM 磁棒天线及 3.5 mm 耳机线 FM 天线复用（10。
@@ -59,9 +76,9 @@
 ## 预览图集 / Gallery
 
 ![web-desktop.png](docs/images/web-desktop.png)
-![web-desktop_2.png](docs/images/web-desktop_2.png)
+![web-desktop.png](docs/images/web-desktop.png)
 ![web-mobile.png](docs/images/web-mobile.png)
-![web-mobile_4.png](docs/images/web-mobile_4.png)
+![web-mobile.png](docs/images/web-mobile.png)
 
 ## 协议 / License
 

@@ -3,7 +3,7 @@
 零云端局域网隐私母婴与宠物看护仪 · Zero-Cloud LAN Privacy Baby & Pet Video/Cry Monitor  
 Creative Guild · Batch 3 · #93 · `local-privacy-baby-pet-monitor` · `online-service` · 结构设计 · MIT
 
-![NurseryGuard Local](thumbnail.png)
+![NurseryGuard Local](images/thumb.jpg)
 
 ## 中文
 
@@ -11,7 +11,7 @@ Creative Guild · Batch 3 · #93 · `local-privacy-baby-pet-monitor` · `online-
 
 本阶段交付外壳、支臂、带限位的双轴结构、滑盖、热床排版和硬件接口。局域网视频、哭声识别、云端隔离是整机目标，未交付电路板布线、联网固件或应用。封面中的镜头、灯珠及亮灯效果用于展示预期装机外观。请用 [装配 STEP](assembly.step) 或 [GLB](assembly.glb) 查看实际机械件。
 
-![左图开，右图关 / Open on the left, closed on the right](renders/privacy.png)
+<!-- removed broken legacy image ref: renders/privacy.png -->
 
 | 机械接口 | 标称规格 |
 |---|---|

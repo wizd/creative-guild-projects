@@ -4,6 +4,23 @@
 
 ![BrickTidy Dock: Modular No-Drill Under-Desk Power Strip & Brick Management System](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/hero.png" alt="整机外观主视觉渲染" width="420" /><br/><code>主视图</code> <sub>整机外观主视觉渲染</sub> | <img src="docs/images/installed.png" alt="展开与使用形态（Installed）" width="420" /><br/><code>使用态</code> <sub>展开与使用形态（Installed）</sub> |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/sheet_4.png" alt="多视角与结构工程表（Sheet 4）" width="420" /><br/><code>Step 01</code> <sub>多视角与结构工程表（Sheet 4）</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 02</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：灵感来自沃尔玛、亚马逊常见的办公理线产品。排插和适配器分层摆放容易挡住散热口，这套设计让它们并排放置。两个 C 夹从桌沿悬挂，底臂托住两节篮体。后沿给电源砖，前沿留给可单独抽换的线缆。桌腿竖槽可以单独取下。 下载 六盘 3MF 或逐盘打开 plates/。机型参考 A1，0.4 喷嘴。前五盘为 PETG，第六盘用 TPU 95A。切片时按 工程报告 设支撑。先印一对夹具与顶丝试配，清除残丝，手拧须全程顺畅。
@@ -57,10 +74,10 @@
 ## 预览图集 / Gallery
 
 ![hero.png](docs/images/hero.png)
-![hero_2.png](docs/images/hero_2.png)
+![hero.png](docs/images/hero.png)
 ![sheet.png](docs/images/sheet.png)
 ![sheet_4.png](docs/images/sheet_4.png)
-![sheet_5.png](docs/images/sheet_5.png)
+![sheet.png](docs/images/sheet.png)
 ![installed.png](docs/images/installed.png)
 
 ## 协议 / License

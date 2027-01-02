@@ -1,0 +1,31 @@
+{
+  "slug": "mechanical-gear-clock",
+  "assembly_gallery": [
+    {
+      "step": 1,
+      "url": "docs/images/qa_sheet.png",
+      "title_zh": "工程质检与多视图总览（Qa Sheet）",
+      "title_en": "Engineering QA Sheet (Qa Sheet)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/01_front.png",
+      "title_zh": "正面外观视图",
+      "title_en": "Front View",
+      "tag": "正面"
+    },
+    {
+      "url": "docs/images/02_anchor_45.png",
+      "title_zh": "3D 模型与成品视图（Anchor 45）",
+      "title_en": "3D Model & Product View (Anchor 45)",
+      "tag": "3D 渲染"
+    },
+    {
+      "url": "docs/images/03_mesh_pairs.png",
+      "title_zh": "3D 模型与成品视图（Mesh Pairs）",
+      "title_en": "3D Model & Product View (Mesh Pairs)",
+      "tag": "3D 渲染"
+    }
+  ]
+}

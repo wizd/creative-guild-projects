@@ -3,6 +3,14 @@
 > **Project**: Hive 60 Modular Honeycomb Wall Organizer (`honeycomb-wall-organizer`)  
 > **Category**: 3D 打印 / 3D Print · **Difficulty**: ★☆☆☆☆ (1/5) · **Est. Cost**: ¥2.5 / 格 (三联 ~¥7.2)
 
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+![多视角与结构工程表（Sheet）](images/sheet.png)
+
+*多视角与结构工程表（Sheet）*
+<!-- ASSEMBLY_VISUALS_END -->
+
 ## 项目操作说明 / Build & Print Instructions
 
 # Hive 60 · 创客公会蜂巢储物墙挂

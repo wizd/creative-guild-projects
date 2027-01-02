@@ -1,0 +1,25 @@
+{
+  "slug": "wifi-camera-streaming-tally-light",
+  "software_ui": [
+    {
+      "url": "docs/images/console-desktop.png",
+      "viewport": "desktop",
+      "title_zh": "软件与控制台界面（Console Desktop）",
+      "title_en": "Software & Console UI (Console Desktop)"
+    },
+    {
+      "url": "docs/images/console-mobile.png",
+      "viewport": "mobile",
+      "title_zh": "移动端界面预览（Console Mobile）",
+      "title_en": "Mobile Web UI (Console Mobile)"
+    }
+  ],
+  "model_gallery": [
+    {
+      "url": "docs/images/thumb.jpg",
+      "title_zh": "3D 成品外观主预览图",
+      "title_en": "3D Product Hero Preview",
+      "tag": "外观主图"
+    }
+  ]
+}

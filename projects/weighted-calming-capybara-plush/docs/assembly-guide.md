@@ -3,7 +3,16 @@
 **Weighted Calming Capybara Comfort Plush with Removable Warm Pack**  
 Creative Guild · Batch 2 · #39 · `weighted-calming-capybara-plush` · `plush` · CC40 v1.0
 
-![CalmCapy，焦糖棕短绒与头顶柚子](thumbnail.png)
+![CalmCapy，焦糖棕短绒与头顶柚子](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="images/assembly_guide.png" alt="装配指引图（Assembly Guide）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly Guide）</sub> | <img src="images/insert_guide.png" alt="装配指引图（Insert Guide）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Insert Guide）</sub> |
+| <img src="images/qa_sheet.png" alt="工程质检与多视图总览（Qa Sheet）" width="420" /><br/><code>Step 03</code> <sub>工程质检与多视图总览（Qa Sheet）</sub> |   |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文 · 先从常温样开始
 

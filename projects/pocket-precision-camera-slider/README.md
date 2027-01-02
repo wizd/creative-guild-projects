@@ -4,6 +4,25 @@
 
 ![MacroRail: Pocket Geared Macro Photography Slider & Phone Rig](docs/images/thumb.jpg)
 
+<!-- VISUAL_GALLERY_START -->
+## 工程视觉总览 / Engineering Visual Gallery
+
+### 3D 模型与成品预览
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/drive.png" alt="局部细节与结构特写（Drive）" width="420" /><br/><code>细节特写</code> <sub>局部细节与结构特写（Drive）</sub> | <img src="docs/images/extended.png" alt="展开与使用形态（Extended）" width="420" /><br/><code>使用态</code> <sub>展开与使用形态（Extended）</sub> |
+| <img src="docs/images/joint.png" alt="3D 模型与成品视图（Joint）" width="420" /><br/><code>3D 渲染</code> <sub>3D 模型与成品视图（Joint）</sub> |   |
+
+
+### 组装与结构图解
+
+| | |
+|:---:|:---:|
+| <img src="docs/images/exploded.png" alt="总装爆炸结构图" width="420" /><br/><code>爆炸图</code> <sub>总装爆炸结构图</sub> | <img src="docs/images/assembly.png" alt="装配指引图（Assembly）" width="420" /><br/><code>Step 01</code> <sub>装配指引图（Assembly）</sub> |
+| <img src="docs/images/guide-small.png" alt="装配指引图（Guide Small）" width="420" /><br/><code>Step 02</code> <sub>装配指引图（Guide Small）</sub> | <img src="docs/images/sheet.png" alt="多视角与结构工程表（Sheet）" width="420" /><br/><code>Step 03</code> <sub>多视角与结构工程表（Sheet）</sub> |
+<!-- VISUAL_GALLERY_END -->
+
 ## 项目简介 / Overview
 
 - **中文**：口袋级斜齿齿轮微距摄影滑轨与手机云台：单段 220 mm（行程 140 mm）且支持双段拼接至 440 mm（行程 360 mm），转动侧置手轮通过斜齿小齿轮沿一体齿条平滑微调焦距，附侧刻度尺与快装手机夹。

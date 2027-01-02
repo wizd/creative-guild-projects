@@ -5,7 +5,17 @@
 
 Creative Guild · Batch 3 · #91 · `open-smart-dial-thermostat-hub` · `online-service` · Rev A · MIT
 
-![墙面主视图 / Installed view](thumbnail.png)
+![墙面主视图 / Installed view](images/thumb.jpg)
+
+<!-- ASSEMBLY_VISUALS_START -->
+## 组装与结构实图参考 / Assembly Visual Plates
+
+| | |
+|:---:|:---:|
+| <img src="assembly/assembly_00_exploded_master.png" alt="00 总装爆炸图与八层结构分解（HOLD 设计评审）" width="420" /><br/><code>爆炸图</code> <sub>00 总装爆炸图与八层结构分解（HOLD 设计评审）</sub> | <img src="assembly/assembly_step_01_bezel_dial_display.png" alt="01 前框、144 齿旋钮、止推片与 2.1&quot; 圆屏装入" width="420" /><br/><code>Step 01</code> <sub>01 前框、144 齿旋钮、止推片与 2.1&quot; 圆屏装入</sub> |
+| <img src="assembly/assembly_step_02_pcb_encoder_sensor.png" alt="02 主控前板、96 极磁环双霍尔与热隔离传感仓" width="420" /><br/><code>Step 02</code> <sub>02 主控前板、96 极磁环双霍尔与热隔离传感仓</sub> | <img src="assembly/assembly_step_03_backplate_wiring.png" alt="03 背板四针磁吸接口、六位 HVAC 端子与供电警示（HOLD）" width="420" /><br/><code>Step 03</code> <sub>03 背板四针磁吸接口、六位 HVAC 端子与供电警示（HOLD）</sub> |
+| <img src="assembly/assembly_step_04_snap_closure_mount.png" alt="04 合壳紧固、非对称导销防呆与磁吸上墙" width="420" /><br/><code>Step 04</code> <sub>04 合壳紧固、非对称导销防呆与磁吸上墙</sub> | <img src="assembly/assembly_step_05_qc_sheet.png" alt="05 三视图外形尺寸核对与 H0–H6 质检停检门禁表" width="420" /><br/><code>Step 05</code> <sub>05 三视图外形尺寸核对与 H0–H6 质检停检门禁表</sub> |
+<!-- ASSEMBLY_VISUALS_END -->
 
 ## 中文
 
@@ -40,7 +50,7 @@ Creative Guild · Batch 3 · #91 · `open-smart-dial-thermostat-hub` · `online-
 
 **安全边界**　仅规划隔离、认证、限流的 5 V DC 安全特低电压电源，最大 1 A。预留引脚顺序须在实际电路中重新核对。禁带电拔插，禁止接市电、24 V AC、锅炉端子或负载。强弱电隔离、绝缘、防反接、过流保护及拉力释放须由合格人员验证。磁钢须可靠固定，远离儿童及受磁场影响的植入设备。圆屏外形、光学透过率、温升、吸力与寿命均需样机确认。
 
-![五组装配分解 / Five subassemblies](renders/assembly.png)
+<!-- removed broken legacy image ref: renders/assembly.png -->
 
 ## English
 

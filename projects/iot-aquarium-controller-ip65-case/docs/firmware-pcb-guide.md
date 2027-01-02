@@ -1,5 +1,25 @@
 # 创客公会项目 #31 — 物联网鱼缸控制器（ESP32 固件 + KiCad 8 双层 PCB）交付报告
 
+<!-- PCB_UI_VISUALS_START -->
+## PCB 3D 与电路实图预览 / PCB & Schematic Previews
+
+> ⚠️ **原型预览（`fab_ready: false`）**：投板前请执行原生 ERC/DRC 审查。
+
+| | |
+|:---:|:---:|
+| <img src="../hardware/pcb/renders_3d/aquarium_controller__3d_top.png" alt="PCB 3D PCBA 正面渲染（80×60mm · 2层）" width="420" /><br/><code>3D 正面</code> <sub>PCB 3D PCBA 正面渲染（80×60mm · 2层）</sub> | <img src="../hardware/pcb/renders_3d/aquarium_controller__3d_bottom.png" alt="PCB 3D PCBA 背面渲染（80×60mm · 2层）" width="420" /><br/><code>3D 背面</code> <sub>PCB 3D PCBA 背面渲染（80×60mm · 2层）</sub> |
+| <img src="../hardware/pcb/docs/enclosure_fit.svg" alt="PCB 2D 正面 / 布局图（Enclosure Fit）" width="420" /><br/><code>2D 正面</code> <sub>PCB 2D 正面 / 布局图（Enclosure Fit）</sub> | <img src="../hardware/pcb/docs/pcb_top_bottom.svg" alt="PCB 2D 背面图（Pcb Top Bottom）" width="420" /><br/><code>2D 背面</code> <sub>PCB 2D 背面图（Pcb Top Bottom）</sub> |
+| <img src="../hardware/pcb/docs/schematic_block.svg" alt="电路原理图（Schematic Block）" width="420" /><br/><code>原理图</code> <sub>电路原理图（Schematic Block）</sub> |   |
+
+
+## 软件与界面截图 / Software & UI Screenshots
+
+| | |
+|:---:|:---:|
+| <img src="images/phase2-dashboard_alarm_dark.png" alt="告警与异常状态界面（Dashboard Alarm Dark）" width="420" /><br/><code>Desktop</code> <sub>告警与异常状态界面（Dashboard Alarm Dark）</sub> | <img src="images/phase2-dashboard_desktop.png" alt="软件与控制台界面（Dashboard Desktop）" width="420" /><br/><code>Desktop</code> <sub>软件与控制台界面（Dashboard Desktop）</sub> |
+| <img src="images/phase2-dashboard_mobile.png" alt="移动端界面预览（Dashboard Mobile）" width="420" /><br/><code>Mobile</code> <sub>移动端界面预览（Dashboard Mobile）</sub> |   |
+<!-- PCB_UI_VISUALS_END -->
+
 ## 1. 交付摘要与产出清单
 
 本任务承接上游 IP65 防水壳体交付件（`20261231-7db2c2ab`，130 × 90 × 40 mm 透明整盖防水壳体，主板空间 80 × 60 mm、安装孔距 72 × 52 mm），完成了完整的 **ESP-IDF 5.x + C11 嵌入式固件工程** 与 **KiCad 8 双层 PCB 工程及嘉立创可打样制造包**，并全部纳入 Git 版本归档与自动化验证闭环。
@@ -37,13 +57,13 @@
   - 调试/台面供电接口：`J1`（USB-C 16-pin，5.1 kΩ CC1/CC2 下拉 + `F1` 2A PTC 自恢复保险丝 + `D1` USBLC6 ESD + `U2` CH340C 自动下载电路）置于右板边，开盖插线即可烧录与供电，与 `J2` 经双 `SS34` 肖特基二极管防反灌合路到 `+5V`。
 - **透明盖透视 6 颗状态灯**：`LED1–LED6`（0805：绿电源、蓝 WiFi、橙加热、青水泵、黄照明、红告警）沿 `Y = 42.2 mm` 居中横向等距排布，透过透明 PC 盖清晰直读。
 
-![1:1 机械配合示意图](screenshots/enclosure_fit.png)
+![1:1 机械配合示意图](../hardware/pcb/docs/enclosure_fit.svg)
 
 ### 2.2 硬件核心电路亮点（KiCad 8 双层板）
 
-![电路系统架构框图](screenshots/schematic_block.png)
+![电路系统架构框图](../hardware/pcb/docs/schematic_block.svg)
 
-![双层 PCB 布局与走线预览](screenshots/pcb_layout.png)
+<!-- removed broken legacy image ref: screenshots/pcb_layout.png -->
 
 - **主控与天线净空**：`U1`（`ESP32-WROOM-32E-N4`，4 MB Flash）天线朝后板上沿放置，并在 `F.Cu`/`B.Cu` 设置严格无铜皮天线净空区（`X: 37..55 mm, Y: 0..6.8 mm`），经校验 0 违例。
 - **高阻 pH 模拟前端**：`U5`（`MCP6002` 双运放）一路构建 `1.65 V` 虚地基准，一路做高输入阻抗跟随器，经 RC 抗混叠滤波与 `D9`（`BAT54S`）轨钳位进入 WiFi 无冲突的 `GPIO34`（`ADC1_CH6`）。
@@ -72,7 +92,7 @@
 
 | 桌面端正常态（1440×900） | 深色模式实时高温告警态（`TEMP_HIGH`） | 移动端响应式（390×844） |
 |---|---|---|
-| ![桌面正常态](screenshots/dashboard_desktop.png) | ![深色告警态](screenshots/dashboard_alarm_dark.png) | ![移动端](screenshots/dashboard_mobile.png) |
+| <!-- removed broken legacy image ref: screenshots/dashboard_desktop.png --> | <!-- removed broken legacy image ref: screenshots/dashboard_alarm_dark.png --> | <!-- removed broken legacy image ref: screenshots/dashboard_mobile.png --> |
 
 ---
 
