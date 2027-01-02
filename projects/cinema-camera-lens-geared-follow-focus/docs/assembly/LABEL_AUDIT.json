@@ -1,0 +1,3846 @@
+{
+  "engine": "Pillow ImageFont.FreeTypeFont / getmask + exact nonzero ink extents, integer pixel anchors",
+  "size_px": [
+    2400,
+    1350
+  ],
+  "scope": "All typeset text on all six sheets. CAD surface graphics are part of the underlying illustration. Rectangles use exclusive right/bottom.",
+  "pages": [
+    {
+      "file": "assembly_00_exploded_master.png",
+      "sha256": "95757b33936a49ae4cd188ac25f6b8a63c89abdc1c6d088cc52cc61f9500db25",
+      "boxes": [
+        {
+          "text": "FOLLOWFOCUS",
+          "box": [
+            162,
+            49,
+            410,
+            71
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "创客公会   /   机械装配手册",
+          "box": [
+            458,
+            46,
+            764,
+            74
+          ],
+          "size": 26,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "FF–107     /     M 0.8     /     REV  01",
+          "box": [
+            1675,
+            48,
+            2321,
+            68
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "00",
+          "box": [
+            76,
+            120,
+            166,
+            182
+          ],
+          "size": 87,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "轴向爆炸总图",
+          "box": [
+            214,
+            117,
+            611,
+            182
+          ],
+          "size": 67,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "EXPLODED ASSEMBLY",
+          "box": [
+            1997,
+            125,
+            2322,
+            146
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "电影镜头行星跟焦器    /    22 件打印件，装机选用 1 只镜圈",
+          "box": [
+            1689,
+            170,
+            2322,
+            197
+          ],
+          "size": 25,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "01 / 06",
+          "box": [
+            2179,
+            1259,
+            2295,
+            1279
+          ],
+          "size": 28,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "01    /    INPUT",
+          "box": [
+            134,
+            276,
+            373,
+            294
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "02    /    OUTPUT",
+          "box": [
+            1468,
+            276,
+            1722,
+            294
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "01",
+          "box": [
+            140,
+            404,
+            168,
+            420
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "02",
+          "box": [
+            320,
+            388,
+            348,
+            404
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "03",
+          "box": [
+            569,
+            361,
+            597,
+            377
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "04",
+          "box": [
+            733,
+            375,
+            762,
+            391
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "05",
+          "box": [
+            904,
+            354,
+            932,
+            370
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "06",
+          "box": [
+            1111,
+            336,
+            1139,
+            352
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "07",
+          "box": [
+            1297,
+            343,
+            1325,
+            359
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "08",
+          "box": [
+            1418,
+            720,
+            1446,
+            736
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "09",
+          "box": [
+            1638,
+            803,
+            1666,
+            819
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "10",
+          "box": [
+            840,
+            1130,
+            868,
+            1146
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "11",
+          "box": [
+            384,
+            1009,
+            412,
+            1025
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "12",
+          "box": [
+            1250,
+            1056,
+            1278,
+            1072
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "A / B 分别锁紧",
+          "box": [
+            137,
+            895,
+            310,
+            924
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "摆臂锁钮",
+          "box": [
+            401,
+            903,
+            509,
+            930
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "固定挡指",
+          "box": [
+            940,
+            751,
+            1043,
+            777
+          ],
+          "size": 26,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "¥116.65",
+          "box": [
+            1362,
+            976,
+            1606,
+            1025
+          ],
+          "size": 68,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "材料散买估算",
+          "box": [
+            1365,
+            1050,
+            1544,
+            1080
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "含三只镜圈与定制轴",
+          "box": [
+            1365,
+            1100,
+            1598,
+            1126
+          ],
+          "size": 26,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "零件索引",
+          "box": [
+            1819,
+            265,
+            1974,
+            305
+          ],
+          "size": 40,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "PARTS",
+          "box": [
+            2250,
+            278,
+            2324,
+            294
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "01",
+          "box": [
+            1819,
+            368,
+            1850,
+            386
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "限位拨块",
+          "box": [
+            1884,
+            363,
+            1998,
+            392
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "A / B",
+          "box": [
+            2242,
+            367,
+            2323,
+            387
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "02",
+          "box": [
+            1819,
+            436,
+            1849,
+            454
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "白环与外唇",
+          "box": [
+            1884,
+            431,
+            2026,
+            460
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "Ø45 / 70",
+          "box": [
+            2195,
+            435,
+            2323,
+            455
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "03",
+          "box": [
+            1819,
+            504,
+            1849,
+            522
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "波纹手轮",
+          "box": [
+            1884,
+            499,
+            2000,
+            528
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "Ø70",
+          "box": [
+            2276,
+            504,
+            2323,
+            522
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "04",
+          "box": [
+            1819,
+            572,
+            1850,
+            590
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "薄毡阻尼",
+          "box": [
+            1884,
+            567,
+            1998,
+            596
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "1 mm",
+          "box": [
+            2259,
+            572,
+            2323,
+            590
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "05",
+          "box": [
+            1819,
+            640,
+            1849,
+            658
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "摆臂轴承座",
+          "box": [
+            1884,
+            635,
+            2028,
+            664
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "608",
+          "box": [
+            2277,
+            640,
+            2323,
+            658
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "06",
+          "box": [
+            1819,
+            708,
+            1849,
+            726
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "固定内齿圈",
+          "box": [
+            1884,
+            703,
+            2026,
+            732
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "60T",
+          "box": [
+            2276,
+            708,
+            2323,
+            726
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "07",
+          "box": [
+            1819,
+            776,
+            1849,
+            794
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "D 轴与行星组",
+          "box": [
+            1884,
+            771,
+            2054,
+            800
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "20T × 5",
+          "box": [
+            2212,
+            776,
+            2323,
+            794
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "08",
+          "box": [
+            1819,
+            844,
+            1849,
+            862
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "输出端轴承",
+          "box": [
+            1884,
+            839,
+            2029,
+            868
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "608",
+          "box": [
+            2277,
+            844,
+            2323,
+            862
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "09",
+          "box": [
+            1819,
+            912,
+            1849,
+            930
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "输出盘与销",
+          "box": [
+            1884,
+            907,
+            2028,
+            936
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "100T",
+          "box": [
+            2259,
+            912,
+            2323,
+            930
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "10",
+          "box": [
+            1819,
+            980,
+            1849,
+            998
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "摆臂齿根",
+          "box": [
+            1884,
+            975,
+            2000,
+            1004
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "48T",
+          "box": [
+            2275,
+            980,
+            2323,
+            998
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "11",
+          "box": [
+            1819,
+            1048,
+            1850,
+            1066
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "微调齿轮",
+          "box": [
+            1884,
+            1043,
+            2000,
+            1072
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "18T",
+          "box": [
+            2276,
+            1048,
+            2323,
+            1066
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "12",
+          "box": [
+            1819,
+            1116,
+            1849,
+            1134
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "开缝管夹",
+          "box": [
+            1884,
+            1111,
+            1998,
+            1140
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "Ø15",
+          "box": [
+            2276,
+            1116,
+            2323,
+            1134
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "读图说明",
+          "box": [
+            117,
+            1254,
+            236,
+            1284
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "沿轴分组拉开，省略镜圈与部分五金。先固定轴承与内齿圈，再装挡指，最后合入输出盘。",
+          "box": [
+            359,
+            1254,
+            1500,
+            1284
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        }
+      ],
+      "collisions": [],
+      "off_canvas": [],
+      "overlaps": 0,
+      "overflow": 0,
+      "pass": true
+    },
+    {
+      "file": "assembly_step_01_planetary_gearbox.png",
+      "sha256": "c7821076bf2e8c3010424bd5f5c0bb1b00f124d8207fb8505ca58f06445a8515",
+      "boxes": [
+        {
+          "text": "FOLLOWFOCUS",
+          "box": [
+            162,
+            49,
+            410,
+            71
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "创客公会   /   机械装配手册",
+          "box": [
+            458,
+            46,
+            764,
+            74
+          ],
+          "size": 26,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "FF–107     /     M 0.8     /     REV  01",
+          "box": [
+            1675,
+            48,
+            2321,
+            68
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "01",
+          "box": [
+            76,
+            120,
+            167,
+            182
+          ],
+          "size": 87,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "四行星齿轮箱",
+          "box": [
+            214,
+            117,
+            609,
+            182
+          ],
+          "size": 67,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "PLANETARY DRIVE",
+          "box": [
+            2037,
+            125,
+            2322,
+            146
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "20T 太阳轮    /    4 × 20T 行星轮    /    60T 固定内齿圈",
+          "box": [
+            1746,
+            170,
+            2322,
+            197
+          ],
+          "size": 25,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "02 / 06",
+          "box": [
+            2179,
+            1259,
+            2295,
+            1279
+          ],
+          "size": 28,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "A    /    4 : 1",
+          "box": [
+            135,
+            279,
+            359,
+            297
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "B    /    100T",
+          "box": [
+            1057,
+            279,
+            1266,
+            297
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "60T  固定圈",
+          "box": [
+            128,
+            366,
+            279,
+            395
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "20T × 4",
+          "box": [
+            744,
+            361,
+            846,
+            382
+          ],
+          "size": 30,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "20T  太阳轮",
+          "box": [
+            126,
+            1029,
+            272,
+            1057
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "输出盘",
+          "box": [
+            1039,
+            352,
+            1122,
+            380
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "Ø4 × 18 销",
+          "box": [
+            1381,
+            914,
+            1520,
+            941
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "608 轴承 × 2",
+          "box": [
+            1153,
+            1132,
+            1321,
+            1160
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "拆去摆臂与输出盘，查看四处啮合",
+          "box": [
+            359,
+            1136,
+            764,
+            1164
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "装配顺序",
+          "box": [
+            1641,
+            265,
+            1799,
+            305
+          ],
+          "size": 40,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "01  /  04",
+          "box": [
+            2190,
+            277,
+            2324,
+            295
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "01",
+          "box": [
+            1641,
+            380,
+            1677,
+            401
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "居中固定双轴承",
+          "box": [
+            1719,
+            372,
+            1971,
+            408
+          ],
+          "size": 36,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "摆臂与输出盘各装一只 608 轴承。",
+          "box": [
+            1719,
+            437,
+            2153,
+            467
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "两面各内缩 1 mm，仅点固外圈。",
+          "box": [
+            1719,
+            486,
+            2145,
+            517
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "02",
+          "box": [
+            1641,
+            591,
+            1677,
+            612
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "锁定内齿圈",
+          "box": [
+            1719,
+            583,
+            1897,
+            619
+          ],
+          "size": 36,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "从手轮侧沉孔装入 4 枚 M3 × 12。",
+          "box": [
+            1719,
+            648,
+            2154,
+            678
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "螺钉头须低于臂面，齿圈与轴承同心。",
+          "box": [
+            1719,
+            697,
+            2209,
+            728
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "03",
+          "box": [
+            1641,
+            802,
+            1677,
+            823
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "固销并套行星",
+          "box": [
+            1719,
+            794,
+            1931,
+            830
+          ],
+          "size": 36,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "销在输出盘内固入 8.5 mm，外伸 9.5 mm。",
+          "box": [
+            1719,
+            859,
+            2280,
+            890
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "待胶固化后逐颗套入，检查能否自由转动。",
+          "box": [
+            1719,
+            908,
+            2270,
+            939
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "04",
+          "box": [
+            1641,
+            1013,
+            1678,
+            1034
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "预排齿位，暂缓合盘",
+          "box": [
+            1719,
+            1004,
+            2042,
+            1042
+          ],
+          "size": 36,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "按下一页装好手轮和挡指，再穿轴合盘。",
+          "box": [
+            1719,
+            1070,
+            2240,
+            1101
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "顺齿轻转入圈，输出盘与圈端留 0.30 mm。",
+          "box": [
+            1719,
+            1119,
+            2277,
+            1150
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "先做试配",
+          "box": [
+            117,
+            1254,
+            236,
+            1284
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "连续几何间隙下界仅 0.068 mm，低于许多桌面 FDM 的综合误差。先试印齿轮和轴孔，禁止强压。",
+          "box": [
+            359,
+            1254,
+            1597,
+            1284
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        }
+      ],
+      "collisions": [],
+      "off_canvas": [],
+      "overlaps": 0,
+      "overflow": 0,
+      "pass": true
+    },
+    {
+      "file": "assembly_step_02_handwheel_dshaft_stops.png",
+      "sha256": "6d99d79d4e8b642403e79cebf4f7b5ccc96bf214668ce8c48e01f69180dd3773",
+      "boxes": [
+        {
+          "text": "FOLLOWFOCUS",
+          "box": [
+            162,
+            49,
+            410,
+            71
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "创客公会   /   机械装配手册",
+          "box": [
+            458,
+            46,
+            764,
+            74
+          ],
+          "size": 26,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "FF–107     /     M 0.8     /     REV  01",
+          "box": [
+            1675,
+            48,
+            2321,
+            68
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "02",
+          "box": [
+            76,
+            120,
+            166,
+            182
+          ],
+          "size": 87,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "手轮、D 轴与双限位",
+          "box": [
+            214,
+            116,
+            809,
+            182
+          ],
+          "size": 67,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "INPUT & HARD STOPS",
+          "box": [
+            1979,
+            125,
+            2322,
+            146
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "不锈钢 D 轴    /    薄毡摩擦阻尼    /    独立滚花螺钉",
+          "box": [
+            1786,
+            170,
+            2322,
+            197
+          ],
+          "size": 25,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "03 / 06",
+          "box": [
+            2179,
+            1259,
+            2295,
+            1279
+          ],
+          "size": 28,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "A    /    INPUT STACK",
+          "box": [
+            132,
+            277,
+            447,
+            295
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "Ø8 h6 × 37  金属 D 轴",
+          "box": [
+            145,
+            366,
+            435,
+            395
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "薄毡  Ø46 / Ø30",
+          "box": [
+            445,
+            757,
+            638,
+            786
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "Ø70 手轮",
+          "box": [
+            558,
+            285,
+            670,
+            312
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "外唇与白色干擦环",
+          "box": [
+            1052,
+            296,
+            1275,
+            324
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "拨块与滚花螺钉",
+          "box": [
+            1265,
+            822,
+            1454,
+            849
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "固定挡指",
+          "box": [
+            1324,
+            1071,
+            1434,
+            1099
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "B    /    D–SHAFT",
+          "box": [
+            146,
+            866,
+            400,
+            884
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "轴心至平面  3.30 mm",
+          "box": [
+            420,
+            925,
+            699,
+            954
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "手轮端铣平长 28.4 mm",
+          "box": [
+            420,
+            988,
+            704,
+            1016
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "输出端保留 8.6 mm 整圆",
+          "box": [
+            420,
+            1042,
+            723,
+            1070
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "两端攻 M4 × 0.7，有效深 8 mm",
+          "box": [
+            420,
+            1096,
+            817,
+            1125
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "装配顺序",
+          "box": [
+            1641,
+            265,
+            1799,
+            305
+          ],
+          "size": 40,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "02  /  04",
+          "box": [
+            2190,
+            277,
+            2324,
+            295
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "01",
+          "box": [
+            1641,
+            380,
+            1677,
+            401
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "装滑靴与刻度环",
+          "box": [
+            1719,
+            372,
+            1970,
+            408
+          ],
+          "size": 36,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "两只滑靴先攻 M3，入槽后试滑。",
+          "box": [
+            1719,
+            437,
+            2137,
+            468
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "仅粘刻度环与外唇接合面，勿堵住环缝。",
+          "box": [
+            1719,
+            486,
+            2240,
+            517
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "02",
+          "box": [
+            1641,
+            591,
+            1677,
+            612
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "调整手轮阻尼",
+          "box": [
+            1719,
+            583,
+            1932,
+            619
+          ],
+          "size": 36,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "薄毡贴于臂面，压缩至约 1 mm。",
+          "box": [
+            1719,
+            648,
+            2145,
+            679
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "装前隔套和手轮，从臂背锁紧固定挡指。",
+          "box": [
+            1719,
+            697,
+            2239,
+            728
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "03",
+          "box": [
+            1641,
+            802,
+            1677,
+            823
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "穿轴合盘",
+          "box": [
+            1719,
+            794,
+            1861,
+            830
+          ],
+          "size": 36,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "由输出盘外侧穿轴，整圆段留在输出轴承。",
+          "box": [
+            1719,
+            859,
+            2267,
+            890
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "太阳轮两侧各装 2 mm 隔套，对齿入圈。",
+          "box": [
+            1719,
+            908,
+            2241,
+            939
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "04",
+          "box": [
+            1641,
+            1013,
+            1678,
+            1034
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "设定两端限位",
+          "box": [
+            1719,
+            1005,
+            1933,
+            1041
+          ],
+          "size": 36,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "用压片与 M4 × 8 限位，检查轴向游隙。",
+          "box": [
+            1719,
+            1070,
+            2234,
+            1101
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "分别松开 A、B 螺钉，滑到位后逐个拧紧。",
+          "box": [
+            1719,
+            1119,
+            2260,
+            1150
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "操作要点",
+          "box": [
+            117,
+            1254,
+            236,
+            1284
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "A / B 为手动滚花锁紧，无弹簧快锁。白环贴干擦膜后按实拍物距标记，每小格对应手轮 6°。",
+          "box": [
+            359,
+            1253,
+            1515,
+            1285
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        }
+      ],
+      "collisions": [],
+      "off_canvas": [],
+      "overlaps": 0,
+      "overflow": 0,
+      "pass": true
+    },
+    {
+      "file": "assembly_step_03_rod_clamp_swing_arm.png",
+      "sha256": "5d45ce41d5744ba48ac8b2874ec76b264961e515a6870e1cf937a90533988bc4",
+      "boxes": [
+        {
+          "text": "FOLLOWFOCUS",
+          "box": [
+            162,
+            49,
+            410,
+            71
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "创客公会   /   机械装配手册",
+          "box": [
+            458,
+            46,
+            764,
+            74
+          ],
+          "size": 26,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "FF–107     /     M 0.8     /     REV  01",
+          "box": [
+            1675,
+            48,
+            2321,
+            68
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "03",
+          "box": [
+            76,
+            120,
+            167,
+            182
+          ],
+          "size": 87,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "单导管夹与摆臂",
+          "box": [
+            214,
+            117,
+            678,
+            182
+          ],
+          "size": 67,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "ROD CLAMP & SWING ARM",
+          "box": [
+            1922,
+            125,
+            2322,
+            146
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "Ø15 mm 导管    /    开缝夹紧    /    弧槽锁定",
+          "box": [
+            1861,
+            170,
+            2322,
+            197
+          ],
+          "size": 25,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "04 / 06",
+          "box": [
+            2179,
+            1259,
+            2295,
+            1279
+          ],
+          "size": 28,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "A    /    PIVOT",
+          "box": [
+            132,
+            279,
+            357,
+            297
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "B    /    SPLIT CLAMP",
+          "box": [
+            1022,
+            279,
+            1335,
+            297
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "摆臂轴承座",
+          "box": [
+            171,
+            417,
+            320,
+            447
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "轴距 100 mm",
+          "box": [
+            177,
+            637,
+            353,
+            666
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "锁钮",
+          "box": [
+            126,
+            808,
+            180,
+            835
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "青色微调轮",
+          "box": [
+            317,
+            1089,
+            456,
+            1117
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "手拧螺杆",
+          "box": [
+            849,
+            1114,
+            956,
+            1141
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "Ø15.20 孔",
+          "box": [
+            1343,
+            343,
+            1468,
+            370
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "开缝 1.6 mm",
+          "box": [
+            995,
+            758,
+            1152,
+            785
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "复锁后检查",
+          "box": [
+            1312,
+            849,
+            1457,
+            878
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "齿轮轻啮合",
+          "box": [
+            1312,
+            910,
+            1446,
+            937
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "夹座无滑移",
+          "box": [
+            1312,
+            964,
+            1445,
+            991
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "旋钮不擦臂",
+          "box": [
+            1312,
+            1018,
+            1446,
+            1045
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "装配顺序",
+          "box": [
+            1641,
+            265,
+            1799,
+            305
+          ],
+          "size": 40,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "03  /  04",
+          "box": [
+            2190,
+            277,
+            2324,
+            295
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "01",
+          "box": [
+            1641,
+            380,
+            1677,
+            401
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "套入臂根",
+          "box": [
+            1719,
+            372,
+            1863,
+            408
+          ],
+          "size": 36,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "在 Ø20 轴颈上放 1 mm 摩擦环。",
+          "box": [
+            1719,
+            437,
+            2130,
+            467
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "摆臂根部 Ø20.4 孔对正轴颈，平稳套入。",
+          "box": [
+            1719,
+            486,
+            2244,
+            517
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "02",
+          "box": [
+            1641,
+            591,
+            1677,
+            612
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "装青色微调轮",
+          "box": [
+            1719,
+            583,
+            1934,
+            619
+          ],
+          "size": 36,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "用 M4 × 25 内六角螺钉固定调节轮。",
+          "box": [
+            1719,
+            648,
+            2190,
+            678
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "轮下垫 1 mm，轮上垫 0.6 mm，轻调预压。",
+          "box": [
+            1719,
+            697,
+            2285,
+            728
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "03",
+          "box": [
+            1641,
+            802,
+            1677,
+            823
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "锁定弧槽",
+          "box": [
+            1719,
+            794,
+            1862,
+            830
+          ],
+          "size": 36,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "M4 × 25 外六角头嵌入橙色锁钮。",
+          "box": [
+            1719,
+            859,
+            2151,
+            889
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "下垫 0.6 mm，穿过弧槽旋入夹座。",
+          "box": [
+            1719,
+            908,
+            2170,
+            939
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "04",
+          "box": [
+            1641,
+            1013,
+            1678,
+            1034
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "从导管端部套入",
+          "box": [
+            1719,
+            1005,
+            1971,
+            1041
+          ],
+          "size": 36,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "横穿 M4 × 30 手拧螺杆并装螺母。",
+          "box": [
+            1719,
+            1070,
+            2161,
+            1100
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "先空载夹紧，再松锁钮、转微调轮、复锁。",
+          "box": [
+            1719,
+            1119,
+            2269,
+            1150
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "夹持检查",
+          "box": [
+            117,
+            1254,
+            236,
+            1284
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "管夹需从导管端部装入。先在无相机的导管上验证防滑，严禁用跟焦器提起相机。",
+          "box": [
+            359,
+            1254,
+            1384,
+            1284
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        }
+      ],
+      "collisions": [],
+      "off_canvas": [],
+      "overlaps": 0,
+      "overflow": 0,
+      "pass": true
+    },
+    {
+      "file": "assembly_step_04_lens_ring_engagement.png",
+      "sha256": "a174feebb98d4b84ff151ed7bb4202580283499ce6b0b37690a8335a49737e3e",
+      "boxes": [
+        {
+          "text": "FOLLOWFOCUS",
+          "box": [
+            162,
+            49,
+            410,
+            71
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "创客公会   /   机械装配手册",
+          "box": [
+            458,
+            46,
+            764,
+            74
+          ],
+          "size": 26,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "FF–107     /     M 0.8     /     REV  01",
+          "box": [
+            1675,
+            48,
+            2321,
+            68
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "04",
+          "box": [
+            76,
+            120,
+            169,
+            182
+          ],
+          "size": 87,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "镜圈啮合与行程标定",
+          "box": [
+            214,
+            116,
+            814,
+            182
+          ],
+          "size": 67,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "LENS RING & TRAVEL",
+          "box": [
+            1981,
+            125,
+            2322,
+            146
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "默认 Ø72 mm    /    TPU 95A    /    外啮合反向输出",
+          "box": [
+            1789,
+            170,
+            2322,
+            197
+          ],
+          "size": 25,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "05 / 06",
+          "box": [
+            2179,
+            1259,
+            2295,
+            1279
+          ],
+          "size": 28,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "A    /    M 0.8",
+          "box": [
+            132,
+            279,
+            356,
+            297
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "名义中心距 79.30 mm",
+          "box": [
+            625,
+            332,
+            945,
+            364
+          ],
+          "size": 32,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "98T",
+          "box": [
+            391,
+            610,
+            505,
+            658
+          ],
+          "size": 67,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "Ø72 默认镜圈",
+          "box": [
+            356,
+            682,
+            545,
+            713
+          ],
+          "size": 31,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "47.96°",
+          "box": [
+            377,
+            848,
+            524,
+            885
+          ],
+          "size": 51,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "镜圈行程",
+          "box": [
+            395,
+            910,
+            505,
+            938
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "100T 输出盘",
+          "box": [
+            1041,
+            1136,
+            1201,
+            1165
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "手轮 188°   →   输出盘 47°",
+          "box": [
+            145,
+            1134,
+            490,
+            1164
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "按实测筒径选圈",
+          "box": [
+            1641,
+            265,
+            1919,
+            305
+          ],
+          "size": 40,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "04  /  04",
+          "box": [
+            2190,
+            277,
+            2324,
+            295
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "Ø67 mm",
+          "box": [
+            1796,
+            381,
+            1929,
+            408
+          ],
+          "size": 33,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "92T",
+          "box": [
+            1796,
+            443,
+            1845,
+            461
+          ],
+          "size": 28,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "中心距  76.90 mm",
+          "box": [
+            2084,
+            380,
+            2313,
+            409
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "行程  51.09°",
+          "box": [
+            2153,
+            438,
+            2313,
+            467
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "Ø72 mm",
+          "box": [
+            1796,
+            539,
+            1929,
+            566
+          ],
+          "size": 33,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "98T",
+          "box": [
+            1796,
+            601,
+            1845,
+            619
+          ],
+          "size": 28,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "中心距  79.30 mm",
+          "box": [
+            2084,
+            538,
+            2313,
+            567
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "行程  47.96°",
+          "box": [
+            2153,
+            596,
+            2313,
+            625
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "Ø77 mm",
+          "box": [
+            1796,
+            697,
+            1929,
+            724
+          ],
+          "size": 33,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "104T",
+          "box": [
+            1796,
+            759,
+            1861,
+            777
+          ],
+          "size": 28,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "中心距  81.70 mm",
+          "box": [
+            2084,
+            696,
+            2313,
+            725
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "行程  45.19°",
+          "box": [
+            2153,
+            754,
+            2313,
+            783
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "01",
+          "box": [
+            1641,
+            860,
+            1673,
+            878
+          ],
+          "size": 28,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "沿导管移动夹座，让两轮 9 mm 齿宽对齐。",
+          "box": [
+            1704,
+            854,
+            2238,
+            884
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "02",
+          "box": [
+            1641,
+            941,
+            1673,
+            959
+          ],
+          "size": 28,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "松开锁钮，调至轻啮合，复锁后慢转一周。",
+          "box": [
+            1704,
+            935,
+            2237,
+            965
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "03",
+          "box": [
+            1641,
+            1022,
+            1673,
+            1040
+          ],
+          "size": 28,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "分别设 A、B 挡，均须早于镜头内止挡。",
+          "box": [
+            1704,
+            1016,
+            2199,
+            1046
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "镜圈行程  =  188° × 100 ÷ (4 × 镜圈齿数)",
+          "box": [
+            1662,
+            1123,
+            2215,
+            1155
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "适配条件",
+          "box": [
+            117,
+            1254,
+            236,
+            1284
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "量取对焦筒外径，不能用滤镜口径代替。闭合镜圈须能从一端套入，另留至少 9 mm 连续圆柱段。",
+          "box": [
+            359,
+            1254,
+            1589,
+            1284
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        }
+      ],
+      "collisions": [],
+      "off_canvas": [],
+      "overlaps": 0,
+      "overflow": 0,
+      "pass": true
+    },
+    {
+      "file": "assembly_step_05_dimensions_qc_sheet.png",
+      "sha256": "7c7076f213c7e6f5e73b4eb17a0b0b8c28326c3c09292db38cb76c5e6b3e7eb4",
+      "boxes": [
+        {
+          "text": "FOLLOWFOCUS",
+          "box": [
+            162,
+            49,
+            410,
+            71
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "创客公会   /   机械装配手册",
+          "box": [
+            458,
+            46,
+            764,
+            74
+          ],
+          "size": 26,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "FF–107     /     M 0.8     /     REV  01",
+          "box": [
+            1675,
+            48,
+            2321,
+            68
+          ],
+          "size": 27,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "05",
+          "box": [
+            76,
+            120,
+            167,
+            182
+          ],
+          "size": 87,
+          "face": [
+            "Liberation Sans",
+            "Bold"
+          ]
+        },
+        {
+          "text": "三视图与产测记录",
+          "box": [
+            214,
+            116,
+            743,
+            182
+          ],
+          "size": 67,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "ENVELOPE & INSPECTION",
+          "box": [
+            1922,
+            125,
+            2322,
+            146
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "默认 Ø72 装配体    /    含简化五金    /    单位 mm",
+          "box": [
+            1805,
+            170,
+            2322,
+            197
+          ],
+          "size": 25,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "06 / 06",
+          "box": [
+            2179,
+            1259,
+            2295,
+            1279
+          ],
+          "size": 28,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "160.07",
+          "box": [
+            516,
+            275,
+            631,
+            297
+          ],
+          "size": 33,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "155.86",
+          "box": [
+            133,
+            598,
+            245,
+            619
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "54.51",
+          "box": [
+            1116,
+            276,
+            1210,
+            297
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "正视",
+          "box": [
+            291,
+            823,
+            350,
+            853
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "右视",
+          "box": [
+            1126,
+            938,
+            1186,
+            968
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "俯视",
+          "box": [
+            145,
+            1050,
+            205,
+            1080
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "Ø15 导管与相机不计入包络",
+          "box": [
+            972,
+            1044,
+            1296,
+            1071
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "正交投影  /  禁止量图加工",
+          "box": [
+            972,
+            1108,
+            1275,
+            1137
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "验收门禁",
+          "box": [
+            1516,
+            265,
+            1675,
+            305
+          ],
+          "size": 40,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "H0 – H5",
+          "box": [
+            2221,
+            278,
+            2324,
+            294
+          ],
+          "size": 25,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "H0",
+          "box": [
+            1516,
+            379,
+            1551,
+            400
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "几何与切片复核",
+          "box": [
+            1593,
+            372,
+            1831,
+            406
+          ],
+          "size": 34,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "核对齿尖、薄壁、补偿与孔径。",
+          "box": [
+            1593,
+            432,
+            1967,
+            460
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "待测  HOLD",
+          "box": [
+            2156,
+            376,
+            2297,
+            403
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "H1",
+          "box": [
+            1516,
+            520,
+            1551,
+            541
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "行星齿轮与双 608",
+          "box": [
+            1593,
+            513,
+            1864,
+            547
+          ],
+          "size": 34,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "检查全周啮合、轴承同心与端隙。",
+          "box": [
+            1593,
+            573,
+            1995,
+            601
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "待测  HOLD",
+          "box": [
+            2156,
+            517,
+            2297,
+            544
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "H2",
+          "box": [
+            1516,
+            661,
+            1551,
+            682
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "手轮阻尼与 A/B 限位",
+          "box": [
+            1593,
+            653,
+            1903,
+            689
+          ],
+          "size": 34,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "实测两挡行程，确认锁紧后不窜动。",
+          "box": [
+            1593,
+            714,
+            2022,
+            743
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "待测  HOLD",
+          "box": [
+            2156,
+            658,
+            2297,
+            685
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "H3",
+          "box": [
+            1516,
+            802,
+            1551,
+            823
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "导管夹持与摆臂锁紧",
+          "box": [
+            1593,
+            795,
+            1897,
+            829
+          ],
+          "size": 34,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "在 Ø15 导管上测滑移与角度保持。",
+          "box": [
+            1593,
+            855,
+            2002,
+            883
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "待测  HOLD",
+          "box": [
+            2156,
+            799,
+            2297,
+            826
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "H4",
+          "box": [
+            1516,
+            943,
+            1552,
+            964
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "三种镜圈与回差",
+          "box": [
+            1593,
+            936,
+            1828,
+            970
+          ],
+          "size": 34,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "分别记录齿面接触、跳齿及反向空程。",
+          "box": [
+            1593,
+            996,
+            2050,
+            1024
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "待测  HOLD",
+          "box": [
+            2156,
+            940,
+            2297,
+            967
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "H5",
+          "box": [
+            1516,
+            1084,
+            1551,
+            1105
+          ],
+          "size": 32,
+          "face": [
+            "Liberation Mono",
+            "Bold"
+          ]
+        },
+        {
+          "text": "实拍负载耐久",
+          "box": [
+            1593,
+            1077,
+            1795,
+            1111
+          ],
+          "size": 34,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "先替代筒往返 20 次，再做镜头负载测试。",
+          "box": [
+            1593,
+            1137,
+            2094,
+            1166
+          ],
+          "size": 28,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        },
+        {
+          "text": "待测  HOLD",
+          "box": [
+            2156,
+            1081,
+            2297,
+            1108
+          ],
+          "size": 27,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "未放行",
+          "box": [
+            117,
+            1254,
+            206,
+            1284
+          ],
+          "size": 30,
+          "face": [
+            "Noto Sans CJK SC",
+            "Bold"
+          ]
+        },
+        {
+          "text": "仅完成数字几何核验。尚未打样、切片实测或进行镜头负载测试，请在 QC_RECORD.csv 填写实测值并签名。",
+          "box": [
+            359,
+            1254,
+            1734,
+            1285
+          ],
+          "size": 29,
+          "face": [
+            "Noto Sans CJK SC",
+            "Regular"
+          ]
+        }
+      ],
+      "collisions": [],
+      "off_canvas": [],
+      "overlaps": 0,
+      "overflow": 0,
+      "pass": true
+    }
+  ],
+  "overlaps": 0,
+  "overflow": 0,
+  "pass": true,
+  "total_boxes": 269
+}
